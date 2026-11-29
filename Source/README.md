@@ -2,11 +2,11 @@
 
 # Camera Control Studio
 
-**[Windows downloads on GitHub Releases](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases)**
+**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)**
 
 Control a Windows camera and save your shots as named positions. Recall a position when you need it. **Brian Kristensen, Vejle Uhrhøj, Denmark**, develops the app as open source.
 
-**Source version 1.1.1.** The Windows downloads are unsigned. See the [validation notes](docs/VALIDATION.md) for the checks that were run.
+**Source version 1.1.1.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
 
 | Language | Set up | Daily use |
 | --- | --- | --- |
@@ -14,11 +14,13 @@ Control a Windows camera and save your shots as named positions. Recall a positi
 | Dansk | [Opsætning](docs/da/SETUP.md) | [Daglig brug](docs/da/DAILY-USE.md) |
 | Deutsch | [Einrichtung](docs/de/SETUP.md) | [Tägliche Nutzung](docs/de/DAILY-USE.md) |
 
-The installer and portable ZIP include [user guides for all 12 supported languages](docs/USER-GUIDES.md). The installer adds a user-guides shortcut to the Start menu. See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
+The app includes [user guides for all 12 supported languages](docs/USER-GUIDES.md). See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
 
 ## Use
 
-Extract the complete portable ZIP. Run `Camera Control Studio.exe` on Windows with .NET Framework 4.8. No SDK is needed to run the app. `Install.ps1` optionally copies the portable release into your user account and adds a Start menu shortcut.
+Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
+
+![QR code for Camera Control Studio in Microsoft Store](docs/images/qr/downloads.png)
 
 The app controls the physical camera through its Windows driver. It does not open a video preview, record, start other programs or share a screen. A driver must expose the relevant pan, tilt or zoom control. Concurrent use with capture software depends on the driver.
 
@@ -42,6 +44,6 @@ Forks and pull requests are welcome. Keep the main workflow small: choose a prof
 
 ## Code signing policy
 
-This release is unsigned. No Store certification or SignPath approval is claimed. See [distribution and Store checklist](docs/MSIX-AND-STORE.md) and [SignPath](docs/SIGNPATH.md).
+Microsoft signs the Store package. See [distribution and Store checklist](docs/MSIX-AND-STORE.md) and [SignPath](docs/SIGNPATH.md).
 
 [MIT licence](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Privacy](PRIVACY.md)

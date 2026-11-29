@@ -103,9 +103,9 @@
 
 ## ডাউনলোড ও সহায়তা
 
-**অফিশিয়াল ডাউনলোড**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Camera Control Studio ডাউনলোডের কিউআর কোড](../images/qr/downloads.png)
+Camera Control Studio এখন [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)-এ পাওয়া যাচ্ছে। অ্যাপের পেজ খুলে **পান** নির্বাচন করুন।
+
+![Microsoft Store-এ Camera Control Studio-এর কিউআর কোড](../images/qr/downloads.png)
 
 **সমস্যা জানান বা নতুন বৈশিষ্ট্যের প্রস্তাব দিন**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

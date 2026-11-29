@@ -18,6 +18,7 @@
   <Reference Include="System.IO.Compression" />
   <Reference Include="System.Net.Http" />
   <Compile Include="../Shared/*.cs" Link="Shared/%(Filename)%(Extension)" />
+  <EmbeddedResource Include="../docs/images/qr/downloads.png" LogicalName="CameraControlStudio.StoreQr.png" />
   <EmbeddedResource Include="../Shared/Locales/*.xml" LogicalName="CamPressets.Locales.%(Filename).xml" />
   <Compile Update="Controls/GitHubActions.cs">
     <SubType>UserControl</SubType>

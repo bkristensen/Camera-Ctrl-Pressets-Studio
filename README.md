@@ -2,7 +2,7 @@
 
 # Camera Control Studio
 
-**[Download Camera Control Studio](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases)** · [User guides in 12 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md) · [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md)
+**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [User guides in 12 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md) · [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md)
 
 Camera Control Studio is a Windows app for controlling a supported camera during video meetings, recordings and live streams. Move and zoom the camera manually, then save useful framings as named presets so you can switch between them during a session. For example, save a wide shot of a stage, a close-up of the speaker and a shot of the demonstration table.
 
@@ -10,19 +10,11 @@ Use it alongside Zoom Meetings or your preferred capture or streaming app. That 
 
 ## Download and install
 
-Download the installer or portable ZIP under **Assets** on the [GitHub Releases page](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases).
+Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
 
-[Code signing policy](Source/docs/SIGNPATH.md) · [Privacy policy](Source/PRIVACY.md)
+![QR code for Camera Control Studio in Microsoft Store](Source/docs/images/qr/downloads.png)
 
-| Download | How to use it |
-| --- | --- |
-| Windows installer (`CamCtrlStudio-Setup-*.exe`) | Run Setup to install the app and add Start menu shortcuts for the app and its guides. |
-| Portable ZIP (`Camera-Control-Studio-*-portable.zip`) | Extract the entire archive and run `Camera Control Studio.exe`. The guides are in the extracted `docs` folder. |
-| `SHA256SUMS.txt` | When provided, compare the published SHA-256 hash with your downloaded file. |
-
-Use Windows with .NET Framework 4.8 and a driver that supports the camera controls you need. Windows may warn about the unsigned downloads. [Check the download](Source/docs/en/SETUP.md#install-and-verify-the-download)
-
-To uninstall the Setup version, find Camera Control Studio under **Apps** in Windows Settings and select **Uninstall**. To remove the portable version, close the app and delete its extracted folder. If you used `Install.ps1`, remove the app folder under `%LOCALAPPDATA%\Programs\Camera Control Studio` and its Start menu shortcut. Profiles and settings stay in your Windows account.
+Use a Windows camera driver that supports the controls you need. To remove the app, open **Installed apps** in Windows Settings and choose **Uninstall** next to Camera Control Studio. Profiles and settings stay in your Windows account.
 
 ## Get started
 
@@ -51,7 +43,7 @@ In **Presets → Transitions**, choose a fixed duration or a movement speed for 
 | [Settings → Application](Source/docs/images/screenshots/1.1.1/en/application.png) | Set the profile language and always-on-top behaviour, or enable streaming confirmation. |
 | [Video](Source/docs/images/screenshots/1.1.1/en/image.png) | Adjust image controls, such as focus and exposure, and set the [field of view](Source/docs/images/screenshots/1.1.1/en/field-of-view.png) if the camera driver supports it. Image settings are saved per camera and profile. |
 | [Profiles](Source/docs/images/screenshots/1.1.1/en/profiles.png) | Create or copy profiles for different operators, rooms or camera setups. Use the footer picker to switch profiles. |
-| [Contact & About → Contact](Source/docs/images/screenshots/1.1.1/en/issues.png) | Report a bug, request a feature, save a support ZIP, open project links, or configure diagnostic logs. |
+| [Contact & About → Contact](Source/docs/images/screenshots/1.1.1/en/issues.png) | Report a bug, request a feature, save a support ZIP or find the Microsoft Store link and QR code. |
 | [Contact & About → About](Source/docs/images/screenshots/1.1.1/en/about.png) | Find the installed version, developer credit and the support link. |
 
 Drag the vertical divider to resize the camera controls and preset list. Hover over compact buttons for tooltips. Settings opens in a separate window. You can keep using the main window. Your profile remembers the size and position of both windows.

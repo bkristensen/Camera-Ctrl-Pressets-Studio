@@ -26,7 +26,6 @@ namespace CameraControlStudio
 
         void BindGitHubActions(GitHubActions actions, Form owner)
         {
-            actions.ConfigureDownloadLink();
             actions.ReportIssue += async (sender, args) => await RunContactAction(actions, owner, () => OpenIssueDraft(false, actions, owner));
             actions.RequestFeature += async (sender, args) => await RunContactAction(actions, owner, () => OpenIssueDraft(true, actions, owner));
             actions.SavePackage += async (sender, args) => await RunContactAction(actions, owner, () => SaveReportPackage(actions, owner));
@@ -73,9 +72,7 @@ namespace CameraControlStudio
                 string available = release.Version == null
                     ? UiText.T("New release available", "Ny version tilgængelig")
                     : string.Format(UiText.T("Version {0} is available.", "Version {0} er tilgængelig."), release.Version);
-                string openUpdate = AppUpdates.Channel == UpdateChannel.MicrosoftStore
-                    ? UiText.T("Open Microsoft Store updates?", "Åbn opdateringer i Microsoft Store?")
-                    : UiText.T("Open the latest release?", "Åbn den seneste udgivelse?");
+                string openUpdate = UiText.T("Open Microsoft Store updates?", "Åbn opdateringer i Microsoft Store?");
                 string question = available + Environment.NewLine + check + Environment.NewLine + openUpdate;
                 if (ShowContactMessage(owner, question, title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {

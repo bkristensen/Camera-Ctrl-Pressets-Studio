@@ -2932,13 +2932,13 @@
     <value>5, 4, 5, 4</value>
   </data>
   <data name="reportGroup.Size" type="System.Drawing.Size, System.Drawing">
-    <value>286, 335</value>
+    <value>286, 515</value>
   </data>
   <data name="reportGroup.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="reportGroup.Text" xml:space="preserve">
-    <value>GitHub</value>
+    <value>Links and support</value>
   </data>
   <data name="openGuideButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>

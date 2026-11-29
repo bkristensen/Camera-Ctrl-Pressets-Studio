@@ -79,9 +79,9 @@ Tutup aplikasi secara normal. Aplikasi ini mengingat profil aktif dan tata letak
 
 ## 5. Laporkan masalah
 
-Jika **Versi baru tersedia** muncul di footer, pilih untuk membuka rilis di GitHub dan melihat unduhannya.
+Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
 
 Laporkan masalah atau usulkan fitur melalui **Kontak dan Tentang → Kontak**.
 

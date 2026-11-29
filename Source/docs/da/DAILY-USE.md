@@ -68,9 +68,9 @@ Skal en position bruges senere, skal du oprette den under **Indstillinger → Po
 
 ## 4. Afslut
 
-Hvis **Ny version tilgængelig** vises i bunden, kan du klikke på linket for at åbne udgivelsen og dens downloads på GitHub.
+Camera Control Studio er nu i [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Åbn butikssiden, og vælg **Hent**.
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![QR-kode til Camera Control Studio i Microsoft Store](../images/qr/downloads.png)
 
 Læs beskeden i statusområdet i bunden, hvis en funktion fejler. Kameraet kan mangle funktionen eller være utilgængeligt.
 

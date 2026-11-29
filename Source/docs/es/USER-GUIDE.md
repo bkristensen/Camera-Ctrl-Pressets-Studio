@@ -103,9 +103,9 @@ Los preajustes guardan el campo de visión cuando el controlador lo permite.
 
 ## Descarga y asistencia
 
-**Descarga oficial**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Código QR para descargar Camera Control Studio](../images/qr/downloads.png)
+Camera Control Studio ya está disponible en [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abre la ficha y selecciona **Obtener**.
+
+![Código QR de Camera Control Studio en Microsoft Store](../images/qr/downloads.png)
 
 **Informa de un problema o sugiere una función**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

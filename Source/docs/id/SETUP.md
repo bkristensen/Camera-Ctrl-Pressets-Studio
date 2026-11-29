@@ -12,11 +12,9 @@ Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pengaturan terbuka di j
 
 ## Instal dan verifikasi unduhan
 
-Unduh **Camera Control Studio** dari Microsoft Store saat aplikasi tersedia di sana. Cari nama aplikasi di Store. Microsoft menandatangani paket Store dan menyediakan pembaruannya.
+Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
 
-Jika aplikasi belum tersedia di Microsoft Store, unduh penginstal atau ZIP portabel dari [rilis GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Jalankan penginstal atau ekstrak seluruh ZIP sebelum membuka aplikasi. Jika rilis menyertakan checksum SHA-256, bandingkan dengan hasil dari `Get-FileHash -Algorithm SHA256`.
-
-![Kode QR untuk mengunduh Camera Control Studio dari GitHub](../images/qr/downloads.png)
+![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen dapat menampilkan peringatan biru ketika aplikasi yang diunduh atau penerbitnya memiliki reputasi yang buruk. Tanggapi dengan serius. Jika Anda memperoleh file yang diharapkan dari rilis resmi dan memercayai sumbernya, pilih **Info selengkapnya** dan tinjau nama file dan penerbit. Pilih **Lagi pula** hanya jika Anda memilih untuk memercayai file tersebut dan Windows menawarkan opsi tersebut. Jika tidak, tutup peringatannya. Ikuti kebijakan perangkat organisasi Anda. [Panduan Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -131,7 +129,7 @@ Contoh pada Brio dengan sudut 65° dan zoom minimum. Tekan − untuk mencoba 78�
 - **Laporkan masalah**. Buka templat bug GitHub. Jika ada versi baru, aplikasi menawarkan untuk membukanya lebih dulu. Jika dilanjutkan, aplikasi menawarkan ZIP sebelum membuka draf.
 - **Usulkan fitur baru**. Buka templat permintaan fitur. Jika ada versi baru, coba lebih dulu. Fitur mungkin sudah ada.
 - **Simpan ZIP dukungan**. Simpan tangkapan layar, log yang tersedia, data profil dan tata letak jendela ke ZIP. Periksa data pribadi. Lampirkan ZIP sendiri ke draf. Ketiga tombol redup saat tindakan berlangsung.
-- **Proyek di GitHub · Rilis GitHub · Ikuti diskusi proyek**. Tiga tautan GitHub membuka kode sumber, unduhan rilis, atau diskusi proyek.
+- **Kini di Microsoft Store**. Buka halaman aplikasi atau pindai kode QR.
 
 [Laporkan masalah](Report%20a%20bug.md) · [Usulkan fitur baru](Request%20a%20feature.md)
 

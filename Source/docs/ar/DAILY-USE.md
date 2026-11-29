@@ -79,9 +79,9 @@
 
 ## 5. الإبلاغ عن المشكلات
 
-إذا ظهر **يتوفر إصدار جديد** في التذييل، فحدده لفتح الإصدار على GitHub وشاهد التنزيلات.
+يتوفر Camera Control Studio الآن في [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). افتح صفحة التطبيق واختر **الحصول**.
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![رمز QR لتطبيق Camera Control Studio في Microsoft Store](../images/qr/downloads.png)
 
 أبلغ عن مشكلة أو اقترح ميزة من **التواصل وحول التطبيق → التواصل**.
 

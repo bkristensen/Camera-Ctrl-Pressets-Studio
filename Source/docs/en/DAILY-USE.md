@@ -79,9 +79,9 @@ Close the app normally. The app remembers the active profile and window layout.
 
 ## 5. Report issues
 
-If **New release available** appears in the footer, select it to open the release on GitHub and see the downloads.
+Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![QR code for Camera Control Studio in Microsoft Store](../images/qr/downloads.png)
 
 Report problems or request features under **Contact & About → Contact**.
 

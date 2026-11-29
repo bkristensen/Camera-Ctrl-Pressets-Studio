@@ -49,8 +49,7 @@ namespace CameraControlStudio
             double footerLine = PrintVerticalMargin;
 
             page.AddWebLink(LinkArea(left, headerLine + 1, left + width * PrintTitleWidth / 100, headerLine + 36), OnlineGuidesUrl);
-            if (InstalledReleaseUrl is string versionLink)
-                page.AddWebLink(LinkArea(right - width * PrintVersionWidth / 100, headerLine + 1, right, headerLine + 22), versionLink);
+            page.AddWebLink(LinkArea(right - width * PrintVersionWidth / 100, headerLine + 1, right, headerLine + 22), AppUpdates.StorePageUrl);
             page.AddWebLink(LinkArea(left, footerLine - 24, left + width * PrintProjectWidth / 100, footerLine - 1), ProjectUrl);
         }
 

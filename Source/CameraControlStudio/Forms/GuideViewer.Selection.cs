@@ -30,8 +30,6 @@ namespace CameraControlStudio
         };
 
         readonly Dictionary<Uri, string> onlineDocuments = new Dictionary<Uri, string>();
-        Task<GitHubReleases.AvailableRelease> releaseCheck;
-        GitHubReleases.AvailableRelease latestRelease;
         CancellationTokenSource guideRequest;
         string selectedGuide;
         string selectedAnchor;
@@ -50,13 +48,7 @@ namespace CameraControlStudio
                 selectedAnchor = null;
                 await ShowSelectedGuide();
             };
-            useOnlineGuides.CheckedChanged += async (sender, args) =>
-            {
-                if (AppUpdates.UsesGitHubForUpdates && useOnlineGuides.Checked
-                    && releaseCheck?.IsCompleted == true && latestRelease == null)
-                    releaseCheck = GitHubReleases.CheckLatestAsync();
-                await ShowSelectedGuide();
-            };
+            useOnlineGuides.CheckedChanged += async (sender, args) => await ShowSelectedGuide();
             Disposed += (sender, args) => guideRequest?.Cancel();
         }
 
@@ -71,33 +63,7 @@ namespace CameraControlStudio
             await ShowSelectedGuide();
         }
 
-        async Task StartGuides()
-        {
-            releaseCheck = CheckGuideReleaseAsync();
-            SelectGuide(openSetup ? SetupGuide : DailyGuide, setupSection: openSetup);
-
-            latestRelease = await releaseCheck;
-            if (IsDisposed)
-                return;
-
-            githubActions.ConfigureDownloadLink();
-            if (!printing && !useOnlineGuides.Checked && (HasNewerRelease || AppUpdates.OffersStoreMigration))
-                await ShowSelectedGuide();
-        }
-
-        async Task<GitHubReleases.AvailableRelease> CheckGuideReleaseAsync()
-        {
-            if (documentationDataDirectory != null)
-                return null;
-
-            await AppUpdates.ResolveDownloadUrlAsync();
-            return AppUpdates.UsesGitHubForUpdates ? await GitHubReleases.CheckLatestAsync() : null;
-        }
-
-        string OnlineGuideTag => AppUpdates.UsesGitHubForUpdates
-            ? latestRelease?.Tag : InstalledVersionTag;
-
-        bool HasNewerRelease => latestRelease?.IsNewerThan(DiagnosticLog.AppVersion) == true;
+        void StartGuides() => SelectGuide(openSetup ? SetupGuide : DailyGuide, setupSection: openSetup);
 
         static IEnumerable<string> GuidePaths(string guide, string language)
         {
@@ -155,9 +121,7 @@ namespace CameraControlStudio
                     Uri onlineRoot = null;
                     if (wantsOnline)
                     {
-                        latestRelease = await releaseCheck;
-                        request.Token.ThrowIfCancellationRequested();
-                        string guideTag = OnlineGuideTag;
+                        string guideTag = documentationDataDirectory == null ? InstalledVersionTag : null;
                         if (guideTag != null)
                         {
                             var candidateRoot = new Uri("https://" + RawHost + "/" + GitHubReleases.Repository
@@ -232,33 +196,22 @@ namespace CameraControlStudio
 
         string GuideBanner(bool wantsOnline, bool online, bool available, bool englishFallback)
         {
-            if (!wantsOnline && !HasNewerRelease && available && !englishFallback)
+            if (!wantsOnline && available && !englishFallback)
                 return "";
 
             string message = null;
             if (!available)
                 message = "This guide is unavailable.";
             else if (online)
-                message = AppUpdates.UsesGitHubForUpdates
-                    ? "This online guide is for the latest release." : "This online guide is for the installed version.";
+                message = "This online guide is for the installed version.";
             else if (wantsOnline)
                 message = "The online guide is unavailable. Showing the local guide.";
-            else if (HasNewerRelease)
-                message = "You are viewing a local guide. A newer release is available.";
             string html = "<div class='guide-banner'>";
             if (message != null)
                 html += WebUtility.HtmlEncode(UiText.Translate(message, message));
             if (englishFallback)
                 html += (message == null ? "" : "<br>") + WebUtility.HtmlEncode(
                     UiText.Translate("This guide is shown in English.", "This guide is shown in English."));
-            if (latestRelease != null && (wantsOnline || HasNewerRelease))
-            {
-                string versions = string.Format(UiText.Translate("Installed: {0} · Online: {1}", "Installed: {0} · Online: {1}"),
-                    DiagnosticLog.DisplayAppVersion, latestRelease.Version);
-                string releaseLink = RegisterGuideLink(latestRelease.Url);
-                html += "<br>" + WebUtility.HtmlEncode(versions) + " · <a href='" + WebUtility.HtmlEncode(releaseLink) + "'>"
-                    + WebUtility.HtmlEncode(UiText.Translate("View latest release", "View latest release")) + "</a>";
-            }
             return html + "</div>";
         }
     }

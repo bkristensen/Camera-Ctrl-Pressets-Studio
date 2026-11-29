@@ -103,9 +103,9 @@ As predefinições guardam o campo quando o driver consegue lê-lo.
 
 ## Download e suporte
 
-**Download oficial**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Código QR para baixar o Camera Control Studio](../images/qr/downloads.png)
+O Camera Control Studio já está disponível na [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abra a página do aplicativo e selecione **Obter**.
+
+![Código QR do Camera Control Studio na Microsoft Store](../images/qr/downloads.png)
 
 **Relatar um problema ou sugerir um recurso**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

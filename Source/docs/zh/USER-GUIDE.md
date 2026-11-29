@@ -103,9 +103,9 @@
 
 ## 下载与支持
 
-**官方下载**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Camera Control Studio 下载二维码](../images/qr/downloads.png)
+Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
+
+![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
 
 **报告问题或建议新功能**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

@@ -10,7 +10,8 @@ namespace CameraControlStudio
         private Button requestFeature;
         private Button savePackage;
         private LinkLabel repository;
-        private LinkLabel releases;
+        private LinkLabel storeLink;
+        private PictureBox storeQr;
         private LinkLabel discussions;
         private Label reviewNote;
         private SaveFileDialog packageDialog;
@@ -18,7 +19,10 @@ namespace CameraControlStudio
         protected override void Dispose(bool disposing)
         {
             if (disposing)
+            {
+                storeQr?.Image?.Dispose();
                 packageDialog?.Dispose();
+            }
             base.Dispose(disposing);
         }
 
@@ -29,10 +33,12 @@ namespace CameraControlStudio
             this.requestFeature = new Button();
             this.savePackage = new Button();
             this.repository = new LinkLabel();
-            this.releases = new LinkLabel();
+            this.storeLink = new LinkLabel();
+            this.storeQr = new PictureBox();
             this.discussions = new LinkLabel();
             this.reviewNote = new Label();
             this.packageDialog = new SaveFileDialog();
+            ((System.ComponentModel.ISupportInitialize)(this.storeQr)).BeginInit();
             this.actions.SuspendLayout();
             this.SuspendLayout();
             this.actions.ColumnCount = 1;
@@ -41,12 +47,14 @@ namespace CameraControlStudio
             this.actions.Controls.Add(this.requestFeature, 0, 1);
             this.actions.Controls.Add(this.savePackage, 0, 2);
             this.actions.Controls.Add(this.repository, 0, 3);
-            this.actions.Controls.Add(this.releases, 0, 4);
-            this.actions.Controls.Add(this.discussions, 0, 5);
-            this.actions.Controls.Add(this.reviewNote, 0, 6);
+            this.actions.Controls.Add(this.storeLink, 0, 4);
+            this.actions.Controls.Add(this.storeQr, 0, 5);
+            this.actions.Controls.Add(this.discussions, 0, 6);
+            this.actions.Controls.Add(this.reviewNote, 0, 7);
             this.actions.Dock = DockStyle.Fill;
             this.actions.Name = "actions";
-            this.actions.RowCount = 7;
+            this.actions.RowCount = 8;
+            this.actions.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             this.actions.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             this.actions.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             this.actions.RowStyles.Add(new RowStyle(SizeType.AutoSize));
@@ -93,23 +101,31 @@ namespace CameraControlStudio
             this.repository.TabStop = true;
             this.repository.Text = "Project on GitHub";
             this.repository.VisitedLinkColor = Color.LightSkyBlue;
-            this.releases.ActiveLinkColor = Color.White;
-            this.releases.AutoSize = true;
-            this.releases.LinkColor = Color.LightSkyBlue;
-            this.releases.Margin = new Padding(3, 2, 3, 2);
-            this.releases.MaximumSize = new Size(162, 0);
-            this.releases.Name = "releases";
-            this.releases.TabIndex = 4;
-            this.releases.TabStop = true;
-            this.releases.Text = "Updates";
-            this.releases.VisitedLinkColor = Color.LightSkyBlue;
+            this.storeLink.ActiveLinkColor = Color.White;
+            this.storeLink.AutoSize = true;
+            this.storeLink.LinkColor = Color.LightSkyBlue;
+            this.storeLink.Margin = new Padding(3, 2, 3, 2);
+            this.storeLink.MaximumSize = new Size(162, 0);
+            this.storeLink.Name = "storeLink";
+            this.storeLink.TabIndex = 4;
+            this.storeLink.TabStop = true;
+            this.storeLink.Text = "Now in Microsoft Store";
+            this.storeLink.VisitedLinkColor = Color.LightSkyBlue;
+            this.storeQr.AccessibleName = "QR code for Camera Control Studio in Microsoft Store";
+            this.storeQr.AccessibleRole = AccessibleRole.Graphic;
+            this.storeQr.Anchor = AnchorStyles.Left;
+            this.storeQr.Margin = new Padding(3, 2, 3, 4);
+            this.storeQr.Name = "storeQr";
+            this.storeQr.Size = new Size(111, 111);
+            this.storeQr.SizeMode = PictureBoxSizeMode.Zoom;
+            this.storeQr.TabStop = false;
             this.discussions.ActiveLinkColor = Color.White;
             this.discussions.AutoSize = true;
             this.discussions.LinkColor = Color.LightSkyBlue;
             this.discussions.Margin = new Padding(3, 2, 3, 2);
             this.discussions.MaximumSize = new Size(162, 0);
             this.discussions.Name = "discussions";
-            this.discussions.TabIndex = 5;
+            this.discussions.TabIndex = 6;
             this.discussions.TabStop = true;
             this.discussions.Text = "Join the project discussion";
             this.discussions.VisitedLinkColor = Color.LightSkyBlue;
@@ -123,7 +139,8 @@ namespace CameraControlStudio
             this.Font = new Font("Segoe UI", 9F);
             this.ForeColor = Color.White;
             this.Name = "GitHubActions";
-            this.Size = new Size(170, 266);
+            this.Size = new Size(170, 465);
+            ((System.ComponentModel.ISupportInitialize)(this.storeQr)).EndInit();
             this.actions.ResumeLayout(false);
             this.actions.PerformLayout();
             this.ResumeLayout(false);

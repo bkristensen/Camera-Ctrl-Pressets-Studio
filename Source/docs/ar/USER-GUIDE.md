@@ -103,9 +103,9 @@
 
 ## التنزيل والدعم
 
-**التنزيل الرسمي**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![رمز الاستجابة السريعة لتنزيل Camera Control Studio](../images/qr/downloads.png)
+يتوفر Camera Control Studio الآن في [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). افتح صفحة التطبيق واختر **الحصول**.
+
+![رمز QR لتطبيق Camera Control Studio في Microsoft Store](../images/qr/downloads.png)
 
 **الإبلاغ عن مشكلة أو اقتراح ميزة**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

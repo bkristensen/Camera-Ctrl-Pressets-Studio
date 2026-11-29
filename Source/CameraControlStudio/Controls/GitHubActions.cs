@@ -1,4 +1,6 @@
 using System;
+using System.ComponentModel;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace CameraControlStudio
@@ -12,23 +14,17 @@ namespace CameraControlStudio
         {
             InitializeComponent();
             repository.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl);
-            releases.LinkClicked += async (sender, args) =>
+            storeLink.LinkClicked += (sender, args) => ErrorDialog.OpenRelease(FindForm(), AppUpdates.StorePage);
+            if (LicenseManager.UsageMode != LicenseUsageMode.Designtime)
             {
-                var url = await AppUpdates.ResolveDownloadUrlAsync();
-                if (IsDisposed || url == null)
-                    return;
-                ConfigureDownloadLink();
-                ErrorDialog.OpenRelease(FindForm(), url);
-            };
+                using (var stream = typeof(GitHubActions).Assembly.GetManifestResourceStream("CameraControlStudio.StoreQr.png"))
+                using (var image = Image.FromStream(stream))
+                    storeQr.Image = new Bitmap(image);
+            }
             discussions.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl + "/discussions");
             reportIssue.Click += (sender, args) => ReportIssue?.Invoke(this, args);
             requestFeature.Click += (sender, args) => RequestFeature?.Invoke(this, args);
             savePackage.Click += (sender, args) => SavePackage?.Invoke(this, args);
-        }
-
-        internal void ConfigureDownloadLink()
-        {
-            releases.Visible = AppUpdates.DownloadUrl != null;
         }
 
         internal event EventHandler ReportIssue;

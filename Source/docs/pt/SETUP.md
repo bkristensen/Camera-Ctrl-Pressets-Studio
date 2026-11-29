@@ -12,11 +12,9 @@ Clique na engrenagem na parte inferior para abrir as configurações. As configu
 
 ## Instale e verifique o download
 
-Baixe o **Camera Control Studio** da Microsoft Store quando o aplicativo estiver disponível lá. Procure pelo nome na loja. A Microsoft assina o pacote da loja e fornece as atualizações.
+O Camera Control Studio já está disponível na [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abra a página do aplicativo e selecione **Obter**.
 
-Se o aplicativo ainda estiver indisponível na Microsoft Store, baixe o instalador ou o ZIP portátil nas [versões do GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Execute o instalador ou extraia o ZIP inteiro antes de abrir o aplicativo. Se a versão incluir uma soma SHA-256, compare-a com o resultado de `Get-FileHash -Algorithm SHA256`.
-
-![Código QR para baixar o Camera Control Studio no GitHub](../images/qr/downloads.png)
+![Código QR do Camera Control Studio na Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen pode mostrar um aviso azul quando um aplicativo baixado ou seu editor tem pouca reputação estabelecida. Leve isso a sério. Se você obteve o arquivo esperado do lançamento oficial e confia na fonte, selecione **Mais informações** e revise o nome do arquivo e o editor. Selecione **Executar mesmo assim** somente se você optar por confiar nesse arquivo e o Windows oferecer a opção. Caso contrário, feche o aviso. Siga a política de dispositivos da sua organização. [Orientação do Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -131,7 +129,7 @@ Por exemplo, numa Brio a 65° e com zoom mínimo, pressione − para tentar muda
 - **Relatar um problema**. Abra o modelo de erro no GitHub. Se houver uma versão nova, o aplicativo oferece abri-la primeiro. Se você continuar, ele oferece um ZIP antes de abrir o rascunho.
 - **Solicitar um novo recurso**. Abra o modelo de sugestão. Se houver uma versão mais recente, teste primeiro. Ela talvez já inclua o recurso.
 - **Salvar ZIP de suporte**. Salve uma captura, os logs disponíveis, os dados de perfil e o layout da janela em um ZIP. Confira os dados privados. Anexe o arquivo ao rascunho. Os três botões ficam cinza durante uma ação.
-- **Projeto no GitHub · Versões no GitHub · Participar da discussão do projeto**. Os três links do GitHub abrem o código, os downloads das versões e as discussões.
+- **Já na Microsoft Store**. Abra a página do aplicativo ou escaneie o código QR.
 
 [Relatar um problema](Report%20a%20bug.md) · [Solicitar um novo recurso](Request%20a%20feature.md)
 

@@ -264,7 +264,7 @@ namespace CameraControlStudio
             this.linksHeading.Name = "linksHeading";
             this.linksHeading.Size = new System.Drawing.Size(59, 20);
             this.linksHeading.TabIndex = 7;
-            this.linksHeading.Text = "GitHub";
+            this.linksHeading.Text = "Links and support";
             //
             // githubActions
             //
@@ -273,7 +273,7 @@ namespace CameraControlStudio
             this.githubActions.ForeColor = System.Drawing.Color.White;
             this.githubActions.Location = new System.Drawing.Point(13, 328);
             this.githubActions.Name = "githubActions";
-            this.githubActions.Size = new System.Drawing.Size(210, 246);
+            this.githubActions.Size = new System.Drawing.Size(210, 465);
             this.githubActions.TabIndex = 7;
             //
             // developmentHeading

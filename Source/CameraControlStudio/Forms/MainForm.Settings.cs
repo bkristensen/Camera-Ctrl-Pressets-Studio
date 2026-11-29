@@ -26,7 +26,6 @@ namespace CameraControlStudio {
                 if (IsDisposed || Disposing)
                     return;
 
-                settings.githubActions.ConfigureDownloadLink();
                 if (release != null)
                     ShowReleaseUpdate(release);
             };
@@ -43,7 +42,7 @@ namespace CameraControlStudio {
         void ShowReleaseUpdate(AppUpdate release) {
             string installed = DiagnosticLog.DisplayAppVersion;
             string update = release.IsStoreMigration
-                ? UiText.T("Get it from Microsoft Store", "Hent i Microsoft Store")
+                ? UiText.T("Now in Microsoft Store", "Nu i Microsoft Store")
                 : UiText.T("New release available", "Ny version tilgængelig");
             string suffix = $"[{update}]";
             releaseNotice.Text = installed + " " + suffix;

@@ -22,7 +22,9 @@
 
 **Will this work with another camera?** It may work if its Windows driver exposes the standard controls used by the app. Please report the model, driver version and controls that work. Do not assume that every USB camera supports pan or zoom.
 
-**Why does Windows warn about the download?** The Windows downloads are unsigned. Get it from the project’s release page and compare the published hash if there is one. Keep Windows protection on. [Check the download and read the SmartScreen warning](docs/en/SETUP.md#install-and-verify-the-download)
+**Where do I install Camera Control Studio?** Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
+
+![QR code for Camera Control Studio in Microsoft Store](docs/images/qr/downloads.png)
 
 **Where can I request a feature?** Open an issue and describe the problem, expected behaviour and one example. Use Discussions when you want to explore an idea first.
 

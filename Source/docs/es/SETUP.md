@@ -12,11 +12,9 @@ Haz clic en el engranaje de la parte inferior para abrir la configuración. La c
 
 ## Instalar y verificar la descarga.
 
-Descarga **Camera Control Studio** desde Microsoft Store cuando esté disponible allí. Busca la aplicación por su nombre en la tienda. Microsoft firma el paquete de la tienda y distribuye las actualizaciones.
+Camera Control Studio ya está disponible en [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abre la ficha y selecciona **Obtener**.
 
-Si la aplicación aún no está disponible en Microsoft Store, descarga el instalador o el ZIP portátil desde las [versiones de GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Ejecuta el instalador o extrae el ZIP completo antes de abrir la aplicación. Si la versión incluye una suma SHA-256, compárala con el resultado de `Get-FileHash -Algorithm SHA256`.
-
-![Código QR para descargar Camera Control Studio desde GitHub](../images/qr/downloads.png)
+![Código QR de Camera Control Studio en Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen puede mostrar una advertencia azul cuando una aplicación descargada o su editor tiene poca reputación establecida. Tómalo en serio. Si obtuvo el archivo esperado de la versión oficial y confía en la fuente, seleccione **Más información** y revise el nombre del archivo y el editor. Seleccione **Ejecutar de todos modos** solo si elige confiar en ese archivo y Windows ofrece la opción. De lo contrario, cierre la advertencia. Siga la política de dispositivos de su organización. [Guía de pantalla inteligente de Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -131,7 +129,7 @@ Por ejemplo, con una Brio a 65° y en el zoom mínimo, pulsar − puede cambiar 
 - **Informar de un problema**. Abre la plantilla de errores en GitHub. Si hay una versión nueva, la aplicación ofrece abrirla primero. Si sigues, ofrece guardar un ZIP antes de abrir el borrador.
 - **Solicitar una función nueva**. Abre la plantilla de sugerencias. Si hay una versión nueva, pruébala primero. Puede que ya incluya la función.
 - **Guardar ZIP de soporte**. Guarda una captura, los registros disponibles, los perfiles y el diseño de las ventanas en un ZIP. Revisa los datos privados. Adjunta el archivo en el borrador. Los tres botones se atenúan durante una acción.
-- **Proyecto en GitHub · Versiones en GitHub · Participar en el foro del proyecto**. Los tres enlaces de GitHub abren el código, las descargas y los debates del proyecto.
+- **Ya en Microsoft Store**. Abre la ficha de la aplicación o escanea el código QR.
 
 [Informar de un problema](Report%20a%20bug.md) · [Solicitar una función nueva](Request%20a%20feature.md)
 

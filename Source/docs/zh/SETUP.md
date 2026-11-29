@@ -12,11 +12,9 @@
 
 ## 安装并验证下载
 
-**Camera Control Studio** 在 Microsoft Store 上架后，请从商店下载。在商店里搜索应用名称。Microsoft 会为商店安装包签名并提供更新。
+Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
 
-如果应用尚未在 Microsoft Store 上架，请从 [GitHub 发布页](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases) 下载安装程序或便携版 ZIP。打开应用前，请运行安装程序或解压整个 ZIP。如果发布页提供 SHA-256 校验值，请与 `Get-FileHash -Algorithm SHA256` 的结果比对。
-
-![从 GitHub 下载 Camera Control Studio 的二维码](../images/qr/downloads.png)
+![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
 
 当下载的应用程序或其发布者几乎没有建立声誉时，Microsoft Defender SmartScreen 可以显示蓝色警告。认真对待。如果您从官方版本获得了预期的文件并信任来源，请选择“**更多信息**”并查看文件名和发布者。仅当您选择信任该文件并且 Windows 提供了该选项时，才选择 ** 无论如何运行 **。否则关闭警告。遵循您组织的设备政策。 [Microsoft SmartScreen 指导](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -131,7 +129,7 @@
 - **报告问题**. 打开 GitHub 错误报告模板。如有新版本，应用先询问是否打开。若继续报告，应用会在打开草稿前询问是否保存支持 ZIP。
 - **请求新功能**. 打开 GitHub 功能请求模板。如有新版本，请先试用。所需功能可能已经加入。
 - **保存支持 ZIP**. 将截图、可用日志、配置文件数据和窗口布局保存在一个 ZIP 中。先检查隐私信息，再自行在 GitHub 草稿中添加附件。操作进行时，三个按钮会暂时变灰。
-- **GitHub 项目 · GitHub 发布 · 参与项目讨论**. 三个 GitHub 链接分别打开项目源代码、版本下载和项目讨论。
+- **现已登陆 Microsoft Store**. 打开应用页面，或扫描二维码。
 
 [报告问题](Report%20a%20bug.md) · [请求新功能](Request%20a%20feature.md)
 

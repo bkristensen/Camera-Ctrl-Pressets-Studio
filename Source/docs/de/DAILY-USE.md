@@ -73,9 +73,9 @@ Wenn Sie eine Position später wiederverwenden möchten, legen Sie sie unter **E
 
 ## 4. Beenden
 
-Wenn unten **Neue Version verfügbar** erscheint, öffnet ein Klick auf den Link die Veröffentlichung mit den Downloads auf GitHub.
+Camera Control Studio ist jetzt im [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) verfügbar. Öffnen Sie die Store-Seite und wählen Sie **Abrufen**.
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![QR-Code für Camera Control Studio im Microsoft Store](../images/qr/downloads.png)
 
 Lesen Sie bei einer Störung die Meldung im Statusbereich unten. Möglicherweise unterstützt die Kamera die Funktion nicht oder ist nicht verfügbar.
 

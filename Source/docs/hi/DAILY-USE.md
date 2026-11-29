@@ -79,9 +79,9 @@
 
 ## 5. मुद्दों की रिपोर्ट करें
 
-यदि **नया संस्करण उपलब्ध है** पादलेख में दिखाई देता है, तो GitHub पर रिलीज़ खोलने और डाउनलोड देखने के लिए इसे चुनें।
+Camera Control Studio अब [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) में उपलब्ध है। ऐप का पेज खोलें और **प्राप्त करें** चुनें।
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![Microsoft Store में Camera Control Studio का क्यूआर कोड](../images/qr/downloads.png)
 
 समस्या या सुविधा का सुझाव देने के लिए **संपर्क और परिचय → संपर्क** खोलें।
 

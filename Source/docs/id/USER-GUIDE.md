@@ -103,9 +103,9 @@ Prasetel menyimpan bidang pandang jika driver dapat membacanya.
 
 ## Unduhan dan bantuan
 
-**Unduhan resmi**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Kode QR untuk mengunduh Camera Control Studio](../images/qr/downloads.png)
+Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
+
+![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
 
 **Laporkan masalah atau usulkan fitur**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

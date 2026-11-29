@@ -125,7 +125,7 @@ namespace CameraControlStudio
                         }
                         catch (Exception ex) { ShowGuideError(ex); }
                     };
-                    await StartGuides();
+                    StartGuides();
                 }
                 catch (WebView2RuntimeNotFoundException)
                 {
@@ -180,7 +180,7 @@ namespace CameraControlStudio
             link.RightToLeft = UiText.IsRightToLeft ? RightToLeft.Yes : RightToLeft.No;
             link.LinkClicked += (sender, args) =>
             {
-                if (releaseCheck != null && !printing)
+                if (selectedGuide != null && !printing)
                     TryGuideAction(action);
             };
         }
@@ -246,9 +246,6 @@ namespace CameraControlStudio
 
         const string ProjectUrl = GitHubActions.RepositoryUrl;
         static string InstalledVersionTag => "v" + DiagnosticLog.DisplayAppVersion;
-        static string InstalledReleaseUrl => AppUpdates.UsesGitHubForUpdates
-            ? GitHubActions.ReleasesUrl + "/tag/" + Uri.EscapeDataString(InstalledVersionTag)
-            : AppUpdates.DownloadUrl?.AbsoluteUri;
         const double PrintVerticalMargin = 50.4; // 0.7 inches, in PDF points
         const double PrintRightMargin = 39.6;    // 0.55 inches
         const double PrintLeftMargin = 64.8;     // 0.9 inches for a binder
@@ -428,23 +425,30 @@ namespace CameraControlStudio
                 return RegisterGuideLink(destination, new Uri(new Uri(MainGuidesUrl), relative));
             }
             else if (image)
-                return supportedImage && onlineRoot?.IsBaseOf(destination) == true ? destination.AbsoluteUri : null;
+            {
+                if (!supportedImage || onlineRoot?.IsBaseOf(destination) != true)
+                    return null;
+
+                const string downloadQr = "images/qr/downloads.png";
+                return onlineRoot.MakeRelativeUri(destination).ToString() == downloadQr
+                    ? "https://" + AssetHost + "/" + downloadQr
+                    : destination.AbsoluteUri;
+            }
             else if (destination.Scheme != Uri.UriSchemeHttp && destination.Scheme != Uri.UriSchemeHttps)
                 return null;
 
             if (extension == ".md" && onlineRoot?.IsBaseOf(destination) == true)
             {
-                var guideBase = new Uri(RepositoryFilesUrl + Uri.EscapeDataString(OnlineGuideTag) + GuideDirectory);
+                var guideBase = new Uri(RepositoryFilesUrl + Uri.EscapeDataString(InstalledVersionTag) + GuideDirectory);
                 return RegisterGuideLink(destination, new Uri(guideBase, onlineRoot.MakeRelativeUri(destination)));
             }
-            if ((AppUpdates.Channel == UpdateChannel.MicrosoftStore || AppUpdates.OffersStoreMigration)
-                && destination.Scheme == Uri.UriSchemeHttps
+            if (destination.Scheme == Uri.UriSchemeHttps
                 && destination.Host == "github.com" && destination.IsDefaultPort && destination.UserInfo.Length == 0)
             {
                 var releasePage = new Uri(GitHubActions.ReleasesUrl);
                 string path = destination.AbsolutePath.TrimEnd('/');
                 if (path == releasePage.AbsolutePath || path == releasePage.AbsolutePath + "/latest")
-                    destination = AppUpdates.DownloadUrl;
+                    destination = AppUpdates.StorePage;
             }
             return RegisterGuideLink(destination);
         }

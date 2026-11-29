@@ -12,11 +12,9 @@ Klik på tandhjulet nederst for at åbne Indstillinger. Indstillinger åbner i e
 
 ## Installér og kontrollér downloadet
 
-Hent **Camera Control Studio** fra Microsoft Store, når appen er tilgængelig dér. Søg efter appens navn i Microsoft Store. Microsoft signerer Store-pakken og leverer opdateringerne.
+Camera Control Studio er nu i [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Åbn butikssiden, og vælg **Hent**.
 
-Hvis appen endnu ikke er tilgængelig i Microsoft Store, kan du hente installationsfilen eller den portable ZIP fra [GitHub-udgivelserne](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Kør installationsfilen, eller pak hele ZIP-filen ud før start. Hvis udgivelsen har en SHA-256-kontrolsum, så sammenlign den med resultatet fra `Get-FileHash -Algorithm SHA256`.
-
-![QR-kode til download af Camera Control Studio på GitHub](../images/qr/downloads.png)
+![QR-kode til Camera Control Studio i Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen kan vise en blå advarsel, når en fil eller udgiver har et begrænset omdømme. Tag advarslen alvorligt. Hvis du har hentet den forventede fil fra den officielle udgivelse og stoler på kilden, kan du vælge **Flere oplysninger** og kontrollere programnavn og udgiver. Vælg kun **Kør alligevel**, hvis du vil stole på netop den fil, og Windows tilbyder valget. Luk ellers advarslen. Følg eventuelle regler for din pc. [Microsofts SmartScreen-vejledning](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -133,7 +131,7 @@ På en Brio ved 65° og mindste zoom kan et tryk på Zoom ud skifte til 78°. Tr
 - **Rapportér en fejl**. Åbn GitHubs fejlskabelon. Hvis der findes en nyere version, tilbyder appen at åbne den først. Hvis du fortsætter, tilbyder appen en supportpakke, før kladden åbnes.
 - **Foreslå en ny funktion**. Åbn GitHubs skabelon til funktionsforslag. Hvis der findes en nyere version, så afprøv den først. Funktionen kan allerede være tilføjet.
 - **Gem supportpakke (ZIP)**. Gem et skærmbillede, tilgængelige logfiler, profildata og en fil med vindueslayout i én ZIP. Tjek indholdet for private oplysninger. Vedhæft selv filen i GitHub-kladden. De tre knapper er kortvarigt nedtonet, mens en handling kører.
-- **GitHub-projektet · Udgivelser på GitHub · Deltag i projektets diskussion**. Åbn kildekoden, udgivelserne eller projektets diskussioner med de tre GitHub-links.
+- **Nu i Microsoft Store**. Åbn appens butiksside, eller scan QR-koden. **GitHub-projektet** åbner kildekoden. **Deltag i projektets diskussion** åbner forummet.
 
 [Rapportér en fejl](Report%20a%20bug.md) · [Foreslå en ny funktion](Request%20a%20feature.md)
 

@@ -12,11 +12,9 @@ Click the gear at the bottom to open Settings. Settings opens in a separate wind
 
 ## Install and verify the download
 
-Get **Camera Control Studio** from Microsoft Store when it is available there. Search for the app by name in Microsoft Store. Microsoft signs the Store package and delivers its updates.
+Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
 
-If the app is unavailable in Microsoft Store, get the installer or portable ZIP from [GitHub releases](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Run the installer or extract the whole ZIP before starting the app. If the release includes a SHA-256 checksum, compare it with the result from `Get-FileHash -Algorithm SHA256`.
-
-![QR code for Camera Control Studio downloads on GitHub](../images/qr/downloads.png)
+![QR code for Camera Control Studio in Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen can show a blue warning when a downloaded app or its publisher has little established reputation. Take it seriously. If you obtained the expected file from the official release and trust the source, select **More info** and review the filename and publisher. Select **Run anyway** only if you choose to trust that file and Windows offers the option. Otherwise close the warning. Follow your organisation’s device policy. [Microsoft SmartScreen guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -135,7 +133,7 @@ For example, on a Brio at 65° and minimum zoom, press Zoom out to try 78°. Pre
 - **Report an issue**. Open GitHub's bug template. If a newer release is available, the app offers to open it first. If you continue with the report, the app offers a support ZIP before opening the draft.
 - **Request a new feature**. Open GitHub's feature template. If a newer release is available, try it first to see whether it already has the feature.
 - **Save support ZIP**. Save a screenshot, available log files, profile data and a window layout file in one ZIP. Open it to check for private details. Attach it yourself in the GitHub draft. The three buttons are temporarily dimmed while an action runs.
-- **Project on GitHub · GitHub releases · Join the project discussion**. Open the source project, release downloads or project discussions with the three GitHub links.
+- **Now in Microsoft Store**. Open the app listing or scan the QR code. **Project on GitHub** opens the source code. **Join the project discussion** opens the forum.
 
 [Report an issue](Report%20a%20bug.md) · [Request a new feature](Request%20a%20feature.md)
 

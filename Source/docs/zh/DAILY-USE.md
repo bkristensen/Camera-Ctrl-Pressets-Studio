@@ -79,9 +79,9 @@
 
 ## 5. 报告问题
 
-如果页脚中出现 **有新版本可用**，请选择它以打开 GitHub 上的版本并查看下载。
+Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>
+![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
 
 在 **联系与关于 → 联系** 报告问题或请求功能。
 

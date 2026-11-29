@@ -103,9 +103,9 @@ Les préréglages mémorisent le champ si le pilote sait le lire.
 
 ## Téléchargement et assistance
 
-**Téléchargement officiel**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases>\
-![Code QR pour télécharger Camera Control Studio](../images/qr/downloads.png)
+Camera Control Studio est maintenant disponible dans le [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Ouvrez sa fiche et sélectionnez **Obtenir**.
+
+![Code QR de Camera Control Studio dans le Microsoft Store](../images/qr/downloads.png)
 
 **Signaler un problème ou proposer une fonctionnalité**\
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\

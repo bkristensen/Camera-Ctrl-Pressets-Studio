@@ -12,11 +12,9 @@ Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Les paramètres 
 
 ## Installez et vérifiez le téléchargement
 
-Téléchargez **Camera Control Studio** depuis le Microsoft Store dès que l’application y est disponible. Recherchez son nom dans le Store. Microsoft signe le paquet et fournit les mises à jour.
+Camera Control Studio est maintenant disponible dans le [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Ouvrez sa fiche et sélectionnez **Obtenir**.
 
-Si l’application est encore indisponible dans le Microsoft Store, téléchargez le programme d’installation ou le fichier ZIP portable depuis les [versions GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases). Lancez l’installation ou extrayez tout le ZIP avant d’ouvrir l’application. Si la version fournit une somme SHA-256, comparez-la au résultat de `Get-FileHash -Algorithm SHA256`.
-
-![Code QR pour télécharger Camera Control Studio depuis GitHub](../images/qr/downloads.png)
+![Code QR de Camera Control Studio dans le Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen peut afficher un avertissement bleu lorsqu'une application téléchargée ou son éditeur a une réputation peu établie. Prenez-le au sérieux. Si vous avez obtenu le fichier attendu à partir de la version officielle et que vous faites confiance à la source, sélectionnez **Plus d'informations** et vérifiez le nom du fichier et l'éditeur. Sélectionnez **RExécuter quand même** uniquement si vous choisissez de faire confiance à ce fichier et que Windows propose cette option. Sinon, fermez l'avertissement. Suivez la politique relative aux appareils de votre organisation. [Guide Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -131,7 +129,7 @@ Exemple sur une Brio à 65° au zoom minimal. Appuyer sur − peut passer à 78�
 - **Signaler un problème**. Ouvrez le modèle de rapport de bug sur GitHub. Si une version plus récente existe, l’application propose de l’ouvrir d’abord. Si vous continuez, elle propose de créer un ZIP avant d’ouvrir le brouillon.
 - **Proposer une fonctionnalité**. Ouvrez le modèle de suggestion. Essayez d’abord une version plus récente si elle existe. La fonction y est peut-être déjà.
 - **Enregistrer le ZIP de support**. Enregistrez une capture, les journaux disponibles, les profils et la disposition des fenêtres dans un ZIP. Vérifiez les données privées. Joignez le ZIP au brouillon. Les trois boutons sont grisés pendant une action.
-- **Projet sur GitHub · Versions sur GitHub · Participer aux discussions du projet**. Les trois liens GitHub ouvrent le code du projet, les téléchargements ou les discussions.
+- **Disponible dans le Microsoft Store**. Ouvrez la fiche de l’application ou scannez le code QR.
 
 [Signaler un problème](Report%20a%20bug.md) · [Proposer une fonctionnalité](Request%20a%20feature.md)
 

@@ -12,11 +12,9 @@ Klicken Sie unten auf das Zahnrad, um die Einstellungen zu öffnen. Die Einstell
 
 ## Installation und Download prüfen
 
-Laden Sie **Camera Control Studio** aus dem Microsoft Store, sobald die App dort verfügbar ist. Suchen Sie im Store nach dem Namen der App. Microsoft signiert das Store-Paket und liefert die Updates.
+Camera Control Studio ist jetzt im [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) verfügbar. Öffnen Sie die Store-Seite und wählen Sie **Abrufen**.
 
-Ist die App im Microsoft Store noch nicht verfügbar, laden Sie das Installationsprogramm oder die portable ZIP-Datei aus den [GitHub-Releases](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases) herunter. Starten Sie den Installer oder entpacken Sie die gesamte ZIP-Datei. Gibt es eine SHA-256-Prüfsumme, vergleichen Sie sie mit dem Ergebnis von `Get-FileHash -Algorithm SHA256`.
-
-![QR-Code zum Download von Camera Control Studio auf GitHub](../images/qr/downloads.png)
+![QR-Code für Camera Control Studio im Microsoft Store](../images/qr/downloads.png)
 
 Microsoft Defender SmartScreen kann eine blaue Warnung anzeigen, wenn die Datei oder ihr Herausgeber über wenig etablierte Reputation verfügt. Nehmen Sie die Warnung ernst. Wenn Sie die erwartete Datei aus dem offiziellen Release bezogen haben und der Quelle vertrauen, wählen Sie **Weitere Informationen** und prüfen Sie Dateinamen und Herausgeber. Wählen Sie **Trotzdem ausführen** nur, wenn Sie der Datei vertrauen und Windows die Option anbietet. Schließen Sie andernfalls die Warnung. Beachten Sie die Richtlinien Ihrer Organisation. [Microsoft-Hinweise zu SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
@@ -133,7 +131,7 @@ Bei einer Brio mit 65° und kleinstem Zoom kann ein Druck auf Zoom − zu 78° w
 - **Fehler melden**. Öffnen Sie die Fehlervorlage auf GitHub. Bei einer neueren Version bietet die App zuerst den Download an. Wenn Sie fortfahren, bietet sie vor dem Entwurf eine Support-ZIP an.
 - **Neue Funktion vorschlagen**. Öffnen Sie die Vorlage für Funktionswünsche. Prüfen Sie eine neuere Version zuerst, falls sie die Funktion schon enthält.
 - **Support-ZIP speichern**. Speichern Sie Screenshot, verfügbare Protokolle, Profildaten und Fensterlayout als ZIP. Prüfen Sie die Datei auf private Angaben. Hängen Sie sie selbst an den Entwurf an. Die drei Tasten sind während einer Aktion vorübergehend grau.
-- **GitHub-Projekt · GitHub-Releases · An der Projektdiskussion teilnehmen**. Die drei GitHub-Links öffnen den Quellcode, die Downloads oder die Diskussionen.
+- **Jetzt im Microsoft Store**. Öffnen Sie die Store-Seite oder scannen Sie den QR-Code. **GitHub-Projekt** öffnet den Quellcode. **An der Projektdiskussion teilnehmen** öffnet das Forum.
 
 [Fehler melden](Report%20a%20bug.md) · [Neue Funktion vorschlagen](Request%20a%20feature.md)
 
