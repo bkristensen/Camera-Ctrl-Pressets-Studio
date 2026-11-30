@@ -4,6 +4,8 @@
 
 *Written for Camera Control Studio 1.1.1.*
 
+![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/app-zoom-banner.png)
+
 [Troubleshooting](TROUBLESHOOTING.md)
 
 Use Camera Control Studio to move and zoom your camera. Use your meeting or video app to see or record the picture. A **preset** saves one view. A **profile** keeps the camera and settings for one setup together.

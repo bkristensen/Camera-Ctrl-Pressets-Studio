@@ -1,5 +1,7 @@
 # Camera Control Studio
 
+![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](Source/docs/images/app-zoom-banner.png)
+
 Camera Control Studio is a Windows app for moving and zooming a compatible camera during meetings, recordings and live streams. Frame the speaker, the stage or the demo table. Save each view and switch between them with one click.
 
 Use Zoom Workplace or your usual video app to see, share or record the picture. Camera Control Studio controls where the camera points and how far it zooms.

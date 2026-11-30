@@ -4,6 +4,8 @@
 
 *Geschrieben für Camera Control Studio 1.1.1.*
 
+![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/app-zoom-banner.png)
+
 [Fehlerbehebung](TROUBLESHOOTING.md)
 
 Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild und Aufnahme laufen in deiner Video-App. Eine **Position** speichert einen Bildausschnitt. Ein **Profil** speichert Kamera und Einstellungen für einen Aufbau.

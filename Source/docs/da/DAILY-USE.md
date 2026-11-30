@@ -4,6 +4,8 @@
 
 *Skrevet til Camera Control Studio 1.1.1.*
 
+![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/app-zoom-banner.png)
+
 [Fejlfinding](TROUBLESHOOTING.md)
 
 Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit møde- eller videoprogram til at se eller optage billedet. En **position** gemmer ét udsnit. En **profil** samler kamera og indstillinger for én opsætning.

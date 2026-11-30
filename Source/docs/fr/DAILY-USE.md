@@ -4,6 +4,8 @@
 
 *Écrit pour Camera Control Studio 1.1.1.*
 
+![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/app-zoom-banner.png)
+
 [Dépannage](TROUBLESHOOTING.md)
 
 Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre application vidéo affiche ou enregistre l’image. Un **préréglage** garde un cadrage en mémoire. Un **profil** regroupe votre caméra et ses réglages pour une configuration.

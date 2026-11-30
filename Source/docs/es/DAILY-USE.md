@@ -4,6 +4,8 @@
 
 *Escrito para Camera Control Studio 1.1.1.*
 
+![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/app-zoom-banner.png)
+
 [Solución de problemas](TROUBLESHOOTING.md)
 
 Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu aplicación de vídeo para ver o grabar la imagen. Un **preajuste** guarda un encuadre. Un **perfil** reúne la cámara y los ajustes de un montaje.

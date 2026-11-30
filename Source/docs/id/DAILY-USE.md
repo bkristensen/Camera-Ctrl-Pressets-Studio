@@ -4,6 +4,8 @@
 
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
+![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/app-zoom-banner.png)
+
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 
 Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunakan aplikasi video untuk melihat atau merekam gambar. **Preset** menyimpan satu bingkai. **Profil** menyimpan pilihan kamera dan pengaturan untuk satu susunan.

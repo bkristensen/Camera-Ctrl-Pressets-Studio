@@ -4,6 +4,8 @@
 
 *为Camera Control Studio 1.1.1.*编写
 
+![Camera Control Studio 展示如何把中央摄像头按钮当作摇杆，以及如何用预设切换视频会议中的取景](../images/app-zoom-banner.png)
+
 [故障排除](TROUBLESHOOTING.md)
 
 用 Camera Control Studio 转动摄像头或调整变焦。用你的视频应用查看或录制画面。**预设**保存一个取景画面。**配置文件**为一种使用场景保存摄像头和设置。

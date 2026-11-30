@@ -2,6 +2,8 @@
 
 *Written for Camera Control Studio 1.1.1.*
 
+![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](images/app-zoom-banner.png)
+
 ## Start here
 
 Choose Setup to install the app and connect a camera. Choose Daily use to save views and switch between them. Choose Troubleshooting if the camera is missing or the controls behave differently than expected.
