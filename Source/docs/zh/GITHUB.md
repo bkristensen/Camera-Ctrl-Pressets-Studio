@@ -4,6 +4,8 @@
 
 打开 [GitHub 上的项目](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) 阅读代码、指南、版本和公开报告。登录以发布或提出更改。
 
+开源意味着任何人都可以查看源代码。保留版权和许可证声明后，MIT 许可证允许你使用、修改和分享代码。安装和使用应用无需编程，也无需注册 GitHub 账号。
+
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio>
 
 | 面积 | 用它来 |

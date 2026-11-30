@@ -1,10 +1,12 @@
-![Main window with the direction wheel, zoom slider and preset list](docs/images/screenshots/1.1.1/en/main.png)
-
 # Camera Control Studio
 
 **[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)**
 
-Control a Windows camera and save your shots as named positions. Recall a position when you need it. **Brian Kristensen, Vejle Uhrhøj, Denmark**, develops the app as open source.
+Camera Control Studio moves and zooms a compatible camera on Windows. Save views of a speaker, stage or demo table. Switch between them with one click during a meeting, recording or live stream.
+
+Use your video app to see or record the picture. Camera Control Studio controls the camera through its Windows driver. The driver determines which controls you can use.
+
+![Main window with the camera arrows and zoom slider on the left and saved views on the right](docs/images/screenshots/1.1.1/en/main.png)
 
 **Source version 1.1.1.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
 
@@ -14,15 +16,18 @@ Control a Windows camera and save your shots as named positions. Recall a positi
 | Dansk | [Opsætning](docs/da/SETUP.md) | [Daglig brug](docs/da/DAILY-USE.md) |
 | Deutsch | [Einrichtung](docs/de/SETUP.md) | [Tägliche Nutzung](docs/de/DAILY-USE.md) |
 
-The app includes [user guides for all 12 supported languages](docs/USER-GUIDES.md). See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
+The app includes [user guides for all 15 supported languages](docs/USER-GUIDES.md). See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
+
+## Contents
+
+- [Use](#use)
+- [Build](#build)
+- [Contribute](#contribute)
+- [Code signing policy](#code-signing-policy)
 
 ## Use
 
-Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
-
-![QR code for Camera Control Studio in Microsoft Store](docs/images/qr/downloads.png)
-
-The app controls the physical camera through its Windows driver. It does not open a video preview, record, start other programs or share a screen. A driver must expose the relevant pan, tilt or zoom control. Concurrent use with capture software depends on the driver.
+Start with the [setup guide](docs/en/SETUP.md) to install the app and choose a camera. Read [Daily use](docs/en/DAILY-USE.md) to save and recall camera views.
 
 ## Build
 
@@ -32,7 +37,7 @@ Open **`Camera-Control-Pressets-Studio.sln`** in Visual Studio. Import `.vsconfi
 ./scripts/setup-dev.ps1
 ```
 
-If WinGet is unavailable, install the SDK from [Microsoft](https://dotnet.microsoft.com/download/dotnet/8.0), reopen the terminal, then run the command above. The application targets .NET Framework 4.8; the tests target .NET 8. This is WinForms, not WPF.
+If WinGet is unavailable, install the SDK from [Microsoft](https://dotnet.microsoft.com/download/dotnet/8.0), reopen the terminal, then run the command above. The WinForms app targets .NET Framework 4.8. The tests target .NET 8.
 
 [Build and release guide](docs/en/BUILD-AND-RELEASE.md) · [Visual editing](docs/en/DEVELOPMENT.md) · [Project details](docs/PROJECT.md) · [FAQ](faq.md) · [Troubleshooting](docs/en/TROUBLESHOOTING.md) · [Release checklist](docs/RELEASE-CHECKLIST.md)
 
@@ -40,7 +45,9 @@ If WinGet is unavailable, install the SDK from [Microsoft](https://dotnet.micros
 
 [Report a bug or request a feature](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue) · [Discuss an idea](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions) · [Buy me a coffee](https://buymeacoffee.com/brislingveo)
 
-Forks and pull requests are welcome. Keep the main workflow small: choose a profile, adjust the camera, recall a position. Put administrative features in Settings. See [Contributing](CONTRIBUTING.md). These are contribution preferences, not restrictions on your MIT licence rights.
+Brian Kristensen develops the app as open source. Anyone can read the source code. The MIT licence allows you to use, change and share it if you keep the copyright and licence notices.
+
+Forks and pull requests are welcome. Keep the main workflow small: choose a profile, adjust the camera, recall a position. Put administrative features in Settings. See [Contributing](CONTRIBUTING.md).
 
 ## Code signing policy
 

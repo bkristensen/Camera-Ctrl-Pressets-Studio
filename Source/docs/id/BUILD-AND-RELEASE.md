@@ -4,6 +4,15 @@
 
 Jalankan perintah dari direktori yang berisi `Camera-Control-Pressets-Studio.sln`. Gunakan Windows dan PowerShell untuk penginstal dan pengujian Windows.
 
+## Daftar isi
+
+- [1. Siapkan rilisnya](#1-siapkan-rilisnya)
+- [2. Bangun paket GitHub](#2-bangun-paket-github)
+- [3. Periksa paket di Windows](#3-periksa-paket-di-windows)
+- [4. Tahapan dan hash unduhan GitHub](#4-tahapan-dan-hash-unduhan-github)
+- [5. Publikasikan di GitHub](#5-publikasikan-di-github)
+- [Jalur pembangunan opsional](#jalur-pembangunan-opsional)
+
 ## 1. Siapkan rilisnya
 
 1. Mulai dari komit yang dipilih untuk rilis. Tutup semua instans Camera Control Studio yang berjalan sebelum mengkompilasi atau menguji peningkatan.
@@ -35,7 +44,7 @@ Untuk ZIP saja, berikan parameter yang sama pada `build.ps1`. Untuk penandatanga
 ## 3. Periksa paket di Windows
 
 1. Ekstrak ZIP ke direktori baru. Mulai aplikasi dari sana dan buka **?** dengan Pengaturan tertutup dan terbuka. Dengan [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) terinstal, verifikasi navigasi panduan dan cetak ke PDF untuk memeriksa judul, tanggal dan waktu pencetakan, versi terinstal, alamat proyek, dan nomor halaman. Verifikasi versi aplikasi, perilaku peluncuran, preset, kontrol kamera, dan pemilihan bahasa saat berpindah profil.
-2. Jika Anda berencana menerbitkan penginstal, instal pada akun pengujian Windows yang bersih. Verifikasi aplikasi menu Mulai dan pintasan panduan pengguna. Periksa apakah ke-12 panduan ada, apakah pemutakhiran mempertahankan profil yang ada, dan pencopotan pemasangan selesai.
+2. Jika Anda berencana menerbitkan penginstal, instal pada akun pengujian Windows yang bersih. Verifikasi aplikasi menu Mulai dan pintasan panduan pengguna. Periksa apakah ke-15 panduan ada, apakah pemutakhiran mempertahankan profil yang ada, dan pencopotan pemasangan selesai.
 3. Kerjakan melalui daftar periksa rilis [](RELEASE-CHECKLIST.md). Untuk build yang ditandatangani, jalankan verifikasi SignTool pada aplikasi yang dapat dieksekusi dan penginstal. Hasilkan hash hanya setelah penandatanganan dan pengemasan ulang selesai.
 
 ## 4. Tahapan dan hash unduhan GitHub
@@ -69,7 +78,7 @@ Folder berversi berisi ZIP terakhir, penginstal, dan manifes SHA-256. `bin` dan 
 
 | Tujuan | naskah | Keluaran |
 | --- | --- | --- |
-| Tangkapan layar dokumentasi dengan data sampel | `./scripts/capture-docs.ps1` | PNG dalam `docs/images/screenshots/<version>/<language>/` untuk 12 panduan pengguna |
+| Tangkapan layar dokumentasi dengan data sampel | `./scripts/capture-docs.ps1` | PNG dalam `docs/images/screenshots/<version>/<language>/` untuk 15 panduan pengguna |
 | Pembuatan Docker dan pengujian logika | `./scripts/build-docker.ps1` | ZIP portabel di `artifacts/docker/` |
 | Kandidat pengiriman Microsoft Store | `./scripts/build-msix.ps1` dengan identitas Partner Center Anda, penerbit dan versi paket | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

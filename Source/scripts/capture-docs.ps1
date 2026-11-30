@@ -22,7 +22,7 @@ if ($exe.VersionInfo.ProductVersion.Split('+')[0] -ne $version) { throw 'The exe
 
 $staging = Join-Path $root ('artifacts/screenshots-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $staging | Out-Null
-foreach ($language in 'en','da','de','ar','bn','es','fr','hi','id','pt','ur','zh') {
+foreach ($language in 'en','da','de','ar','bn','es','fr','hi','id','pt','ur','zh','nb','sv','fi') {
     $output = Join-Path $staging $language
     $arguments = @("--lang=$language", ('"--capture-docs=' + $output + '"'))
     $process = Start-Process -FilePath $exe.FullName -WindowStyle Hidden -PassThru -ArgumentList $arguments

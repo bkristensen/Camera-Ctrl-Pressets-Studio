@@ -4,6 +4,8 @@
 
 Ouvrez le projet [ sur GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) pour lire le code, les guides, les versions et les rapports publics. Connectez-vous pour publier ou proposer un changement.
 
+Un logiciel libre permet à chacun de lire son code source. La licence MIT permet de l’utiliser, de le modifier et de le partager en conservant les mentions de droit d’auteur et de licence. Vous pouvez installer et utiliser l’application sans savoir programmer ni créer de compte GitHub.
+
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio>
 
 | Zone | Utilisez-le pour |

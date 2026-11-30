@@ -2,11 +2,9 @@
 
 *Geschrieben für Camera Control Studio 1.1.1.*
 
-Das Installationsprogramm und das tragbare ZIP enthalten die Anleitungen. Klicken Sie auf **?**, um die lokalen Leitfäden in der Sprache Ihres Profils zu öffnen. Ändern Sie **Sprache der Anleitung**, um eine andere Übersetzung zu lesen. Wählen Sie **Online-Anleitungen verwenden**, um die Anleitung zur installierten Version auf GitHub zu lesen. Wenn diese Veröffentlichung keine Übersetzung hat, versucht der Betrachter es mit Englisch. Wenn der Online-Leitfaden nicht verfügbar ist, wird die lokale Kopie angezeigt, sofern verfügbar. Öffnen Sie zunächst die Einstellungen, um direkt zur Einrichtung zu gelangen. Klicken Sie auf **Drucken**, um das aktuelle Handbuch mit Titel, Druckdatum und -uhrzeit, installierter Version, Projektadresse und Seitenzahlen zu drucken.
+## Hier anfangen
 
-Der Viewer benötigt [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Sie können **Camera Control Studio User Guides** nach der Installation auch über das Startmenü öffnen. Öffnen Sie für die tragbare Version den Ordner `docs` im extrahierten ZIP.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+Unter Einrichtung erfährst du, wie du die App installierst und eine Kamera auswählst. Unter Tägliche Nutzung lernst du, Ansichten zu speichern und abzurufen. Bei Problemen mit der Kamera oder den Bedienelementen hilft die Fehlerbehebung.
 
 | Sprache | Leitfaden |
 | --- | --- |
@@ -22,6 +20,15 @@ Der Viewer benötigt [Microsoft Edge WebView2 Runtime](https://developer.microso
 | [Português (Brasil)](../pt/USER-GUIDES.md) | [Einrichtungsanleitung](../pt/SETUP.md) · [Tägliche Nutzung](../pt/DAILY-USE.md) · [Fehlerbehebung](../pt/TROUBLESHOOTING.md) · [Fehler melden](../pt/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](../id/USER-GUIDES.md) | [Einrichtungsanleitung](../id/SETUP.md) · [Tägliche Nutzung](../id/DAILY-USE.md) · [Fehlerbehebung](../id/TROUBLESHOOTING.md) · [Fehler melden](../id/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../id/Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [Einrichtungsanleitung](../ur/SETUP.md) · [Tägliche Nutzung](../ur/DAILY-USE.md) · [Fehlerbehebung](../ur/TROUBLESHOOTING.md) · [Fehler melden](../ur/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [Einrichtungsanleitung](../nb/SETUP.md) · [Tägliche Nutzung](../nb/DAILY-USE.md) · [Fehlerbehebung](../nb/TROUBLESHOOTING.md) · [Fehler melden](../nb/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [Einrichtungsanleitung](../sv/SETUP.md) · [Tägliche Nutzung](../sv/DAILY-USE.md) · [Fehlerbehebung](../sv/TROUBLESHOOTING.md) · [Fehler melden](../sv/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [Einrichtungsanleitung](../fi/SETUP.md) · [Tägliche Nutzung](../fi/DAILY-USE.md) · [Fehlerbehebung](../fi/TROUBLESHOOTING.md) · [Fehler melden](../fi/Report%20a%20bug.md) · [Neue Funktion vorschlagen](../fi/Request%20a%20feature.md) |
+
+Das Installationsprogramm und das tragbare ZIP enthalten die Anleitungen. Klicken Sie auf **?**, um die lokalen Leitfäden in der Sprache Ihres Profils zu öffnen. Ändern Sie **Sprache der Anleitung**, um eine andere Übersetzung zu lesen. Wählen Sie **Online-Anleitungen verwenden**, um die Anleitung zur installierten Version auf GitHub zu lesen. Wenn diese Veröffentlichung keine Übersetzung hat, versucht der Betrachter es mit Englisch. Wenn der Online-Leitfaden nicht verfügbar ist, wird die lokale Kopie angezeigt, sofern verfügbar. Öffnen Sie zunächst die Einstellungen, um direkt zur Einrichtung zu gelangen. Klicken Sie auf **Drucken**, um das aktuelle Handbuch mit Titel, Druckdatum und -uhrzeit, installierter Version, Projektadresse und Seitenzahlen zu drucken.
+
+Der Viewer benötigt [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Sie können **Camera Control Studio User Guides** nach der Installation auch über das Startmenü öffnen. Öffnen Sie für die tragbare Version den Ordner `docs` im extrahierten ZIP.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 Die Anleitungen verwenden Screenshots in ihrer eigenen Sprache. Sehen Sie sich den Screenshot-Index [](SCREENSHOTS.md) für das Hauptfenster und alle Einstellungsregisterkarten und Unterregisterkarten an.
 

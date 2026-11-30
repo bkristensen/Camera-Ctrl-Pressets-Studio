@@ -6,19 +6,42 @@
 
 [Solução de problemas](TROUBLESHOOTING.md)
 
-Clique na engrenagem na parte inferior para abrir as configurações. As configurações abrem em uma janela separada. Você pode continuar usando a janela principal.
+Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplicativo de vídeo para ver ou gravar a imagem. Uma **predefinição** salva um enquadramento. Um **perfil** reúne a câmera e os ajustes de uma configuração.
 
-![Janela principal ao lado da janela de configurações](../images/screenshots/1.1.1/pt/main-settings.png)
+## Sumário
+
+- [Instale e verifique o download](#instale-e-verifique-o-download)
+- [Escolha a câmera](#escolha-a-câmera)
+- [Predefinições](#predefinições)
+  - [Predefinições permanentes](#predefinições-permanentes)
+  - [Definir transições predefinidas](#definir-transições-predefinidas)
+- [Configurações](#configurações)
+  - [Panorâmica](#panorâmica)
+  - [Definir etapas de zoom](#definir-etapas-de-zoom)
+  - [Aplicativo](#aplicativo)
+- [Vídeo](#vídeo)
+  - [Foco e exposição](#foco-e-exposição)
+  - [Cor](#cor)
+  - [Luz e detalhes](#luz-e-detalhes)
+  - [Defina o campo de visão](#defina-o-campo-de-visão)
+- [Perfis](#perfis)
+- [Contato e sobre](#contato-e-sobre)
+  - [Contato](#contato)
+  - [Logs de diagnóstico](#logs-de-diagnóstico)
+  - [Sobre](#sobre)
+- [Caixa de diálogo de erro](#caixa-de-diálogo-de-erro)
 
 ## Instale e verifique o download
 
-O Camera Control Studio já está disponível na [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abra a página do aplicativo e selecione **Obter**.
+Abra a página do Camera Control Studio no aplicativo [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) e selecione **Obter**.
 
-![Código QR do Camera Control Studio na Microsoft Store](../images/qr/downloads.png)
+1. Se você não tiver acesso ao aplicativo Microsoft Store, abra a página do aplicativo no navegador. Clique em **Baixar** para salvar o instalador no PC.
+2. Abra o **Explorador de Arquivos** e vá até a pasta onde salvou o arquivo. Geralmente é a pasta **Downloads**.
+3. Clique duas vezes no instalador e siga as instruções na tela.
+
+![Página do Camera Control Studio no site da Microsoft Store com o botão Baixar e um código QR](../images/store-installation/pt.png)
 
 Microsoft Defender SmartScreen pode mostrar um aviso azul quando um aplicativo baixado ou seu editor tem pouca reputação estabelecida. Leve isso a sério. Se você obteve o arquivo esperado do lançamento oficial e confia na fonte, selecione **Mais informações** e revise o nome do arquivo e o editor. Selecione **Executar mesmo assim** somente se você optar por confiar nesse arquivo e o Windows oferecer a opção. Caso contrário, feche o aviso. Siga a política de dispositivos da sua organização. [Orientação do Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 Se o visualizador do guia precisar de WebView2, baixe o tempo de execução da Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Aviso ![SmartScreen com mais informações, mostrado em dinamarquês](../images/
 
 ![Aviso SmartScreen expandido com Executar mesmo assim, mostrado em dinamarquês](../images/reporting/smartscreen-run.png)
 
-Escolha o perfil no rodapé da janela principal. Por padrão, clique duas vezes no botão da câmera, no centro da roda, para escolher a fonte. O perfil memoriza a câmera. Se ela não estiver disponível, escolha outra.
+## Escolha a câmera
+
+Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
+
+![Janela de seleção com a lista de câmeras conectadas](../images/screenshots/1.1.1/pt/camera-source.png)
+
+Clique na engrenagem na parte inferior para abrir as configurações. As configurações abrem em uma janela separada. Você pode continuar usando a janela principal.
+
+![Janela principal ao lado da janela de configurações](../images/screenshots/1.1.1/pt/main-settings.png)
 
 As seções seguem a ordem das abas. Um botão cinza costuma pedir uma seleção. Em Vídeo, o driver decide quais controles aparecem. Confira o resultado no aplicativo de captura.
 
@@ -75,7 +106,7 @@ Você pode mudar esses ajustes antes de conectar. O driver define o tamanho do p
 
 - **Perguntar se a transmissão começou antes de usar a câmera**. Ative se o aplicativo de captura precisar iniciar a transmissão primeiro. A próxima ação de câmera pede confirmação. Escolha Sim quando estiver pronto ou Não para manter a câmera desconectada. A pergunta volta após reiniciar, trocar de perfil ou mudar esta opção. Desativar permite conectar ao iniciar.
 - **Sempre no topo**. Mantenha a janela principal acima de outros aplicativos. Desative para permitir que outras janelas a cubram.
-- **Idioma do perfil · Automático**. Escolha um dos 12 idiomas. Automático usa o idioma de exibição do Windows se houver suporte. Caso contrário, usa inglês. Reinicie para aplicar. Cada perfil guarda seu idioma.
+- **Idioma do perfil · Automático**. Escolha um dos 15 idiomas. Automático usa o idioma de exibição do Windows se houver suporte. Caso contrário, usa inglês. Reinicie para aplicar. Cada perfil guarda seu idioma.
 
 ## Vídeo
 

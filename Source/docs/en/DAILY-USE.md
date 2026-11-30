@@ -4,17 +4,27 @@
 
 *Written for Camera Control Studio 1.1.1.*
 
-![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/camera-control-studio-zoom-banner.png)
-
 [Troubleshooting](TROUBLESHOOTING.md)
 
-Start your streaming meeting in an app such as Zoom. Then open **Camera Control Studio**.
+Use Camera Control Studio to move and zoom your camera. Use your meeting or video app to see or record the picture. A **preset** saves one view. A **profile** keeps the camera and settings for one setup together.
+
+Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
 
 ![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.1/en/main.png)
 
+## Contents
+
+- [General](#general)
+- [1. Activate a preset](#1-activate-a-preset)
+- [2. Fine-tune the framing](#2-fine-tune-the-framing)
+- [3. Save a temporary preset](#3-save-a-temporary-preset)
+- [4. Exit](#4-exit)
+- [5. Report issues](#5-report-issues)
+- [Error dialog](#error-dialog)
+
 ## General
 
-Click **?** for help. Hover over a button to see its name and action. A direction locks at the last limit the camera can reach. [How automatic FOV works](SETUP.md#set-the-field-of-view)
+Click **?** for help. Hover over a button to see its name and action. A direction locks at the last limit the camera can reach. [How the camera changes its viewing angle](SETUP.md#set-the-field-of-view)
 
 ## 1. Activate a preset
 
@@ -33,7 +43,7 @@ Green means the driver reports the saved position and FOV, if saved. Check the p
 
 ### Pan
 
-Use the inner ring for normal moves and the outer ring for fast moves. Each ring has eight arrows. The diagonals move pan and tilt together at 45°, with 45% of the ring’s speed on each axis. A click moves at least one driver step per available axis. Hold an arrow to keep moving. Release it to stop.
+Use the inner arrows for normal moves. Use the outer arrows for larger moves. The diagonal arrows move the camera sideways and up or down at the same time. Hold an arrow to keep moving, then release it to stop.
 
 ![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@ If a control fails, read the message in the status area at the bottom. The camer
 Close the app normally. The app remembers the active profile and window layout.
 
 ## 5. Report issues
-
-Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
-
-![QR code for Camera Control Studio in Microsoft Store](../images/qr/downloads.png)
 
 Report problems or request features under **Contact & About → Contact**.
 

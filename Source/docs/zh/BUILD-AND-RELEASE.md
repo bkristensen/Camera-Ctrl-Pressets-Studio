@@ -4,6 +4,15 @@
 
 从包含 `Camera-Control-Pressets-Studio.sln` 的目录运行命令。使用 Windows 和 PowerShell 进行安装程序和 Windows 测试。
 
+## 目录
+
+- [1. 准备发布](#1-准备发布)
+- [2. 构建GitHub包](#2-构建github包)
+- [3.检查Windows上的软件包](#3检查windows上的软件包)
+- [4. 对 GitHub 下载进行暂存和哈希处理](#4-对-github-下载进行暂存和哈希处理)
+- [5. 发布到GitHub](#5-发布到github)
+- [可选的构建路径](#可选的构建路径)
+
 ## 1. 准备发布
 
 1. 从为发布选择的提交开始。在编译或测试升级之前关闭任何正在运行的 Camera Control Studio 实例。
@@ -35,7 +44,7 @@ $signtool = '<full path to signtool.exe>'
 ## 3.检查Windows上的软件包
 
 1. 将 ZIP 解压到新目录。从那里启动应用程序并打开 **?**，关闭并打开“设置”。安装 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) 后，验证指南导航并打印到 PDF 以检查标题、打印日期和时间、安装版本、项目地址和页码。切换配置文件时验证应用程序版本、启动行为、预设、相机控制和语言选择。
-2. 如果您计划发布安装程序，请将其安装在干净的 Windows 测试帐户上。验证“开始”菜单应用程序和用户指南快捷方式。检查所有 12 个指南是否都存在、升级是否保留现有配置文件以及卸载是否完成。
+2. 如果您计划发布安装程序，请将其安装在干净的 Windows 测试帐户上。验证“开始”菜单应用程序和用户指南快捷方式。检查所有 15 个指南是否都存在、升级是否保留现有配置文件以及卸载是否完成。
 3. 完成 [ 发布清单 ](RELEASE-CHECKLIST.md)。对于签名版本，请对应用程序可执行文件和安装程序运行 SignTool 验证。仅在完成任何签名和重新打包后才生成哈希值。
 
 ## 4. 对 GitHub 下载进行暂存和哈希处理
@@ -69,7 +78,7 @@ Copy-Item "artifacts/installers/$installer" $release
 
 | 目的 | 脚本 | 输出 |
 | --- | --- | --- |
-| 带有示例数据的文档屏幕截图 | `./scripts/capture-docs.ps1` | 所有 12 份用户指南的 PNG 格式为 `docs/images/screenshots/<version>/<language>/` |
+| 带有示例数据的文档屏幕截图 | `./scripts/capture-docs.ps1` | 所有 15 份用户指南的 PNG 格式为 `docs/images/screenshots/<version>/<language>/` |
 | Docker 构建和逻辑测试 | `./scripts/build-docker.ps1` | `artifacts/docker/`中的便携式ZIP |
 | Microsoft Store 提交候选者 | `./scripts/build-msix.ps1` 以及您的 Partner Center 身份、发布者和软件包版本 | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

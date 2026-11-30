@@ -2,6 +2,8 @@
 
 *এই নির্দেশিকা Camera Control Studio 1.1.1 সংস্করণের জন্য লেখা।*
 
+প্রিসেট হলো সেভ করা দৃশ্য। দৃশ্যক্ষেত্র মানে ক্যামেরা দৃশ্যের কতটা দেখতে পায়।
+
 ## সূচিপত্র
 
 - [1. ভিডিও অ্যাপ ও দৃশ্যক্ষেত্র](#1-%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA-%E0%A6%93-%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0)
@@ -63,7 +65,7 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control ও Camera Control
 Windows এবং অন্তর্নির্মিত বা USB ক্যামেরা। একসঙ্গে ব্যবহার ড্রাইভারের ওপর নির্ভর করে।
 
 **তথ্যসূত্র**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [ব্যবহার নির্দেশিকা](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [ব্যবহার নির্দেশিকা](DAILY-USE.md)
 
 ### নিয়ন্ত্রণ নেই বা অ্যাপভেদে বদলে যায়
 
@@ -114,7 +116,7 @@ Logitech Camera Settings বা Logitech BRIO Control খুললে দিক 
 Windows-এ ঘোরানো, কাত বা জুম সমর্থন করে এমন ক্যামেরা। সীমা মডেল ও ভিডিও মোডে বদলায়।
 
 **তথ্যসূত্র**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [ব্যবহার নির্দেশিকা](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [ব্যবহার নির্দেশিকা](DAILY-USE.md)
 
 ### দৃশ্যক্ষেত্র বা সংরক্ষিত অবস্থান মেলে না
 
@@ -137,7 +139,7 @@ Windows-এ ঘোরানো, কাত বা জুম সমর্থন �
 Camera Control Studio-এর প্রোফাইল ও অবস্থান। কোণ ক্যামেরা ও ড্রাইভারের ওপর নির্ভর করে।
 
 **তথ্যসূত্র**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [ব্যবহার নির্দেশিকা](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [ব্যবহার নির্দেশিকা](SETUP.md)
 
 ---
 

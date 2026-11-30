@@ -2,6 +2,8 @@
 
 *यह गाइड Camera Control Studio 1.1.1 के लिए लिखी गई है।*
 
+प्रीसेट एक सेव किया हुआ फ़्रेम है। देखने का क्षेत्र बताता है कि कैमरा दृश्य का कितना हिस्सा दिखाता है।
+
 ## विषय सूची
 
 - [1. वीडियो ऐप और दृश्य क्षेत्र](#1-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%90%E0%A4%AA-%E0%A4%94%E0%A4%B0-%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0)
@@ -63,7 +65,7 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control और Camera Cont
 Windows और अंतर्निहित या USB कैमरे। एक साथ उपयोग ड्राइवर पर निर्भर है।
 
 **संदर्भ**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [उपयोगकर्ता मार्गदर्शिकाएँ](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [उपयोगकर्ता मार्गदर्शिकाएँ](DAILY-USE.md)
 
 ### अलग ऐप में नियंत्रण गायब या अलग हैं
 
@@ -114,7 +116,7 @@ Windows, ड्राइवर, फ़र्मवेयर और कैमर�
 Windows में घूमने, झुकने या ज़ूम का समर्थन करने वाले कैमरे। सीमा मॉडल और वीडियो मोड पर निर्भर है।
 
 **संदर्भ**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [उपयोगकर्ता मार्गदर्शिकाएँ](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [उपयोगकर्ता मार्गदर्शिकाएँ](DAILY-USE.md)
 
 ### दृश्य क्षेत्र या सहेजी गई स्थिति गलत है
 
@@ -137,7 +139,7 @@ Windows में घूमने, झुकने या ज़ूम का �
 Camera Control Studio की प्रोफ़ाइल और स्थितियाँ। कोण कैमरे और ड्राइवर पर निर्भर हैं।
 
 **संदर्भ**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [उपयोगकर्ता मार्गदर्शिकाएँ](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [उपयोगकर्ता मार्गदर्शिकाएँ](SETUP.md)
 
 ---
 

@@ -2,6 +2,8 @@
 
 *本指南适用于 Camera Control Studio 1.1.1。*
 
+预设是已保存的取景画面。视野指摄像头能拍到多大范围。
+
 ## 目录
 
 - [1. 视频应用与视野](#1-%E8%A7%86%E9%A2%91%E5%BA%94%E7%94%A8%E4%B8%8E%E8%A7%86%E9%87%8E)
@@ -63,7 +65,7 @@ Windows、Zoom Workplace、Logitech BRIO、Logitech BRIO Control 和 Camera Cont
 Windows 和内置或 USB 摄像头。能否同时访问取决于驱动。
 
 **参考资料**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [用户指南](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [用户指南](DAILY-USE.md)
 
 ### 控制项缺失或在不同应用中表现不同
 
@@ -114,7 +116,7 @@ Windows、摄像头驱动、固件及所用的视频或摄像头应用。
 驱动支持转动、倾斜或变焦的 Windows 摄像头。范围取决于型号和视频模式。
 
 **参考资料**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [用户指南](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [用户指南](DAILY-USE.md)
 
 ### 视野或已保存位置不符
 
@@ -137,7 +139,7 @@ Windows、摄像头驱动、固件及所用的视频或摄像头应用。
 Camera Control Studio 配置和已保存位置。视角依摄像头和驱动而异。
 
 **参考资料**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [用户指南](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [用户指南](SETUP.md)
 
 ---
 

@@ -4,6 +4,15 @@
 
 Run the commands from the directory that contains `Camera-Control-Pressets-Studio.sln`. Use Windows and PowerShell for the installer and Windows testing.
 
+## Contents
+
+- [1. Prepare the release](#1-prepare-the-release)
+- [2. Build the GitHub packages](#2-build-the-github-packages)
+- [3. Check the packages on Windows](#3-check-the-packages-on-windows)
+- [4. Stage and hash the GitHub downloads](#4-stage-and-hash-the-github-downloads)
+- [5. Publish on GitHub](#5-publish-on-github)
+- [Optional build paths](#optional-build-paths)
+
 ## 1. Prepare the release
 
 1. Start from the commit selected for the release. Close any running Camera Control Studio instance before compiling or testing an upgrade.
@@ -35,7 +44,7 @@ For the ZIP alone, give the same parameters to `build.ps1`. For sponsored signin
 ## 3. Check the packages on Windows
 
 1. Extract the ZIP to a new directory. Start the app from there and open **?** with Settings closed and open. With [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) installed, verify guide navigation and print to PDF to check the title, print date and time, installed version, project address and page numbers. Verify the app version, launch behaviour, presets, camera controls, and language selection when switching profiles.
-2. If you plan to publish the installer, install it on a clean Windows test account. Verify the Start menu app and user-guide shortcuts. Check that all 12 guides are present, that an upgrade retains existing profiles, and that uninstall completes.
+2. If you plan to publish the installer, install it on a clean Windows test account. Verify the Start menu app and user-guide shortcuts. Check that all 15 guides are present, that an upgrade retains existing profiles, and that uninstall completes.
 3. Work through the [release checklist](../RELEASE-CHECKLIST.md). For signed builds, run SignTool verification on the app executable and installer. Generate hashes only after any signing and repackaging is finished.
 
 ## 4. Stage and hash the GitHub downloads
@@ -69,7 +78,7 @@ The versioned folder holds the final ZIP, installer and SHA-256 manifest. The `b
 
 | Purpose | Script | Output |
 | --- | --- | --- |
-| Documentation screenshots with sample data | `./scripts/capture-docs.ps1` | PNGs in `docs/images/screenshots/<version>/<language>/` for all 12 user guides |
+| Documentation screenshots with sample data | `./scripts/capture-docs.ps1` | PNGs in `docs/images/screenshots/<version>/<language>/` for all 15 user guides |
 | Docker build and logic tests | `./scripts/build-docker.ps1` | Portable ZIP in `artifacts/docker/` |
 | Microsoft Store submission candidate | `./scripts/build-msix.ps1` with your Partner Center identity, publisher and package version | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

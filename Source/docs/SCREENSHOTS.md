@@ -34,6 +34,6 @@ The screenshots show the Standard profile, a demo camera and sample presets. The
 
 ## Refresh the guide images
 
-From the solution folder, run `./scripts/capture-docs.ps1` on Windows. It uses sample data and writes the PNGs to `docs/images/screenshots/<version>/<language>/`. The script captures every view on this page and the annotated quick guide in all 12 languages.
+From the solution folder, run `./scripts/capture-docs.ps1` on Windows. It uses sample data and writes the PNGs to `docs/images/screenshots/<version>/<language>/`. The script captures every view on this page and the annotated quick guide in all 15 languages.
 
 Use 100% display scaling and a working area of at least 1440 × 800 for the full windows. Review the captures before updating the README and guides. Keep earlier screenshot folders and files at their original paths so older release links still work.

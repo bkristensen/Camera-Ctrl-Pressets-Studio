@@ -4,13 +4,23 @@
 
 *Escrito para Camera Control Studio 1.1.1.*
 
-![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/camera-control-studio-zoom-banner.png)
-
 [Solución de problemas](TROUBLESHOOTING.md)
 
-Inicie su reunión de transmisión en una aplicación como Zoom. Luego abra **Camera Control Studio**.
+Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu aplicación de vídeo para ver o grabar la imagen. Un **preajuste** guarda un encuadre. Un **perfil** reúne la cámara y los ajustes de un montaje.
+
+Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
 
 ![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida](../images/screenshots/1.1.1/es/main.png)
+
+## Índice
+
+- [generales](#generales)
+- [1. Activar un preajuste](#1-activar-un-preajuste)
+- [2. Afina el encuadre](#2-afina-el-encuadre)
+- [3. Guarde un ajuste preestablecido temporal](#3-guarde-un-ajuste-preestablecido-temporal)
+- [4. Salir](#4-salir)
+- [5. Informar problemas](#5-informar-problemas)
+- [Cuadro de error](#cuadro-de-error)
 
 ## generales
 
@@ -33,7 +43,7 @@ Verde significa que el controlador informa la posición guardada y FOV, si se gu
 
 ### sartén
 
-Utilice el anillo interior para movimientos normales y el anillo exterior para movimientos rápidos. Cada anillo tiene ocho flechas. Las diagonales se mueven de forma horizontal y vertical a 45°, con el 45% de la velocidad del anillo en cada eje. Un clic mueve al menos un paso del controlador por eje disponible. Mantén presionada una flecha para seguir moviéndote. Suéltalo para detenerlo.
+Usa las flechas interiores para movimientos normales y las exteriores para movimientos más amplios. Las flechas diagonales mueven la cámara a un lado y hacia arriba o abajo a la vez. Mantén pulsada una flecha para seguir moviéndola. Suéltala para parar.
 
 ![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@ Si falla un control, lea el mensaje en el área de estado en la parte inferior. 
 Cierra la aplicación normalmente. La aplicación recuerda el perfil activo y el diseño de la ventana.
 
 ## 5. Informar problemas
-
-Camera Control Studio ya está disponible en [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abre la ficha y selecciona **Obtener**.
-
-![Código QR de Camera Control Studio en Microsoft Store](../images/qr/downloads.png)
 
 Informa de los fallos o solicita funciones en **Contacto y acerca de → Contacto**.
 

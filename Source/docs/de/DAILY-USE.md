@@ -4,13 +4,23 @@
 
 *Geschrieben für Camera Control Studio 1.1.1.*
 
-![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/camera-control-studio-zoom-banner.png)
-
 [Fehlerbehebung](TROUBLESHOOTING.md)
 
-Starten Sie zuerst Ihr Streaming-Meeting, zum Beispiel in Zoom. Öffnen Sie anschließend **Camera Control Studio**.
+Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild und Aufnahme laufen in deiner Video-App. Eine **Position** speichert einen Bildausschnitt. Ein **Profil** speichert Kamera und Einstellungen für einen Aufbau.
+
+Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
 
 ![Kamerarad und Zoomregler neben der Positionsliste](../images/screenshots/1.1.1/de/main.png)
+
+## Inhaltsverzeichnis
+
+- [Allgemeines](#allgemeines)
+- [1. Position aktivieren](#1-position-aktivieren)
+- [2. Bildausschnitt feinjustieren](#2-bildausschnitt-feinjustieren)
+- [3. Temporäre Position speichern](#3-temporäre-position-speichern)
+- [4. Beenden](#4-beenden)
+- [5. Probleme melden](#5-probleme-melden)
+- [Fehlerdialog](#fehlerdialog)
 
 ## Allgemeines
 
@@ -33,7 +43,7 @@ Grün bedeutet, dass der Treiber die gespeicherte Position und gegebenenfalls da
 
 ### Schwenken
 
-Der innere Ring bewegt die Kamera normal, der äußere schnell. Jeder Ring hat acht Pfeile. Die diagonalen Pfeile bewegen beide Achsen in 45°-Richtung mit je 45 % des Ringtempos. Ein Klick bewegt jede verfügbare Achse um mindestens einen Treiberschritt. Halten Sie einen Pfeil, um weiterzufahren. Lassen Sie ihn zum Anhalten los.
+Nutze die inneren Pfeile für normale Bewegungen und die äußeren für größere Schritte. Die schrägen Pfeile bewegen die Kamera gleichzeitig seitlich und nach oben oder unten. Halte einen Pfeil gedrückt, um weiterzufahren. Lass ihn zum Anhalten los.
 
 ![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/control%20wheel%20only.png)
 
@@ -72,10 +82,6 @@ Wählen Sie eine temporäre Zeile aus und klicken Sie über der Positionsliste a
 Wenn Sie eine Position später wiederverwenden möchten, legen Sie sie unter **Einstellungen → Positionen** an. Feste Positionen lassen sich in der Hauptliste weder bearbeiten noch löschen.
 
 ## 4. Beenden
-
-Camera Control Studio ist jetzt im [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) verfügbar. Öffnen Sie die Store-Seite und wählen Sie **Abrufen**.
-
-![QR-Code für Camera Control Studio im Microsoft Store](../images/qr/downloads.png)
 
 Lesen Sie bei einer Störung die Meldung im Statusbereich unten. Möglicherweise unterstützt die Kamera die Funktion nicht oder ist nicht verfügbar.
 

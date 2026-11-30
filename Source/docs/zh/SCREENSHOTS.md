@@ -34,6 +34,6 @@
 
 ## 刷新引导图像
 
-从解决方案文件夹中，在 Windows 上运行 `./scripts/capture-docs.ps1`。它使用示例数据并将 PNG 写入 `docs/images/screenshots/<version>/<language>/`。脚本会用 12 种语言拍摄本页的所有视图和带标注的快速指南。
+从解决方案文件夹中，在 Windows 上运行 `./scripts/capture-docs.ps1`。它使用示例数据并将 PNG 写入 `docs/images/screenshots/<version>/<language>/`。脚本会用 15 种语言拍摄本页的所有视图和带标注的快速指南。
 
 对于完整窗口，使用 100% 显示缩放和至少 1440 × 800 的工作区域。在更新自述文件和指南之前查看捕获的内容。将较早的屏幕截图文件夹和文件保留在其原始路径中，以便较旧的版本链接仍然有效。

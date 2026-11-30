@@ -6,7 +6,7 @@ Copy the fields for the matching language into Partner Center. Each keyword line
 
 For the first Store submission, leave **What's new in this version** blank in Partner Center. The 1.1.1 text below records the changes from the previous release. For later submissions, describe changes since the last version published in the Store.
 
-At each release, update the version and **What's new in this version** in all 12 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
+At each release, update the version and **What's new in this version** in all 15 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
 
 [Release checklist](RELEASE-CHECKLIST.md) · [Current changelog](../CHANGELOG.md)
 
@@ -557,6 +557,173 @@ Logitech اور دوسرے برانڈز کے عام ویب کیمروں کے س�
 ### Copyright and trademark info
 
 © 2026 Brian Kristensen۔ MIT لائسنس کے تحت جاری۔
+
+### Developed by
+
+Brian Kristensen
+
+## Norsk bokmål (Norge) (nb-no)
+
+### Description
+
+Bruk Camera Control Studio til å få taleren, scenen eller demobordet i bildet. Flytt kameraet til venstre, høyre, opp eller ned. Zoom inn eller ut. Lagre hvert utsnitt, og hent det frem med ett klikk.
+
+Vis eller ta opp bildet i Zoom Workplace eller i videoappen du foretrekker. Lagre egne innstillinger for hvert rom eller kamera. Kameraet og Windows-driveren avgjør hvilke kontroller du kan bruke. Appen er testet med tre webkameraer i Zoom Workplace.
+
+### What's new in this version
+
+Innstillingene for automatisk panorering, zoom og video er flyttet. Velg Fullt bilde for å få kameraets bredeste utsnitt. Appen og veiledningene er nå tilgjengelige på norsk bokmål, svensk og finsk.
+
+### Product features
+
+```text
+Styr kameraet og zoom med hjulet og skyveknappen på skjermen.
+Dra i midten av hjulet for å flytte kameraet.
+Lagre et utsnitt og hent det frem med ett klikk.
+Velg hvor raskt kameraet går fra ett lagret utsnitt til et annet.
+Gi lagrede utsnitt ikoner så de er lette å finne.
+Virker med støttede webkameraer fra Logitech og andre merker.
+Bruk appen med Zoom Workplace og andre videoapper.
+Velg hvor langt kameraet skal bevege seg per klikk.
+Snu vannrette eller loddrette retninger etter hvordan kameraet er montert.
+Velg små, vanlige eller raske bevegelser.
+Hold en retningsknapp inne for å fortsette bevegelsen.
+Du trenger ingen konto.
+Bruk appen og veiledningene på 15 språk.
+Se bildet i videoappen du allerede bruker.
+Vent med å styre kameraet til videoappen er klar.
+Se kildekoden og veiledningene på GitHub.
+Lagre utsnitt for denne økten eller til senere.
+Lagre egne innstillinger for hvert kamera eller rom.
+Finn igjen lagrede utsnitt og innstillinger neste gang du åpner appen.
+Juster bildet og synsfeltet hvis kameraet støtter det.
+```
+
+### Short description
+
+Styr og zoom med et kompatibelt kamera i Windows. Lagre utsnitt, og bytt mellom dem med ett klikk under møter, opptak og direktesendinger.
+
+### Keywords
+
+```text
+webkamerastyring	PTZ-kamera	kamerautsnitt	panorering og zoom	direktesending	Zoom Workplace	Logitech Brio
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Utgitt under MIT-lisensen.
+
+### Developed by
+
+Brian Kristensen
+
+
+## Svenska (Sverige) (sv-se)
+
+### Description
+
+Använd Camera Control Studio för att få med talaren, scenen eller demobordet i bilden. Flytta kameran åt vänster, höger, uppåt eller nedåt. Zooma in eller ut. Spara varje bildutsnitt och återgå till det med ett klick.
+
+Visa eller spela in bilden i Zoom Workplace eller din vanliga videoapp. Spara egna inställningar för varje rum eller kamera. Kameran och dess Windows-drivrutin avgör vilka funktioner du kan använda. Appen har testats med tre webbkameror i Zoom Workplace.
+
+### What's new in this version
+
+Inställningarna för automatisk panorering, zoom och video har flyttats. Välj Hela bilden för att återgå till kamerans bredaste utsnitt. Appen och guiderna finns nu även på norskt bokmål, svenska och finska.
+
+### Product features
+
+```text
+Styr kameran och zooma med hjulet och reglaget på skärmen.
+Dra i mitten av hjulet för att flytta kameran.
+Spara ett bildutsnitt och återgå till det med ett klick.
+Ställ in hur snabbt kameran byter utsnitt.
+Ge sparade utsnitt ikoner så att de blir lätta att hitta.
+Fungerar med kompatibla webbkameror från Logitech och andra märken.
+Använd appen med Zoom Workplace och andra videoappar.
+Välj hur långt kameran flyttas per klick.
+Vänd den vågräta eller lodräta riktningen efter hur kameran är monterad.
+Välj små, normala eller snabba rörelser.
+Håll en riktningsknapp nedtryckt för att fortsätta rörelsen.
+Du behöver inget konto.
+Använd appen och guiderna på 15 språk.
+Se bilden i videoappen du redan använder.
+Vänta med att styra kameran tills videoappen är klar.
+Läs källkoden och guiderna på GitHub.
+Spara bildutsnitt för den här gången eller för senare användning.
+Spara egna inställningar för varje kamera eller rum.
+Hitta dina sparade utsnitt och inställningar nästa gång du öppnar appen.
+Justera bilden och synfältet om kameran stöder det.
+```
+
+### Short description
+
+Styr och zooma med en kompatibel kamera i Windows. Spara bildutsnitt och växla mellan dem med ett klick under möten, inspelningar och livesändningar.
+
+### Keywords
+
+```text
+webbkamerastyrning	PTZ-kamera	sparade bildutsnitt	panorering och zoom	livesändning	Zoom Workplace	Logitech Brio
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Utgiven under MIT-licensen.
+
+### Developed by
+
+Brian Kristensen
+
+
+## Suomi (Suomi) (fi-fi)
+
+### Description
+
+Rajaa puhuja, lava tai esittelypöytä kuvaan Camera Control Studiolla. Liikuta kameraa vasemmalle, oikealle, ylös tai alas. Lähennä tai loitonna kuvaa. Tallenna jokainen rajaus ja palaa siihen yhdellä napsautuksella.
+
+Näytä tai tallenna kuva Zoom Workplacessa tai tavallisesti käyttämässäsi videosovelluksessa. Tallenna omat asetukset eri tiloja tai kameroita varten. Käytettävissä olevat toiminnot riippuvat kamerasta ja sen Windows-ohjaimesta. Sovellus on testattu kolmella verkkokameralla Zoom Workplacessa.
+
+### What's new in this version
+
+Automaattisen käännön, zoomauksen ja videon asetukset on järjestetty uudelleen. Valitse Koko kuva, jos haluat kameran laajimman rajauksen. Sovellus ja oppaat ovat nyt saatavilla myös norjaksi (bokmål), ruotsiksi ja suomeksi.
+
+### Product features
+
+```text
+Ohjaa kameraa näytön ohjauspyörällä ja zoomaa liukusäätimellä.
+Liikuta kameraa vetämällä ohjauspyörän keskeltä.
+Tallenna rajaus ja palaa siihen yhdellä napsautuksella.
+Valitse, kuinka nopeasti kamera vaihtaa tallennettujen rajausten välillä.
+Anna rajauksille kuvakkeet, jotta löydät ne helposti.
+Sovellus toimii Logitechin ja muiden valmistajien yhteensopivien verkkokameroiden kanssa.
+Käytä sovellusta Zoom Workplacen tai muun videosovelluksen rinnalla.
+Valitse, kuinka paljon kamera liikkuu yhdellä napsautuksella.
+Käännä vaaka- tai pystysuunta kameran asennuksen mukaan.
+Valitse pieni, tavallinen tai nopea liike.
+Pidä suuntapainiketta painettuna, jotta kamera jatkaa liikettä.
+Sovellus ei vaadi käyttäjätiliä.
+Sovellus ja oppaat ovat saatavilla 15 kielellä.
+Katso kuvaa tavallisesti käyttämässäsi videosovelluksessa.
+Aloita kameran ohjaus, kun videosovellus on valmis.
+Lue lähdekoodi ja oppaat GitHubissa.
+Tallenna rajauksia nykyiseen istuntoon tai myöhempää käyttöä varten.
+Tallenna omat asetukset eri kameroille tai tiloille.
+Löydät tallennetut rajaukset ja asetukset, kun avaat sovelluksen seuraavan kerran.
+Säädä kuvaa ja kuvakulmaa, jos kamera tukee sitä.
+```
+
+### Short description
+
+Ohjaa yhteensopivaa kameraa ja zoomaa Windowsissa. Tallenna rajauksia ja vaihda niitä yhdellä napsautuksella kokouksissa, tallennuksissa ja suorissa lähetyksissä.
+
+### Keywords
+
+```text
+verkkokameran ohjaus	PTZ-kamera	kameran esiasetukset	kääntö kallistus zoomaus	suora lähetys	Zoom Workplace	Logitech Brio
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Julkaistu MIT-lisenssillä.
 
 ### Developed by
 

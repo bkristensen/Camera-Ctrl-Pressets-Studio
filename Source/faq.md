@@ -2,9 +2,9 @@
 
 [Troubleshooting guide](docs/en/TROUBLESHOOTING.md)
 
-**Why is the row yellow?** The camera is moving. The row turns green when the driver reports the saved coordinates and FOV, if saved. Check the shot in the live video. Manual movement clears the colour.
+**Why is the row yellow?** The camera is moving. The row turns green when the driver reports the saved position and viewing angle, if saved. Check the shot in the live video. Manual movement clears the colour.
 
-**Why can I still press Zoom out at minimum zoom?** Automatic FOV can switch to a wider view. Zoom continues on the next press. The reverse works at maximum zoom. [Set the field of view](docs/en/SETUP.md#set-the-field-of-view)
+**Why can I still press Zoom out at minimum zoom?** Automatic field of view can let the camera show more of the scene. Zoom continues on the next press. The reverse works at maximum zoom. [Set the field of view](docs/en/SETUP.md#set-the-field-of-view)
 
 **Why does movement still look stepped?** The camera driver accepts a limited set of positions. Longer transition time cannot create finer hardware steps.
 
@@ -22,7 +22,7 @@
 
 **Will this work with another camera?** It may work if its Windows driver exposes the standard controls used by the app. Please report the model, driver version and controls that work. Do not assume that every USB camera supports pan or zoom.
 
-**Where do I install Camera Control Studio?** Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
+**Where do I install Camera Control Studio?** Open Camera Control Studio in the [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) app and choose **Get**. To download the installer in your browser, see the [setup guide](docs/en/SETUP.md#install-and-verify-the-download).
 
 ![QR code for Camera Control Studio in Microsoft Store](docs/images/qr/downloads.png)
 

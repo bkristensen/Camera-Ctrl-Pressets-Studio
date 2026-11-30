@@ -4,6 +4,8 @@
 
 Öffnen Sie das Projekt [ auf GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio), um Code, Anleitungen, Veröffentlichungen und öffentliche Berichte zu lesen. Melden Sie sich an, um eine Änderung zu posten oder vorzuschlagen.
 
+Open Source bedeutet, dass alle den Quellcode lesen können. Die MIT-Lizenz erlaubt dir, ihn zu nutzen, zu ändern und zu teilen, wenn du die Urheberrechts- und Lizenzhinweise beibehältst. Für die Installation und Nutzung brauchst du weder Programmierkenntnisse noch ein GitHub-Konto.
+
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio>
 
 | Bereich | Benutze es für |

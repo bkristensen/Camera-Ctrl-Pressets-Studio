@@ -4,13 +4,23 @@
 
 *为Camera Control Studio 1.1.1.*编写
 
-![Camera Control Studio 展示如何把中央摄像头按钮当作摇杆，以及如何用预设切换视频会议中的取景](../images/camera-control-studio-zoom-banner.png)
-
 [故障排除](TROUBLESHOOTING.md)
 
-在 Zoom 等应用程序中开始流媒体会议。然后打开**Camera Control Studio**。
+用 Camera Control Studio 转动摄像头或调整变焦。用你的视频应用查看或录制画面。**预设**保存一个取景画面。**配置文件**为一种使用场景保存摄像头和设置。
+
+打开视频应用并选择摄像头。打开 Camera Control Studio，在窗口底部选择配置文件。双击方向轮中央的摄像头按钮，选择同一台摄像头。移动摄像头时，在视频应用中查看画面。
 
 ![预设列表旁边的方向轮和变焦滑块](../images/screenshots/1.1.1/zh/main.png)
+
+## 目录
+
+- [一般](#一般)
+- [1. 激活预设](#1-激活预设)
+- [2. 微调框架](#2-微调框架)
+- [3. 保存临时预设](#3-保存临时预设)
+- [4. 退出](#4-退出)
+- [5. 报告问题](#5-报告问题)
+- [错误对话框](#错误对话框)
 
 ## 一般
 
@@ -33,7 +43,7 @@
 
 ### 潘
 
-使用内环进行正常移动，使用外环进行快速移动。每个环有八个箭头。对角线以 45° 的角度一起移动平移和倾斜，每个轴上的环速度为 45%。单击一次，每个可用轴至少移动一个驱动器步。按住箭头继续移动。松开它即可停止。
+内圈箭头用于常规转动，外圈箭头用于更大幅度的转动。斜向箭头可同时向侧面和上下移动。按住箭头可持续移动，松开即可停止。
 
 ![带有两圈箭头的方向轮，中间是拍照按钮](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@
 正常关闭应用程序。该应用程序会记住活动的配置文件和窗口布局。
 
 ## 5. 报告问题
-
-Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
-
-![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
 
 在 **联系与关于 → 联系** 报告问题或请求功能。
 

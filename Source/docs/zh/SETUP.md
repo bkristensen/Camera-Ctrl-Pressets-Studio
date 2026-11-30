@@ -6,19 +6,42 @@
 
 [故障排除](TROUBLESHOOTING.md)
 
-点击底部的齿轮按钮打开设置。 设置在独立窗口中打开。你可以继续使用主窗口。
+用 Camera Control Studio 转动摄像头或调整变焦。用你的视频应用查看或录制画面。**预设**保存一个取景画面。**配置文件**为一种使用场景保存摄像头和设置。
 
-![主窗口和旁边的独立设置窗口](../images/screenshots/1.1.1/zh/main-settings.png)
+## 目录
+
+- [安装并验证下载](#安装并验证下载)
+- [选择摄像头](#选择摄像头)
+- [预设](#预设)
+  - [永久预设](#永久预设)
+  - [设置预设过渡](#设置预设过渡)
+- [设置](#设置)
+  - [平移](#平移)
+  - [设置缩放步长](#设置缩放步长)
+  - [应用程序](#应用程序)
+- [视频](#视频)
+  - [对焦与曝光](#对焦与曝光)
+  - [颜色](#颜色)
+  - [光线与细节](#光线与细节)
+  - [设置视野](#设置视野)
+- [配置](#配置)
+- [联系与关于](#联系与关于)
+  - [联系](#联系)
+  - [诊断日志](#诊断日志)
+  - [关于](#关于)
+- [错误对话框](#错误对话框)
 
 ## 安装并验证下载
 
-Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
+在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 应用中打开 Camera Control Studio 页面，然后选择**获取**。
 
-![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
+1. 如果无法打开 Microsoft Store 应用，请在浏览器中打开该应用的商店页面。点击**下载**，将安装程序保存到电脑。
+2. 打开**文件资源管理器**，进入你保存文件的文件夹。通常是**下载**文件夹。
+3. 双击安装程序，按屏幕上的提示完成安装。
+
+![Microsoft Store 网页上的 Camera Control Studio 应用页面，带有“下载”按钮和二维码](../images/store-installation/zh.png)
 
 当下载的应用程序或其发布者几乎没有建立声誉时，Microsoft Defender SmartScreen 可以显示蓝色警告。认真对待。如果您从官方版本获得了预期的文件并信任来源，请选择“**更多信息**”并查看文件名和发布者。仅当您选择信任该文件并且 Windows 提供了该选项时，才选择 ** 无论如何运行 **。否则关闭警告。遵循您组织的设备政策。 [Microsoft SmartScreen 指导](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 如果指南查看器需要 WebView2，请从 Microsoft 下载运行时。\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/det
 
 ![ 扩展 SmartScreen 警告并始终运行，以丹麦语显示](../images/reporting/smartscreen-run.png)
 
-先选择要用的配置文件。选择入口在主窗口底部。默认情况下，双击方向盘中央的相机按钮可选择相机。配置文件会记住相机。找不到这台相机时，请选择另一台。
+## 选择摄像头
+
+打开视频应用并选择摄像头。打开 Camera Control Studio，在窗口底部选择配置文件。双击方向轮中央的摄像头按钮，选择同一台摄像头。移动摄像头时，在视频应用中查看画面。
+
+![摄像头选择窗口显示已连接的摄像头列表](../images/screenshots/1.1.1/zh/camera-source.png)
+
+点击底部的齿轮按钮打开设置。 设置在独立窗口中打开。你可以继续使用主窗口。
+
+![主窗口和旁边的独立设置窗口](../images/screenshots/1.1.1/zh/main-settings.png)
 
 下文按设置窗口的选项卡顺序介绍。按钮变灰时，通常要先选择一项。视频选项由相机驱动程序提供。请在采集软件中查看效果。
 
@@ -75,7 +106,7 @@ Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/det
 
 - **使用摄像头前询问是否已开始直播**. 如果采集软件必须先开始直播，请开启此项。下次操作相机时，应用会询问。直播准备好后选是。选否会保持断开。重启、切换配置文件或修改此项后会再问。关闭此项允许应用启动时连接。
 - **始终置顶**. 让主窗口保持在其他应用上方。关闭后，其他窗口可以覆盖它。
-- **配置文件语言 · 自动**. 选择 12 种语言中的一种。自动优先使用受支持的 Windows 显示语言，否则使用英语。重启后生效。每个配置文件单独保存语言。
+- **配置文件语言 · 自动**. 选择 15 种语言中的一种。自动优先使用受支持的 Windows 显示语言，否则使用英语。重启后生效。每个配置文件单独保存语言。
 
 ## 视频
 

@@ -34,6 +34,6 @@ As capturas mostram o perfil Padrão, uma câmera de demonstração e posições
 
 ## Atualize as imagens do guia
 
-Na pasta da solução, execute `./scripts/capture-docs.ps1` no Windows. Ele usa dados de amostra e grava os PNGs em `docs/images/screenshots/<version>/<language>/`. O script captura todas as telas desta página e o guia rápido anotado nos 12 idiomas.
+Na pasta da solução, execute `./scripts/capture-docs.ps1` no Windows. Ele usa dados de amostra e grava os PNGs em `docs/images/screenshots/<version>/<language>/`. O script captura todas as telas desta página e o guia rápido anotado nos 15 idiomas.
 
 Use escala de exibição de 100% e uma área de trabalho de pelo menos 1440 × 800 para janelas completas. Revise as capturas antes de atualizar o README e os guias. Mantenha as pastas e arquivos de capturas de tela anteriores em seus caminhos originais para que os links de lançamentos mais antigos ainda funcionem.

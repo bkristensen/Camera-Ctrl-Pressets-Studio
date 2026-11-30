@@ -2,11 +2,9 @@
 
 *Escrito para Camera Control Studio 1.1.1.*
 
-O instalador e portátil ZIP incluem os guias. Clique em **?** para abrir os guias locais no idioma do seu perfil. Altere **Idioma do guia** para ler uma tradução diferente. Escolha **Usar guias online** para ler no GitHub o guia da versão instalada. Se esse lançamento não tiver tradução, o espectador tenta o inglês. Se o guia on-line não estiver disponível, ele mostrará a cópia local, quando disponível. Abra Configurações primeiro para ir direto para a configuração. Clique em **Imprimir** para imprimir o guia atual com seu título, data e hora de impressão, versão instalada, endereço do projeto e números de página.
+## Comece aqui
 
-O visualizador precisa do [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Você também pode abrir os Guias do usuário do **Camera Control Studio** no menu Iniciar após a instalação. Para a versão portátil, abra a pasta `docs` no ZIP extraído.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+Consulte Configuração para instalar o aplicativo e escolher a câmera. Use o guia de uso diário para salvar e trocar enquadramentos. Consulte Solução de problemas se a câmera não aparecer ou um controle falhar.
 
 | Idioma | Guia |
 | --- | --- |
@@ -22,6 +20,15 @@ O visualizador precisa do [Microsoft Edge WebView2 Runtime](https://developer.mi
 | [Português (Brasil)](USER-GUIDES.md) | [Guia de configuração](SETUP.md) · [Uso diário](DAILY-USE.md) · [Solução de problemas](TROUBLESHOOTING.md) · [Relatar um problema](Report%20a%20bug.md) · [Solicitar um novo recurso](Request%20a%20feature.md) |
 | [Bahasa Indonesia](../id/USER-GUIDES.md) | [Guia de configuração](../id/SETUP.md) · [Uso diário](../id/DAILY-USE.md) · [Solução de problemas](../id/TROUBLESHOOTING.md) · [Relatar um problema](../id/Report%20a%20bug.md) · [Solicitar um novo recurso](../id/Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [Guia de configuração](../ur/SETUP.md) · [Uso diário](../ur/DAILY-USE.md) · [Solução de problemas](../ur/TROUBLESHOOTING.md) · [Relatar um problema](../ur/Report%20a%20bug.md) · [Solicitar um novo recurso](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [Guia de configuração](../nb/SETUP.md) · [Uso diário](../nb/DAILY-USE.md) · [Solução de problemas](../nb/TROUBLESHOOTING.md) · [Relatar um problema](../nb/Report%20a%20bug.md) · [Solicitar um novo recurso](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [Guia de configuração](../sv/SETUP.md) · [Uso diário](../sv/DAILY-USE.md) · [Solução de problemas](../sv/TROUBLESHOOTING.md) · [Relatar um problema](../sv/Report%20a%20bug.md) · [Solicitar um novo recurso](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [Guia de configuração](../fi/SETUP.md) · [Uso diário](../fi/DAILY-USE.md) · [Solução de problemas](../fi/TROUBLESHOOTING.md) · [Relatar um problema](../fi/Report%20a%20bug.md) · [Solicitar um novo recurso](../fi/Request%20a%20feature.md) |
+
+O instalador e portátil ZIP incluem os guias. Clique em **?** para abrir os guias locais no idioma do seu perfil. Altere **Idioma do guia** para ler uma tradução diferente. Escolha **Usar guias online** para ler no GitHub o guia da versão instalada. Se esse lançamento não tiver tradução, o espectador tenta o inglês. Se o guia on-line não estiver disponível, ele mostrará a cópia local, quando disponível. Abra Configurações primeiro para ir direto para a configuração. Clique em **Imprimir** para imprimir o guia atual com seu título, data e hora de impressão, versão instalada, endereço do projeto e números de página.
+
+O visualizador precisa do [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Você também pode abrir os Guias do usuário do **Camera Control Studio** no menu Iniciar após a instalação. Para a versão portátil, abra a pasta `docs` no ZIP extraído.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 Os guias usam capturas de tela em seu próprio idioma. Consulte o índice de captura de tela [](SCREENSHOTS.md) para a janela principal e todas as guias e subguias de configurações.
 

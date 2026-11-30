@@ -4,13 +4,23 @@
 
 *Skrevet til Camera Control Studio 1.1.1.*
 
-![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/camera-control-studio-zoom-banner.png)
-
 [Fejlfinding](TROUBLESHOOTING.md)
 
-Start mødet i f.eks. Zoom. Åbn derefter **Camera Control Studio**.
+Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit møde- eller videoprogram til at se eller optage billedet. En **position** gemmer ét udsnit. En **profil** samler kamera og indstillinger for én opsætning.
+
+Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
 ![Kamerahjul og zoomskyder ved siden af positionslisten](../images/screenshots/1.1.1/da/main.png)
+
+## Indholdsfortegnelse
+
+- [Generelt](#generelt)
+- [1. Aktivér en position](#1-aktivér-en-position)
+- [2. Finjustér billedudsnittet](#2-finjustér-billedudsnittet)
+- [3. Gem en midlertidig position](#3-gem-en-midlertidig-position)
+- [4. Afslut](#4-afslut)
+- [5. Fejl eller mangler](#5-fejl-eller-mangler)
+- [Fejldialog](#fejldialog)
 
 ## Generelt
 Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den gør. En retning stopper ved den sidste grænse, kameraet kan nå. [Sådan virker automatisk synsfelt](SETUP.md#indstil-synsfeltet)
@@ -31,7 +41,7 @@ Grøn betyder, at driveren melder de gemte koordinater og et eventuelt gemt syns
 ## 2. Finjustér billedudsnittet
 
 ### Panorering
-Brug den inderste ring til normale bevægelser og den yderste til hurtige. Hver ring har otte pile. De skrå pile flytter i 45° retninger med 45 % af ringens hastighed på hver akse. Ét klik flytter mindst ét drivertrin på hver akse, der kan flyttes. Hold en pil nede for at fortsætte. Slip for at stoppe.
+Brug de inderste pile til normale bevægelser og de yderste til større bevægelser. De skrå pile flytter kameraet til siden og op eller ned på samme tid. Hold en pil nede for at fortsætte, og slip for at stoppe.
 
 ![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/control%20wheel%20only.png)
 
@@ -67,10 +77,6 @@ Markér en midlertidig række, og tryk på **×** over positionslisten for at fj
 Skal en position bruges senere, skal du oprette den under **Indstillinger → Positioner**. Faste positioner kan ikke rettes eller slettes i hovedlisten.
 
 ## 4. Afslut
-
-Camera Control Studio er nu i [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Åbn butikssiden, og vælg **Hent**.
-
-![QR-kode til Camera Control Studio i Microsoft Store](../images/qr/downloads.png)
 
 Læs beskeden i statusområdet i bunden, hvis en funktion fejler. Kameraet kan mangle funktionen eller være utilgængeligt.
 

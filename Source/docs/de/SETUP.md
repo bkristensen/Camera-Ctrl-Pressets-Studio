@@ -6,19 +6,42 @@
 
 [Fehlerbehebung](TROUBLESHOOTING.md)
 
-Klicken Sie unten auf das Zahnrad, um die Einstellungen zu öffnen. Die Einstellungen öffnen sich in einem eigenen Fenster. Sie können das Hauptfenster weiter nutzen.
+Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild und Aufnahme laufen in deiner Video-App. Eine **Position** speichert einen Bildausschnitt. Ein **Profil** speichert Kamera und Einstellungen für einen Aufbau.
 
-![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/1.1.1/de/main-settings.png)
+## Inhaltsverzeichnis
+
+- [Installation und Download prüfen](#installation-und-download-prüfen)
+- [Kamera auswählen](#kamera-auswählen)
+- [Positionen](#positionen)
+  - [Feste Positionen](#feste-positionen)
+  - [Positionswechsel einstellen](#positionswechsel-einstellen)
+- [Einstellungen](#einstellungen)
+  - [Schwenken](#schwenken)
+  - [Zoomschritte einstellen](#zoomschritte-einstellen)
+  - [Anwendung](#anwendung)
+- [Video](#video)
+  - [Fokus und Belichtung](#fokus-und-belichtung)
+  - [Farbe](#farbe)
+  - [Licht und Details](#licht-und-details)
+  - [Sichtfeld einstellen](#sichtfeld-einstellen)
+- [Profile](#profile)
+- [Kontakt & Info](#kontakt--info)
+  - [Kontakt](#kontakt)
+  - [Diagnoseprotokolle](#diagnoseprotokolle)
+  - [Über](#über)
+- [Fehlerdialog](#fehlerdialog)
 
 ## Installation und Download prüfen
 
-Camera Control Studio ist jetzt im [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) verfügbar. Öffnen Sie die Store-Seite und wählen Sie **Abrufen**.
+Öffnen Sie Camera Control Studio in der [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)-App und wählen Sie **Abrufen**.
 
-![QR-Code für Camera Control Studio im Microsoft Store](../images/qr/downloads.png)
+1. Wenn Sie keinen Zugriff auf die Microsoft Store-App haben, öffnen Sie die Produktseite im Browser. Klicken Sie auf **Herunterladen**, um die Installationsdatei auf Ihrem PC zu speichern.
+2. Öffnen Sie den **Datei-Explorer** und wechseln Sie in den Ordner, in dem Sie die Datei gespeichert haben. Meist ist das **Downloads**.
+3. Doppelklicken Sie auf die Installationsdatei und folgen Sie den Anweisungen auf dem Bildschirm.
+
+![Camera Control Studio auf der Website des Microsoft Store mit der Schaltfläche Herunterladen und einem QR-Code](../images/store-installation/de.png)
 
 Microsoft Defender SmartScreen kann eine blaue Warnung anzeigen, wenn die Datei oder ihr Herausgeber über wenig etablierte Reputation verfügt. Nehmen Sie die Warnung ernst. Wenn Sie die erwartete Datei aus dem offiziellen Release bezogen haben und der Quelle vertrauen, wählen Sie **Weitere Informationen** und prüfen Sie Dateinamen und Herausgeber. Wählen Sie **Trotzdem ausführen** nur, wenn Sie der Datei vertrauen und Windows die Option anbietet. Schließen Sie andernfalls die Warnung. Beachten Sie die Richtlinien Ihrer Organisation. [Microsoft-Hinweise zu SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microsoft herunter.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microso
 
 ![Erweiterte SmartScreen-Warnung mit Trotzdem ausführen, auf Dänisch](../images/reporting/smartscreen-run.png)
 
-Wählen Sie unten im Hauptfenster das passende Profil. Doppelklicken Sie in der Grundeinstellung auf die Kamerataste im Steuerrad und wählen Sie eine Quelle. Das Profil merkt sich die Kamera. Fehlt sie, wählen Sie eine andere.
+## Kamera auswählen
+
+Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
+
+![Fenster zur Kameraauswahl mit einer Liste der angeschlossenen Kameras](../images/screenshots/1.1.1/de/camera-source.png)
+
+Klicken Sie unten auf das Zahnrad, um die Einstellungen zu öffnen. Die Einstellungen öffnen sich in einem eigenen Fenster. Sie können das Hauptfenster weiter nutzen.
+
+![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/1.1.1/de/main-settings.png)
 
 Die Abschnitte folgen der Reihenfolge im Einstellungsfenster. Ist eine Taste grau, fehlt oft eine Auswahl. Unter Video bestimmt der Kameratreiber, welche Regler erscheinen. Prüfen Sie das Ergebnis in Ihrer Aufnahme-App.
 

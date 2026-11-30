@@ -6,19 +6,42 @@
 
 [Fejlfinding](TROUBLESHOOTING.md)
 
-Klik på tandhjulet nederst for at åbne Indstillinger. Indstillinger åbner i et separat vindue. Du kan stadig bruge hovedvinduet.
+Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit møde- eller videoprogram til at se eller optage billedet. En **position** gemmer ét udsnit. En **profil** samler kamera og indstillinger for én opsætning.
 
-![Hovedvinduet ved siden af det separate indstillingsvindue](../images/screenshots/1.1.1/da/main-settings.png)
+## Indholdsfortegnelse
+
+- [Installér og kontrollér downloadet](#installér-og-kontrollér-downloadet)
+- [Vælg dit kamera](#vælg-dit-kamera)
+- [Positioner](#positioner)
+  - [Faste positioner](#faste-positioner)
+  - [Indstil overgange mellem positioner](#indstil-overgange-mellem-positioner)
+- [Indstillinger](#indstillinger)
+  - [Panorering](#panorering)
+  - [Indstil zoomtrin](#indstil-zoomtrin)
+  - [Program](#program)
+- [Video](#video)
+  - [Fokus og eksponering](#fokus-og-eksponering)
+  - [Farve](#farve)
+  - [Lys og detaljer](#lys-og-detaljer)
+  - [Indstil synsfeltet](#indstil-synsfeltet)
+- [Profiler](#profiler)
+- [Kontakt & Om](#kontakt--om)
+  - [Kontakt](#kontakt)
+  - [Diagnoselogfiler](#diagnoselogfiler)
+  - [Om](#om)
+- [Fejldialog](#fejldialog)
 
 ## Installér og kontrollér downloadet
 
-Camera Control Studio er nu i [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Åbn butikssiden, og vælg **Hent**.
+Åbn Camera Control Studio i [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)-appen, og vælg **Hent**.
 
-![QR-kode til Camera Control Studio i Microsoft Store](../images/qr/downloads.png)
+1. Hvis du ikke har adgang til Microsoft Store-appen, så åbn butikssiden i din browser. Klik på **Download** for at gemme installationsfilen på din pc.
+2. Åbn **Stifinder**, og gå til mappen, hvor du gemte filen. Det er normalt **Overførsler**.
+3. Dobbeltklik på installationsfilen, og følg vejledningen på skærmen.
+
+![Camera Control Studio på Microsoft Stores webside med knappen Download og en QR-kode](../images/store-installation/da.png)
 
 Microsoft Defender SmartScreen kan vise en blå advarsel, når en fil eller udgiver har et begrænset omdømme. Tag advarslen alvorligt. Hvis du har hentet den forventede fil fra den officielle udgivelse og stoler på kilden, kan du vælge **Flere oplysninger** og kontrollere programnavn og udgiver. Vælg kun **Kør alligevel**, hvis du vil stole på netop den fil, og Windows tilbyder valget. Luk ellers advarslen. Følg eventuelle regler for din pc. [Microsofts SmartScreen-vejledning](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 
 ![Udvidet SmartScreen-advarsel med knappen Kør alligevel](../images/reporting/smartscreen-run.png)
 
-Start med den profil og det kamera, du vil bruge. Vælg profil nederst i hovedvinduet. Dobbeltklik som standard på kameraknappen i hjulet for at vælge kilde. Profilen husker kameraet. Hvis kameraet mangler, så vælg en anden kilde.
+## Vælg dit kamera
+
+Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
+
+![Vinduet til valg af kamera med en liste over tilsluttede kameraer](../images/screenshots/1.1.1/da/camera-source.png)
+
+Klik på tandhjulet nederst for at åbne Indstillinger. Indstillinger åbner i et separat vindue. Du kan stadig bruge hovedvinduet.
+
+![Hovedvinduet ved siden af det separate indstillingsvindue](../images/screenshots/1.1.1/da/main-settings.png)
 
 Afsnittene følger fanernes rækkefølge i indstillingsvinduet. En nedtonet knap kræver ofte, at du vælger noget først. Under Video afgør kameradriveren, hvilke valg du ser. Tjek ændringerne i dit optageprogram.
 
@@ -77,7 +108,7 @@ Du kan ændre bevægelsesvalg før kameraet tilsluttes. Driveren bestemmer trinn
 
 - **Spørg om streaming er startet før kameraet bruges**. Slå til, hvis dit optageprogram skal streame først. Næste kamerahandling beder om bekræftelse. Vælg Ja, når du er klar. Vælg Nej for at holde kameraet frakoblet. Appen spørger igen efter genstart, profilskift eller ændring af dette valg. Slå fra for at tillade tilslutning ved start.
 - **Altid øverst**. Hold hovedvinduet over andre programmer. Slå fra, hvis andre vinduer må dække det.
-- **Profilsprog · Automatisk**. Vælg ét af de 12 sprog. Automatisk bruger Windows' visningssprog, hvis det understøttes, ellers engelsk. Genstart for at skifte sprog. Hver profil har sit eget valg.
+- **Profilsprog · Automatisk**. Vælg ét af de 15 sprog. Automatisk bruger Windows' visningssprog, hvis det understøttes, ellers engelsk. Genstart for at skifte sprog. Hver profil har sit eget valg.
 
 ## Video
 

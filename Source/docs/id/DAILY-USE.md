@@ -4,13 +4,23 @@
 
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
-![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/camera-control-studio-zoom-banner.png)
-
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 
-Mulai rapat streaming Anda di aplikasi seperti Zoom. Kemudian buka **Camera Control Studio**.
+Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunakan aplikasi video untuk melihat atau merekam gambar. **Preset** menyimpan satu bingkai. **Profil** menyimpan pilihan kamera dan pengaturan untuk satu susunan.
+
+Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
 
 ![Roda arah dan penggeser zoom di samping daftar preset](../images/screenshots/1.1.1/id/main.png)
+
+## Daftar isi
+
+- [Umum](#umum)
+- [1. Aktifkan preset](#1-aktifkan-preset)
+- [2. Sempurnakan pembingkaiannya](#2-sempurnakan-pembingkaiannya)
+- [3. Simpan preset sementara](#3-simpan-preset-sementara)
+- [4. Keluar](#4-keluar)
+- [5. Laporkan masalah](#5-laporkan-masalah)
+- [Dialog kesalahan](#dialog-kesalahan)
 
 ## Umum
 
@@ -33,7 +43,7 @@ Hijau berarti driver melaporkan posisi yang disimpan dan FOV, jika disimpan. Per
 
 ### Pan
 
-Gunakan ring bagian dalam untuk gerakan normal dan ring bagian luar untuk gerakan cepat. Setiap cincin memiliki delapan anak panah. Diagonalnya bergerak geser dan miring bersama-sama pada 45°, dengan 45% kecepatan cincin pada setiap sumbu. Sebuah klik memindahkan setidaknya satu langkah driver per sumbu yang tersedia. Pegang panah untuk terus bergerak. Lepaskan untuk berhenti.
+Gunakan panah dalam untuk gerakan normal dan panah luar untuk gerakan yang lebih besar. Panah diagonal menggerakkan kamera ke samping sekaligus ke atas atau ke bawah. Tahan panah agar kamera terus bergerak. Lepaskan untuk berhenti.
 
 ![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@ Jika kontrol gagal, baca pesan di area status di bagian bawah. Kamera mungkin ti
 Tutup aplikasi secara normal. Aplikasi ini mengingat profil aktif dan tata letak jendela.
 
 ## 5. Laporkan masalah
-
-Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
-
-![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
 
 Laporkan masalah atau usulkan fitur melalui **Kontak dan Tentang → Kontak**.
 

@@ -1,85 +1,57 @@
-![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](Source/docs/images/camera-control-studio-zoom-banner.png)
-
 # Camera Control Studio
 
-**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [User guides in 12 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md) · [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md)
+Camera Control Studio is a Windows app for moving and zooming a compatible camera during meetings, recordings and live streams. Frame the speaker, the stage or the demo table. Save each view and switch between them with one click.
 
-Camera Control Studio is a Windows app for controlling a supported camera during video meetings, recordings and live streams. Move and zoom the camera manually, then save useful framings as named presets so you can switch between them during a session. For example, save a wide shot of a stage, a close-up of the speaker and a shot of the demonstration table.
+Use Zoom Workplace or your usual video app to see, share or record the picture. Camera Control Studio controls where the camera points and how far it zooms.
 
-Use it alongside Zoom Meetings or your preferred capture or streaming app. That app displays the picture, shares it with viewers and handles recording. Camera Control Studio sends pan, tilt, zoom and image commands through the Windows camera driver.
+**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Guides in 15 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
 
-## Download and install
+![Camera Control Studio main window with the camera arrows and zoom slider on the left and saved views on the right](Source/docs/images/screenshots/1.1.1/en/main.png)
 
-Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
+## Contents
 
-![QR code for Camera Control Studio in Microsoft Store](Source/docs/images/qr/downloads.png)
+- [Install](#install)
+- [Try your first camera move](#try-your-first-camera-move)
+- [Check camera compatibility](#check-camera-compatibility)
+- [Find a guide](#find-a-guide)
+- [About the project](#about-the-project)
 
-Use a Windows camera driver that supports the controls you need. To remove the app, open **Installed apps** in Windows Settings and choose **Uninstall** next to Camera Control Studio. Profiles and settings stay in your Windows account.
+## Install
 
-## Get started
+Open Camera Control Studio in the Microsoft Store app and choose **Get**. If you can’t open the Store app, use **Download** on the [Microsoft Store website](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the installer from **Downloads** in File Explorer or from the folder where you saved it. Follow the on-screen steps.
 
-![Main window with the direction wheel, zoom slider and demo presets](Source/docs/images/screenshots/1.1.1/en/main.png)
+To remove the app, open **Installed apps** in Windows Settings and choose **Uninstall** next to Camera Control Studio. Your profiles and settings stay in your Windows account.
 
-1. Open your meeting or streaming app and choose the camera you want to use. Start capture first if your camera setup requires it.
-2. Open Camera Control Studio. Use the profile picker in the footer and double-click the camera icon in the centre of the direction wheel to choose the same camera.
-3. Use the inner, middle or outer arrows for Fine, Normal or Fast pan and tilt. Use the magnifier buttons to zoom in and out, or drag the vertical slider to adjust the zoom as you move it.
-4. Frame the shot in your meeting or streaming app. Click **+** to save it temporarily, or open the gear and choose **Presets → Add permanent preset** to save it for future sessions.
-5. Click **▶** on a preset row to recall the shot. Yellow shows a move in progress. Green means the driver has reported the saved coordinates. Check the framing in your meeting or streaming app.
+## Try your first camera move
 
-## Presets and transitions
+1. Open your meeting or video app and choose your camera. Start the camera preview so you can see what changes.
+2. Open Camera Control Studio. Double-click the camera button in the middle of the wheel and select the same camera.
+3. Use the inner arrows for normal moves and the outer arrows for bigger moves. Use the magnifier buttons or the slider to zoom. Watch the picture in your video app.
+4. Click **+** above the list to save the current view for this session. To keep it for later, open **Settings → Presets → Add permanent preset**.
+5. Click **▶** next to a saved view to return to it. Yellow means the camera is moving. Green means the Windows camera driver reports that it reached the saved position. Check the picture in your video app.
 
-Store permanent presets by camera and profile. Give each preset a name and optional symbol that makes it easy to recognise at a glance. In the **Presets** tab you can edit the name and symbol, replace the coordinates with the current position, or delete the preset. Temporary presets last for the current session and appear below permanent presets.
+A **preset** is a saved view. A **profile** keeps the settings for one camera setup together. For example, you can keep a profile for each room. See the [setup guide](Source/docs/en/SETUP.md) for profiles, picture settings and how fast the camera moves between saved views.
 
-In **Presets → Transitions**, choose a fixed duration or a movement speed for preset transitions. The camera driver determines the available positions and how finely the camera can move. Manual movement cancels a transition, and unavailable directions are disabled at the limits of the camera's range.
+## Check camera compatibility
 
-![Presets tab with the saved positions and their edit buttons](Source/docs/images/screenshots/1.1.1/en/presets.png)
+The Windows camera driver determines which controls work. Camera Control Studio was tested with three webcams in Zoom Workplace. Try the controls in the app you plan to use. If you can’t move or zoom the camera, see [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md) or read about [camera compatibility](Source/docs/PROJECT.md).
 
-## Settings, image controls and profiles
+## Find a guide
 
-| Tab | What you can do |
+| I want to | Guide |
 | --- | --- |
-| [Settings → Panning](Source/docs/images/screenshots/1.1.1/en/settings.png) | Set pan and tilt steps, reverse directions, and choose how the camera button works. |
-| [Settings → Zoom](Source/docs/images/screenshots/1.1.1/en/zoom.png) | Set the step size for the zoom buttons. |
-| [Settings → Application](Source/docs/images/screenshots/1.1.1/en/application.png) | Set the profile language and always-on-top behaviour, or enable streaming confirmation. |
-| [Video](Source/docs/images/screenshots/1.1.1/en/image.png) | Adjust image controls, such as focus and exposure, and set the [field of view](Source/docs/images/screenshots/1.1.1/en/field-of-view.png) if the camera driver supports it. Image settings are saved per camera and profile. |
-| [Profiles](Source/docs/images/screenshots/1.1.1/en/profiles.png) | Create or copy profiles for different operators, rooms or camera setups. Use the footer picker to switch profiles. |
-| [Contact & About → Contact](Source/docs/images/screenshots/1.1.1/en/issues.png) | Report a bug, request a feature, save a support ZIP or find the Microsoft Store link and QR code. |
-| [Contact & About → About](Source/docs/images/screenshots/1.1.1/en/about.png) | Find the installed version, developer credit and the support link. |
+| Install the app and choose a camera | [Setup](Source/docs/en/SETUP.md) |
+| Move the camera and use saved views | [Daily use](Source/docs/en/DAILY-USE.md) |
+| Find a missing camera or fix a control | [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md) |
+| See what each tab looks like | [Screenshot index](Source/docs/SCREENSHOTS.md) |
+| Read in a different language | [All 15 guide languages](Source/docs/USER-GUIDES.md) |
 
-Drag the vertical divider to resize the camera controls and preset list. Hover over compact buttons for tooltips. Settings opens in a separate window. You can keep using the main window. Your profile remembers the size and position of both windows.
+In the app, click **?** to open the guides.
 
-<details>
-<summary>See the Settings window and example tabs</summary>
+## About the project
 
-![Main window beside the separate Settings window](Source/docs/images/screenshots/1.1.1/en/main-settings.png)
+Brian Kristensen develops Camera Control Studio in Vejle Uhrhøj, Denmark. The app is **open source**, which means anyone can read the source code. The [MIT licence](LICENSE) lets you use, change and share the code if you keep the copyright and licence notices. To install and use the app, you need neither a GitHub account nor programming skills.
 
-![Panning tab with step sizes, direction controls and camera button options](Source/docs/images/screenshots/1.1.1/en/settings.png)
+GitHub is where the project keeps its code and tracks problems. You can [report a bug or suggest a feature](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue) or [discuss an idea](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions). See [Contributing](Source/CONTRIBUTING.md) for how to help.
 
-![Application tab with streaming confirmation and profile language](Source/docs/images/screenshots/1.1.1/en/application.png)
-
-![Video tab with focus, exposure and gain controls](Source/docs/images/screenshots/1.1.1/en/image.png)
-
-![Profiles tab with a profile list and buttons to create, copy or rename profiles](Source/docs/images/screenshots/1.1.1/en/profiles.png)
-
-![About tab with developer information and the installed version](Source/docs/images/screenshots/1.1.1/en/about.png)
-
-</details>
-
-[See every tab and subtab](Source/docs/SCREENSHOTS.md).
-
-## Camera compatibility
-
-Each camera driver determines which controls are available and how they behave when another app is using the camera. A control can work during a Zoom meeting and show no visible change in the Windows Camera preview. Check your framing in the app you will use to broadcast or take the meeting. See [camera compatibility and project scope](Source/docs/PROJECT.md).
-
-## Documentation
-
-- [Setup and settings](Source/docs/en/SETUP.md) covers camera selection, movement steps, image controls, permanent presets and profiles.
-- [Daily use](Source/docs/en/DAILY-USE.md) covers recalling shots, manual adjustments and temporary presets.
-- [All user guides](Source/docs/USER-GUIDES.md) covers English, Danish, German, Mandarin Chinese (Simplified Chinese), Hindi, Spanish, Arabic, Bengali, French, Indonesian, Portuguese and Urdu.
-- [Build and release guide](Source/docs/en/BUILD-AND-RELEASE.md) explains how to build, verify and package the Windows downloads.
-
-## Source and contributions
-
-Open `Source/Camera-Control-Pressets-Studio.sln` in Visual Studio for the WinForms application. The [development guide](Source/docs/en/DEVELOPMENT.md) covers editing the interface and translations. See [Contributing](Source/CONTRIBUTING.md) for guidance on pull requests.
-
-Camera Control Studio is open source under the [MIT licence](LICENSE), developed by **Brian Kristensen, Vejle Uhrhøj, Denmark**. [Report a bug or request a feature](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue) · [Discuss an idea](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions) · [Privacy](Source/PRIVACY.md) · [Third-party notices](Source/THIRD-PARTY-NOTICES.md)
+[Source and build instructions](Source/README.md) · [Development guide](Source/docs/en/DEVELOPMENT.md) · [Build and release guide](Source/docs/en/BUILD-AND-RELEASE.md) · [Privacy](Source/PRIVACY.md) · [Third-party notices](Source/THIRD-PARTY-NOTICES.md)

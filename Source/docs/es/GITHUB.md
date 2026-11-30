@@ -4,6 +4,8 @@
 
 Abra el proyecto [ en GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) para leer código, guías, lanzamientos e informes públicos. Inicia sesión para publicar o proponer un cambio.
 
+El código abierto permite a cualquiera consultar el código fuente. La licencia MIT permite usarlo, modificarlo y compartirlo si conservas los avisos de derechos de autor y de licencia. Para instalar y usar la aplicación no necesitas programar ni tener una cuenta de GitHub.
+
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio>
 
 | Área | Úselo para |

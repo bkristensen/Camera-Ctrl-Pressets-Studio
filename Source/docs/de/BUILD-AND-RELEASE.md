@@ -4,6 +4,15 @@
 
 Führen Sie die Befehle aus dem Verzeichnis aus, das `Camera-Control-Pressets-Studio.sln` enthält. Verwenden Sie Windows und PowerShell für das Installationsprogramm und Windows-Tests.
 
+## Inhaltsverzeichnis
+
+- [1. Bereiten Sie die Veröffentlichung vor](#1-bereiten-sie-die-veröffentlichung-vor)
+- [2. Erstellen Sie die GitHub-Pakete](#2-erstellen-sie-die-github-pakete)
+- [3. Überprüfen Sie die Pakete unter Windows](#3-überprüfen-sie-die-pakete-unter-windows)
+- [4. Bereitstellen und Hashen der GitHub-Downloads](#4-bereitstellen-und-hashen-der-github-downloads)
+- [5. Veröffentlichen Sie auf GitHub](#5-veröffentlichen-sie-auf-github)
+- [Optionale Build-Pfade](#optionale-build-pfade)
+
 ## 1. Bereiten Sie die Veröffentlichung vor
 
 1. Beginnen Sie mit dem für die Veröffentlichung ausgewählten Commit. Schließen Sie alle laufenden Camera Control Studio-Instanzen, bevor Sie ein Upgrade kompilieren oder testen.
@@ -35,7 +44,7 @@ Geben Sie für ZIP allein die gleichen Parameter wie `build.ps1` ein. Befolgen S
 ## 3. Überprüfen Sie die Pakete unter Windows
 
 1. Extrahieren Sie ZIP in ein neues Verzeichnis. Starten Sie die App von dort aus und öffnen Sie **?** mit geschlossenen und geöffneten Einstellungen. Wenn [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) installiert ist, überprüfen Sie die Anleitungsnavigation und drucken Sie nach PDF, um Titel, Druckdatum und -uhrzeit, installierte Version, Projektadresse und Seitenzahlen zu überprüfen. Überprüfen Sie beim Profilwechsel die App-Version, das Startverhalten, die Voreinstellungen, die Kamerasteuerung und die Sprachauswahl.
-2. Wenn Sie planen, das Installationsprogramm zu veröffentlichen, installieren Sie es auf einem sauberen Windows-Testkonto. Überprüfen Sie die Verknüpfungen der Startmenü-App und des Benutzerhandbuchs. Überprüfen Sie, ob alle 12 Anleitungen vorhanden sind, ob bei einem Upgrade vorhandene Profile erhalten bleiben und ob die Deinstallation abgeschlossen ist.
+2. Wenn Sie planen, das Installationsprogramm zu veröffentlichen, installieren Sie es auf einem sauberen Windows-Testkonto. Überprüfen Sie die Verknüpfungen der Startmenü-App und des Benutzerhandbuchs. Überprüfen Sie, ob alle 15 Anleitungen vorhanden sind, ob bei einem Upgrade vorhandene Profile erhalten bleiben und ob die Deinstallation abgeschlossen ist.
 3. Arbeiten Sie die Release-Checkliste [](RELEASE-CHECKLIST.md) durch. Führen Sie für signierte Builds die SignTool-Überprüfung für die ausführbare Datei und das Installationsprogramm der App durch. Generieren Sie Hashes erst, nachdem das Signieren und Neupacken abgeschlossen ist.
 
 ## 4. Bereitstellen und Hashen der GitHub-Downloads
@@ -69,7 +78,7 @@ Der versionierte Ordner enthält das endgültige ZIP-, Installationsprogramm- un
 
 | Zweck | Skript | Ausgabe |
 | --- | --- | --- |
-| Dokumentations-Screenshots mit Beispieldaten | `./scripts/capture-docs.ps1` | PNGs in `docs/images/screenshots/<version>/<language>/` für alle 12 Benutzerhandbücher |
+| Dokumentations-Screenshots mit Beispieldaten | `./scripts/capture-docs.ps1` | PNGs in `docs/images/screenshots/<version>/<language>/` für alle 15 Benutzerhandbücher |
 | Docker-Build- und Logiktests | `./scripts/build-docker.ps1` | Tragbares ZIP in `artifacts/docker/` |
 | Kandidat für die Einreichung im Microsoft Store | `./scripts/build-msix.ps1` mit Ihrer Partner Center-Identität, Ihrem Herausgeber und Ihrer Paketversion | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

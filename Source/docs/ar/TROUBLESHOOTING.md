@@ -2,6 +2,8 @@
 
 *كُتب هذا الدليل للإصدار 1.1.1 من Camera Control Studio.*
 
+الإعداد المسبق هو إطار محفوظ. مجال الرؤية هو مقدار ما تراه الكاميرا من المشهد.
+
 ## المحتويات
 
 - [1. تطبيقات الفيديو ومجال الرؤية](#1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%88%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9)
@@ -63,7 +65,7 @@ Windows وZoom Workplace وLogitech BRIO وLogitech BRIO Control وCamera Contro
 Windows وكاميرات مدمجة أو USB. يتوقف الوصول المتزامن على برنامج التشغيل.
 
 **المراجع**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [أدلة المستخدم](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [أدلة المستخدم](DAILY-USE.md)
 
 ### اختفاء أدوات التحكم أو اختلافها بين التطبيقات
 
@@ -114,7 +116,7 @@ Windows وبرنامج التشغيل والبرنامج الثابت وتطبي
 كاميرات يدعم برنامج تشغيلها التحريك أو الإمالة أو التقريب في Windows. تختلف الحدود حسب الطراز ووضع الفيديو.
 
 **المراجع**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [أدلة المستخدم](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [أدلة المستخدم](DAILY-USE.md)
 
 ### مجال الرؤية أو الموضع المحفوظ غير صحيح
 
@@ -137,7 +139,7 @@ Windows وبرنامج التشغيل والبرنامج الثابت وتطبي
 ملفات التعريف والمواضع في Camera Control Studio. تعتمد الزوايا على الكاميرا وبرنامج التشغيل.
 
 **المراجع**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [أدلة المستخدم](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [أدلة المستخدم](SETUP.md)
 
 ---
 

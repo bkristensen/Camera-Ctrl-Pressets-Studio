@@ -4,13 +4,23 @@
 
 *Escrito para Camera Control Studio 1.1.1.*
 
-![Camera Control Studio mostra o botão central como joystick e como as posições salvas mudam o enquadramento em uma videochamada](../images/camera-control-studio-zoom-banner.png)
-
 [Solução de problemas](TROUBLESHOOTING.md)
 
-Inicie sua reunião de streaming em um aplicativo como o Zoom. Em seguida, abra **Camera Control Studio**.
+Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplicativo de vídeo para ver ou gravar a imagem. Uma **predefinição** salva um enquadramento. Um **perfil** reúne a câmera e os ajustes de uma configuração.
+
+Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
 ![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.1/pt/main.png)
+
+## Sumário
+
+- [Geral](#geral)
+- [1. Ative uma predefinição](#1-ative-uma-predefinição)
+- [2. Ajuste o enquadramento](#2-ajuste-o-enquadramento)
+- [3. Salve uma predefinição temporária](#3-salve-uma-predefinição-temporária)
+- [4. Sair](#4-sair)
+- [5. Relatar problemas](#5-relatar-problemas)
+- [Caixa de diálogo de erro](#caixa-de-diálogo-de-erro)
 
 ## Geral
 
@@ -33,7 +43,7 @@ Verde significa que o driver informa a posição salva e FOV, se salva. Verifiqu
 
 ### Panela
 
-Use o anel interno para movimentos normais e o anel externo para movimentos rápidos. Cada anel possui oito flechas. As diagonais movem panorâmica e inclinação juntas a 45°, com 45% da velocidade do anel em cada eixo. Um clique move pelo menos uma etapa do driver por eixo disponível. Segure uma flecha para continuar se movendo. Solte para parar.
+Use as setas internas para movimentos normais e as externas para movimentos maiores. As setas diagonais movem a câmera para o lado e para cima ou para baixo ao mesmo tempo. Mantenha uma seta pressionada para continuar. Solte para parar.
 
 ![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@ Se um controle falhar, leia a mensagem na área de status na parte inferior. A c
 Feche o aplicativo normalmente. O aplicativo lembra o perfil ativo e o layout da janela.
 
 ## 5. Relatar problemas
-
-O Camera Control Studio já está disponível na [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abra a página do aplicativo e selecione **Obter**.
-
-![Código QR do Camera Control Studio na Microsoft Store](../images/qr/downloads.png)
 
 Relate problemas ou solicite recursos em **Contato e sobre → Contato**.
 

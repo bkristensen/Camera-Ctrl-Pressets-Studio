@@ -2,6 +2,8 @@
 
 *Rédigé pour Camera Control Studio 1.1.1.*
 
+Un préréglage est un cadrage enregistré. Le champ de vision indique quelle part de la scène apparaît à l’image.
+
 ## Sommaire
 
 - [1. Applications vidéo et champ de vision](#1-applications-vid%C3%A9o-et-champ-de-vision)
@@ -63,7 +65,7 @@ Vérifiez le nom en bas de la fenêtre et testez une commande sur l’image en d
 Windows et caméras intégrées ou USB. L’accès simultané dépend du pilote.
 
 **Sources**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guides utilisateur](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guides utilisateur](DAILY-USE.md)
 
 ### Commandes absentes ou différentes selon l’application
 
@@ -114,7 +116,7 @@ Vérifiez le sens des flèches et les limites sur l’image en direct.
 Caméras avec commandes de mouvement ou de zoom sous Windows. Les limites dépendent du modèle et du mode vidéo.
 
 **Sources**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guides utilisateur](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guides utilisateur](DAILY-USE.md)
 
 ### Champ de vision ou position enregistrée incorrects
 
@@ -137,7 +139,7 @@ Comparez l’image au cadrage attendu. Rappelez la position après avoir retrouv
 Profils et positions de Camera Control Studio. Les angles dépendent de la caméra et du pilote.
 
 **Sources**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guides utilisateur](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guides utilisateur](SETUP.md)
 
 ---
 

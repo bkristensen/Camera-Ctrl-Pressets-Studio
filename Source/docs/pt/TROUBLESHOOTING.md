@@ -2,6 +2,8 @@
 
 *Guia escrito para Camera Control Studio 1.1.1.*
 
+Uma predefinição é um enquadramento salvo. O campo de visão indica quanto da cena a câmera consegue mostrar.
+
 ## Sumário
 
 - [1. Aplicativos de vídeo e campo de visão](#1-aplicativos-de-v%C3%ADdeo-e-campo-de-vis%C3%A3o)
@@ -63,7 +65,7 @@ Confira o nome da câmera no rodapé e teste um controle na imagem ao vivo.
 Windows e câmeras integradas ou USB. O acesso simultâneo depende do driver.
 
 **Referências**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guias do usuário](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guias do usuário](DAILY-USE.md)
 
 ### Controles ausentes ou diferentes entre aplicativos
 
@@ -114,7 +116,7 @@ Confira o sentido e os limites na imagem ao vivo.
 Câmeras com controles de movimento ou zoom no Windows. Os limites dependem do modelo e do modo de vídeo.
 
 **Referências**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guias do usuário](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guias do usuário](DAILY-USE.md)
 
 ### Campo de visão ou posição salva incorretos
 
@@ -137,7 +139,7 @@ Compare a imagem com o enquadramento esperado. Abra a posição de novo depois d
 Perfis e posições do Camera Control Studio. Os ângulos dependem da câmera e do driver.
 
 **Referências**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guias do usuário](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guias do usuário](SETUP.md)
 
 ---
 

@@ -2,11 +2,9 @@
 
 *Escrito para Camera Control Studio 1.1.1.*
 
-El instalador y portátil ZIP incluyen las guías. Haga clic en **?** para abrir las guías locales en el idioma de su perfil. Cambie **Idioma de la guía** para leer una traducción diferente. Elija **Usar guías en línea** para leer en GitHub la guía de la versión instalada. Si ese comunicado no tiene traducción, el espectador intenta en inglés. Si la guía en línea no está disponible, muestra la copia local cuando esté disponible. Primero abra Configuración para ir directamente a la configuración. Haga clic en **Imprimir** para imprimir la guía actual con su título, fecha y hora de impresión, versión instalada, dirección del proyecto y números de página.
+## Por dónde empezar
 
-El visor necesita [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). También puede abrir **Camera Control Studio User Guides** desde el menú Inicio después de la instalación. Para la versión portátil, abra la carpeta `docs` en el ZIP extraído.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+En Configuración puedes ver cómo instalar la aplicación y elegir una cámara. En Uso diario aprenderás a guardar encuadres y a cambiar de uno a otro. Consulta Solución de problemas si la cámara no aparece o los controles fallan.
 
 | Idioma | Guía |
 | --- | --- |
@@ -22,6 +20,15 @@ El visor necesita [Microsoft Edge WebView2 Runtime](https://developer.microsoft.
 | [Português (Brasil)](../pt/USER-GUIDES.md) | [Guía de configuración](../pt/SETUP.md) · [Uso diario](../pt/DAILY-USE.md) · [Solución de problemas](../pt/TROUBLESHOOTING.md) · [Informar de un problema](../pt/Report%20a%20bug.md) · [Solicitar una función nueva](../pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](../id/USER-GUIDES.md) | [Guía de configuración](../id/SETUP.md) · [Uso diario](../id/DAILY-USE.md) · [Solución de problemas](../id/TROUBLESHOOTING.md) · [Informar de un problema](../id/Report%20a%20bug.md) · [Solicitar una función nueva](../id/Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [Guía de configuración](../ur/SETUP.md) · [Uso diario](../ur/DAILY-USE.md) · [Solución de problemas](../ur/TROUBLESHOOTING.md) · [Informar de un problema](../ur/Report%20a%20bug.md) · [Solicitar una función nueva](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [Guía de configuración](../nb/SETUP.md) · [Uso diario](../nb/DAILY-USE.md) · [Solución de problemas](../nb/TROUBLESHOOTING.md) · [Informar de un problema](../nb/Report%20a%20bug.md) · [Solicitar una función nueva](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [Guía de configuración](../sv/SETUP.md) · [Uso diario](../sv/DAILY-USE.md) · [Solución de problemas](../sv/TROUBLESHOOTING.md) · [Informar de un problema](../sv/Report%20a%20bug.md) · [Solicitar una función nueva](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [Guía de configuración](../fi/SETUP.md) · [Uso diario](../fi/DAILY-USE.md) · [Solución de problemas](../fi/TROUBLESHOOTING.md) · [Informar de un problema](../fi/Report%20a%20bug.md) · [Solicitar una función nueva](../fi/Request%20a%20feature.md) |
+
+El instalador y portátil ZIP incluyen las guías. Haga clic en **?** para abrir las guías locales en el idioma de su perfil. Cambie **Idioma de la guía** para leer una traducción diferente. Elija **Usar guías en línea** para leer en GitHub la guía de la versión instalada. Si ese comunicado no tiene traducción, el espectador intenta en inglés. Si la guía en línea no está disponible, muestra la copia local cuando esté disponible. Primero abra Configuración para ir directamente a la configuración. Haga clic en **Imprimir** para imprimir la guía actual con su título, fecha y hora de impresión, versión instalada, dirección del proyecto y números de página.
+
+El visor necesita [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). También puede abrir **Camera Control Studio User Guides** desde el menú Inicio después de la instalación. Para la versión portátil, abra la carpeta `docs` en el ZIP extraído.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 Las guías utilizan capturas de pantalla en su propio idioma. Consulte el índice de capturas de pantalla [](SCREENSHOTS.md) para ver la ventana principal y cada pestaña y subpestaña de configuración.
 

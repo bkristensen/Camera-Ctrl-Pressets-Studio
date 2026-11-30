@@ -2,6 +2,8 @@
 
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
+Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.
+
 ## Daftar isi
 
 - [1. Aplikasi video dan bidang pandang](#1-aplikasi-video-dan-bidang-pandang)
@@ -63,7 +65,7 @@ Cek nama kamera di bawah jendela dan coba satu kontrol pada gambar langsung.
 Windows serta kamera bawaan atau USB. Akses bersamaan bergantung pada driver.
 
 **Referensi**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Panduan pengguna](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Panduan pengguna](DAILY-USE.md)
 
 ### Kontrol hilang atau berbeda antar aplikasi
 
@@ -114,7 +116,7 @@ Periksa arah panah dan batas pada gambar langsung.
 Kamera dengan kontrol gerak atau zoom di Windows. Batas bergantung pada model dan mode video.
 
 **Referensi**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Panduan pengguna](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Panduan pengguna](DAILY-USE.md)
 
 ### Bidang pandang atau posisi tersimpan keliru
 
@@ -137,7 +139,7 @@ Bandingkan gambar dengan bingkai yang diharapkan. Uji posisi lagi setelah bidang
 Profil dan posisi Camera Control Studio. Pilihan sudut bergantung pada kamera dan driver.
 
 **Referensi**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Panduan pengguna](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Panduan pengguna](SETUP.md)
 
 ---
 

@@ -4,6 +4,15 @@
 
 Ejecute los comandos desde el directorio que contiene `Camera-Control-Pressets-Studio.sln`. Utilice Windows y PowerShell para el instalador y las pruebas de Windows.
 
+## Índice
+
+- [1. Preparar el lanzamiento](#1-preparar-el-lanzamiento)
+- [2. Construya los paquetes GitHub](#2-construya-los-paquetes-github)
+- [3. Verifique los paquetes en Windows](#3-verifique-los-paquetes-en-windows)
+- [4. Prepare y haga hash de las descargas de GitHub](#4-prepare-y-haga-hash-de-las-descargas-de-github)
+- [5. Publicar en GitHub](#5-publicar-en-github)
+- [Rutas de construcción opcionales](#rutas-de-construcción-opcionales)
+
 ## 1. Preparar el lanzamiento
 
 1. Comience desde la confirmación seleccionada para el lanzamiento. Cierre cualquier instancia de Camera Control Studio en ejecución antes de compilar o probar una actualización.
@@ -35,7 +44,7 @@ Solo para el ZIP, proporcione los mismos parámetros al `build.ps1`. Para la fir
 ## 3. Verifique los paquetes en Windows
 
 1. Extraiga el ZIP a un nuevo directorio. Inicie la aplicación desde allí y abra **?** con la Configuración cerrada y abierta. Con [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) instalado, verifique la navegación de la guía e imprima en PDF para verificar el título, la fecha y hora de impresión, la versión instalada, la dirección del proyecto y los números de página. Verifique la versión de la aplicación, el comportamiento de inicio, los ajustes preestablecidos, los controles de la cámara y la selección de idioma al cambiar de perfil.
-2. Si planea publicar el instalador, instálelo en una cuenta de prueba limpia de Windows. Verifique la aplicación del menú Inicio y los accesos directos de la guía del usuario. Verifique que las 12 guías estén presentes, que una actualización conserve los perfiles existentes y que se complete la desinstalación.
+2. Si planea publicar el instalador, instálelo en una cuenta de prueba limpia de Windows. Verifique la aplicación del menú Inicio y los accesos directos de la guía del usuario. Verifique que las 15 guías estén presentes, que una actualización conserve los perfiles existentes y que se complete la desinstalación.
 3. Trabaje con la lista de verificación de lanzamiento de [](RELEASE-CHECKLIST.md). Para compilaciones firmadas, ejecute la verificación SignTool en el ejecutable y el instalador de la aplicación. Genere hashes solo después de finalizar la firma y el reempaquetado.
 
 ## 4. Prepare y haga hash de las descargas de GitHub
@@ -69,7 +78,7 @@ La carpeta versionada contiene el ZIP final, el instalador y el manifiesto SHA-2
 
 | Propósito | Guión | Salida |
 | --- | --- | --- |
-| Capturas de pantalla de la documentación con datos de muestra. | `./scripts/capture-docs.ps1` | PNG en `docs/images/screenshots/<version>/<language>/` para las 12 guías de usuario |
+| Capturas de pantalla de la documentación con datos de muestra. | `./scripts/capture-docs.ps1` | PNG en `docs/images/screenshots/<version>/<language>/` para las 15 guías de usuario |
 | Pruebas lógicas y de compilación de Docker | `./scripts/build-docker.ps1` | ZIP portátil en `artifacts/docker/` |
 | Candidato de presentación de Microsoft Store | `./scripts/build-msix.ps1` con su identidad Partner Center, editor y versión del paquete | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

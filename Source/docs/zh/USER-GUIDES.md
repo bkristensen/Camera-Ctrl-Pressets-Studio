@@ -2,11 +2,9 @@
 
 *为Camera Control Studio 1.1.1.*编写
 
-安装程序和便携式 ZIP 包含指南。单击 **?** 以您的个人资料语言打开本地指南。更改 **指南语言** 以读取不同的翻译。选择 **使用在线指南**，即可在 GitHub 上阅读已安装版本的指南。如果该版本没有翻译，观众会尝试英语。如果在线指南不可用，则会显示可用的本地副本。首先打开“设置”直接进入设置。单击 **打印** 打印当前指南及其标题、打​​印日期和时间、安装版本、项目地址和页码。
+## 从这里开始
 
-观众需要 [微软边缘 WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。您还可以打开 **Camera Control Studio 用户指南** 安装后从开始菜单。对于便携式版本，请打开 `docs` 解压后的文件夹中 ZIP.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+查看设置指南，了解如何安装应用和选择摄像头。查看日常使用指南，了解如何保存和切换画面。如果找不到摄像头或控制按钮没有按预期工作，请查看故障排除指南。
 
 | 语言 | 指南 |
 | --- | --- |
@@ -22,6 +20,15 @@
 | [Português (Brasil)](../pt/USER-GUIDES.md) | [设置指南](../pt/SETUP.md) · [日常使用](../pt/DAILY-USE.md) · [故障排查](../pt/TROUBLESHOOTING.md) · [报告问题](../pt/Report%20a%20bug.md) · [请求新功能](../pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](../id/USER-GUIDES.md) | [设置指南](../id/SETUP.md) · [日常使用](../id/DAILY-USE.md) · [故障排查](../id/TROUBLESHOOTING.md) · [报告问题](../id/Report%20a%20bug.md) · [请求新功能](../id/Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [设置指南](../ur/SETUP.md) · [日常使用](../ur/DAILY-USE.md) · [故障排查](../ur/TROUBLESHOOTING.md) · [报告问题](../ur/Report%20a%20bug.md) · [请求新功能](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [设置指南](../nb/SETUP.md) · [日常使用](../nb/DAILY-USE.md) · [故障排查](../nb/TROUBLESHOOTING.md) · [报告问题](../nb/Report%20a%20bug.md) · [请求新功能](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [设置指南](../sv/SETUP.md) · [日常使用](../sv/DAILY-USE.md) · [故障排查](../sv/TROUBLESHOOTING.md) · [报告问题](../sv/Report%20a%20bug.md) · [请求新功能](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [设置指南](../fi/SETUP.md) · [日常使用](../fi/DAILY-USE.md) · [故障排查](../fi/TROUBLESHOOTING.md) · [报告问题](../fi/Report%20a%20bug.md) · [请求新功能](../fi/Request%20a%20feature.md) |
+
+安装程序和便携式 ZIP 包含指南。单击 **?** 以您的个人资料语言打开本地指南。更改 **指南语言** 以读取不同的翻译。选择 **使用在线指南**，即可在 GitHub 上阅读已安装版本的指南。如果该版本没有翻译，观众会尝试英语。如果在线指南不可用，则会显示可用的本地副本。首先打开“设置”直接进入设置。单击 **打印** 打印当前指南及其标题、打​​印日期和时间、安装版本、项目地址和页码。
+
+观众需要 [微软边缘 WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。您还可以打开 **Camera Control Studio 用户指南** 安装后从开始菜单。对于便携式版本，请打开 `docs` 解压后的文件夹中 ZIP.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 这些指南使用他们自己语言的屏幕截图。有关主窗口以及每个设置选项卡和子选项卡，请参阅 [ 屏幕截图索引](SCREENSHOTS.md)。
 

@@ -2,13 +2,9 @@
 
 *Written for Camera Control Studio 1.1.1.*
 
-![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](images/camera-control-studio-zoom-banner.png)
+## Start here
 
-The installer and portable ZIP include the guides. Click **?** to open the local guides in your profile’s language. Change **Guide language** to read a different translation. Choose **Use online guides** to read the guide for the installed version on GitHub. If that release has no translation, the viewer tries English. If the online guide is unavailable, it shows the local copy when available. Open Settings first to go straight to setup. Click **Print** to print the current guide with its title, print date and time, installed version, project address and page numbers.
-
-The viewer needs [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). You can also open **Camera Control Studio User Guides** from the Start menu after installing. For the portable version, open the `docs` folder in the extracted ZIP.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+Choose Setup to install the app and connect a camera. Choose Daily use to save views and switch between them. Choose Troubleshooting if the camera is missing or the controls behave differently than expected.
 
 | Language | Guide |
 | --- | --- |
@@ -24,6 +20,15 @@ The viewer needs [Microsoft Edge WebView2 Runtime](https://developer.microsoft.c
 | [Português (Brasil)](pt/USER-GUIDES.md) | [Setup guide](pt/SETUP.md) · [Daily use](pt/DAILY-USE.md) · [Troubleshooting](pt/TROUBLESHOOTING.md) · [Report a bug](pt/Report%20a%20bug.md) · [Request a feature](pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](id/USER-GUIDES.md) | [Setup guide](id/SETUP.md) · [Daily use](id/DAILY-USE.md) · [Troubleshooting](id/TROUBLESHOOTING.md) · [Report a bug](id/Report%20a%20bug.md) · [Request a feature](id/Request%20a%20feature.md) |
 | [اردو](ur/USER-GUIDES.md) | [Setup guide](ur/SETUP.md) · [Daily use](ur/DAILY-USE.md) · [Troubleshooting](ur/TROUBLESHOOTING.md) · [Report a bug](ur/Report%20a%20bug.md) · [Request a feature](ur/Request%20a%20feature.md) |
+| [Norsk bokmål](nb/USER-GUIDES.md) | [Setup guide](nb/SETUP.md) · [Daily use](nb/DAILY-USE.md) · [Troubleshooting](nb/TROUBLESHOOTING.md) · [Report a bug](nb/Report%20a%20bug.md) · [Request a feature](nb/Request%20a%20feature.md) |
+| [Svenska](sv/USER-GUIDES.md) | [Setup guide](sv/SETUP.md) · [Daily use](sv/DAILY-USE.md) · [Troubleshooting](sv/TROUBLESHOOTING.md) · [Report a bug](sv/Report%20a%20bug.md) · [Request a feature](sv/Request%20a%20feature.md) |
+| [Suomi](fi/USER-GUIDES.md) | [Setup guide](fi/SETUP.md) · [Daily use](fi/DAILY-USE.md) · [Troubleshooting](fi/TROUBLESHOOTING.md) · [Report a bug](fi/Report%20a%20bug.md) · [Request a feature](fi/Request%20a%20feature.md) |
+
+The installer and portable ZIP include the guides. Click **?** to open the local guides in your profile’s language. Change **Guide language** to read a different translation. Choose **Use online guides** to read the guide for the installed version on GitHub. If that release has no translation, the viewer tries English. If the online guide is unavailable, it shows the local copy when available. Open Settings first to go straight to setup. Click **Print** to print the current guide with its title, print date and time, installed version, project address and page numbers.
+
+The viewer needs [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). You can also open **Camera Control Studio User Guides** from the Start menu after installing. For the portable version, open the `docs` folder in the extracted ZIP.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 The guides use localized screenshots where available. See the [screenshot index](SCREENSHOTS.md) for the main window and every settings tab and subtab.
 
@@ -35,7 +40,7 @@ The guides use localized screenshots where available. See the [screenshot index]
 - [GitHub project guide](en/GITHUB.md)
 - [Report or follow an issue](en/ISSUES.md)
 - [Project description](PROJECT.md)
-- [Validation for 0.7.0-beta.3](VALIDATION.md)
+- [Validation notes](VALIDATION.md)
 - [Release checklist](RELEASE-CHECKLIST.md)
 - [MSIX and Store distribution](MSIX-AND-STORE.md)
 - [Code signing policy](SIGNPATH.md)

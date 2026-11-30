@@ -6,19 +6,42 @@
 
 [Dépannage](TROUBLESHOOTING.md)
 
-Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Les paramètres s’ouvrent dans une fenêtre séparée. Vous pouvez continuer à utiliser la fenêtre principale.
+Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre application vidéo affiche ou enregistre l’image. Un **préréglage** garde un cadrage en mémoire. Un **profil** regroupe votre caméra et ses réglages pour une configuration.
 
-![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/1.1.1/fr/main-settings.png)
+## Sommaire
+
+- [Installez et vérifiez le téléchargement](#installez-et-vérifiez-le-téléchargement)
+- [Choisir une caméra](#choisir-une-caméra)
+- [Préréglages](#préréglages)
+  - [Préréglages permanents](#préréglages-permanents)
+  - [Définir des transitions prédéfinies](#définir-des-transitions-prédéfinies)
+- [Paramètres](#paramètres)
+  - [Panoramique](#panoramique)
+  - [Définir les étapes de zoom](#définir-les-étapes-de-zoom)
+  - [Application](#application)
+- [Vidéo](#vidéo)
+  - [Mise au point et exposition](#mise-au-point-et-exposition)
+  - [Couleur](#couleur)
+  - [Lumière et détails](#lumière-et-détails)
+  - [Définir le champ de vision](#définir-le-champ-de-vision)
+- [Profils](#profils)
+- [Contact et à propos](#contact-et-à-propos)
+  - [Contact](#contact)
+  - [Journaux de diagnostic](#journaux-de-diagnostic)
+  - [À propos](#à-propos)
+- [Boîte de dialogue d’erreur](#boîte-de-dialogue-derreur)
 
 ## Installez et vérifiez le téléchargement
 
-Camera Control Studio est maintenant disponible dans le [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Ouvrez sa fiche et sélectionnez **Obtenir**.
+Ouvrez Camera Control Studio dans l’application [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) et sélectionnez **Obtenir**.
 
-![Code QR de Camera Control Studio dans le Microsoft Store](../images/qr/downloads.png)
+1. Si vous n’avez pas accès à l’application Microsoft Store, ouvrez la fiche dans votre navigateur. Cliquez sur **Télécharger** pour enregistrer le fichier d’installation sur votre PC.
+2. Ouvrez l’**Explorateur de fichiers** et accédez au dossier où vous avez enregistré le fichier. Il s’agit généralement du dossier **Téléchargements**.
+3. Double-cliquez sur le fichier d’installation et suivez les instructions à l’écran.
+
+![Fiche de Camera Control Studio sur le site du Microsoft Store avec le bouton Télécharger et un code QR](../images/store-installation/fr.png)
 
 Microsoft Defender SmartScreen peut afficher un avertissement bleu lorsqu'une application téléchargée ou son éditeur a une réputation peu établie. Prenez-le au sérieux. Si vous avez obtenu le fichier attendu à partir de la version officielle et que vous faites confiance à la source, sélectionnez **Plus d'informations** et vérifiez le nom du fichier et l'éditeur. Sélectionnez **RExécuter quand même** uniquement si vous choisissez de faire confiance à ce fichier et que Windows propose cette option. Sinon, fermez l'avertissement. Suivez la politique relative aux appareils de votre organisation. [Guide Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 Si la visionneuse de guide a besoin de WebView2, téléchargez le runtime depuis Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Si la visionneuse de guide a besoin de WebView2, téléchargez le runtime depuis
 
 ![Avertissement SmartScreen étendu avec Exécuter quand même, affiché en danois](../images/reporting/smartscreen-run.png)
 
-Choisissez un profil en bas de la fenêtre principale. Par défaut, double-cliquez sur le bouton caméra au centre de la roue pour choisir une source. Le profil mémorise la caméra. Si elle manque, choisissez-en une autre.
+## Choisir une caméra
+
+Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
+
+![Fenêtre de sélection avec la liste des caméras connectées](../images/screenshots/1.1.1/fr/camera-source.png)
+
+Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Les paramètres s’ouvrent dans une fenêtre séparée. Vous pouvez continuer à utiliser la fenêtre principale.
+
+![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/1.1.1/fr/main-settings.png)
 
 Les sections suivent l’ordre des onglets. Un bouton grisé demande souvent de sélectionner un élément. Sous Vidéo, le pilote détermine les réglages visibles. Vérifiez le résultat dans votre application de capture.
 
@@ -75,7 +106,7 @@ Ces réglages sont disponibles avant la connexion. Le pilote fixe la taille du p
 
 - **Demander si la diffusion a commencé avant d’utiliser la caméra**. Activez cette option si l’application de capture doit diffuser en premier. La prochaine action caméra demande une confirmation. Répondez Oui quand le flux est prêt ou Non pour garder la caméra déconnectée. La question revient après un redémarrage, un changement de profil ou un changement de cette option. Désactivé autorise la connexion au démarrage.
 - **Toujours au premier plan**. Gardez la fenêtre principale au-dessus des autres applications. Désactivez l’option pour laisser une autre fenêtre la recouvrir.
-- **Langue du profil · Automatique**. Choisissez l’une des 12 langues. Automatique utilise la langue d’affichage de Windows si elle est disponible, sinon l’anglais. Redémarrez pour appliquer le choix. Chaque profil garde sa langue.
+- **Langue du profil · Automatique**. Choisissez l’une des 15 langues. Automatique utilise la langue d’affichage de Windows si elle est disponible, sinon l’anglais. Redémarrez pour appliquer le choix. Chaque profil garde sa langue.
 
 ## Vidéo
 

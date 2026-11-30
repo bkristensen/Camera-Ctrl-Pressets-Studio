@@ -263,6 +263,9 @@ class Program {
    using(var stream=new MemoryStream(Encoding.UTF8.GetBytes("{\"WaitForStartup\":true,\"AutoStartPrograms\":true,\"StartupPrograms\":[{\"Name\":\"Legacy\",\"FileName\":\"unused.exe\"}]}"))){var migrated=(SavedData)new DataContractJsonSerializer(typeof(SavedData)).ReadObject(stream);Check(migrated.RequireStreamingConfirmation&&migrated.ZoomSteps==1&&migrated.Seconds==1.0m&&migrated.Layout!=null,"old profile loads and new defaults apply");Check(!typeof(SavedData).GetFields().Any(f=>f.Name=="StartupPrograms"),"program launch data removed");}
    Check(UiText.LanguageCodes.Length==UiText.LanguageNames.Length,"one menu name per language");
    Check(UiText.ResolveLanguage("auto","ja-JP")=="en","unsupported Windows language falls back to English");
+   Check(UiText.ResolveLanguage("auto","nb-NO")=="nb"&&UiText.ResolveLanguage("auto","no-NO")=="nb","Windows Bokmål language resolved");
+   Check(UiText.ResolveLanguage("auto","sv-SE")=="sv"&&UiText.ResolveLanguage("auto","sv-FI")=="sv","Windows Swedish language resolved");
+   Check(UiText.ResolveLanguage("auto","fi-FI")=="fi","Windows Finnish language resolved");
    var languageFile=Path.Combine(dir,"language.txt");
    using(var english=typeof(UiText).Assembly.GetManifestResourceStream("CamPressets.Locales.en.xml")) {
     var keys=XDocument.Load(english).Root.Elements("text").Select(node=>(string)node.Attribute("key")).ToArray();

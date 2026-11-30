@@ -23,7 +23,10 @@ namespace CameraControlStudio
             "bn",
             "pt",
             "id",
-            "ur"
+            "ur",
+            "nb",
+            "sv",
+            "fi"
         };
         public static readonly string[] LanguageNames =
         {
@@ -39,7 +42,10 @@ namespace CameraControlStudio
             "বাংলা",
             "Português (Brasil)",
             "Bahasa Indonesia",
-            "اردو"
+            "اردو",
+            "Norsk bokmål",
+            "Svenska",
+            "Suomi"
         };
         static IReadOnlyDictionary<string, string> translations = new Dictionary<string, string>();
         public static string Language { get; private set; } = "en";
@@ -67,6 +73,8 @@ namespace CameraControlStudio
         public static string ResolveLanguage(string preference, string windowsLanguage)
         {
             string code = preference == "auto" ? windowsLanguage.Split('-')[0].ToLowerInvariant() : preference;
+            if (preference == "auto" && code == "no")
+                code = "nb";
             return Array.IndexOf(LanguageCodes, code) > 0 ? code : "en";
         }
 

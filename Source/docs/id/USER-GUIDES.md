@@ -2,11 +2,9 @@
 
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
-Penginstal dan ZIP portabel menyertakan panduannya. Klik **?** untuk membuka panduan lokal dalam bahasa profil Anda. Ubah **Bahasa panduan** untuk membaca terjemahan lain. Pilih **Gunakan panduan daring** untuk membaca panduan versi terpasang di GitHub. Jika rilis tersebut tidak memiliki terjemahan, pemirsa akan mencoba bahasa Inggris. Jika panduan online tidak tersedia, panduan lokal akan ditampilkan bila tersedia. Buka Pengaturan terlebih dahulu untuk langsung ke pengaturan. Klik **Cetak** untuk mencetak panduan terkini beserta judulnya, tanggal dan waktu pencetakan, versi terinstal, alamat proyek, dan nomor halaman.
+## Mulai di sini
 
-Penampil memerlukan [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Anda juga dapat membuka **Camera Control Studio User Guides** dari menu Start setelah instalasi. Untuk versi portable, buka folder `docs` yang ada di hasil ekstrak ZIP.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+Buka Panduan pemasangan untuk memasang aplikasi dan memilih kamera. Buka Penggunaan sehari-hari untuk menyimpan bingkai dan berganti tampilan. Buka Pemecahan masalah jika kamera tidak muncul atau kontrol tidak berfungsi.
 
 | Bahasa | Panduan |
 | --- | --- |
@@ -22,6 +20,15 @@ Penampil memerlukan [Microsoft Edge WebView2 Runtime](https://developer.microsof
 | [Português (Brasil)](../pt/USER-GUIDES.md) | [Panduan pengaturan](../pt/SETUP.md) · [Penggunaan sehari-hari](../pt/DAILY-USE.md) · [Pemecahan masalah](../pt/TROUBLESHOOTING.md) · [Laporkan masalah](../pt/Report%20a%20bug.md) · [Usulkan fitur baru](../pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](USER-GUIDES.md) | [Panduan pengaturan](SETUP.md) · [Penggunaan sehari-hari](DAILY-USE.md) · [Pemecahan masalah](TROUBLESHOOTING.md) · [Laporkan masalah](Report%20a%20bug.md) · [Usulkan fitur baru](Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [Panduan pengaturan](../ur/SETUP.md) · [Penggunaan sehari-hari](../ur/DAILY-USE.md) · [Pemecahan masalah](../ur/TROUBLESHOOTING.md) · [Laporkan masalah](../ur/Report%20a%20bug.md) · [Usulkan fitur baru](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [Panduan pengaturan](../nb/SETUP.md) · [Penggunaan sehari-hari](../nb/DAILY-USE.md) · [Pemecahan masalah](../nb/TROUBLESHOOTING.md) · [Laporkan masalah](../nb/Report%20a%20bug.md) · [Usulkan fitur baru](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [Panduan pengaturan](../sv/SETUP.md) · [Penggunaan sehari-hari](../sv/DAILY-USE.md) · [Pemecahan masalah](../sv/TROUBLESHOOTING.md) · [Laporkan masalah](../sv/Report%20a%20bug.md) · [Usulkan fitur baru](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [Panduan pengaturan](../fi/SETUP.md) · [Penggunaan sehari-hari](../fi/DAILY-USE.md) · [Pemecahan masalah](../fi/TROUBLESHOOTING.md) · [Laporkan masalah](../fi/Report%20a%20bug.md) · [Usulkan fitur baru](../fi/Request%20a%20feature.md) |
+
+Penginstal dan ZIP portabel menyertakan panduannya. Klik **?** untuk membuka panduan lokal dalam bahasa profil Anda. Ubah **Bahasa panduan** untuk membaca terjemahan lain. Pilih **Gunakan panduan daring** untuk membaca panduan versi terpasang di GitHub. Jika rilis tersebut tidak memiliki terjemahan, pemirsa akan mencoba bahasa Inggris. Jika panduan online tidak tersedia, panduan lokal akan ditampilkan bila tersedia. Buka Pengaturan terlebih dahulu untuk langsung ke pengaturan. Klik **Cetak** untuk mencetak panduan terkini beserta judulnya, tanggal dan waktu pencetakan, versi terinstal, alamat proyek, dan nomor halaman.
+
+Penampil memerlukan [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Anda juga dapat membuka **Camera Control Studio User Guides** dari menu Start setelah instalasi. Untuk versi portable, buka folder `docs` yang ada di hasil ekstrak ZIP.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 Panduannya menggunakan tangkapan layar dalam bahasa mereka sendiri. Lihat indeks tangkapan layar [](SCREENSHOTS.md) untuk jendela utama dan setiap tab dan subtab pengaturan.
 

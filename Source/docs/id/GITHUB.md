@@ -4,6 +4,8 @@
 
 Buka proyek [ di GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) untuk membaca kode, panduan, rilis, dan laporan publik. Masuk untuk memposting atau mengusulkan perubahan.
 
+Sumber terbuka berarti siapa pun dapat membaca kode sumbernya. Lisensi MIT mengizinkan Anda memakai, mengubah, dan membagikan kode dengan tetap mencantumkan pemberitahuan hak cipta dan lisensi. Anda dapat memasang dan memakai aplikasi tanpa menulis kode atau membuat akun GitHub.
+
 <https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio>
 
 | Daerah | Gunakan untuk |

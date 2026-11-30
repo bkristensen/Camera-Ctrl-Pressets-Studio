@@ -228,7 +228,8 @@ namespace CameraControlStudio
         static MarkdownDocument ParseGuide(string path, string markdown)
         {
             var document = Markdown.Parse(markdown, Pipeline);
-            if (Path.GetFileName(path) != TroubleshootingFile)
+            string file = Path.GetFileName(path);
+            if (file != TroubleshootingFile && file != SetupGuide && file != DailyGuide && file != "BUILD-AND-RELEASE.md")
                 return document;
 
             // Match GitHub's heading anchors, including vowel marks in Indic scripts.

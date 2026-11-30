@@ -2,11 +2,9 @@
 
 *Skrevet til Camera Control Studio 1.1.1.*
 
-Installationsprogrammet og den bærbare ZIP inkluderer guiderne. Klik på **?** for at åbne de lokale guider på din profils sprog. Skift **Guidens sprog** for at læse en anden oversættelse. Vælg **Brug onlineguider** for at læse guiden til din installerede version på GitHub. Hvis udgivelsen ikke har nogen oversættelse, prøver seeren engelsk. Hvis onlineguiden ikke er tilgængelig, viser den den lokale kopi, når den er tilgængelig. Åbn Indstillinger først for at gå direkte til opsætning. Klik på **Udskriv** for at udskrive den aktuelle vejledning med dens titel, udskriftsdato og -klokkeslæt, installeret version, projektadresse og sidetal.
+## Start her
 
-Seeren har brug for [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Du kan også åbne **Camera Control Studio User Guides** fra menuen Start efter installation. For den bærbare version skal du åbne mappen `docs` i den udpakkede ZIP.
-
-<https://developer.microsoft.com/microsoft-edge/webview2/>
+Vælg Opsætning for at installere appen og vælge et kamera. Vælg Daglig brug for at gemme udsnit og skifte mellem dem. Brug Fejlfinding, hvis du ikke kan finde kameraet, eller en funktion opfører sig uventet.
 
 | Sprog | Vejledning |
 | --- | --- |
@@ -22,6 +20,15 @@ Seeren har brug for [Microsoft Edge WebView2 Runtime](https://developer.microsof
 | [Português (Brasil)](../pt/USER-GUIDES.md) | [Opsætningsvejledning](../pt/SETUP.md) · [Daglig brug](../pt/DAILY-USE.md) · [Fejlfinding](../pt/TROUBLESHOOTING.md) · [Rapportér en fejl](../pt/Report%20a%20bug.md) · [Foreslå en ny funktion](../pt/Request%20a%20feature.md) |
 | [Bahasa Indonesia](../id/USER-GUIDES.md) | [Opsætningsvejledning](../id/SETUP.md) · [Daglig brug](../id/DAILY-USE.md) · [Fejlfinding](../id/TROUBLESHOOTING.md) · [Rapportér en fejl](../id/Report%20a%20bug.md) · [Foreslå en ny funktion](../id/Request%20a%20feature.md) |
 | [اردو](../ur/USER-GUIDES.md) | [Opsætningsvejledning](../ur/SETUP.md) · [Daglig brug](../ur/DAILY-USE.md) · [Fejlfinding](../ur/TROUBLESHOOTING.md) · [Rapportér en fejl](../ur/Report%20a%20bug.md) · [Foreslå en ny funktion](../ur/Request%20a%20feature.md) |
+| [Norsk bokmål](../nb/USER-GUIDES.md) | [Opsætningsvejledning](../nb/SETUP.md) · [Daglig brug](../nb/DAILY-USE.md) · [Fejlfinding](../nb/TROUBLESHOOTING.md) · [Rapportér en fejl](../nb/Report%20a%20bug.md) · [Foreslå en ny funktion](../nb/Request%20a%20feature.md) |
+| [Svenska](../sv/USER-GUIDES.md) | [Opsætningsvejledning](../sv/SETUP.md) · [Daglig brug](../sv/DAILY-USE.md) · [Fejlfinding](../sv/TROUBLESHOOTING.md) · [Rapportér en fejl](../sv/Report%20a%20bug.md) · [Foreslå en ny funktion](../sv/Request%20a%20feature.md) |
+| [Suomi](../fi/USER-GUIDES.md) | [Opsætningsvejledning](../fi/SETUP.md) · [Daglig brug](../fi/DAILY-USE.md) · [Fejlfinding](../fi/TROUBLESHOOTING.md) · [Rapportér en fejl](../fi/Report%20a%20bug.md) · [Foreslå en ny funktion](../fi/Request%20a%20feature.md) |
+
+Installationsprogrammet og den bærbare ZIP inkluderer guiderne. Klik på **?** for at åbne de lokale guider på din profils sprog. Skift **Guidens sprog** for at læse en anden oversættelse. Vælg **Brug onlineguider** for at læse guiden til din installerede version på GitHub. Hvis udgivelsen ikke har nogen oversættelse, prøver seeren engelsk. Hvis onlineguiden ikke er tilgængelig, viser den den lokale kopi, når den er tilgængelig. Åbn Indstillinger først for at gå direkte til opsætning. Klik på **Udskriv** for at udskrive den aktuelle vejledning med dens titel, udskriftsdato og -klokkeslæt, installeret version, projektadresse og sidetal.
+
+Seeren har brug for [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Du kan også åbne **Camera Control Studio User Guides** fra menuen Start efter installation. For den bærbare version skal du åbne mappen `docs` i den udpakkede ZIP.
+
+<https://developer.microsoft.com/microsoft-edge/webview2/>
 
 Guiderne bruger skærmbilleder på deres eget sprog. Se [ screenshot index](SCREENSHOTS.md) for hovedvinduet og hver indstillingsfane og underfane.
 

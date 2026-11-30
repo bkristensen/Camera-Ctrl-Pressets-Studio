@@ -34,6 +34,6 @@ Las capturas muestran el perfil Estándar, una cámara de demostración y posici
 
 ## Actualizar las imágenes de la guía.
 
-Desde la carpeta de la solución, ejecute `./scripts/capture-docs.ps1` en Windows. Utiliza datos de muestra y escribe los PNG en `docs/images/screenshots/<version>/<language>/`. El script captura todas las vistas de esta página y la guía rápida con anotaciones en los 12 idiomas.
+Desde la carpeta de la solución, ejecute `./scripts/capture-docs.ps1` en Windows. Utiliza datos de muestra y escribe los PNG en `docs/images/screenshots/<version>/<language>/`. El script captura todas las vistas de esta página y la guía rápida con anotaciones en los 15 idiomas.
 
 Utilice una escala de visualización del 100 % y un área de trabajo de al menos 1440 × 800 para las ventanas completas. Revisa las capturas antes de actualizar el README y las guías. Mantenga las carpetas y archivos de capturas de pantalla anteriores en sus rutas originales para que los enlaces de versiones anteriores sigan funcionando.

@@ -2,6 +2,8 @@
 
 *Escrita para Camera Control Studio 1.1.1.*
 
+Un preajuste es un encuadre guardado. El campo de visión indica cuánto puede ver la cámara de la escena.
+
 ## Índice
 
 - [1. Aplicaciones de vídeo y campo de visión](#1-aplicaciones-de-v%C3%ADdeo-y-campo-de-visi%C3%B3n)
@@ -63,7 +65,7 @@ Confirma el nombre de la cámara abajo y prueba un control en la imagen en direc
 Windows y cámaras integradas o USB. El acceso simultáneo depende del controlador.
 
 **Referencias**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guías de usuario](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [Guías de usuario](DAILY-USE.md)
 
 ### Controles ausentes o distintos entre aplicaciones
 
@@ -114,7 +116,7 @@ Comprueba la dirección y los límites con la imagen en directo.
 Cámaras con controles de giro, inclinación o zoom en Windows. Los límites dependen del modelo y del modo de vídeo.
 
 **Referencias**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guías de usuario](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [Guías de usuario](DAILY-USE.md)
 
 ### Campo de visión o posición guardada incorrectos
 
@@ -137,7 +139,7 @@ Compara la imagen con el encuadre previsto. Prueba la posición otra vez al recu
 Perfiles y posiciones de Camera Control Studio. Los ángulos dependen de la cámara y del controlador.
 
 **Referencias**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guías de usuario](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [Guías de usuario](SETUP.md)
 
 ---
 

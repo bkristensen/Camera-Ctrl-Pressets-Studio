@@ -2,6 +2,8 @@
 
 *Skrevet til Camera Control Studio 1.1.1.*
 
+Appen kalder et gemt udsnit en position. Synsfelt er, hvor meget af scenen kameraet kan se.
+
 ## Indholdsfortegnelse
 
 - [1. Videoprogrammer og synsfelt](#1-videoprogrammer-og-synsfelt)

@@ -2,6 +2,8 @@
 
 *Written for Camera Control Studio 1.1.1.*
 
+A saved view is called a preset. Field of view means how much of the scene the camera can see.
+
 ## Contents
 
 - [1. Video apps and field of view](#1-video-apps-and-field-of-view)
@@ -102,7 +104,7 @@ If the direction changes after you open Logitech Camera Settings or Logitech BRI
 
 **Solution**
 
-1. Use the square frame button above the zoom buttons to restore the widest available view and minimum zoom. Test the arrows and zoom again.
+1. Use the square frame button below Zoom Out to restore the widest available view and minimum zoom. Test the arrows and zoom again.
 2. If the arrows move the wrong way, open **Settings → Panning**. Reverse only the affected axis.
 3. For smaller manual movements, try holding **Ctrl** with an arrow key. A longer transition cannot make the driver’s steps smaller.
 4. When you are off air, close the Logitech tool and test both axes in the same video app at the same zoom level. Open one Logitech tool at a time to check whether the change follows it.

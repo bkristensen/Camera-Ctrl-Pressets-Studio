@@ -6,19 +6,42 @@
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 
-Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pengaturan terbuka di jendela terpisah. Anda tetap dapat menggunakan jendela utama.
+Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunakan aplikasi video untuk melihat atau merekam gambar. **Preset** menyimpan satu bingkai. **Profil** menyimpan pilihan kamera dan pengaturan untuk satu susunan.
 
-![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/1.1.1/id/main-settings.png)
+## Daftar isi
+
+- [Instal dan verifikasi unduhan](#instal-dan-verifikasi-unduhan)
+- [Pilih kamera](#pilih-kamera)
+- [Preset](#preset)
+  - [Preset permanen](#preset-permanen)
+  - [Atur transisi yang telah ditetapkan](#atur-transisi-yang-telah-ditetapkan)
+- [Pengaturan](#pengaturan)
+  - [Geser kamera](#geser-kamera)
+  - [Atur langkah zoom](#atur-langkah-zoom)
+  - [Aplikasi](#aplikasi)
+- [Video](#video)
+  - [Fokus dan pencahayaan](#fokus-dan-pencahayaan)
+  - [Warna](#warna)
+  - [Cahaya dan detail](#cahaya-dan-detail)
+  - [Atur bidang pandang](#atur-bidang-pandang)
+- [Profil](#profil)
+- [Kontak dan Tentang](#kontak-dan-tentang)
+  - [Kontak](#kontak)
+  - [Log diagnostik](#log-diagnostik)
+  - [Tentang](#tentang)
+- [Dialog kesalahan](#dialog-kesalahan)
 
 ## Instal dan verifikasi unduhan
 
-Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
+Buka halaman Camera Control Studio di aplikasi [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv), lalu pilih **Dapatkan**.
 
-![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
+1. Jika Anda tidak bisa membuka aplikasi Microsoft Store, buka halaman aplikasi di browser. Klik **Unduh** untuk menyimpan penginstal ke PC.
+2. Buka **File Explorer** dan masuk ke folder tempat Anda menyimpan file. Biasanya folder itu bernama **Unduhan**.
+3. Klik dua kali penginstal dan ikuti petunjuk di layar.
+
+![Halaman Camera Control Studio di situs Microsoft Store dengan tombol Unduh dan kode QR](../images/store-installation/id.png)
 
 Microsoft Defender SmartScreen dapat menampilkan peringatan biru ketika aplikasi yang diunduh atau penerbitnya memiliki reputasi yang buruk. Tanggapi dengan serius. Jika Anda memperoleh file yang diharapkan dari rilis resmi dan memercayai sumbernya, pilih **Info selengkapnya** dan tinjau nama file dan penerbit. Pilih **Lagi pula** hanya jika Anda memilih untuk memercayai file tersebut dan Windows menawarkan opsi tersebut. Jika tidak, tutup peringatannya. Ikuti kebijakan perangkat organisasi Anda. [Panduan Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 Jika penampil panduan memerlukan WebView2, unduh runtime dari Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,7 +50,15 @@ Peringatan ![SmartScreen dengan Info lebih lanjut, ditampilkan dalam bahasa Denm
 
 ![Peringatan SmartScreen yang diperluas dengan Jalankan saja, ditampilkan dalam bahasa Denmark](../images/reporting/smartscreen-run.png)
 
-Pilih profil di bagian bawah jendela utama. Secara bawaan, klik dua kali tombol kamera di tengah roda untuk memilih sumber. Profil mengingat kamera. Pilih sumber lain jika kamera itu tidak ada.
+## Pilih kamera
+
+Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
+
+![Jendela pemilihan kamera dengan daftar kamera yang terhubung](../images/screenshots/1.1.1/id/camera-source.png)
+
+Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pengaturan terbuka di jendela terpisah. Anda tetap dapat menggunakan jendela utama.
+
+![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/1.1.1/id/main-settings.png)
 
 Urutan bagian mengikuti tab di jendela Pengaturan. Tombol yang redup sering kali perlu pilihan lebih dulu. Di Video, driver menentukan pengaturan yang muncul. Periksa perubahan di aplikasi perekaman.
 
@@ -75,7 +106,7 @@ Anda dapat mengatur gerakan sebelum tersambung. Driver menentukan ukuran langkah
 
 - **Tanyakan apakah siaran sudah dimulai sebelum kamera digunakan**. Aktifkan jika aplikasi perekaman harus memulai siaran lebih dulu. Tindakan kamera berikutnya akan meminta konfirmasi. Pilih Ya saat siap atau Tidak agar kamera tetap terputus. Pertanyaan muncul lagi setelah mulai ulang, ganti profil, atau perubahan opsi ini. Saat nonaktif, aplikasi dapat tersambung ketika dibuka.
 - **Selalu di atas**. Pertahankan jendela utama di atas aplikasi lain. Matikan agar jendela lain dapat menutupinya.
-- **Bahasa profil · Otomatis**. Pilih satu dari 12 bahasa. Otomatis memakai bahasa tampilan Windows jika didukung, atau bahasa Inggris. Mulai ulang untuk menerapkan. Setiap profil menyimpan pilihan bahasa.
+- **Bahasa profil · Otomatis**. Pilih satu dari 15 bahasa. Otomatis memakai bahasa tampilan Windows jika didukung, atau bahasa Inggris. Mulai ulang untuk menerapkan. Setiap profil menyimpan pilihan bahasa.
 
 ## Video
 

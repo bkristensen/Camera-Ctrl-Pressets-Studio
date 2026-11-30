@@ -2,6 +2,8 @@
 
 *Geschrieben für Camera Control Studio 1.1.1.*
 
+Eine Position ist ein gespeicherter Bildausschnitt. Das Sichtfeld gibt an, wie viel von der Szene die Kamera zeigt.
+
 ## Inhaltsverzeichnis
 
 - [1. Video-Apps und Sichtfeld](#1-video-apps-und-sichtfeld)

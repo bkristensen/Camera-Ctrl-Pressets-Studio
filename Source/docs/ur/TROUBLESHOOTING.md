@@ -2,6 +2,8 @@
 
 *یہ رہنما Camera Control Studio 1.1.1 کے لیے لکھا گیا ہے۔*
 
+پری سیٹ ایک محفوظ منظر ہے۔ منظر کا دائرہ بتاتا ہے کہ کیمرا منظر کا کتنا حصہ دکھاتا ہے۔
+
 ## فہرست مضامین
 
 - [1. ویڈیو ایپس اور منظر کا دائرہ](#1-%D9%88%DB%8C%DA%88%DB%8C%D9%88-%D8%A7%DB%8C%D9%BE%D8%B3-%D8%A7%D9%88%D8%B1-%D9%85%D9%86%D8%B8%D8%B1-%DA%A9%D8%A7-%D8%AF%D8%A7%D8%A6%D8%B1%DB%81)
@@ -63,7 +65,7 @@ Windows، Zoom Workplace، Logitech BRIO، Logitech BRIO Control اور Camera C
 Windows اور اندرونی یا USB کیمرے۔ بیک وقت رسائی ڈرائیور پر منحصر ہے۔
 
 **حوالے**\
-[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [صارف رہنما](USER-GUIDE.md)
+[Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows) · [صارف رہنما](DAILY-USE.md)
 
 ### مختلف ایپس میں کنٹرول غائب یا مختلف ہیں
 
@@ -114,7 +116,7 @@ Windows، ڈرائیور، فرم ویئر اور استعمال ہونے وال
 وہ کیمرے جن کے Windows ڈرائیور حرکت یا زوم دیتے ہیں۔ حد ماڈل اور ویڈیو موڈ پر منحصر ہے۔
 
 **حوالے**\
-[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [صارف رہنما](USER-GUIDE.md)
+[GitHub #3](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/3) · [GitHub #4](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/4) · [صارف رہنما](DAILY-USE.md)
 
 ### منظر یا محفوظ پوزیشن درست نہیں
 
@@ -137,7 +139,7 @@ Windows، ڈرائیور، فرم ویئر اور استعمال ہونے وال
 Camera Control Studio کے پروفائل اور پوزیشنیں۔ زاویے کیمرے اور ڈرائیور پر منحصر ہیں۔
 
 **حوالے**\
-[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [صارف رہنما](USER-GUIDE.md)
+[Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K) · [صارف رہنما](SETUP.md)
 
 ---
 

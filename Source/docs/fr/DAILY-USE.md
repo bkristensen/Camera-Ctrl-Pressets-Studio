@@ -4,13 +4,23 @@
 
 *Écrit pour Camera Control Studio 1.1.1.*
 
-![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/camera-control-studio-zoom-banner.png)
-
 [Dépannage](TROUBLESHOOTING.md)
 
-Démarrez votre réunion en streaming dans une application telle que Zoom. Ensuite, ouvrez **Camera Control Studio**.
+Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre application vidéo affiche ou enregistre l’image. Un **préréglage** garde un cadrage en mémoire. Un **profil** regroupe votre caméra et ses réglages pour une configuration.
+
+Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
 
 ![Molette de direction et curseur de zoom à côté de la liste des préréglages](../images/screenshots/1.1.1/fr/main.png)
+
+## Sommaire
+
+- [Général](#général)
+- [1. Activez un préréglage](#1-activez-un-préréglage)
+- [2. Affiner le cadrage](#2-affiner-le-cadrage)
+- [3. Enregistrez un préréglage temporaire](#3-enregistrez-un-préréglage-temporaire)
+- [4. Quitter](#4-quitter)
+- [5. Signaler les problèmes](#5-signaler-les-problèmes)
+- [Boîte de dialogue d’erreur](#boîte-de-dialogue-derreur)
 
 ## Général
 
@@ -33,7 +43,7 @@ Vert signifie que le conducteur signale la position enregistrée et FOV, si elle
 
 ### Poêle
 
-Utilisez l'anneau intérieur pour les mouvements normaux et l'anneau extérieur pour les mouvements rapides. Chaque anneau comporte huit flèches. Les diagonales déplacent ensemble le panoramique et l’inclinaison à 45°, avec 45 % de la vitesse de l’anneau sur chaque axe. Un clic déplace au moins un pas du pilote par axe disponible. Maintenez une flèche pour continuer à avancer. Relâchez-le pour arrêter.
+Utilisez les flèches intérieures pour les déplacements normaux et les flèches extérieures pour les mouvements plus amples. Les flèches diagonales déplacent la caméra sur le côté et vers le haut ou le bas en même temps. Maintenez la flèche pour continuer. Relâchez-la pour arrêter.
 
 ![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/control%20wheel%20only.png)
 
@@ -78,10 +88,6 @@ Si un contrôle échoue, lisez le message dans la zone d'état en bas. La camér
 Fermez l'application normalement. L'application mémorise le profil actif et la disposition des fenêtres.
 
 ## 5. Signaler les problèmes
-
-Camera Control Studio est maintenant disponible dans le [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Ouvrez sa fiche et sélectionnez **Obtenir**.
-
-![Code QR de Camera Control Studio dans le Microsoft Store](../images/qr/downloads.png)
 
 Signalez les problèmes ou proposez des fonctionnalités dans **Contact et à propos → Contact**.
 

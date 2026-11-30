@@ -6,19 +6,42 @@
 
 [Troubleshooting](TROUBLESHOOTING.md)
 
-Click the gear at the bottom to open Settings. Settings opens in a separate window. You can still use the main window.
+Use Camera Control Studio to move and zoom your camera. Use your meeting or video app to see or record the picture. A **preset** saves one view. A **profile** keeps the camera and settings for one setup together.
 
-![Main window beside the separate Settings window](../images/screenshots/1.1.1/en/main-settings.png)
+## Contents
+
+- [Install and verify the download](#install-and-verify-the-download)
+- [Connect your camera](#connect-your-camera)
+- [Presets](#presets)
+  - [Permanent presets](#permanent-presets)
+  - [Set preset transitions](#set-preset-transitions)
+- [Settings](#settings)
+  - [Panning](#panning)
+  - [Set zoom steps](#set-zoom-steps)
+  - [Application](#application)
+- [Video](#video)
+  - [Focus and exposure](#focus-and-exposure)
+  - [Colour](#colour)
+  - [Light and detail](#light-and-detail)
+  - [Set the field of view](#set-the-field-of-view)
+- [Profiles](#profiles)
+- [Contact & About](#contact--about)
+  - [Contact](#contact)
+  - [Diagnostic logs](#diagnostic-logs)
+  - [About](#about)
+- [Error dialog](#error-dialog)
 
 ## Install and verify the download
 
-Camera Control Studio is now available in [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Open the listing and choose **Get**.
+Open Camera Control Studio in the [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) app and select **Get**.
 
-![QR code for Camera Control Studio in Microsoft Store](../images/qr/downloads.png)
+1. If you can’t open the Microsoft Store app, open the listing in your browser. Click **Download** to save the installer to your PC.
+2. Open **File Explorer** and go to the folder where you saved the file. This is usually **Downloads**.
+3. Double-click the installer and follow the on-screen instructions.
+
+![Camera Control Studio on the Microsoft Store website with the Download button and a QR code](../images/store-installation/en.png)
 
 Microsoft Defender SmartScreen can show a blue warning when a downloaded app or its publisher has little established reputation. Take it seriously. If you obtained the expected file from the official release and trust the source, select **More info** and review the filename and publisher. Select **Run anyway** only if you choose to trust that file and Windows offers the option. Otherwise close the warning. Follow your organisation’s device policy. [Microsoft SmartScreen guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
-
-<https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation>
 
 If the guide viewer needs WebView2, download the runtime from Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
@@ -27,9 +50,17 @@ If the guide viewer needs WebView2, download the runtime from Microsoft.\
 
 ![Expanded SmartScreen warning with Run anyway, shown in Danish](../images/reporting/smartscreen-run.png)
 
-Start with the profile and camera you plan to use. Choose a profile in the footer. By default, double-click the camera button in the wheel to choose a source. The profile remembers the camera. If it is missing, choose another source.
+## Connect your camera
 
-The tabs below follow the order in the Settings window. A dimmed button often needs a selection first. Under Video, the camera driver decides which controls appear. Check changes in your capture app.
+Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
+
+![Camera selection window with a list of connected cameras](../images/screenshots/1.1.1/en/camera-source.png)
+
+Click the gear at the bottom to open Settings. Settings opens in a separate window. You can still use the main window.
+
+![Main window beside the separate Settings window](../images/screenshots/1.1.1/en/main-settings.png)
+
+The tabs below follow the order in the Settings window. If a button is grey, try selecting a row first. Under Video, the camera driver decides which controls appear. Check changes in your capture app.
 
 **Close**. Resize either window or drag the divider in the main window. The profile remembers both window positions and sizes and the divider position. Select Close at the bottom of Settings. The main window stays open.
 
@@ -77,7 +108,7 @@ The movement settings can be edited before the camera connects. The driver sets 
 
 - **Ask whether streaming has started before using the camera**. Turn this on if your capture app must start streaming first. The next camera action asks for confirmation. Choose Yes when ready, or No to leave the camera disconnected. The app asks again after a restart, profile switch or change to this option. Off allows a connection at startup. The app relies on your answer.
 - **Always on top**. Keep the main window above other apps. Turn this off to let other windows cover it.
-- **Profile language · Automatic**. Choose one of the 12 languages. Automatic uses the Windows display language if supported, or English otherwise. Restart to apply the change. Each profile has its own choice.
+- **Profile language · Automatic**. Choose one of the 15 languages. Automatic uses the Windows display language if supported, or English otherwise. Restart to apply the change. Each profile has its own choice.
 
 ## Video
 
