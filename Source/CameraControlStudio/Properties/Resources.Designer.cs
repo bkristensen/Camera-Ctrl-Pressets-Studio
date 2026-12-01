@@ -61,6 +61,16 @@ namespace CameraControlStudio.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap app_store_dark_qr {
+            get {
+                object obj = ResourceManager.GetObject("app-store-dark-qr", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized resource of type System.Byte[].
         /// </summary>
         internal static byte[] CameraControlStudioIcon {

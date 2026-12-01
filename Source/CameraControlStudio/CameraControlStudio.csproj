@@ -60,6 +60,7 @@
   <!-- Keep the comments and package the linked images without bitmap serialization at build time. -->
   <EmbeddedResource Include="Assets/PressetIcons.resx" Type="Non-Resx" WithCulture="false" LogicalName="CameraControlStudio.Assets.PressetIcons.xml" />
   <EmbeddedResource Update="Forms\*.resx" LogicalName="CameraControlStudio.%(Filename).resources" />
+  <Content Update="..\docs\images\qr\app-store-dark-qr.png" Link="app-store-dark-qr.png" />
   <EmbeddedResource Update="Properties\Resources.resx">
     <Generator>ResXFileCodeGenerator</Generator>
     <LastGenOutput>Resources.Designer.cs</LastGenOutput>
