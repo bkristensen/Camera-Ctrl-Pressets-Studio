@@ -1,5 +1,7 @@
 # Daglig användning
 
+![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden.](../images/screenshots/1.1.1/sv/app-quick-guide.png)
+
 Öppna videoappen och välj kameran. Titta på bilden i videoappen när du styr kameran här.
 
 ![Riktningshjul och zoomreglage bredvid de sparade bildutsnitten](../images/screenshots/1.1.1/sv/main.png)

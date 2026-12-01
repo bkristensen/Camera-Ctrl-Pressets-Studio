@@ -2,6 +2,8 @@
 
 # Daily use
 
+![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide.](../images/screenshots/1.1.1/en/app-quick-guide.png)
+
 *Written for Camera Control Studio 1.1.1.*
 
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/app-zoom-banner.png)

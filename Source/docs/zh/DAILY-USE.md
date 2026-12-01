@@ -2,6 +2,8 @@
 
 # 日常使用
 
+![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/screenshots/1.1.1/zh/app-quick-guide.png)
+
 *为Camera Control Studio 1.1.1.*编写
 
 ![Camera Control Studio 展示如何把中央摄像头按钮当作摇杆，以及如何用预设切换视频会议中的取景](../images/app-zoom-banner.png)

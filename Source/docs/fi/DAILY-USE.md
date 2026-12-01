@@ -1,5 +1,7 @@
 # Päivittäinen käyttö
 
+![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen.](../images/screenshots/1.1.1/fi/app-quick-guide.png)
+
 Avaa videosovellus ja valitse kamera. Tarkkaile kuvaa videosovelluksessa, kun ohjaat kameraa täällä.
 
 ![Ohjauspyörä ja zoomaussäädin tallennettujen rajausten vieressä](../images/screenshots/1.1.1/fi/main.png)

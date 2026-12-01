@@ -1,5 +1,7 @@
 # Daglig bruk
 
+![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden.](../images/screenshots/1.1.1/nb/app-quick-guide.png)
+
 Åpne videoappen og velg kameraet. Sjekk bildet i videoappen mens du styrer kameraet her.
 
 ![Retningshjul og zoomskyveknapp ved siden av de lagrede utsnittene](../images/screenshots/1.1.1/nb/main.png)

@@ -2,6 +2,8 @@
 
 # Daglig brug
 
+![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide.](../images/screenshots/1.1.1/da/app-quick-guide.png)
+
 *Skrevet til Camera Control Studio 1.1.1.*
 
 ![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/app-zoom-banner.png)

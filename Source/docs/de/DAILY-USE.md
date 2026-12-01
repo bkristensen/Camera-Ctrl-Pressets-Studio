@@ -2,6 +2,8 @@
 
 # Tägliche Nutzung
 
+![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung.](../images/screenshots/1.1.1/de/app-quick-guide.png)
+
 *Geschrieben für Camera Control Studio 1.1.1.*
 
 ![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/app-zoom-banner.png)
