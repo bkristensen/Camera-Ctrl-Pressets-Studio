@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">التدوير والإمالة والتقريب</text>
   <text key="Window and streaming">النافذة والبث</text>
   <text key="Profile language">لغة ملف التعريف</text>
+  <text key="Shortcuts">الاختصارات</text>
+  <text key="Create desktop shortcut">إنشاء اختصار على سطح المكتب</text>
+  <text key="Pin to taskbar">تثبيت على شريط المهام</text>
+  <text key="Pin to Start menu">تثبيت في قائمة ابدأ</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">تعذّر على Windows إنشاء الاختصار. تحقق من مجلد سطح المكتب وحاول مرة أخرى.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">انقر بزر الماوس الأيمن على أيقونة التطبيق في شريط المهام واختر «تثبيت على شريط المهام».</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">انقر بزر الماوس الأيمن على التطبيق في قائمة ابدأ واختر «تثبيت في قائمة البدء». إذا كنت تستخدم نسخة محمولة، فانقر بزر الماوس الأيمن على ملف التطبيق في مستكشف الملفات.</text>
   <text key="Issues">البلاغات</text>
   <text key="Diagnostic logs">سجلات التشخيص</text>
   <text key="Report a problem">الإبلاغ عن مشكلة</text>

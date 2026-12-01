@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Kääntö, kallistus ja zoomaus</text>
   <text key="Window and streaming">Ikkuna ja suora lähetys</text>
   <text key="Profile language">Profiilin kieli</text>
+  <text key="Shortcuts">Pikakuvakkeet</text>
+  <text key="Create desktop shortcut">Luo pikakuvake työpöydälle</text>
+  <text key="Pin to taskbar">Kiinnitä tehtäväpalkkiin</text>
+  <text key="Pin to Start menu">Kiinnitä aloitusvalikkoon</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows ei voinut luoda pikakuvaketta. Tarkista työpöydän kansio ja yritä uudelleen.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Napsauta sovelluksen kuvaketta tehtäväpalkissa hiiren kakkospainikkeella ja valitse Kiinnitä tehtäväpalkkiin.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Napsauta sovellusta aloitusvalikossa hiiren kakkospainikkeella ja valitse Kiinnitä aloitukseen. Jos käytät kannettavaa versiota, napsauta sovellustiedostoa hiiren kakkospainikkeella Resurssienhallinnassa.</text>
   <text key="Issues">Virheet ja ehdotukset</text>
   <text key="Diagnostic logs">Vianmäärityslokit</text>
   <text key="Report a problem">Ilmoita ongelmasta</text>

@@ -1,6 +1,6 @@
 # Tangkapan layar aplikasi
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 Tangkapan layar menampilkan profil Standar, kamera demo, dan posisi contoh. Driver kamera menentukan kontrol video yang tersedia. Lihat [panduan pengguna](USER-GUIDES.md) untuk penyiapan dan penggunaan sehari-hari.
 
@@ -10,7 +10,7 @@ Tangkapan layar menampilkan profil Standar, kamera demo, dan posisi contoh. Driv
 | [Jendela utama dengan Pengaturan terbuka](../images/screenshots/1.1.1/id/main-settings.png) | Panel pengaturan di samping kontrol kamera dan daftar preset |
 | [Pengaturan → Panning](../images/screenshots/1.1.1/id/settings.png) | Langkah geser dan miringkan, pembalikan arah, dan opsi tombol kamera |
 | [Pengaturan → Zoom](../images/screenshots/1.1.1/id/zoom.png) | Ukuran langkah untuk tombol zoom |
-| [Pengaturan → Aplikasi](../images/screenshots/1.1.1/id/application.png) | Konfirmasi streaming, perilaku selalu aktif, dan bahasa profil |
+| [Pengaturan → Aplikasi](../images/screenshots/shortcuts/id/application.png) | Konfirmasi streaming, perilaku selalu aktif, dan bahasa profil · Pintasan |
 | [Video sebelum memuat kontrol](../images/screenshots/1.1.1/id/video.png) | Tempat memuat kontrol yang tersedia dari driver kamera |
 | [Video → Fokus dan eksposur](../images/screenshots/1.1.1/id/image.png) | Fokus, eksposur, dan keuntungan |
 | [Video → Warna](../images/screenshots/1.1.1/id/video-colour.png) | Hue, gamma, saturasi dan white balance |

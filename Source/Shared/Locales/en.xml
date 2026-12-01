@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Pan, tilt and zoom</text>
   <text key="Window and streaming">Window and streaming</text>
   <text key="Profile language">Profile language</text>
+  <text key="Shortcuts">Shortcuts</text>
+  <text key="Create desktop shortcut">Create desktop shortcut</text>
+  <text key="Pin to taskbar">Pin to taskbar</text>
+  <text key="Pin to Start menu">Pin to Start menu</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows could not create the desktop shortcut. Check the desktop folder and try again.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.</text>
   <text key="Issues">Issues</text>
   <text key="Diagnostic logs">Diagnostic logs</text>
   <text key="Report a problem">Report a problem</text>

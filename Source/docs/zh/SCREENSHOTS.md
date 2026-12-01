@@ -1,6 +1,6 @@
 # 应用截图
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 截图展示标准配置文件、演示摄像头和示例机位。摄像头驱动程序决定可以使用哪些视频控件。有关设置和日常操作，请参阅[用户指南](USER-GUIDES.md)。
 
@@ -10,7 +10,7 @@
 | [打开设置的主窗口](../images/screenshots/1.1.1/zh/main-settings.png) | 相机控件和预设列表旁边的设置窗格 |
 | [设置 → 平移](../images/screenshots/1.1.1/zh/settings.png) | 平移和倾斜步骤、方向反转和相机按钮选项 |
 | [设置 → 缩放](../images/screenshots/1.1.1/zh/zoom.png) | 缩放按钮的步长 |
-| [设置→应用](../images/screenshots/1.1.1/zh/application.png) | 流媒体确认、始终在线行为和配置文件语言 |
+| [设置→应用](../images/screenshots/shortcuts/zh/application.png) | 流媒体确认、始终在线行为和配置文件语言 · 快捷方式 |
 | [加载控件前的视频](../images/screenshots/1.1.1/zh/video.png) | 在哪里加载相机驱动程序提供的控件 |
 | [视频→对焦和曝光](../images/screenshots/1.1.1/zh/image.png) | 焦点、曝光和增益 |
 | [视频 → 颜色](../images/screenshots/1.1.1/zh/video-colour.png) | 色调、伽玛、饱和度和白平衡 |

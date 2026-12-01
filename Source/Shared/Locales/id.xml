@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Geser, miringkan, dan zoom</text>
   <text key="Window and streaming">Jendela dan streaming</text>
   <text key="Profile language">Bahasa profil</text>
+  <text key="Shortcuts">Pintasan</text>
+  <text key="Create desktop shortcut">Buat pintasan di desktop</text>
+  <text key="Pin to taskbar">Sematkan ke bilah tugas</text>
+  <text key="Pin to Start menu">Sematkan ke menu Mulai</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows tidak dapat membuat pintasan. Periksa folder desktop dan coba lagi.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Klik kanan ikon aplikasi di bilah tugas, lalu pilih Sematkan ke bilah tugas.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Klik kanan aplikasi di Mulai, lalu pilih Sematkan ke Mulai. Untuk versi portabel, klik kanan berkas aplikasi di File Explorer.</text>
   <text key="Issues">Laporan</text>
   <text key="Diagnostic logs">Log diagnostik</text>
   <text key="Report a problem">Laporkan masalah</text>

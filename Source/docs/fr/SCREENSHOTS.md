@@ -1,6 +1,6 @@
 # Captures d'écran des applications
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 Les captures montrent le profil Standard, une caméra de démonstration et des positions d’exemple. Le pilote de la caméra détermine les réglages vidéo disponibles. Consultez les [guides d’utilisation](USER-GUIDES.md) pour la configuration et l’usage quotidien.
 
@@ -10,7 +10,7 @@ Les captures montrent le profil Standard, une caméra de démonstration et des p
 | [Fenêtre principale avec paramètres ouverts](../images/screenshots/1.1.1/fr/main-settings.png) | Le volet des paramètres à côté des commandes de la caméra et de la liste des préréglages |
 | [Paramètres → Panoramique](../images/screenshots/1.1.1/fr/settings.png) | Options de panoramique et d'inclinaison, d'inversion de direction et de bouton de caméra |
 | [Paramètres → Zoom](../images/screenshots/1.1.1/fr/zoom.png) | Taille de pas pour les boutons de zoom |
-| [Paramètres → Application](../images/screenshots/1.1.1/fr/application.png) | Confirmation en streaming, comportement toujours au top et langue du profil |
+| [Paramètres → Application](../images/screenshots/shortcuts/fr/application.png) | Confirmation en streaming, comportement toujours au top et langue du profil · Raccourcis |
 | [Vidéo avant le chargement des contrôles](../images/screenshots/1.1.1/fr/video.png) | Où charger les commandes disponibles à partir du pilote de la caméra |
 | [Vidéo → Mise au point et exposition](../images/screenshots/1.1.1/fr/image.png) | Mise au point, exposition et gain |
 | [Vidéo → Couleur](../images/screenshots/1.1.1/fr/video-colour.png) | Teinte, gamma, saturation et balance des blancs |

@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Panorering, vipping og zoom</text>
   <text key="Window and streaming">Vindu og direktesending</text>
   <text key="Profile language">Profilspråk</text>
+  <text key="Shortcuts">Snarveier</text>
+  <text key="Create desktop shortcut">Opprett snarvei på skrivebordet</text>
+  <text key="Pin to taskbar">Fest til oppgavelinjen</text>
+  <text key="Pin to Start menu">Fest til Start-menyen</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows kunne ikke opprette snarveien. Kontroller skrivebordsmappen og prøv igjen.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Høyreklikk på appikonet på oppgavelinjen og velg Fest til oppgavelinjen.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Høyreklikk på appen i Start og velg Fest til Start. Hvis du bruker en portabel versjon, høyreklikker du på programfilen i Filutforsker.</text>
   <text key="Issues">Feil og forslag</text>
   <text key="Diagnostic logs">Diagnoselogger</text>
   <text key="Report a problem">Meld et problem</text>

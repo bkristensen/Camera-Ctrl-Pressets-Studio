@@ -1,6 +1,6 @@
 # ایپلیکیشن اسکرین شاٹس
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 اسکرین شاٹس میں معیاری پروفائل، ایک ڈیمو کیمرا اور مثال کے طور پر چند پوزیشنیں دکھائی گئی ہیں۔ دستیاب ویڈیو کنٹرول کیمرا ڈرائیور طے کرتا ہے۔ سیٹ اپ اور روزانہ استعمال کے لیے [صارف گائیڈز](USER-GUIDES.md) دیکھیں۔
 
@@ -10,7 +10,7 @@
 | [ مین ونڈو کھلی ترتیبات کے ساتھ ](../images/screenshots/1.1.1/ur/main-settings.png) | کیمرہ کنٹرولز اور پیش سیٹ لسٹ کے ساتھ سیٹنگ پین |
 | [Settings → Panning](../images/screenshots/1.1.1/ur/settings.png) | پین اور جھکاؤ کے اقدامات، سمت الٹنا اور کیمرہ بٹن کے اختیارات |
 | [Settings → Zoom](../images/screenshots/1.1.1/ur/zoom.png) | زوم بٹنوں کے لیے قدم کا سائز |
-| [Settings → Application](../images/screenshots/1.1.1/ur/application.png) | سلسلہ بندی کی توثیق، ہمیشہ سب سے اوپر والا برتاؤ اور پروفائل کی زبان |
+| [Settings → ایپ](../images/screenshots/shortcuts/ur/application.png) | سلسلہ بندی کی توثیق، ہمیشہ سب سے اوپر والا برتاؤ اور پروفائل کی زبان · شارٹ کٹس |
 | [ویڈیو لوڈ کرنے سے پہلے کنٹرولز](../images/screenshots/1.1.1/ur/video.png) | کیمرہ ڈرائیور سے دستیاب کنٹرولز کو کہاں لوڈ کرنا ہے۔ |
 | [Video → فوکس اور ایکسپوزر](../images/screenshots/1.1.1/ur/image.png) | توجہ مرکوز، نمائش اور فائدہ |
 | [Video → Colour](../images/screenshots/1.1.1/ur/video-colour.png) | ہیو، گاما، سنترپتی اور سفید توازن |

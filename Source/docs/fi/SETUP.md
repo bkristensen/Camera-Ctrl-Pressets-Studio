@@ -33,4 +33,14 @@ Lisää pysyvä esiasetus kohdassa **Esiasetukset**, jos haluat säilyttää raj
 
 Valitse profiilin kieli kohdassa **Asetukset → Sovellus**. **Automaattinen** käyttää Windowsin kieltä, jos sovellus tukee sitä. Käynnistä sovellus uudelleen kielen vaihtamiseksi. Avaa oppaat **?**-painikkeella.
 
+**Sovellus → Pikakuvakkeet**
+
+Pikakuvakkeet avaavat Camera Control Studion ja toimivat kaikissa profiileissa. Vahvista kiinnitys Windowsissa. Jos kiinnitys sovelluksesta ei onnistu, noudata alla olevia ohjeita.
+
+![Sovellus → Pikakuvakkeet · Luo pikakuvake työpöydälle · Kiinnitä tehtäväpalkkiin · Kiinnitä aloitusvalikkoon](../images/screenshots/shortcuts/fi/application.png)
+
+- **Luo pikakuvake työpöydälle**
+- **Kiinnitä tehtäväpalkkiin**. Napsauta sovelluksen kuvaketta tehtäväpalkissa hiiren kakkospainikkeella ja valitse Kiinnitä tehtäväpalkkiin.
+- **Kiinnitä aloitusvalikkoon**. Napsauta sovellusta aloitusvalikossa hiiren kakkospainikkeella ja valitse Kiinnitä aloitukseen. Jos käytät kannettavaa versiota, napsauta sovellustiedostoa hiiren kakkospainikkeella Resurssienhallinnassa.
+
 [Päivittäinen käyttö](DAILY-USE.md) · [Vianmääritys](TROUBLESHOOTING.md) · [Oppaat](USER-GUIDES.md)

@@ -110,6 +110,16 @@ The movement settings can be edited before the camera connects. The driver sets 
 - **Always on top**. Keep the main window above other apps. Turn this off to let other windows cover it.
 - **Profile language · Automatic**. Choose one of the 15 languages. Automatic uses the Windows display language if supported, or English otherwise. Restart to apply the change. Each profile has its own choice.
 
+#### Shortcuts
+
+The shortcuts open Camera Control Studio and are available from every profile. Confirm pin requests in Windows. If Windows cannot pin from the app, use the manual steps below.
+
+![Application → Shortcuts · Create desktop shortcut · Pin to taskbar · Pin to Start menu](../images/screenshots/shortcuts/en/application.png)
+
+- **Create desktop shortcut**
+- **Pin to taskbar**. To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.
+- **Pin to Start menu**. To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.
+
 ## Video
 
 - **Load image controls**. Connect to the camera and show its image controls. This button appears while the camera is disconnected. If the camera driver offers no image controls after connecting, only the Field of view tab remains.

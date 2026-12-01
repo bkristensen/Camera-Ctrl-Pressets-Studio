@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Schwenken, Neigen und Zoomen</text>
   <text key="Window and streaming">Fenster und Streaming</text>
   <text key="Profile language">Profilsprache</text>
+  <text key="Shortcuts">Verknüpfungen</text>
+  <text key="Create desktop shortcut">Desktopverknüpfung erstellen</text>
+  <text key="Pin to taskbar">An Taskleiste anheften</text>
+  <text key="Pin to Start menu">An Startmenü anheften</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows konnte die Desktopverknüpfung nicht erstellen. Prüfen Sie den Desktopordner und versuchen Sie es erneut.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Klicken Sie mit der rechten Maustaste auf das App-Symbol in der Taskleiste und wählen Sie An Taskleiste anheften.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Klicken Sie mit der rechten Maustaste auf die App im Startmenü und wählen Sie An Start anheften. Bei einer portablen Kopie klicken Sie im Explorer mit der rechten Maustaste auf die Programmdatei.</text>
   <text key="Issues">Fehler melden</text>
   <text key="Diagnostic logs">Diagnoseprotokolle</text>
   <text key="Report a problem">Problem melden</text>

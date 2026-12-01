@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">প্যান, টিল্ট ও জুম</text>
   <text key="Window and streaming">উইন্ডো ও স্ট্রিমিং</text>
   <text key="Profile language">প্রোফাইলের ভাষা</text>
+  <text key="Shortcuts">শর্টকাট</text>
+  <text key="Create desktop shortcut">ডেস্কটপে শর্টকাট তৈরি করুন</text>
+  <text key="Pin to taskbar">টাস্কবারে পিন করুন</text>
+  <text key="Pin to Start menu">স্টার্ট মেনুতে পিন করুন</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows শর্টকাট তৈরি করতে পারেনি। ডেস্কটপ ফোল্ডারটি পরীক্ষা করে আবার চেষ্টা করুন।</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">টাস্কবারে অ্যাপের আইকনে ডান ক্লিক করে টাস্কবারে পিন করুন বেছে নিন।</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">স্টার্ট মেনুতে অ্যাপে ডান ক্লিক করে স্টার্টে পিন করুন বেছে নিন। পোর্টেবল সংস্করণ হলে ফাইল এক্সপ্লোরারে অ্যাপের ফাইলে ডান ক্লিক করুন।</text>
   <text key="Issues">সমস্যা রিপোর্ট</text>
   <text key="Diagnostic logs">ডায়াগনস্টিক লগ</text>
   <text key="Report a problem">সমস্যা রিপোর্ট করুন</text>

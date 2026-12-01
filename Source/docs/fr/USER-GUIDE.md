@@ -85,7 +85,7 @@ Cliquez sur **?** pour ouvrir l’aide. Survolez une commande pour connaître so
 
    ![Onglet Mouvement avec les pas et la durée de transition](../images/screenshots/1.0.1/fr/settings.png)
 
-   ![Onglet Application avec la confirmation de diffusion et la langue du profil](../images/screenshots/1.0.1/fr/application.png)
+   ![Application → Raccourcis · Créer un raccourci sur le Bureau · Épingler à la barre des tâches · Épingler au menu Démarrer](../images/screenshots/shortcuts/fr/application.png)
 
 6. Faites glisser le séparateur vertical pour ajuster la largeur des deux zones. Le volet des paramètres est fermé au démarrage. Choisissez la langue dans **Paramètres → Application → Langue du profil**, puis redémarrez l’application. Survolez un petit bouton pour afficher son infobulle.
 

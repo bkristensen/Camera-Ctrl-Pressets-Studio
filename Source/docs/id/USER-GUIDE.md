@@ -85,7 +85,7 @@ Klik **?** untuk membuka bantuan. Arahkan kursor ke tombol untuk melihat fungsin
 
    ![Tab Gerakan dengan pengaturan langkah dan waktu transisi](../images/screenshots/1.0.1/id/settings.png)
 
-   ![Tab Aplikasi dengan konfirmasi siaran dan bahasa profil](../images/screenshots/1.0.1/id/application.png)
+   ![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/shortcuts/id/application.png)
 
 6. Seret pemisah vertikal untuk mengatur lebar kedua area. Panel pengaturan selalu tertutup saat aplikasi dimulai. Pilih bahasa di **Pengaturan → Aplikasi → Bahasa profil**, lalu mulai ulang aplikasi. Arahkan kursor ke tombol kecil untuk melihat keterangannya.
 

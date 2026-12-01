@@ -108,6 +108,16 @@ Você pode mudar esses ajustes antes de conectar. O driver define o tamanho do p
 - **Sempre no topo**. Mantenha a janela principal acima de outros aplicativos. Desative para permitir que outras janelas a cubram.
 - **Idioma do perfil · Automático**. Escolha um dos 15 idiomas. Automático usa o idioma de exibição do Windows se houver suporte. Caso contrário, usa inglês. Reinicie para aplicar. Cada perfil guarda seu idioma.
 
+#### Atalhos
+
+Os atalhos abrem o Camera Control Studio e valem para todos os perfis. Confirme a fixação no Windows. Se o Windows não puder fixar pelo aplicativo, siga as etapas abaixo.
+
+![Aplicativo → Atalhos · Criar atalho na área de trabalho · Fixar na barra de tarefas · Fixar no menu Iniciar](../images/screenshots/shortcuts/pt/application.png)
+
+- **Criar atalho na área de trabalho**
+- **Fixar na barra de tarefas**. Clique com o botão direito no ícone do aplicativo na barra de tarefas e selecione Fixar na barra de tarefas.
+- **Fixar no menu Iniciar**. Clique com o botão direito no aplicativo em Iniciar e selecione Fixar em Iniciar. Para uma cópia portátil, clique com o botão direito no arquivo do aplicativo no Explorador de Arquivos.
+
 ## Vídeo
 
 - **Carregar controles de imagem**. Conecte a câmera para carregar os ajustes de imagem. O botão aparece enquanto ela está desconectada. Se o driver não oferecer ajustes de imagem, só a aba de campo de visão permanece.

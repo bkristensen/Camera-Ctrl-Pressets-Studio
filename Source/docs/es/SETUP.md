@@ -108,6 +108,16 @@ Puedes ajustar estos valores antes de conectar. El controlador determina el tama
 - **Siempre visible**. Mantiene la ventana principal sobre otras aplicaciones. Desactívalo si quieres que otras ventanas puedan cubrirla.
 - **Idioma del perfil · Automático**. Elige uno de los 15 idiomas. Automático usa el idioma de Windows si está disponible y, en otro caso, el inglés. Reinicia para aplicarlo. Cada perfil guarda su idioma.
 
+#### Accesos directos
+
+Los accesos directos abren Camera Control Studio y se aplican a todos los perfiles. Confirma la solicitud en Windows. Si Windows no puede anclar desde la aplicación, sigue los pasos de abajo.
+
+![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/shortcuts/es/application.png)
+
+- **Crear acceso directo en el escritorio**
+- **Anclar a la barra de tareas**. Haz clic con el botón derecho en el icono de la aplicación en la barra de tareas y elige Anclar a la barra de tareas.
+- **Anclar al menú Inicio**. Haz clic con el botón derecho en la aplicación en Inicio y elige Anclar a Inicio. Si usas una copia portátil, haz clic con el botón derecho en el archivo de la aplicación en el Explorador de archivos.
+
 ## Vídeo
 
 - **Cargar controles de imagen**. Conecta la cámara para mostrar los ajustes de imagen. El botón aparece mientras está desconectada. Si el controlador no admite ajustes de imagen, solo queda la pestaña de campo de visión.

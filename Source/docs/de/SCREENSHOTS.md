@@ -1,6 +1,6 @@
 # Anwendungs-Screenshots
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 Die Screenshots zeigen das Standardprofil, eine Demokamera und Beispielpositionen. Der Kameratreiber bestimmt, welche Videofunktionen verfügbar sind. In den [Benutzeranleitungen](USER-GUIDES.md) finden Sie Hilfe zur Einrichtung und täglichen Nutzung.
 
@@ -10,7 +10,7 @@ Die Screenshots zeigen das Standardprofil, eine Demokamera und Beispielpositione
 | [Hauptfenster mit geöffneten Einstellungen](../images/screenshots/1.1.1/de/main-settings.png) | Der Einstellungsbereich neben den Kamerasteuerungen und der Voreinstellungsliste |
 | [Einstellungen → Schwenken](../images/screenshots/1.1.1/de/settings.png) | Schwenk- und Neigeschritte, Richtungsumkehr und Kameratastenoptionen |
 | [Einstellungen → Zoom](../images/screenshots/1.1.1/de/zoom.png) | Schrittgröße für die Zoom-Tasten |
-| [Einstellungen → Anwendung](../images/screenshots/1.1.1/de/application.png) | Streaming-Bestätigung, Always-On-Top-Verhalten und Profilsprache |
+| [Einstellungen → Anwendung](../images/screenshots/shortcuts/de/application.png) | Streaming-Bestätigung, Always-On-Top-Verhalten und Profilsprache · Verknüpfungen |
 | [Video vor dem Laden der Steuerelemente](../images/screenshots/1.1.1/de/video.png) | Wo werden die vom Kameratreiber verfügbaren Steuerelemente geladen? |
 | [Video → Fokus und Belichtung](../images/screenshots/1.1.1/de/image.png) | Fokus, Belichtung und Gewinn |
 | [Video → Farbe](../images/screenshots/1.1.1/de/video-colour.png) | Farbton, Gamma, Sättigung und Weißabgleich |

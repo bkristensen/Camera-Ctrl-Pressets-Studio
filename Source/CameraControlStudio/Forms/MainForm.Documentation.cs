@@ -82,7 +82,7 @@ namespace CameraControlStudio
             {
                 ("main", () => { }),
                 ("quick-guide", () => { }),
-                ("main-settings", () => settings.ShowFor(this)),
+                ("main-settings", () => settings.ShowFor(this, documentationMode: true)),
                 ("presets", () => settings.permanentList.SelectedIndex = 0),
                 ("transitions", () => settings.presetCategories.SelectedTab = settings.transitionsTab),
                 ("settings", () => settings.settingsTabs.SelectedTab = settings.generalTab),

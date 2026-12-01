@@ -1,6 +1,6 @@
 # Application screenshots
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 The screenshots show the Standard profile, a demo camera and sample presets. The camera driver determines which video controls are available. See the [user guides](USER-GUIDES.md) for setup and daily use.
 
@@ -10,7 +10,7 @@ The screenshots show the Standard profile, a demo camera and sample presets. The
 | [Main window with Settings open](images/screenshots/1.1.1/en/main-settings.png) | The separate Settings window alongside the main window |
 | [Settings → Panning](images/screenshots/1.1.1/en/settings.png) | Pan and tilt steps, direction reversal and camera button options |
 | [Settings → Zoom](images/screenshots/1.1.1/en/zoom.png) | Step size for the zoom buttons |
-| [Settings → Application](images/screenshots/1.1.1/en/application.png) | Streaming confirmation, always-on-top behaviour and profile language |
+| [Settings → Application](images/screenshots/shortcuts/en/application.png) | Streaming confirmation, always-on-top behaviour and profile language · Shortcuts |
 | [Video before loading controls](images/screenshots/1.1.1/en/video.png) | Where to load the controls available from the camera driver |
 | [Video → Focus and exposure](images/screenshots/1.1.1/en/image.png) | Focus, exposure and gain |
 | [Video → Colour](images/screenshots/1.1.1/en/video-colour.png) | Hue, gamma, saturation and white balance |

@@ -1,4 +1,4 @@
-using System.Drawing;
+﻿using System.Drawing;
 using System.Windows.Forms;
 
 namespace CameraControlStudio
@@ -63,6 +63,11 @@ namespace CameraControlStudio
             this.alwaysTop = new CameraControlStudio.BlueCheckBox();
             this.languageGroup = new CameraControlStudio.BlueGroupBox();
             this.language = new System.Windows.Forms.ComboBox();
+            this.shortcutsGroup = new CameraControlStudio.BlueGroupBox();
+            this.shortcutButtons = new System.Windows.Forms.TableLayoutPanel();
+            this.createDesktopShortcut = new CameraControlStudio.BlueButton();
+            this.pinToTaskbar = new CameraControlStudio.BlueButton();
+            this.pinToStart = new CameraControlStudio.BlueButton();
             this.videoLayout = new System.Windows.Forms.TableLayoutPanel();
             this.videoStatus = new System.Windows.Forms.FlowLayoutPanel();
             this.loadVideoControls = new CameraControlStudio.BlueButton();
@@ -172,6 +177,8 @@ namespace CameraControlStudio
             this.windowGroup.SuspendLayout();
             this.windowFields.SuspendLayout();
             this.languageGroup.SuspendLayout();
+            this.shortcutsGroup.SuspendLayout();
+            this.shortcutButtons.SuspendLayout();
             this.videoLayout.SuspendLayout();
             this.videoStatus.SuspendLayout();
             this.imagePages.SuspendLayout();
@@ -568,6 +575,7 @@ namespace CameraControlStudio
             this.applicationFields.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(9)))), ((int)(((byte)(52)))), ((int)(((byte)(94)))));
             this.applicationFields.Controls.Add(this.windowGroup, 0, 0);
             this.applicationFields.Controls.Add(this.languageGroup, 0, 1);
+            this.applicationFields.Controls.Add(this.shortcutsGroup, 0, 2);
             this.applicationFields.Name = "applicationFields";
             //
             // windowGroup
@@ -618,6 +626,54 @@ namespace CameraControlStudio
             this.language.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.language.ForeColor = System.Drawing.Color.White;
             this.language.Name = "language";
+            //
+            // shortcutsGroup
+            //
+            this.shortcutsGroup.BackColor = System.Drawing.Color.FromArgb(9, 52, 94);
+            this.shortcutsGroup.Controls.Add(this.shortcutButtons);
+            this.shortcutsGroup.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.shortcutsGroup.ForeColor = System.Drawing.Color.White;
+            this.shortcutsGroup.Name = "shortcutsGroup";
+            this.shortcutsGroup.Padding = new System.Windows.Forms.Padding(5, 4, 5, 4);
+            this.shortcutsGroup.TabIndex = 2;
+            this.shortcutsGroup.TabStop = false;
+            this.shortcutsGroup.Text = "Shortcuts";
+            //
+            // shortcutButtons
+            //
+            this.shortcutButtons.ColumnCount = 1;
+            this.shortcutButtons.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.shortcutButtons.Controls.Add(this.createDesktopShortcut, 0, 0);
+            this.shortcutButtons.Controls.Add(this.pinToTaskbar, 0, 1);
+            this.shortcutButtons.Controls.Add(this.pinToStart, 0, 2);
+            this.shortcutButtons.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.shortcutButtons.Name = "shortcutButtons";
+            this.shortcutButtons.RowCount = 3;
+            this.shortcutButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.shortcutButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.shortcutButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 33.33334F));
+            this.shortcutButtons.TabIndex = 0;
+            //
+            // createDesktopShortcut
+            //
+            this.createDesktopShortcut.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.createDesktopShortcut.Name = "createDesktopShortcut";
+            this.createDesktopShortcut.TabIndex = 0;
+            this.createDesktopShortcut.Text = "Create desktop shortcut";
+            //
+            // pinToTaskbar
+            //
+            this.pinToTaskbar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pinToTaskbar.Name = "pinToTaskbar";
+            this.pinToTaskbar.TabIndex = 1;
+            this.pinToTaskbar.Text = "Pin to taskbar";
+            //
+            // pinToStart
+            //
+            this.pinToStart.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pinToStart.Name = "pinToStart";
+            this.pinToStart.TabIndex = 2;
+            this.pinToStart.Text = "Pin to Start menu";
             //
             // videoLayout
             //
@@ -1446,6 +1502,8 @@ namespace CameraControlStudio
             this.windowGroup.ResumeLayout(false);
             this.windowFields.ResumeLayout(false);
             this.languageGroup.ResumeLayout(false);
+            this.shortcutsGroup.ResumeLayout(false);
+            this.shortcutButtons.ResumeLayout(false);
             this.videoLayout.ResumeLayout(false);
             this.videoLayout.PerformLayout();
             this.videoStatus.ResumeLayout(false);
@@ -1591,6 +1649,11 @@ namespace CameraControlStudio
         internal TableLayoutPanel applicationFields;
         internal BlueGroupBox windowGroup;
         internal BlueGroupBox languageGroup;
+        private BlueGroupBox shortcutsGroup;
+        private TableLayoutPanel shortcutButtons;
+        private BlueButton createDesktopShortcut;
+        private BlueButton pinToTaskbar;
+        private BlueButton pinToStart;
         internal TableLayoutPanel windowFields;
         internal TableLayoutPanel videoLayout;
         internal FlowLayoutPanel videoStatus;

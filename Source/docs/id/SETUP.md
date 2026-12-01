@@ -108,6 +108,16 @@ Anda dapat mengatur gerakan sebelum tersambung. Driver menentukan ukuran langkah
 - **Selalu di atas**. Pertahankan jendela utama di atas aplikasi lain. Matikan agar jendela lain dapat menutupinya.
 - **Bahasa profil · Otomatis**. Pilih satu dari 15 bahasa. Otomatis memakai bahasa tampilan Windows jika didukung, atau bahasa Inggris. Mulai ulang untuk menerapkan. Setiap profil menyimpan pilihan bahasa.
 
+#### Pintasan
+
+Pintasan membuka Camera Control Studio dan berlaku untuk semua profil. Konfirmasikan penyematan di Windows. Jika Windows tidak dapat menyematkan dari aplikasi, ikuti langkah di bawah.
+
+![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/shortcuts/id/application.png)
+
+- **Buat pintasan di desktop**
+- **Sematkan ke bilah tugas**. Klik kanan ikon aplikasi di bilah tugas, lalu pilih Sematkan ke bilah tugas.
+- **Sematkan ke menu Mulai**. Klik kanan aplikasi di Mulai, lalu pilih Sematkan ke Mulai. Untuk versi portabel, klik kanan berkas aplikasi di File Explorer.
+
 ## Video
 
 - **Muat kontrol gambar**. Sambungkan kamera untuk memuat pengaturan gambar. Tombol muncul saat kamera terputus. Jika driver tidak menyediakan pengaturan gambar, hanya tab bidang pandang yang tersisa.

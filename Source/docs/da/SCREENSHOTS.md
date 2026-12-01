@@ -1,6 +1,6 @@
 # Applikationsskærmbilleder
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 Skærmbillederne viser standardprofilen, et demokamera og eksempler på gemte positioner. Kameradriveren bestemmer, hvilke videokontroller der er tilgængelige. Se [brugerguiderne](USER-GUIDES.md) for opsætning og daglig brug.
 
@@ -10,7 +10,7 @@ Skærmbillederne viser standardprofilen, et demokamera og eksempler på gemte po
 | [ Hovedvindue med indstillinger åben](../images/screenshots/1.1.1/da/main-settings.png) | Det separate indstillingsvindue ved siden af hovedvinduet |
 | [Indstillinger → Panorering](../images/screenshots/1.1.1/da/settings.png) | Panorerings- og vippetrin, retningsvending og valgmuligheder for kameraknap |
 | [Indstillinger → Zoom](../images/screenshots/1.1.1/da/zoom.png) | Trinstørrelse for zoomknapperne |
-| [Indstillinger → Application](../images/screenshots/1.1.1/da/application.png) | Streamingbekræftelse, altid-på-top-adfærd og profilsprog |
+| [Indstillinger → Program](../images/screenshots/shortcuts/da/application.png) | Streamingbekræftelse, altid-på-top-adfærd og profilsprog · Genveje |
 | [Video før indlæsning af kontroller](../images/screenshots/1.1.1/da/video.png) | Hvor skal de kontroller, der er tilgængelige fra kameradriveren, indlæses |
 | [Video → Fokus og eksponering](../images/screenshots/1.1.1/da/image.png) | Fokus, eksponering og gevinst |
 | [Video → Farve](../images/screenshots/1.1.1/da/video-colour.png) | Hue, gamma, saturation og hvidbalance |

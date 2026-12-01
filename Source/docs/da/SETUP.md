@@ -110,6 +110,16 @@ Du kan ændre bevægelsesvalg før kameraet tilsluttes. Driveren bestemmer trinn
 - **Altid øverst**. Hold hovedvinduet over andre programmer. Slå fra, hvis andre vinduer må dække det.
 - **Profilsprog · Automatisk**. Vælg ét af de 15 sprog. Automatisk bruger Windows' visningssprog, hvis det understøttes, ellers engelsk. Genstart for at skifte sprog. Hver profil har sit eget valg.
 
+#### Genveje
+
+Genvejene åbner Camera Control Studio og gælder for alle profiler. Bekræft fastgørelse i Windows. Brug trinnene nedenfor, hvis Windows ikke kan fastgøre fra programmet.
+
+![Program → Genveje · Opret genvej på skrivebordet · Fastgør til proceslinjen · Fastgør til Startmenuen](../images/screenshots/shortcuts/da/application.png)
+
+- **Opret genvej på skrivebordet**
+- **Fastgør til proceslinjen**. Højreklik på programmets ikon på proceslinjen, og vælg Fastgør til proceslinjen.
+- **Fastgør til Startmenuen**. Højreklik på programmet i Start, og vælg Fastgør til Start. Bruger du en portabel kopi, så højreklik på programfilen i Stifinder.
+
 ## Video
 
 - **Indlæs billedindstillinger**. Forbind kameraet, og vis dets billedindstillinger. Knappen vises, mens kameraet er frakoblet. Hvis driveren ikke tilbyder billedindstillinger efter tilslutning, vises kun fanen Synsfelt.

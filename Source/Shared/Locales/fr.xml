@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Panoramique, inclinaison et zoom</text>
   <text key="Window and streaming">Fenêtre et diffusion</text>
   <text key="Profile language">Langue du profil</text>
+  <text key="Shortcuts">Raccourcis</text>
+  <text key="Create desktop shortcut">Créer un raccourci sur le Bureau</text>
+  <text key="Pin to taskbar">Épingler à la barre des tâches</text>
+  <text key="Pin to Start menu">Épingler au menu Démarrer</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows n’a pas pu créer le raccourci. Vérifiez le dossier Bureau et réessayez.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Faites un clic droit sur l’icône de l’application dans la barre des tâches et choisissez Épingler à la barre des tâches.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Faites un clic droit sur l’application dans Démarrer et choisissez Épingler au menu Démarrer. Pour une copie portable, faites un clic droit sur le fichier de l’application dans l’Explorateur de fichiers.</text>
   <text key="Issues">Signalement</text>
   <text key="Diagnostic logs">Journaux de diagnostic</text>
   <text key="Report a problem">Signaler un problème</text>
