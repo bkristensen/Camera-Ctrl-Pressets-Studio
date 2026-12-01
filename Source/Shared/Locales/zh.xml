@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">平移、俯仰和缩放</text>
   <text key="Window and streaming">窗口与直播</text>
   <text key="Profile language">配置文件语言</text>
+  <text key="Shortcuts">快捷方式</text>
+  <text key="Create desktop shortcut">创建桌面快捷方式</text>
+  <text key="Pin to taskbar">固定到任务栏</text>
+  <text key="Pin to Start menu">固定到开始菜单</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows 无法创建快捷方式。请检查桌面文件夹，然后重试。</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">右键单击任务栏上的应用图标，然后选择“固定到任务栏”。</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">在开始菜单中右键单击应用，然后选择“固定到开始屏幕”。如果使用便携版，请在文件资源管理器中右键单击应用文件。</text>
   <text key="Issues">问题报告</text>
   <text key="Diagnostic logs">诊断日志</text>
   <text key="Report a problem">报告问题</text>

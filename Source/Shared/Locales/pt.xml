@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Movimento horizontal, inclinação e zoom</text>
   <text key="Window and streaming">Janela e transmissão</text>
   <text key="Profile language">Idioma do perfil</text>
+  <text key="Shortcuts">Atalhos</text>
+  <text key="Create desktop shortcut">Criar atalho na área de trabalho</text>
+  <text key="Pin to taskbar">Fixar na barra de tarefas</text>
+  <text key="Pin to Start menu">Fixar no menu Iniciar</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">O Windows não conseguiu criar o atalho. Verifique a pasta da área de trabalho e tente novamente.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Clique com o botão direito no ícone do aplicativo na barra de tarefas e selecione Fixar na barra de tarefas.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Clique com o botão direito no aplicativo em Iniciar e selecione Fixar em Iniciar. Para uma cópia portátil, clique com o botão direito no arquivo do aplicativo no Explorador de Arquivos.</text>
   <text key="Issues">Relatos</text>
   <text key="Diagnostic logs">Logs de diagnóstico</text>
   <text key="Report a problem">Relatar um problema</text>

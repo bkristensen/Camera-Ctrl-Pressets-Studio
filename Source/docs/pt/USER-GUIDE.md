@@ -85,7 +85,7 @@ Clique em **?** para abrir a ajuda. Passe o mouse sobre um botão para ver sua f
 
    ![Aba Movimento com os passos e o tempo de transição](../images/screenshots/1.0.1/pt/settings.png)
 
-   ![Aba Aplicativo com a confirmação de transmissão e o idioma do perfil](../images/screenshots/1.0.1/pt/application.png)
+   ![Aplicativo → Atalhos · Criar atalho na área de trabalho · Fixar na barra de tarefas · Fixar no menu Iniciar](../images/screenshots/shortcuts/pt/application.png)
 
 6. Arraste a divisória vertical para ajustar a largura das duas áreas. O painel de configurações inicia fechado. Escolha o idioma em **Configurações → Aplicativo → Idioma do perfil** e reinicie o aplicativo. Passe o mouse sobre um botão pequeno para ver sua dica.
 

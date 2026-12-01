@@ -1,6 +1,6 @@
 # Capturas de pantalla de la aplicación
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 Las capturas muestran el perfil Estándar, una cámara de demostración y posiciones de ejemplo. El controlador de la cámara determina qué controles de vídeo están disponibles. Consulte las [guías de usuario](USER-GUIDES.md) para la configuración y el uso diario.
 
@@ -10,7 +10,7 @@ Las capturas muestran el perfil Estándar, una cámara de demostración y posici
 | [Ventana principal con Configuración abierta](../images/screenshots/1.1.1/es/main-settings.png) | El panel de configuración junto a los controles de la cámara y la lista de ajustes preestablecidos |
 | [Configuración → Panorámica](../images/screenshots/1.1.1/es/settings.png) | Pasos de giro e inclinación, inversión de dirección y opciones de botones de cámara |
 | [Configuración → Zoom](../images/screenshots/1.1.1/es/zoom.png) | Tamaño de paso para los botones de zoom |
-| [Configuración → Aplicación](../images/screenshots/1.1.1/es/application.png) | Confirmación de transmisión, comportamiento siempre actualizado e idioma del perfil |
+| [Configuración → Aplicación](../images/screenshots/shortcuts/es/application.png) | Confirmación de transmisión, comportamiento siempre actualizado e idioma del perfil · Accesos directos |
 | [Video antes de cargar los controles](../images/screenshots/1.1.1/es/video.png) | Dónde cargar los controles disponibles desde el controlador de la cámara |
 | [Video → Enfoque y exposición](../images/screenshots/1.1.1/es/image.png) | Enfoque, exposición y ganancia. |
 | [Vídeo → Color](../images/screenshots/1.1.1/es/video-colour.png) | Tono, gamma, saturación y balance de blancos. |

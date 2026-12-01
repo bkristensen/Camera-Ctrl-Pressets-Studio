@@ -33,4 +33,14 @@ Klikk på tannhjulet nederst. Innstillingene åpnes i et eget vindu. Under **Pan
 
 Gå til **Innstillinger → Program** og velg språk for profilen. **Automatisk** følger språket i Windows når appen støtter det. Start appen på nytt for å bytte språk. Klikk på **?** for å åpne veiledningene.
 
+**Program → Snarveier**
+
+Snarveiene åpner Camera Control Studio og gjelder for alle profiler. Bekreft festingen i Windows. Følg trinnene nedenfor hvis Windows ikke kan feste fra appen.
+
+![Program → Snarveier · Opprett snarvei på skrivebordet · Fest til oppgavelinjen · Fest til Start-menyen](../images/screenshots/shortcuts/nb/application.png)
+
+- **Opprett snarvei på skrivebordet**
+- **Fest til oppgavelinjen**. Høyreklikk på appikonet på oppgavelinjen og velg Fest til oppgavelinjen.
+- **Fest til Start-menyen**. Høyreklikk på appen i Start og velg Fest til Start. Hvis du bruker en portabel versjon, høyreklikker du på programfilen i Filutforsker.
+
 [Daglig bruk](DAILY-USE.md) · [Feilsøking](TROUBLESHOOTING.md) · [Veiledninger](USER-GUIDES.md)

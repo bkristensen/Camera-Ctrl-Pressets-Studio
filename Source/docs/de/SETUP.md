@@ -110,6 +110,16 @@ Sie können die Werte vor dem Verbinden ändern. Der Treiber bestimmt die Schrit
 - **Immer im Vordergrund**. Halten Sie das Hauptfenster über anderen Apps. Schalten Sie die Option aus, damit andere Fenster es überdecken können.
 - **Profilsprache · Automatisch**. Wählen Sie eine von zwölf Sprachen. Automatisch nutzt die Windows-Anzeigesprache, sofern verfügbar, sonst Englisch. Starten Sie die App neu. Die Sprache gehört zum Profil.
 
+#### Verknüpfungen
+
+Die Verknüpfungen öffnen Camera Control Studio und gelten für alle Profile. Bestätigen Sie das Anheften in Windows. Falls Windows die App nicht direkt anheften kann, folgen Sie den Schritten unten.
+
+![Anwendung → Verknüpfungen · Desktopverknüpfung erstellen · An Taskleiste anheften · An Startmenü anheften](../images/screenshots/shortcuts/de/application.png)
+
+- **Desktopverknüpfung erstellen**
+- **An Taskleiste anheften**. Klicken Sie mit der rechten Maustaste auf das App-Symbol in der Taskleiste und wählen Sie An Taskleiste anheften.
+- **An Startmenü anheften**. Klicken Sie mit der rechten Maustaste auf die App im Startmenü und wählen Sie An Start anheften. Bei einer portablen Kopie klicken Sie im Explorer mit der rechten Maustaste auf die Programmdatei.
+
 ## Video
 
 - **Bildeinstellungen laden**. Verbinden Sie die Kamera und laden Sie die Bildregler. Die Taste erscheint bei getrennter Kamera. Meldet der Treiber nach dem Verbinden keine Bildregler, bleibt nur die Registerkarte für das Sichtfeld.

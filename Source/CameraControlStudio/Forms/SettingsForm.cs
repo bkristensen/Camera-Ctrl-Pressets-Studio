@@ -1,5 +1,6 @@
 using System;
 using System.Drawing;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace CameraControlStudio
@@ -10,6 +11,7 @@ namespace CameraControlStudio
         readonly Size initialSize;
         bool hasPlacement;
         bool wasMaximized;
+        bool updatingShortcuts;
 
         public SettingsForm()
         {
@@ -21,9 +23,18 @@ namespace CameraControlStudio
             initialSize = Size;
             FormText.Translate(this);
             closeSettings.Click += (sender, args) => Close();
+            createDesktopShortcut.Click += async (sender, args) => await UpdateShortcutsAsync(async () =>
+            {
+                await Task.Run(AppShortcuts.CreateDesktopShortcut);
+                return true;
+            }, "Windows could not create the desktop shortcut. Check the desktop folder and try again.");
+            pinToTaskbar.Click += async (sender, args) => await UpdateShortcutsAsync(AppShortcuts.PinTaskbarAsync,
+                "To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.");
+            pinToStart.Click += async (sender, args) => await UpdateShortcutsAsync(AppShortcuts.PinStartAsync,
+                "To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.");
         }
 
-        internal void ShowFor(Form owner)
+        internal void ShowFor(Form owner, bool documentationMode = false)
         {
             if (Visible)
             {
@@ -48,6 +59,49 @@ namespace CameraControlStudio
                 hasPlacement = true;
             }
             Show(owner);
+            if (!documentationMode)
+                _ = UpdateShortcutsAsync();
+        }
+
+        async Task UpdateShortcutsAsync(Func<Task<bool>> action = null, string help = null)
+        {
+            if (updatingShortcuts)
+                return;
+
+            updatingShortcuts = true;
+            createDesktopShortcut.Enabled = pinToTaskbar.Enabled = pinToStart.Enabled = false;
+            try
+            {
+                bool completed = action == null || await TryShortcutOperationAsync(action);
+                bool desktopExists = await TryShortcutOperationAsync(() => Task.Run(AppShortcuts.DesktopShortcutExists));
+                bool taskbarPinned = await TryShortcutOperationAsync(AppShortcuts.IsTaskbarPinnedAsync);
+                bool startPinned = await TryShortcutOperationAsync(AppShortcuts.IsStartPinnedAsync);
+                if (IsDisposed || Disposing)
+                    return;
+
+                createDesktopShortcut.Enabled = !desktopExists;
+                pinToTaskbar.Enabled = !taskbarPinned;
+                pinToStart.Enabled = !startPinned;
+                if (!completed && Visible)
+                    ShowMessage(UiText.Translate(help, help), shortcutsGroup.Text, icon: MessageBoxIcon.Information);
+            }
+            finally
+            {
+                updatingShortcuts = false;
+            }
+        }
+
+        static async Task<bool> TryShortcutOperationAsync(Func<Task<bool>> operation)
+        {
+            try
+            {
+                return await operation();
+            }
+            catch (Exception error)
+            {
+                DiagnosticLog.Current.Write("WARNING", "Check or create application shortcut", error);
+                return false;
+            }
         }
 
         internal void ApplyPlacement(ProfileLayout layout)

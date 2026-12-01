@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Panorering, lutning och zoom</text>
   <text key="Window and streaming">Fönster och livesändning</text>
   <text key="Profile language">Profilspråk</text>
+  <text key="Shortcuts">Genvägar</text>
+  <text key="Create desktop shortcut">Skapa genväg på skrivbordet</text>
+  <text key="Pin to taskbar">Fäst i aktivitetsfältet</text>
+  <text key="Pin to Start menu">Fäst på Start-menyn</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows kunde inte skapa genvägen. Kontrollera skrivbordsmappen och försök igen.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Högerklicka på appikonen i aktivitetsfältet och välj Fäst i aktivitetsfältet.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Högerklicka på appen på Start-menyn och välj Fäst på Start. Om du använder en portabel version högerklickar du på programfilen i Utforskaren.</text>
   <text key="Issues">Fel och förslag</text>
   <text key="Diagnostic logs">Diagnostikloggar</text>
   <text key="Report a problem">Rapportera ett problem</text>

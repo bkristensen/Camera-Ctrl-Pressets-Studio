@@ -1,3 +1,17 @@
+# Unreleased
+
+## English
+
+- Added **Shortcuts** under **Settings → Application**. Create a desktop shortcut or ask Windows to pin Camera Control Studio to the taskbar or Start menu. If Windows cannot pin from the app, the buttons show manual steps.
+
+## Dansk
+
+- Tilføjet **Genveje** under **Indstillinger → Program**. Opret en genvej på skrivebordet, eller bed Windows om at fastgøre Camera Control Studio til proceslinjen eller Startmenuen. Hvis Windows afviser anmodningen, viser knapperne, hvordan du gør det manuelt.
+
+## Deutsch
+
+- **Verknüpfungen** stehen unter **Einstellungen → Anwendung** bereit. Erstellen Sie eine Desktopverknüpfung oder bitten Sie Windows, Camera Control Studio an die Taskleiste oder das Startmenü anzuheften. Wenn Windows das Anheften aus der App nicht zulässt, zeigen die Schaltflächen die manuellen Schritte.
+
 # 1.1.1
 
 - Added the BK developer logo beside the About tab credits. The layout keeps the guide button visible at the minimum window size and mirrors for right-to-left languages.

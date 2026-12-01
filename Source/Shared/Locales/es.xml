@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Paneo, inclinación y zoom</text>
   <text key="Window and streaming">Ventana y transmisión</text>
   <text key="Profile language">Idioma del perfil</text>
+  <text key="Shortcuts">Accesos directos</text>
+  <text key="Create desktop shortcut">Crear acceso directo en el escritorio</text>
+  <text key="Pin to taskbar">Anclar a la barra de tareas</text>
+  <text key="Pin to Start menu">Anclar al menú Inicio</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows no pudo crear el acceso directo. Comprueba la carpeta del escritorio y vuelve a intentarlo.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Haz clic con el botón derecho en el icono de la aplicación en la barra de tareas y elige Anclar a la barra de tareas.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Haz clic con el botón derecho en la aplicación en Inicio y elige Anclar a Inicio. Si usas una copia portátil, haz clic con el botón derecho en el archivo de la aplicación en el Explorador de archivos.</text>
   <text key="Issues">Incidencias</text>
   <text key="Diagnostic logs">Registros de diagnóstico</text>
   <text key="Report a problem">Informar de un problema</text>

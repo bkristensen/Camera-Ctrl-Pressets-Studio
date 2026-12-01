@@ -108,6 +108,16 @@ Ces réglages sont disponibles avant la connexion. Le pilote fixe la taille du p
 - **Toujours au premier plan**. Gardez la fenêtre principale au-dessus des autres applications. Désactivez l’option pour laisser une autre fenêtre la recouvrir.
 - **Langue du profil · Automatique**. Choisissez l’une des 15 langues. Automatique utilise la langue d’affichage de Windows si elle est disponible, sinon l’anglais. Redémarrez pour appliquer le choix. Chaque profil garde sa langue.
 
+#### Raccourcis
+
+Les raccourcis ouvrent Camera Control Studio et s’appliquent à tous les profils. Confirmez l’épinglage dans Windows. Si Windows ne peut pas épingler depuis l’application, suivez les étapes ci-dessous.
+
+![Application → Raccourcis · Créer un raccourci sur le Bureau · Épingler à la barre des tâches · Épingler au menu Démarrer](../images/screenshots/shortcuts/fr/application.png)
+
+- **Créer un raccourci sur le Bureau**
+- **Épingler à la barre des tâches**. Faites un clic droit sur l’icône de l’application dans la barre des tâches et choisissez Épingler à la barre des tâches.
+- **Épingler au menu Démarrer**. Faites un clic droit sur l’application dans Démarrer et choisissez Épingler au menu Démarrer. Pour une copie portable, faites un clic droit sur le fichier de l’application dans l’Explorateur de fichiers.
+
 ## Vidéo
 
 - **Charger les réglages d’image**. Connectez la caméra pour charger ses réglages d’image. Le bouton apparaît quand elle est déconnectée. Si le pilote ne fournit aucun réglage d’image, seul l’onglet du champ de vision reste.

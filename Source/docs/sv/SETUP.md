@@ -33,4 +33,14 @@ Lägg till en permanent förinställning under **Förinställningar** för att b
 
 Öppna **Inställningar → Program** och välj profilens språk. **Automatiskt** följer språket i Windows när appen stöder det. Starta om appen för att byta språk. Klicka på **?** för att öppna guiderna.
 
+**Program → Genvägar**
+
+Genvägarna öppnar Camera Control Studio och gäller för alla profiler. Bekräfta i Windows när du fäster appen. Följ stegen nedan om det inte går att fästa från appen.
+
+![Program → Genvägar · Skapa genväg på skrivbordet · Fäst i aktivitetsfältet · Fäst på Start-menyn](../images/screenshots/shortcuts/sv/application.png)
+
+- **Skapa genväg på skrivbordet**
+- **Fäst i aktivitetsfältet**. Högerklicka på appikonen i aktivitetsfältet och välj Fäst i aktivitetsfältet.
+- **Fäst på Start-menyn**. Högerklicka på appen på Start-menyn och välj Fäst på Start. Om du använder en portabel version högerklickar du på programfilen i Utforskaren.
+
 [Daglig användning](DAILY-USE.md) · [Felsökning](TROUBLESHOOTING.md) · [Guider](USER-GUIDES.md)

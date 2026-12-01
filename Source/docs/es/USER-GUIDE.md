@@ -85,7 +85,7 @@ Pulsa **?** para abrir la ayuda. Pasa el cursor sobre un botón para ver qué ha
 
    ![Pestaña Movimiento con los pasos y el tiempo de transición](../images/screenshots/1.0.1/es/settings.png)
 
-   ![Pestaña Aplicación con la confirmación de transmisión y el idioma del perfil](../images/screenshots/1.0.1/es/application.png)
+   ![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/shortcuts/es/application.png)
 
 6. Arrastra el separador vertical para cambiar el ancho de ambas zonas. La configuración está cerrada al arrancar. Cambia el idioma en **Configuración → Aplicación → Idioma del perfil** y reinicia la aplicación. Sitúa el cursor sobre los botones pequeños para ver su función.
 

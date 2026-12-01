@@ -1153,7 +1153,7 @@
     <value>0</value>
   </data>
   <data name="applicationFields.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="windowGroup" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="languageGroup" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,114,Absolute,61" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="windowGroup" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="languageGroup" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="shortcutsGroup" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,114,Absolute,61,Absolute,137" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="applicationScroll.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
@@ -1210,10 +1210,10 @@
     <value>4, 4, 4, 4</value>
   </data>
   <data name="applicationFields.RowCount" type="System.Int32, mscorlib">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="applicationFields.Size" type="System.Drawing.Size, System.Drawing">
-    <value>504, 183</value>
+    <value>504, 320</value>
   </data>
   <data name="applicationFields.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>

@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">پین، ٹلٹ اور زوم</text>
   <text key="Window and streaming">ونڈو اور اسٹریمنگ</text>
   <text key="Profile language">پروفائل کی زبان</text>
+  <text key="Shortcuts">شارٹ کٹس</text>
+  <text key="Create desktop shortcut">ڈیسک ٹاپ پر شارٹ کٹ بنائیں</text>
+  <text key="Pin to taskbar">ٹاسک بار پر پن کریں</text>
+  <text key="Pin to Start menu">اسٹارٹ مینو میں پن کریں</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows شارٹ کٹ نہیں بنا سکا۔ ڈیسک ٹاپ فولڈر چیک کریں اور دوبارہ کوشش کریں۔</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">ٹاسک بار پر ایپ کے آئیکن پر دایاں کلک کریں اور ٹاسک بار پر پن کرنے کا اختیار چنیں۔</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">اسٹارٹ میں ایپ پر دایاں کلک کریں اور اسٹارٹ پر پن کرنے کا اختیار چنیں۔ پورٹیبل ورژن کے لیے فائل ایکسپلورر میں ایپ کی فائل پر دایاں کلک کریں۔</text>
   <text key="Issues">مسائل</text>
   <text key="Diagnostic logs">تشخیصی لاگز</text>
   <text key="Report a problem">مسئلے کی رپورٹ کریں</text>

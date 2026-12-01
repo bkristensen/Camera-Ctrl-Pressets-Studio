@@ -177,6 +177,13 @@
   <text key="Pan, tilt and zoom">Panorering, vipning og zoom</text>
   <text key="Window and streaming">Vindue og streaming</text>
   <text key="Profile language">Profilsprog</text>
+  <text key="Shortcuts">Genveje</text>
+  <text key="Create desktop shortcut">Opret genvej på skrivebordet</text>
+  <text key="Pin to taskbar">Fastgør til proceslinjen</text>
+  <text key="Pin to Start menu">Fastgør til Startmenuen</text>
+  <text key="Windows could not create the desktop shortcut. Check the desktop folder and try again.">Windows kunne ikke oprette genvejen. Kontrollér skrivebordsmappen, og prøv igen.</text>
+  <text key="To pin manually, right-click the app icon on the taskbar and choose Pin to taskbar.">Højreklik på programmets ikon på proceslinjen, og vælg Fastgør til proceslinjen.</text>
+  <text key="To pin manually, right-click the app in Start and choose Pin to Start. For a portable copy, right-click the app file in File Explorer.">Højreklik på programmet i Start, og vælg Fastgør til Start. Bruger du en portabel kopi, så højreklik på programfilen i Stifinder.</text>
   <text key="Issues">Fejlrapport</text>
   <text key="Diagnostic logs">Diagnoselogfiler</text>
   <text key="Report a problem">Rapportér et problem</text>

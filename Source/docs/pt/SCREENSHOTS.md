@@ -1,6 +1,6 @@
 # Capturas de tela do aplicativo
 
-*Camera Control Studio 1.1.1*
+*Camera Control Studio*
 
 As capturas mostram o perfil Padrão, uma câmera de demonstração e posições de exemplo. O driver da câmera determina quais controles de vídeo estão disponíveis. Consulte os [guias do usuário](USER-GUIDES.md) para saber como configurar e usar o aplicativo.
 
@@ -10,7 +10,7 @@ As capturas mostram o perfil Padrão, uma câmera de demonstração e posições
 | [Janela principal com configurações abertas](../images/screenshots/1.1.1/pt/main-settings.png) | O painel de configurações ao lado dos controles da câmera e da lista de predefinições |
 | [Configurações → Panorâmica](../images/screenshots/1.1.1/pt/settings.png) | Etapas de panorâmica e inclinação, inversão de direção e opções de botão da câmera |
 | [Configurações → Zoom](../images/screenshots/1.1.1/pt/zoom.png) | Tamanho do passo para os botões de zoom |
-| [Configurações → Aplicativo](../images/screenshots/1.1.1/pt/application.png) | Confirmação de streaming, comportamento sempre atualizado e linguagem de perfil |
+| [Configurações → Aplicativo](../images/screenshots/shortcuts/pt/application.png) | Confirmação de streaming, comportamento sempre atualizado e linguagem de perfil · Atalhos |
 | [Vídeo antes de carregar os controles](../images/screenshots/1.1.1/pt/video.png) | Onde carregar os controles disponíveis no driver da câmera |
 | [Vídeo → Foco e exposição](../images/screenshots/1.1.1/pt/image.png) | Foco, exposição e ganho |
 | [Vídeo → Cor](../images/screenshots/1.1.1/pt/video-colour.png) | Matiz, gama, saturação e equilíbrio de branco |
