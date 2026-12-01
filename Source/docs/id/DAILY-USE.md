@@ -2,9 +2,9 @@
 
 # Penggunaan sehari-hari
 
-![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap.](../images/screenshots/1.1.1/id/app-quick-guide.png)
+![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap.](../images/screenshots/1.1.2/id/quick-guide.png)
 
-*Ditulis untuk Camera Control Studio 1.1.1.*
+*Ditulis untuk Camera Control Studio 1.1.2.*
 
 ![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunak
 
 Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
 
-![Roda arah dan penggeser zoom di samping daftar preset](../images/screenshots/1.1.1/id/main.png)
+![Roda arah dan penggeser zoom di samping daftar preset](../images/screenshots/1.1.2/id/main.png)
 
 ## Daftar isi
 
@@ -49,7 +49,7 @@ Hijau berarti driver melaporkan posisi yang disimpan dan FOV, jika disimpan. Per
 
 Gunakan panah dalam untuk gerakan normal dan panah luar untuk gerakan yang lebih besar. Panah diagonal menggerakkan kamera ke samping sekaligus ke atas atau ke bawah. Tahan panah agar kamera terus bergerak. Lepaskan untuk berhenti.
 
-![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/control%20wheel%20only.png)
+![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.2/id/main.png)
 
 ### Tombol kamera di tengah kemudi
 
@@ -101,6 +101,6 @@ Lihat [Setup](SETUP.md) untuk arah kamera, preset permanen, pengaturan gambar, p
 
 Jika kesalahan tak terduga menghentikan tindakan, tutup dialog dan coba lagi. Jika dialog menyatakan aplikasi akan ditutup, buka kembali aplikasi.
 
-![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.1/id/error-dialog.png)
+![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.2/id/error-dialog.png)
 
 **Tampilkan file log** memilih log diagnostik di File Explorer jika tersedia. **Laporkan di GitHub** menawarkan untuk menyimpan ZIP dukungan, lalu membuka templat laporan bug di GitHub. ZIP dapat berisi tangkapan layar dialog, log, pengaturan profil dan jendela, serta laporan sistem. Periksa ZIP lalu lampirkan sendiri ke draf.

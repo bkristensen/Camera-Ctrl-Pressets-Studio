@@ -1,6 +1,6 @@
 # Report or follow an issue
 
-*Written for Camera Control Studio 1.1.1.*
+*Written for Camera Control Studio 1.1.2.*
 
 [Troubleshooting](TROUBLESHOOTING.md)
 

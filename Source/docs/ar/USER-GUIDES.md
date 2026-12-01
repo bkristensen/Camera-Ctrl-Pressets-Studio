@@ -1,5 +1,7 @@
 # أدلة المستخدم Camera Control Studio
 
+*كُتب هذا الدليل للإصدار 1.1.2 من Camera Control Studio.*
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 ## ابدأ هنا

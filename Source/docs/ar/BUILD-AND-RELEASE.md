@@ -1,5 +1,7 @@
 # بناء وإطلاق Camera Control Studio
 
+*كُتب هذا الدليل للإصدار 1.1.2 من Camera Control Studio.*
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 قم بتشغيل الأوامر من الدليل الذي يحتوي على `Camera-Control-Pressets-Studio.sln`. استخدم Windows وPowerShell لبرنامج التثبيت واختبار Windows.

@@ -1,6 +1,6 @@
 # Solução de problemas
 
-*Guia escrito para Camera Control Studio 1.1.1.*
+*Guia escrito para Camera Control Studio 1.1.2.*
 
 Uma predefinição é um enquadramento salvo. O campo de visão indica quanto da cena a câmera consegue mostrar.
 
@@ -56,7 +56,7 @@ A câmera não aparece ou para de responder depois da suspensão.
 2. Revise as permissões da câmera no Windows. Abra e feche a prévia no aplicativo Câmera do Windows.
 3. Use um controle para reconectar após a suspensão. Se a câmera salva não aparecer, selecione-a pelo botão central. Por padrão, clique duas vezes no botão central para abrir a lista de câmeras.
 
-![Seletor de direção com o botão da câmera no centro](../images/screenshots/control%20wheel%20only.png)
+![Seletor de direção com o botão da câmera no centro](../images/screenshots/1.1.2/pt/main.png)
 
 **Verificação**\
 Confira o nome da câmera no rodapé e teste um controle na imagem ao vivo.

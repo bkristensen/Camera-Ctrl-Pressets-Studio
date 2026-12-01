@@ -6,9 +6,9 @@ Camera Control Studio moves and zooms a compatible camera on Windows. Save views
 
 Use your video app to see or record the picture. Camera Control Studio controls the camera through its Windows driver. The driver determines which controls you can use.
 
-![Main window with the camera arrows and zoom slider on the left and saved views on the right](docs/images/screenshots/1.1.1/en/main.png)
+![Main window with the camera arrows and zoom slider on the left and saved views on the right](docs/images/screenshots/1.1.2/en/main.png)
 
-**Source version 1.1.1.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
+**Source version 1.1.2.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
 
 | Language | Set up | Daily use |
 | --- | --- | --- |

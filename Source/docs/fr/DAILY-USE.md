@@ -2,9 +2,11 @@
 
 # Utilisation quotidienne
 
-![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/screenshots/1.1.1/fr/app-quick-guide.png)
+*Rédigé pour Camera Control Studio 1.1.2.*
 
-*Écrit pour Camera Control Studio 1.1.1.*
+![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/screenshots/1.1.2/fr/quick-guide.png)
+
+
 
 ![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/app-zoom-banner.png)
 
@@ -14,7 +16,7 @@ Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre a
 
 Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
 
-![Molette de direction et curseur de zoom à côté de la liste des préréglages](../images/screenshots/1.1.1/fr/main.png)
+![Molette de direction et curseur de zoom à côté de la liste des préréglages](../images/screenshots/1.1.2/fr/main.png)
 
 ## Sommaire
 
@@ -49,7 +51,7 @@ Vert signifie que le conducteur signale la position enregistrée et FOV, si elle
 
 Utilisez les flèches intérieures pour les déplacements normaux et les flèches extérieures pour les mouvements plus amples. Les flèches diagonales déplacent la caméra sur le côté et vers le haut ou le bas en même temps. Maintenez la flèche pour continuer. Relâchez-la pour arrêter.
 
-![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/control%20wheel%20only.png)
+![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/1.1.2/fr/main.png)
 
 ### Bouton caméra au centre de la roue
 
@@ -101,6 +103,6 @@ Voir [Setup](SETUP.md) pour la direction de la caméra, les préréglages perman
 
 Si une erreur inattendue bloque une action, fermez la boîte de dialogue et réessayez. Si elle annonce la fermeture de l’application, relancez-la.
 
-![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.1/fr/error-dialog.png)
+![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.2/fr/error-dialog.png)
 
 **Afficher le journal** sélectionne le journal de diagnostic dans l’Explorateur de fichiers s’il est disponible. **Signaler sur GitHub** propose d’enregistrer un ZIP de support, puis ouvre le modèle de rapport de bogue sur GitHub. Le ZIP peut contenir une capture de la boîte de dialogue, les journaux, les réglages du profil et de la fenêtre et un rapport système. Vérifiez le ZIP, puis joignez-le au brouillon.

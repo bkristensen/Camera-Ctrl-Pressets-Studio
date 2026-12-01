@@ -1,5 +1,7 @@
 # किसी समस्या की रिपोर्ट करें या उसका अनुसरण करें
 
+*यह गाइड Camera Control Studio 1.1.2 के लिए लिखी गई है।*
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 [समस्या निवारण](TROUBLESHOOTING.md)

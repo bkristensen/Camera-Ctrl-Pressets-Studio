@@ -2,9 +2,11 @@
 
 # Uso diário
 
-![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo.](../images/screenshots/1.1.1/pt/app-quick-guide.png)
+*Guia escrito para Camera Control Studio 1.1.2.*
 
-*Escrito para Camera Control Studio 1.1.1.*
+![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo.](../images/screenshots/1.1.2/pt/quick-guide.png)
+
+
 
 ![Camera Control Studio mostra o botão central como joystick e como as posições salvas mudam o enquadramento em uma videochamada](../images/app-zoom-banner.png)
 
@@ -14,7 +16,7 @@ Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplic
 
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
-![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.1/pt/main.png)
+![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.2/pt/main.png)
 
 ## Sumário
 
@@ -49,7 +51,7 @@ Verde significa que o driver informa a posição salva e FOV, se salva. Verifiqu
 
 Use as setas internas para movimentos normais e as externas para movimentos maiores. As setas diagonais movem a câmera para o lado e para cima ou para baixo ao mesmo tempo. Mantenha uma seta pressionada para continuar. Solte para parar.
 
-![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/control%20wheel%20only.png)
+![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/1.1.2/pt/main.png)
 
 ### Botão da câmera no centro da roda
 
@@ -101,6 +103,6 @@ Consulte [Setup](SETUP.md) para direção da câmera, predefinições permanente
 
 Se um erro inesperado interromper uma ação, feche a caixa e tente de novo. Se a mensagem indicar que o aplicativo será fechado, abra-o novamente.
 
-![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.1/pt/error-dialog.png)
+![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.2/pt/error-dialog.png)
 
 **Mostrar arquivo de log** seleciona o registro de diagnóstico no Explorador de Arquivos, quando disponível. **Relatar no GitHub** oferece a opção de salvar um ZIP de suporte e depois abre o modelo de relatório de erro no GitHub. O ZIP pode incluir uma captura da caixa de diálogo, logs, configurações de perfil e janela e um relatório do sistema. Revise o ZIP e anexe-o ao rascunho.

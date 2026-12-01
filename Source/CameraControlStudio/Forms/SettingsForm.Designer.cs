@@ -1752,7 +1752,9 @@ namespace CameraControlStudio
             // startupFov
             // 
             this.startupFov.AccessibleName = "Field of view at startup";
+            this.startupFov.BackColor = System.Drawing.Color.FromArgb(5, 40, 79);
             this.startupFov.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.startupFov.ForeColor = System.Drawing.Color.White;
             this.startupFov.IntegralHeight = false;
             this.startupFov.ItemHeight = 20;
             this.startupFov.Location = new System.Drawing.Point(72, 3);

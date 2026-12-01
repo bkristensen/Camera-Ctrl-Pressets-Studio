@@ -1,5 +1,7 @@
 # 翻译 Camera Control Studio
 
+*本指南适用于 Camera Control Studio 1.1.2。*
+
 *为Camera Control Studio 1.1.1.*编写
 
 ## 编辑现有语言

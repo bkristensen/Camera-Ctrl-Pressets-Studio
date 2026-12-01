@@ -1,6 +1,6 @@
 # Camera Control Studio guías de usuario
 
-*Escrito para Camera Control Studio 1.1.1.*
+*Escrita para Camera Control Studio 1.1.2.*
 
 ## Por dónde empezar
 

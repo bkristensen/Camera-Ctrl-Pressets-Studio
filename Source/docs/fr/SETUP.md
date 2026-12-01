@@ -2,7 +2,7 @@
 
 # Configurer l'application
 
-*Écrit pour Camera Control Studio 1.1.1.*
+*Rédigé pour Camera Control Studio 1.1.2.*
 
 [Dépannage](TROUBLESHOOTING.md)
 
@@ -54,11 +54,11 @@ Si la visionneuse de guide a besoin de WebView2, téléchargez le runtime depuis
 
 Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
 
-![Fenêtre de sélection avec la liste des caméras connectées](../images/screenshots/1.1.1/fr/camera-source.png)
+![Fenêtre de sélection avec la liste des caméras connectées](../images/screenshots/1.1.2/fr/camera-source.png)
 
 Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Les paramètres s’ouvrent dans une fenêtre séparée. Vous pouvez continuer à utiliser la fenêtre principale.
 
-![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/1.1.1/fr/main-settings.png)
+![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/1.1.2/fr/main-settings.png)
 
 Les sections suivent l’ordre des onglets. Un bouton grisé demande souvent de sélectionner un élément. Sous Vidéo, le pilote détermine les réglages visibles. Vérifiez le résultat dans votre application de capture.
 
@@ -112,7 +112,7 @@ Ces réglages sont disponibles avant la connexion. Le pilote fixe la taille du p
 
 Les raccourcis ouvrent Camera Control Studio et s’appliquent à tous les profils. Confirmez l’épinglage dans Windows. Si Windows ne peut pas épingler depuis l’application, suivez les étapes ci-dessous.
 
-![Application → Raccourcis · Créer un raccourci sur le Bureau · Épingler à la barre des tâches · Épingler au menu Démarrer](../images/screenshots/shortcuts/fr/application.png)
+![Application → Raccourcis · Créer un raccourci sur le Bureau · Épingler à la barre des tâches · Épingler au menu Démarrer](../images/screenshots/1.1.2/fr/application.png)
 
 - **Créer un raccourci sur le Bureau**
 - **Épingler à la barre des tâches**. Faites un clic droit sur l’icône de l’application dans la barre des tâches et choisissez Épingler à la barre des tâches.
@@ -165,7 +165,7 @@ Exemple sur une Brio à 65° au zoom minimal. Appuyer sur − peut passer à 78�
 
 ### Contact
 
-![Contact](../images/screenshots/1.1.1/fr/issues.png)
+![Contact](../images/screenshots/1.1.2/fr/issues.png)
 
 - **Signaler un problème**. Ouvrez le modèle de rapport de bug sur GitHub. Si une version plus récente existe, l’application propose de l’ouvrir d’abord. Si vous continuez, elle propose de créer un ZIP avant d’ouvrir le brouillon.
 - **Proposer une fonctionnalité**. Ouvrez le modèle de suggestion. Essayez d’abord une version plus récente si elle existe. La fonction y est peut-être déjà.
@@ -195,6 +195,6 @@ Fermez l’application et copiez `%LOCALAPPDATA%\CamPressets` pour faire une sau
 
 Si une erreur inattendue bloque une action, fermez la boîte de dialogue et réessayez. Si elle annonce la fermeture de l’application, relancez-la.
 
-![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.1/fr/error-dialog.png)
+![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.2/fr/error-dialog.png)
 
 **Afficher le journal** sélectionne le journal de diagnostic dans l’Explorateur de fichiers s’il est disponible. **Signaler sur GitHub** propose d’enregistrer un ZIP de support, puis ouvre le modèle de rapport de bogue sur GitHub. Le ZIP peut contenir une capture de la boîte de dialogue, les journaux, les réglages du profil et de la fenêtre et un rapport système. Vérifiez le ZIP, puis joignez-le au brouillon.

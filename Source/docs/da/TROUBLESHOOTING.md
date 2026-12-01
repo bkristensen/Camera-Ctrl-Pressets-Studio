@@ -1,6 +1,6 @@
 # Fejlfinding
 
-*Skrevet til Camera Control Studio 1.1.1.*
+*Skrevet til Camera Control Studio 1.1.2.*
 
 Appen kalder et gemt udsnit en position. Synsfelt er, hvor meget af scenen kameraet kan se.
 
@@ -56,7 +56,7 @@ Kameralisten er tom, det gemte kamera mangler, eller styringen virker ikke efter
 2. Kontrollér kameraadgangen i Windows. Test billedet i appen Kamera, og luk den bagefter.
 3. Brug en kameraknap til at oprette forbindelsen igen efter dvale. Åbn kildelisten med midterknappen, og vælg kameraet igen, hvis det gemte kamera mangler. Som standard skal du dobbeltklikke på midterknappen for at åbne kameralisten.
 
-![Kamerahjulet med knappen til valg af kamera i midten](../images/screenshots/control%20wheel%20only.png)
+![Kamerahjulet med knappen til valg af kamera i midten](../images/screenshots/1.1.2/da/main.png)
 
 **Kontrol**\
 Tjek, at det rigtige kamera står nederst, og at en understøttet knap ændrer det levende billede.

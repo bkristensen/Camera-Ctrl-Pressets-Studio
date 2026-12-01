@@ -1,6 +1,6 @@
 # Camera Control Studio user guides
 
-*Written for Camera Control Studio 1.1.1.*
+*Written for Camera Control Studio 1.1.2.*
 
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](images/app-zoom-banner.png)
 

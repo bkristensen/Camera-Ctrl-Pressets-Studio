@@ -2,9 +2,9 @@
 
 # Tägliche Nutzung
 
-![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung.](../images/screenshots/1.1.1/de/app-quick-guide.png)
+![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung.](../images/screenshots/1.1.2/de/quick-guide.png)
 
-*Geschrieben für Camera Control Studio 1.1.1.*
+*Geschrieben für Camera Control Studio 1.1.2.*
 
 ![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild u
 
 Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
 
-![Kamerarad und Zoomregler neben der Positionsliste](../images/screenshots/1.1.1/de/main.png)
+![Kamerarad und Zoomregler neben der Positionsliste](../images/screenshots/1.1.2/de/main.png)
 
 ## Inhaltsverzeichnis
 
@@ -49,7 +49,7 @@ Grün bedeutet, dass der Treiber die gespeicherte Position und gegebenenfalls da
 
 Nutze die inneren Pfeile für normale Bewegungen und die äußeren für größere Schritte. Die schrägen Pfeile bewegen die Kamera gleichzeitig seitlich und nach oben oder unten. Halte einen Pfeil gedrückt, um weiterzufahren. Lass ihn zum Anhalten los.
 
-![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/control%20wheel%20only.png)
+![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/1.1.2/de/main.png)
 
 ### Kamerataste in der Mitte des Kamerarads
 
@@ -101,6 +101,6 @@ Siehe [Einrichtung](SETUP.md) für Kamerarichtung, feste Positionen, Bildeinstel
 
 Wenn ein unerwarteter Fehler einen Vorgang stoppt, schließe den Dialog und versuche es erneut. Wenn der Dialog das Ende der App ankündigt, starte sie neu.
 
-![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.1/de/error-dialog.png)
+![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.2/de/error-dialog.png)
 
 **Protokolldatei anzeigen** markiert das Diagnoseprotokoll im Datei-Explorer, sofern es vorhanden ist. **Auf GitHub melden** bietet an, eine Support-ZIP zu speichern, und öffnet dann die Fehlervorlage auf GitHub. Die ZIP-Datei kann ein Bildschirmfoto des Dialogs, Protokolle, Profil- und Fenstereinstellungen sowie einen Systembericht enthalten. Prüfe die Datei und hänge sie selbst an den Entwurf an.

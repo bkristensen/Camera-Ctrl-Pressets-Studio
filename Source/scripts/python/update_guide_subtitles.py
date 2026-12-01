@@ -11,32 +11,51 @@ LABELS = {
     "de": "Geschrieben für Camera Control Studio {0}.",
     "en": "Written for Camera Control Studio {0}.",
     "es": "Escrita para Camera Control Studio {0}.",
+    "fi": "Kirjoitettu Camera Control Studion versiolle {0}.",
     "fr": "Rédigé pour Camera Control Studio {0}.",
     "hi": "यह गाइड Camera Control Studio {0} के लिए लिखी गई है।",
     "id": "Ditulis untuk Camera Control Studio {0}.",
+    "nb": "Skrevet for Camera Control Studio {0}.",
     "pt": "Guia escrito para Camera Control Studio {0}.",
+    "sv": "Skriven för Camera Control Studio {0}.",
     "ur": "یہ رہنما Camera Control Studio {0} کے لیے لکھا گیا ہے۔",
     "zh": "本指南适用于 Camera Control Studio {0}。",
 }
+OLDER_LABELS = {
+    "es": "Escrito para Camera Control Studio {0}.",
+    "fr": "Écrit pour Camera Control Studio {0}.",
+    "pt": "Escrito para Camera Control Studio {0}.",
+}
 GUIDE_NAMES = {
-    "SETUP.md", "DAILY-USE.md", "USER-GUIDE.md", "TROUBLESHOOTING.md",
+    "SETUP.md", "DAILY-USE.md", "USER-GUIDE.md", "USER-GUIDES.md", "TROUBLESHOOTING.md",
+    "Report a bug.md", "Request a feature.md",
     "DEVELOPMENT.md", "BUILD-AND-RELEASE.md", "TRANSLATIONS.md", "GITHUB.md", "ISSUES.md",
 }
 VERSION = r"[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?"
 TITLE = re.compile(br"(?m)^(?:\xef\xbb\xbf)?# [^\r\n]+\r?\n")
 
 
-def guide_subtitle(data, label, version):
+def guide_subtitle(data, language, version):
     newline = b"\r\n" if b"\r\n" in data else b"\n"
     title = TITLE.search(data)
     if title is None:
         raise ValueError("The guide has no Markdown title.")
+    label = LABELS[language]
     subtitle = ("*" + label.format(version) + "*").encode("utf-8")
     after_title = data[title.end():]
-    old_label = re.escape(("*" + label + "*").encode("utf-8")).replace(br"\{0\}", VERSION.encode())
-    existing = re.match(re.escape(newline) + old_label + re.escape(newline), after_title)
+    labels = [label, OLDER_LABELS.get(language, label)]
+    versions = [
+        re.escape(("*" + text + "*").encode("utf-8")).replace(br"\{0\}", VERSION.encode())
+        for text in dict.fromkeys(labels)
+    ]
+    pattern = re.compile(br"(?m)^(?:" + b"|".join(versions) + br")(?=\r?$)")
+    existing = pattern.search(after_title)
     if existing:
-        after_title = after_title[existing.end():]
+        remainder = pattern.sub(b"", after_title[existing.end():])
+        prefix = remainder[:len(remainder) - len(remainder.lstrip(b"\r\n"))]
+        if prefix.count(b"\n") > 2:
+            remainder = newline * 2 + remainder[len(prefix):]
+        return data[:title.end() + existing.start()] + subtitle + remainder
     return data[:title.end()] + newline + subtitle + newline + after_title
 
 
@@ -67,7 +86,7 @@ def main():
     for path in selected:
         content = path.read_bytes()
         try:
-            updated = guide_subtitle(content, LABELS[guides[path]], version)
+            updated = guide_subtitle(content, guides[path], version)
         except ValueError as error:
             parser.error(f"{path.relative_to(docs)}. {error}")
         if updated == content:

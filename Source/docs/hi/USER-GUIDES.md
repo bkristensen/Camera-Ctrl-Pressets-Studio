@@ -1,5 +1,7 @@
 # Camera Control Studio उपयोगकर्ता मार्गदर्शिकाएँ
 
+*यह गाइड Camera Control Studio 1.1.2 के लिए लिखी गई है।*
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 ## यहाँ से शुरू करें

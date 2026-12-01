@@ -1,5 +1,7 @@
 # 请求新功能
 
+*本指南适用于 Camera Control Studio 1.1.2。*
+
 *为Camera Control Studio 1.1.1.*编写
 
 1. 点击底部的齿轮按钮打开设置。 选择 **联系与关于 → 联系 → 请求新功能**。
@@ -8,7 +10,7 @@
 
 指南查看器也提供相同的 GitHub 按钮。
 
-![联系选项卡上的 GitHub 按钮和支持 ZIP 按钮](../images/screenshots/1.1.1/zh/issues.png)
+![联系选项卡上的 GitHub 按钮和支持 ZIP 按钮](../images/screenshots/1.1.2/zh/issues.png)
 
 ## 附上示例
 

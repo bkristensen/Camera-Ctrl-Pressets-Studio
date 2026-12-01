@@ -1,16 +1,25 @@
-# Unreleased
+# 1.1.2
 
 ## English
 
 - Added **Shortcuts** under **Settings → Application**. Create a desktop shortcut or ask Windows to pin Camera Control Studio to the taskbar or Start menu. If Windows cannot pin from the app, the buttons show manual steps.
+- Updated the Settings and guide viewer layouts. The guide now fills its pane when resized. The field-of-view list matches the other lists in Settings.
+- Added Norwegian Bokmål, Swedish and Finnish to the app and Store package. Completed their user guides and refreshed the demo screenshots across all 15 languages.
+- Updated app artwork, Store QR links and the quick-start illustrations.
 
 ## Dansk
 
 - Tilføjet **Genveje** under **Indstillinger → Program**. Opret en genvej på skrivebordet, eller bed Windows om at fastgøre Camera Control Studio til proceslinjen eller Startmenuen. Hvis Windows afviser anmodningen, viser knapperne, hvordan du gør det manuelt.
+- Opdateret layoutet i Indstillinger og guideviseren. Vejledningen fylder nu sin rude, når vinduet ændrer størrelse. Synsfeltlisten matcher de andre lister i Indstillinger.
+- Tilføjet norsk bokmål, svensk og finsk til programmet og Store-pakken. Færdiggjort deres brugervejledninger og opdateret demoskærmbillederne på alle 15 sprog.
+- Opdateret programgrafik, QR-links til Store og illustrationer til hurtig start.
 
 ## Deutsch
 
 - **Verknüpfungen** stehen unter **Einstellungen → Anwendung** bereit. Erstellen Sie eine Desktopverknüpfung oder bitten Sie Windows, Camera Control Studio an die Taskleiste oder das Startmenü anzuheften. Wenn Windows das Anheften aus der App nicht zulässt, zeigen die Schaltflächen die manuellen Schritte.
+- Einstellungen und Handbuchansicht haben ein neues Layout. Beim Ändern der Fenstergröße füllt das Handbuch den verfügbaren Bereich. Die Sichtfeldliste passt zu den anderen Listen in den Einstellungen.
+- Bokmål, Schwedisch und Finnisch sind in der App und im Store-Paket verfügbar. Die Handbücher dieser Sprachen sind vollständig. Die Demo-Screenshots wurden in allen 15 Sprachen erneuert.
+- App-Grafiken, QR-Links zum Store und Abbildungen für den Einstieg wurden aktualisiert.
 
 # 1.1.1
 

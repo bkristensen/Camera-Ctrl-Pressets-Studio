@@ -2,9 +2,9 @@
 
 # Daily use
 
-![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide.](../images/screenshots/1.1.1/en/app-quick-guide.png)
+![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide.](../images/screenshots/1.1.2/en/quick-guide.png)
 
-*Written for Camera Control Studio 1.1.1.*
+*Written for Camera Control Studio 1.1.2.*
 
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Use Camera Control Studio to move and zoom your camera. Use your meeting or vide
 
 Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
 
-![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.1/en/main.png)
+![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.2/en/main.png)
 
 ## Contents
 
@@ -49,7 +49,7 @@ Green means the driver reports the saved position and FOV, if saved. Check the p
 
 Use the inner arrows for normal moves. Use the outer arrows for larger moves. The diagonal arrows move the camera sideways and up or down at the same time. Hold an arrow to keep moving, then release it to stop.
 
-![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/control%20wheel%20only.png)
+![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/1.1.2/en/main.png)
 
 ### Camera button in the centre of the wheel
 
@@ -101,6 +101,6 @@ See [Setup](SETUP.md) for camera direction, permanent presets, image settings, p
 
 Close the dialog and try again if an unexpected error stops an action. If the dialog says the app will close, open it again.
 
-![Error dialog with buttons to report the issue, find the log and close](../images/screenshots/1.1.1/en/error-dialog.png)
+![Error dialog with buttons to report the issue, find the log and close](../images/screenshots/1.1.2/en/error-dialog.png)
 
 **Show log file** selects the diagnostic log in File Explorer if a log is available. **Report on GitHub** offers to save a support ZIP, then opens GitHub’s bug template. The ZIP can include a screenshot of the dialog, logs, profile and window settings, and a system report. Review it and attach it to the draft yourself.

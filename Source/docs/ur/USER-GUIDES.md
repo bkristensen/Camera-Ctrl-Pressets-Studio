@@ -1,5 +1,7 @@
 # Camera Control Studio صارف کے رہنما
 
+*یہ رہنما Camera Control Studio 1.1.2 کے لیے لکھا گیا ہے۔*
+
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
 ## یہاں سے شروع کریں

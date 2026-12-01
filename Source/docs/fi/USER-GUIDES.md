@@ -1,5 +1,7 @@
 # Käyttöoppaat
 
+*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+
 Valitse opas alta. Avaa oppaat sovelluksen **?**-painikkeella. Voit vaihtaa kielen opasikkunassa.
 
 - [Aloita tästä](SETUP.md)

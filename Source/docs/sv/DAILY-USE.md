@@ -1,27 +1,52 @@
 # Daglig användning
 
-![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden.](../images/screenshots/1.1.1/sv/app-quick-guide.png)
+*Skriven för Camera Control Studio 1.1.2.*
 
-Öppna videoappen och välj kameran. Titta på bilden i videoappen när du styr kameran här.
+Rikta kameran och zooma i Camera Control Studio. Se eller spela in bilden i videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna.
 
-![Riktningshjul och zoomreglage bredvid de sparade bildutsnitten](../images/screenshots/1.1.1/sv/main.png)
+Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden medan du flyttar kameran.
 
-## Innehåll
+![Riktningshjul, zoom och sparade utsnitt](../images/screenshots/1.1.2/sv/main.png)
 
-- [Flytta kameran](#flytta-kameran)
-- [Spara ett utsnitt](#spara-ett-utsnitt)
-- [Återgå till ett utsnitt](#återgå-till-ett-utsnitt)
+## Använd en förinställning
 
-## Flytta kameran
+Klicka på ▶, dubbelklicka på namnet eller markera raden och tryck på Enter.
 
-Använd de inre pilarna för normala rörelser och de yttre för större rörelser. Håll en pil nedtryckt för att fortsätta. Släpp den för att stanna. Zooma med förstoringsglasen eller reglaget. Välj **Hela bilden** under Zooma ut för att återgå till kamerans bredaste utsnitt.
+| Färg | Betydelse |
+| --- | --- |
+| Gul | Kameran rör sig mot den sparade positionen. |
+| Grön | Drivrutinen bekräftar positionen och det eventuellt sparade synfältet. |
+| Blå | Förinställningen är inte aktiv. |
 
-## Spara ett utsnitt
+Kontrollera bilden i strömmen. Om drivrutinen inte bekräftar i tid blir raden blå. Läs statusmeddelandet längst ned.
 
-Klicka på **+** ovanför listan och ge utsnittet ett namn. Det försvinner när du stänger appen. Om du vill behålla det lägger du till det under **Inställningar → Förinställningar**.
+## Finjustera utsnittet
 
-## Återgå till ett utsnitt
+Använd inre pilar för vanliga steg och yttre pilar för större steg. Diagonalpilarna flyttar kameran åt sidan och upp eller ned samtidigt. Håll ned pilen för att fortsätta, och släpp för att stanna. En riktning stannar vid drivrutinens gräns.
 
-Klicka på **▶** bredvid namnet. Gult betyder att kameran flyttas. Grönt betyder att kamerans drivrutin rapporterar att den sparade positionen har nåtts. Kontrollera bilden i videoappen. Om du flyttar kameran manuellt avbryts övergången.
+- **Kameraknappen**. Dubbelklicka för att välja kamera. Håll ned och dra åt sidan för att panorera eller upp och ned för att luta. Dra längre för att öka hastigheten till upp till dubbel snabb hastighet. Släpp knappen eller dra tillbaka till startpunkten för att stanna. Ändra beteendet under **Inställningar → Panorering**.
+- **Zoom**. Tryck på förstoringsglasen eller håll ned för att upprepa. Dra reglaget för att välja zoom direkt.
+- **Full bild**. Klicka på ramknappen under Zooma ut. Kameran väljer minsta zoom och bredaste tillgängliga vinkel. Fönstret behåller sin storlek.
+- **Tangentbord**. Använd piltangenterna när hjulet har fokus. Håll Ctrl för fin rörelse eller Shift för snabb rörelse. Tryck på Esc för att stoppa panorering.
 
-[Kom igång](SETUP.md) · [Felsökning](TROUBLESHOOTING.md) · [Guider](USER-GUIDES.md)
+Manuell panorering, lutning eller zoom avbryter övergången och rensar den aktiva färgen. [Synfält](SETUP.md#ställ-in-synfältet)
+
+![Markerade reglage för rörelse, zoom, förinställningar och hjälp](../images/screenshots/1.1.2/sv/quick-guide.png)
+
+## Spara ett tillfälligt utsnitt
+
+Klicka på **+** ovanför listan. Ange ett namn och spara. Utsnittet visas utan ikon under permanenta rader och gäller aktiv kamera och profil under sessionen. Markera en tillfällig rad och klicka på **×** för att ta bort den. Skapa ett permanent utsnitt under **Inställningar → Förinställningar** för att använda det senare. Permanenta rader går inte att ändra i huvudlistan.
+
+## Avsluta och få hjälp
+
+Klicka på **?** för hjälp eller håll pekaren över en knapp för att se vad den gör. Läs statusmeddelandet om ett reglage inte fungerar. Kameran kanske saknar stöd eller är otillgänglig. Stäng appen som vanligt. Den minns aktiv profil och fönsterlayout.
+
+Rapportera problem eller föreslå funktioner under **Kontakt och om → Kontakt**. Installationsguiden täcker riktning, permanenta utsnitt, bildreglage, profiler och rörelsesteg.
+
+## Felmeddelande
+
+Stäng dialogen och försök igen. Öppna appen igen om den avslutas. Visa loggen i Utforskaren eller rapportera på GitHub. Appen kan spara ett supportpaket med dialogbild, loggar, profil- och fönsterdata samt systemrapport. Granska paketet innan du bifogar det.
+
+![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.2/sv/error-dialog.png)
+
+[Installation](SETUP.md) · [Felsökning](TROUBLESHOOTING.md)

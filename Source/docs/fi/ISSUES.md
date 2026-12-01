@@ -1,5 +1,7 @@
 # Virheet ja ehdotukset
 
+*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+
 [Ilmoita virheestä](Report%20a%20bug.md)
 
 [Ehdota ominaisuutta](Request%20a%20feature.md)

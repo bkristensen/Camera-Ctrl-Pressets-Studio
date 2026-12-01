@@ -374,10 +374,9 @@ namespace CameraControlStudio
             // page
             // 
             this.page.AllowExternalDrop = false;
-            this.page.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.page.CreationProperties = null;
             this.page.DefaultBackgroundColor = System.Drawing.Color.White;
+            this.page.Dock = System.Windows.Forms.DockStyle.Fill;
             this.page.Location = new System.Drawing.Point(278, 3);
             this.page.Name = "page";
             this.page.Size = new System.Drawing.Size(766, 830);

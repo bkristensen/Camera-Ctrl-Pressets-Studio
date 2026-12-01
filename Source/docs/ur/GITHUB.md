@@ -1,5 +1,7 @@
 # Camera Control Studio GitHub پر
 
+*یہ رہنما Camera Control Studio 1.1.2 کے لیے لکھا گیا ہے۔*
+
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
 کھولیں۔ [GitHub پر پروجیکٹ](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) کوڈ، گائیڈز، ریلیزز اور عوامی رپورٹس کو پڑھنے کے لیے۔ پوسٹ کرنے یا تبدیلی تجویز کرنے کے لیے سائن ان کریں۔

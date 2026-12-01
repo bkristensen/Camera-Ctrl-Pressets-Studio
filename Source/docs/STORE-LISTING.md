@@ -1,10 +1,10 @@
 # Microsoft Store listing · Camera Control Studio
 
-*Copy for version 1.1.1.*
+*Copy for version 1.1.2.*
 
 Copy the fields for the matching language into Partner Center. Each keyword line uses tabs to separate entries. Product features go in one at a time.
 
-For the first Store submission, leave **What's new in this version** blank in Partner Center. The 1.1.1 text below records the changes from the previous release. For later submissions, describe changes since the last version published in the Store.
+The release notes below describe the changes since the 1.1.1 Store release.
 
 At each release, update the version and **What's new in this version** in all 15 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
 
@@ -22,7 +22,7 @@ The app has been tested with a range of webcams, including models similar to the
 
 ### What's new in this version
 
-Added the BK developer logo to Settings → Contact & About → About. Updated the guide banner and refreshed the screenshots in all 12 languages.
+In Settings, create a desktop shortcut or ask Windows to pin the app to the taskbar or Start menu. Settings and the guide viewer have an updated layout. Norwegian Bokmål, Swedish and Finnish are now available with full user guides.
 
 ### Product features
 
@@ -68,7 +68,7 @@ Programmet er testet med forskellige webcams i stil med Logitech Brio med mere.
 
 ### What's new in this version
 
-BK-logoet vises nu under Indstillinger → Kontakt & Om → Om. Guiderne har fået et nyt banner og nye skærmbilleder på alle 12 sprog.
+Opret en skrivebordsgenvej i Indstillinger, eller bed Windows om at fastgøre programmet til proceslinjen eller Startmenuen. Indstillinger og guideviseren har fået et nyt layout. Norsk bokmål, svensk og finsk er nu tilgængelige med komplette brugervejledninger.
 
 ### Product features
 
@@ -114,7 +114,7 @@ Die App wurde mit verschiedenen Webcams getestet, darunter Modelle, die der Logi
 
 ### What's new in this version
 
-Das BK-Logo steht jetzt unter Einstellungen → Kontakt & Info → Info. Die Anleitungen haben ein neues Banner und neue Screenshots in allen 12 Sprachen.
+Erstellen Sie in den Einstellungen eine Desktopverknüpfung oder bitten Sie Windows, die App an die Taskleiste oder das Startmenü anzuheften. Einstellungen und Handbuchansicht haben ein neues Layout. Vollständige Handbücher sind jetzt auch auf Bokmål, Schwedisch und Finnisch verfügbar.
 
 ### Product features
 
@@ -160,7 +160,7 @@ La aplicación se ha probado con varias cámaras web, incluidos modelos similare
 
 ### What's new in this version
 
-El logotipo BK aparece en Configuración → Contacto y acerca de → Acerca de. Las guías tienen una nueva imagen de portada y capturas actualizadas en los 12 idiomas.
+Crea un acceso directo en el escritorio desde Configuración o pide a Windows que ancle la aplicación a la barra de tareas o al menú Inicio. Configuración y el visor de guías tienen un diseño nuevo. Hay guías completas en noruego bokmål, sueco y finlandés.
 
 ### Product features
 
@@ -206,7 +206,7 @@ L’application a été testée avec plusieurs webcams, dont des modèles simila
 
 ### What's new in this version
 
-Le logo BK apparaît dans Paramètres → Contact et à propos → À propos. Les guides ont une nouvelle illustration et des captures à jour dans les 12 langues.
+Créez un raccourci sur le Bureau depuis les paramètres ou demandez à Windows d’épingler l’application à la barre des tâches ou au menu Démarrer. Les paramètres et la visionneuse ont une nouvelle présentation. Les guides sont disponibles en norvégien bokmål, en suédois et en finnois.
 
 ### Product features
 
@@ -252,7 +252,7 @@ O aplicativo foi testado com várias webcams, incluindo modelos semelhantes à L
 
 ### What's new in this version
 
-O logotipo BK agora aparece na aba Sobre, nas configurações. Os guias têm um novo banner e capturas de tela atualizadas nos 12 idiomas.
+Crie um atalho na área de trabalho nas configurações ou peça ao Windows para fixar o aplicativo na barra de tarefas ou no menu Iniciar. As configurações e o visualizador de guias têm um novo layout. Há guias completos em norueguês bokmål, sueco e finlandês.
 
 ### Product features
 
@@ -298,7 +298,7 @@ Aplikasi ini telah diuji dengan berbagai webcam, termasuk model yang serupa deng
 
 ### What's new in this version
 
-Logo BK kini muncul di tab Tentang dalam Pengaturan. Panduan memiliki banner baru dan tangkapan layar terbaru dalam 12 bahasa.
+Buat pintasan desktop dari Pengaturan atau minta Windows menyematkan aplikasi ke bilah tugas atau menu Mulai. Pengaturan dan penampil panduan memiliki tata letak baru. Panduan lengkap tersedia dalam bahasa Norwegia Bokmål, Swedia, dan Finlandia.
 
 ### Product features
 
@@ -344,7 +344,7 @@ Brian Kristensen
 
 ### What's new in this version
 
-设置中的“关于”页新增 BK 开发者标志。全部 12 种语言的指南都更新了横幅和截图。
+在设置中创建桌面快捷方式，或请求 Windows 将应用固定到任务栏或开始菜单。设置和指南查看器采用了新布局。现已提供挪威语书面语、瑞典语和芬兰语的完整指南。
 
 ### Product features
 
@@ -390,7 +390,7 @@ Camera Control Studio को अपने मीटिंग या स्ट्
 
 ### What's new in this version
 
-सेटिंग्स में परिचय टैब पर अब डेवलपर का BK लोगो दिखता है। सभी 12 भाषाओं में गाइड का बैनर और स्क्रीनशॉट अपडेट किए गए हैं।
+सेटिंग्स में डेस्कटॉप शॉर्टकट बनाएँ या Windows से ऐप को टास्कबार या स्टार्ट मेनू पर पिन करने के लिए कहें। सेटिंग्स और गाइड व्यूअर का लेआउट नया है। नॉर्वेजियन बोकमोल, स्वीडिश और फ़िनिश में पूरे गाइड उपलब्ध हैं।
 
 ### Product features
 
@@ -436,7 +436,7 @@ Brian Kristensen
 
 ### What's new in this version
 
-সেটিংসের পরিচিতি ট্যাবে এখন ডেভেলপারের BK লোগো দেখা যায়। সব ১২টি ভাষার গাইডে নতুন ব্যানার ও স্ক্রিনশট রয়েছে।
+সেটিংস থেকে ডেস্কটপ শর্টকাট তৈরি করুন বা Windows-কে অ্যাপটি টাস্কবারে বা স্টার্ট মেনুতে পিন করতে বলুন। সেটিংস ও গাইড ভিউয়ারের বিন্যাস বদলেছে। নরওয়েজীয় বোকমল, সুইডিশ ও ফিনিশ ভাষায় পূর্ণ নির্দেশিকা আছে।
 
 ### Product features
 
@@ -482,7 +482,7 @@ Brian Kristensen
 
 ### What's new in this version
 
-يظهر شعار المطوّر BK الآن في علامة «حول» ضمن الإعدادات. حُدّثت صورة الغلاف ولقطات الشاشة في الأدلة بجميع اللغات الـ12.
+أنشئ اختصارًا على سطح المكتب من الإعدادات، أو اطلب من Windows تثبيت التطبيق على شريط المهام أو في قائمة ابدأ. حُدّث تخطيط الإعدادات وعارض الأدلة. تتوفر أدلة كاملة بالنرويجية بوكمال والسويدية والفنلندية.
 
 ### Product features
 
@@ -528,7 +528,7 @@ Camera Control Studio کو اپنی میٹنگ یا نشریات کی ایپ ک�
 
 ### What's new in this version
 
-ترتیبات میں تعارف کے ٹیب پر اب ڈویلپر کا BK لوگو دکھائی دیتا ہے۔ تمام 12 زبانوں کی گائیڈز میں نیا بینر اور نئے اسکرین شاٹس ہیں۔
+ترتیبات سے ڈیسک ٹاپ شارٹ کٹ بنائیں، یا Windows سے ایپ کو ٹاسک بار یا اسٹارٹ مینو میں پن کرنے کو کہیں۔ ترتیبات اور رہنما دیکھنے والی ونڈو کی ترتیب بہتر کی گئی ہے۔ نارویجیئن بوک مول، سویڈش اور فِنش میں مکمل رہنما دستیاب ہیں۔
 
 ### Product features
 
@@ -572,7 +572,7 @@ Vis eller ta opp bildet i Zoom Workplace eller i videoappen du foretrekker. Lagr
 
 ### What's new in this version
 
-Innstillingene for automatisk panorering, zoom og video er flyttet. Velg Fullt bilde for å få kameraets bredeste utsnitt. Appen og veiledningene er nå tilgjengelige på norsk bokmål, svensk og finsk.
+Opprett en skrivebordssnarvei i innstillingene, eller be Windows feste appen til oppgavelinjen eller Start. Innstillingene og veiledningsvinduet har ny utforming. Norsk bokmål, svensk og finsk har fullstendige brukerveiledninger.
 
 ### Product features
 
@@ -628,7 +628,7 @@ Visa eller spela in bilden i Zoom Workplace eller din vanliga videoapp. Spara eg
 
 ### What's new in this version
 
-Inställningarna för automatisk panorering, zoom och video har flyttats. Välj Hela bilden för att återgå till kamerans bredaste utsnitt. Appen och guiderna finns nu även på norskt bokmål, svenska och finska.
+Skapa en skrivbordsgenväg i inställningarna eller be Windows fästa appen i aktivitetsfältet eller på Start-menyn. Inställningarna och guidevisaren har ny layout. Norskt bokmål, svenska och finska har fullständiga guider.
 
 ### Product features
 
@@ -684,7 +684,7 @@ Näytä tai tallenna kuva Zoom Workplacessa tai tavallisesti käyttämässäsi v
 
 ### What's new in this version
 
-Automaattisen käännön, zoomauksen ja videon asetukset on järjestetty uudelleen. Valitse Koko kuva, jos haluat kameran laajimman rajauksen. Sovellus ja oppaat ovat nyt saatavilla myös norjaksi (bokmål), ruotsiksi ja suomeksi.
+Luo työpöydän pikakuvake asetuksissa tai pyydä Windowsia kiinnittämään sovellus tehtäväpalkkiin tai aloitusvalikkoon. Asetuksissa ja opasnäkymässä on uusi asettelu. Kattavat oppaat ovat saatavilla norjan bokmålilla, ruotsiksi ja suomeksi.
 
 ### Product features
 

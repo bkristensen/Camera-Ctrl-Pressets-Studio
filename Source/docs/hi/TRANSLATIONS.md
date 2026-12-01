@@ -1,5 +1,7 @@
 # Camera Control Studio का अनुवाद करें
 
+*यह गाइड Camera Control Studio 1.1.2 के लिए लिखी गई है।*
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 ## किसी मौजूदा भाषा को संपादित करें

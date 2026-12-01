@@ -1,5 +1,7 @@
 # Camera Control Studio बनाएं और रिलीज़ करें
 
+*यह गाइड Camera Control Studio 1.1.2 के लिए लिखी गई है।*
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 उस निर्देशिका से कमांड चलाएँ जिसमें `Camera-Control-Pressets-Studio.sln` है। इंस्टॉलर और विंडोज़ परीक्षण के लिए विंडोज़ और PowerShell का उपयोग करें।

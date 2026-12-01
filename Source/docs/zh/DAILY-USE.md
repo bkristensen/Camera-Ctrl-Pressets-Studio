@@ -2,7 +2,9 @@
 
 # 日常使用
 
-![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/screenshots/1.1.1/zh/app-quick-guide.png)
+*本指南适用于 Camera Control Studio 1.1.2。*
+
+![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/screenshots/1.1.2/zh/quick-guide.png)
 
 *为Camera Control Studio 1.1.1.*编写
 
@@ -14,7 +16,7 @@
 
 打开视频应用并选择摄像头。打开 Camera Control Studio，在窗口底部选择配置文件。双击方向轮中央的摄像头按钮，选择同一台摄像头。移动摄像头时，在视频应用中查看画面。
 
-![预设列表旁边的方向轮和变焦滑块](../images/screenshots/1.1.1/zh/main.png)
+![预设列表旁边的方向轮和变焦滑块](../images/screenshots/1.1.2/zh/main.png)
 
 ## 目录
 
@@ -49,7 +51,7 @@
 
 内圈箭头用于常规转动，外圈箭头用于更大幅度的转动。斜向箭头可同时向侧面和上下移动。按住箭头可持续移动，松开即可停止。
 
-![带有两圈箭头的方向轮，中间是拍照按钮](../images/screenshots/control%20wheel%20only.png)
+![带有两圈箭头的方向轮，中间是拍照按钮](../images/screenshots/1.1.2/zh/main.png)
 
 ### 相机按钮位于滚轮中央
 
@@ -101,6 +103,6 @@
 
 如果意外错误中断了操作，请关闭对话框并重试。如果对话框提示应用将关闭，请重新打开应用。
 
-![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.1/zh/error-dialog.png)
+![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.2/zh/error-dialog.png)
 
 如果有诊断日志，点击 **显示日志文件** 会在文件资源管理器中选中它。点击 **在 GitHub 上报告** 后，应用会询问是否保存支持 ZIP，然后打开 GitHub 的错误报告模板。ZIP 可能包含对话框截图、日志、配置文件和窗口设置，以及系统报告。请先检查 ZIP，再自行将它附加到草稿。

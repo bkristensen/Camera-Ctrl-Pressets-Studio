@@ -2,9 +2,9 @@
 
 # Daglig brug
 
-![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide.](../images/screenshots/1.1.1/da/app-quick-guide.png)
+![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide.](../images/screenshots/1.1.2/da/quick-guide.png)
 
-*Skrevet til Camera Control Studio 1.1.1.*
+*Skrevet til Camera Control Studio 1.1.2.*
 
 ![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
-![Kamerahjul og zoomskyder ved siden af positionslisten](../images/screenshots/1.1.1/da/main.png)
+![Kamerahjul og zoomskyder ved siden af positionslisten](../images/screenshots/1.1.2/da/main.png)
 
 ## Indholdsfortegnelse
 
@@ -47,7 +47,7 @@ Grøn betyder, at driveren melder de gemte koordinater og et eventuelt gemt syns
 ### Panorering
 Brug de inderste pile til normale bevægelser og de yderste til større bevægelser. De skrå pile flytter kameraet til siden og op eller ned på samme tid. Hold en pil nede for at fortsætte, og slip for at stoppe.
 
-![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/control%20wheel%20only.png)
+![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/1.1.2/da/main.png)
 
 ### Kameraknappen midt i hjulet
 
@@ -95,6 +95,6 @@ Se [Opsætning](SETUP.md) for kamera retning, permanente positioner, billedindst
 
 Luk dialogen, og prøv igen, hvis en uventet fejl stopper en handling. Hvis dialogen siger, at programmet lukker, skal du åbne det igen.
 
-![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.1/da/error-dialog.png)
+![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.2/da/error-dialog.png)
 
 **Vis logfil** markerer diagnoseloggen i Stifinder, når den er tilgængelig. **Rapportér på GitHub** tilbyder at gemme en support-ZIP og åbner derefter fejlskabelonen på GitHub. ZIP-filen kan indeholde et skærmbillede af dialogen, logfiler, profil- og vinduesindstillinger samt en systemrapport. Gennemgå filen, og vedhæft den selv til kladden.

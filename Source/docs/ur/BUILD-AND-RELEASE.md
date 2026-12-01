@@ -1,5 +1,7 @@
 # Camera Control Studio بنائیں اور جاری کریں۔
 
+*یہ رہنما Camera Control Studio 1.1.2 کے لیے لکھا گیا ہے۔*
+
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
 `Camera-Control-Pressets-Studio.sln` پر مشتمل ڈائریکٹری سے کمانڈز چلائیں۔ انسٹالر اور ونڈوز ٹیسٹنگ کے لیے Windows اور PowerShell استعمال کریں۔

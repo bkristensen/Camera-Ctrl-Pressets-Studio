@@ -6,31 +6,31 @@ Die Screenshots zeigen das Standardprofil, eine Demokamera und Beispielpositione
 
 | Ansicht | Was es zeigt |
 | --- | --- |
-| [Hauptfenster](../images/screenshots/1.1.1/de/main.png) | Richtungsrad, Kameraauswahl, Zoom, Voreinstellungen und Status bei geschlossenen Einstellungen |
-| [Hauptfenster mit geöffneten Einstellungen](../images/screenshots/1.1.1/de/main-settings.png) | Der Einstellungsbereich neben den Kamerasteuerungen und der Voreinstellungsliste |
-| [Einstellungen → Schwenken](../images/screenshots/1.1.1/de/settings.png) | Schwenk- und Neigeschritte, Richtungsumkehr und Kameratastenoptionen |
-| [Einstellungen → Zoom](../images/screenshots/1.1.1/de/zoom.png) | Schrittgröße für die Zoom-Tasten |
-| [Einstellungen → Anwendung](../images/screenshots/shortcuts/de/application.png) | Streaming-Bestätigung, Always-On-Top-Verhalten und Profilsprache · Verknüpfungen |
-| [Video vor dem Laden der Steuerelemente](../images/screenshots/1.1.1/de/video.png) | Wo werden die vom Kameratreiber verfügbaren Steuerelemente geladen? |
-| [Video → Fokus und Belichtung](../images/screenshots/1.1.1/de/image.png) | Fokus, Belichtung und Gewinn |
-| [Video → Farbe](../images/screenshots/1.1.1/de/video-colour.png) | Farbton, Gamma, Sättigung und Weißabgleich |
-| [Video → Licht und Detail](../images/screenshots/1.1.1/de/video-light-detail.png) | Schärfe, Gegenlichtkompensation, Helligkeit und Kontrast |
-| [Video → Sichtfeld](../images/screenshots/1.1.1/de/field-of-view.png) | Startwinkel und wann die App das Sichtfeld ändern kann |
-| [Presets → Permanente Presets](../images/screenshots/1.1.1/de/presets.png) | Permanente Voreinstellungen und Bearbeitungsaktionen |
-| [Voreinstellungen → Übergänge](../images/screenshots/1.1.1/de/transitions.png) | Feste Dauer oder Geschwindigkeit für Bewegungen zwischen gespeicherten Positionen |
-| [Profile](../images/screenshots/1.1.1/de/profiles.png) | Profilliste und Aktionen zum Erstellen, Kopieren oder Umbenennen eines Profils |
-| [Kontakt & Info → Kontakt](../images/screenshots/1.1.1/de/issues.png) | Diagnoseprotokolle und GitHub-Berichte |
-| [Kontakt & Info → Über](../images/screenshots/1.1.1/de/about.png) | Version, Entwicklernachweis und Projektlinks |
+| [Hauptfenster](../images/screenshots/1.1.2/de/main.png) | Richtungsrad, Kameraauswahl, Zoom, Voreinstellungen und Status bei geschlossenen Einstellungen |
+| [Hauptfenster mit geöffneten Einstellungen](../images/screenshots/1.1.2/de/main-settings.png) | Der Einstellungsbereich neben den Kamerasteuerungen und der Voreinstellungsliste |
+| [Einstellungen → Schwenken](../images/screenshots/1.1.2/de/settings.png) | Schwenk- und Neigeschritte, Richtungsumkehr und Kameratastenoptionen |
+| [Einstellungen → Zoom](../images/screenshots/1.1.2/de/zoom.png) | Schrittgröße für die Zoom-Tasten |
+| [Einstellungen → Anwendung](../images/screenshots/1.1.2/de/application.png) | Streaming-Bestätigung, Always-On-Top-Verhalten und Profilsprache · Verknüpfungen |
+| [Video vor dem Laden der Steuerelemente](../images/screenshots/1.1.2/de/video.png) | Wo werden die vom Kameratreiber verfügbaren Steuerelemente geladen? |
+| [Video → Fokus und Belichtung](../images/screenshots/1.1.2/de/image.png) | Fokus, Belichtung und Gewinn |
+| [Video → Farbe](../images/screenshots/1.1.2/de/video-colour.png) | Farbton, Gamma, Sättigung und Weißabgleich |
+| [Video → Licht und Detail](../images/screenshots/1.1.2/de/video-light-detail.png) | Schärfe, Gegenlichtkompensation, Helligkeit und Kontrast |
+| [Video → Sichtfeld](../images/screenshots/1.1.2/de/field-of-view.png) | Startwinkel und wann die App das Sichtfeld ändern kann |
+| [Presets → Permanente Presets](../images/screenshots/1.1.2/de/presets.png) | Permanente Voreinstellungen und Bearbeitungsaktionen |
+| [Voreinstellungen → Übergänge](../images/screenshots/1.1.2/de/transitions.png) | Feste Dauer oder Geschwindigkeit für Bewegungen zwischen gespeicherten Positionen |
+| [Profile](../images/screenshots/1.1.2/de/profiles.png) | Profilliste und Aktionen zum Erstellen, Kopieren oder Umbenennen eines Profils |
+| [Kontakt & Info → Kontakt](../images/screenshots/1.1.2/de/issues.png) | Diagnoseprotokolle und GitHub-Berichte |
+| [Kontakt & Info → Über](../images/screenshots/1.1.2/de/about.png) | Version, Entwicklernachweis und Projektlinks |
 
 ## Weitere Fenster
 
-- [Kameraquelle auswählen](../images/screenshots/1.1.1/de/camera-source.png)
-- [Profil auswählen](../images/screenshots/1.1.1/de/profile-picker.png)
-- [Name und Symbol bearbeiten](../images/screenshots/1.1.1/de/preset-editor.png)
-- [Neues Profil](../images/screenshots/1.1.1/de/text-entry.png)
-- [Protokolleinstellungen](../images/screenshots/1.1.1/de/log-settings.png)
-- [Die Aktion ist fehlgeschlagen. Details stehen im Protokoll.](../images/screenshots/1.1.1/de/error-dialog.png)
-- [Anleitungen öffnen](../images/screenshots/1.1.1/de/guide-viewer.png)
+- [Kameraquelle auswählen](../images/screenshots/1.1.2/de/camera-source.png)
+- [Profil auswählen](../images/screenshots/1.1.2/de/profile-picker.png)
+- [Name und Symbol bearbeiten](../images/screenshots/1.1.2/de/preset-editor.png)
+- [Neues Profil](../images/screenshots/1.1.2/de/text-entry.png)
+- [Protokolleinstellungen](../images/screenshots/1.1.2/de/log-settings.png)
+- [Die Aktion ist fehlgeschlagen. Details stehen im Protokoll.](../images/screenshots/1.1.2/de/error-dialog.png)
+- [Anleitungen öffnen](../images/screenshots/1.1.2/de/guide-viewer.png)
 
 ## Aktualisieren Sie die Leitbilder
 

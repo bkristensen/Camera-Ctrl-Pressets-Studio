@@ -1,5 +1,7 @@
 # Brukerveiledninger
 
+*Skrevet for Camera Control Studio 1.1.2.*
+
 Velg en veiledning nedenfor. I appen åpner du veiledningene med **?**. Du kan velge et annet språk i veiledningsvinduet.
 
 - [Kom i gang](SETUP.md)

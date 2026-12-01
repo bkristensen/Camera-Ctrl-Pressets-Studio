@@ -1,6 +1,6 @@
 # Pemecahan masalah
 
-*Ditulis untuk Camera Control Studio 1.1.1.*
+*Ditulis untuk Camera Control Studio 1.1.2.*
 
 Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.
 
@@ -56,7 +56,7 @@ Kamera tidak ada dalam daftar atau berhenti merespons setelah mode tidur.
 2. Periksa izin kamera Windows. Uji pratinjau di aplikasi Kamera Windows, lalu tutup aplikasi itu.
 3. Coba satu kontrol untuk menyambungkan kembali. Jika kamera tersimpan tidak muncul, pilih kamera lewat tombol tengah. Secara bawaan, klik dua kali tombol tengah untuk membuka daftar kamera.
 
-![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/control%20wheel%20only.png)
+![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/1.1.2/id/main.png)
 
 **Pemeriksaan**\
 Cek nama kamera di bawah jendela dan coba satu kontrol pada gambar langsung.

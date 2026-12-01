@@ -2,7 +2,7 @@
 
 # Modifier l'interface et les traductions
 
-*Écrit pour Camera Control Studio 1.1.1.*
+*Rédigé pour Camera Control Studio 1.1.2.*
 
 ## Ouvrez le bon fichier
 

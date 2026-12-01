@@ -2,9 +2,11 @@
 
 # Uso diario
 
-![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/screenshots/1.1.1/es/app-quick-guide.png)
+*Escrita para Camera Control Studio 1.1.2.*
 
-*Escrito para Camera Control Studio 1.1.1.*
+![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/screenshots/1.1.2/es/quick-guide.png)
+
+
 
 ![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/app-zoom-banner.png)
 
@@ -14,7 +16,7 @@ Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu apli
 
 Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
 
-![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida](../images/screenshots/1.1.1/es/main.png)
+![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida](../images/screenshots/1.1.2/es/main.png)
 
 ## Índice
 
@@ -49,7 +51,7 @@ Verde significa que el controlador informa la posición guardada y FOV, si se gu
 
 Usa las flechas interiores para movimientos normales y las exteriores para movimientos más amplios. Las flechas diagonales mueven la cámara a un lado y hacia arriba o abajo a la vez. Mantén pulsada una flecha para seguir moviéndola. Suéltala para parar.
 
-![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/control%20wheel%20only.png)
+![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/1.1.2/es/main.png)
 
 ### Botón de cámara en el centro de la rueda.
 
@@ -101,6 +103,6 @@ Consulte [Setup](SETUP.md) para conocer la dirección de la cámara, ajustes pre
 
 Si un error inesperado detiene una acción, cierra el cuadro y vuelve a intentarlo. Si indica que la aplicación se cerrará, ábrela de nuevo.
 
-![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.1/es/error-dialog.png)
+![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.2/es/error-dialog.png)
 
 **Mostrar registro** selecciona el registro de diagnóstico en el Explorador de archivos si está disponible. **Informar en GitHub** te ofrece guardar un ZIP de soporte y luego abre la plantilla de errores en GitHub. El ZIP puede incluir una captura del cuadro, registros, ajustes de perfil y ventana, y un informe del sistema. Revisa el ZIP y adjúntalo al borrador.

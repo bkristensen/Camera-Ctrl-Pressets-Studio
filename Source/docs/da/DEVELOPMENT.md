@@ -2,7 +2,7 @@
 
 # Ret brugerflade og oversættelser
 
-*Skrevet til Camera Control Studio 1.1.1.*
+*Skrevet til Camera Control Studio 1.1.2.*
 
 ## Åbn den rigtige fil
 

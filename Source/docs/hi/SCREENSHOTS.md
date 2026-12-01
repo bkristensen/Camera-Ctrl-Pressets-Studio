@@ -6,31 +6,31 @@
 
 | देखें | यह क्या दिखाता है |
 | --- | --- |
-| [मुख्य विंडो](../images/screenshots/1.1.1/hi/main.png) | दिशा चक्र, कैमरा चयनकर्ता, ज़ूम, प्रीसेट और सेटिंग्स बंद होने के साथ स्थिति |
-| [मुख्य विंडो सेटिंग्स के साथ खुली](../images/screenshots/1.1.1/hi/main-settings.png) | कैमरा नियंत्रण और प्रीसेट सूची के साथ सेटिंग फलक |
-| [सेटिंग्स → पैनिंग](../images/screenshots/1.1.1/hi/settings.png) | पैन और झुकाव के चरण, दिशा परिवर्तन और कैमरा बटन विकल्प |
-| [सेटिंग्स → Zoom](../images/screenshots/1.1.1/hi/zoom.png) | ज़ूम बटन के लिए चरण आकार |
-| [सेटिंग्स → ऐप](../images/screenshots/shortcuts/hi/application.png) | स्ट्रीमिंग पुष्टिकरण, हमेशा शीर्ष पर व्यवहार और प्रोफ़ाइल भाषा · शॉर्टकट |
-| नियंत्रण लोड करने से पहले [वीडियो](../images/screenshots/1.1.1/hi/video.png) | कैमरा ड्राइवर से उपलब्ध नियंत्रणों को कहां लोड करें |
-| [वीडियो → फोकस और एक्सपोज़र](../images/screenshots/1.1.1/hi/image.png) | फोकस, एक्सपोज़र और लाभ |
-| [वीडियो → Color](../images/screenshots/1.1.1/hi/video-colour.png) | रंग, गामा, संतृप्ति और श्वेत संतुलन |
-| [वीडियो → प्रकाश और विवरण](../images/screenshots/1.1.1/hi/video-light-detail.png) | कुशाग्रता, बैकलाइट मुआवजा, चमक और कंट्रास्ट |
-| [वीडियो → दृश्य क्षेत्र](../images/screenshots/1.1.1/hi/field-of-view.png) | स्टार्टअप कोण और जब ऐप दृश्य का क्षेत्र बदल सकता है |
-| [Presets → स्थायी प्रीसेट](../images/screenshots/1.1.1/hi/presets.png) | स्थायी प्रीसेट और संपादन क्रियाएँ |
-| [प्रीसेट → ट्रांज़िशन](../images/screenshots/1.1.1/hi/transitions.png) | सहेजे गए पदों के बीच चाल के लिए निश्चित अवधि या गति |
-| [प्रोफाइल](../images/screenshots/1.1.1/hi/profiles.png) | प्रोफ़ाइल सूची और प्रोफ़ाइल बनाने, कॉपी करने या नाम बदलने की क्रियाएं |
-| [संपर्क और परिचय → संपर्क](../images/screenshots/1.1.1/hi/issues.png) | डायग्नोस्टिक लॉग और GitHub रिपोर्टिंग |
-| [संपर्क और परिचय → परिचय](../images/screenshots/1.1.1/hi/about.png) | संस्करण, डेवलपर क्रेडिट और प्रोजेक्ट लिंक |
+| [मुख्य विंडो](../images/screenshots/1.1.2/hi/main.png) | दिशा चक्र, कैमरा चयनकर्ता, ज़ूम, प्रीसेट और सेटिंग्स बंद होने के साथ स्थिति |
+| [मुख्य विंडो सेटिंग्स के साथ खुली](../images/screenshots/1.1.2/hi/main-settings.png) | कैमरा नियंत्रण और प्रीसेट सूची के साथ सेटिंग फलक |
+| [सेटिंग्स → पैनिंग](../images/screenshots/1.1.2/hi/settings.png) | पैन और झुकाव के चरण, दिशा परिवर्तन और कैमरा बटन विकल्प |
+| [सेटिंग्स → Zoom](../images/screenshots/1.1.2/hi/zoom.png) | ज़ूम बटन के लिए चरण आकार |
+| [सेटिंग्स → ऐप](../images/screenshots/1.1.2/hi/application.png) | स्ट्रीमिंग पुष्टिकरण, हमेशा शीर्ष पर व्यवहार और प्रोफ़ाइल भाषा · शॉर्टकट |
+| नियंत्रण लोड करने से पहले [वीडियो](../images/screenshots/1.1.2/hi/video.png) | कैमरा ड्राइवर से उपलब्ध नियंत्रणों को कहां लोड करें |
+| [वीडियो → फोकस और एक्सपोज़र](../images/screenshots/1.1.2/hi/image.png) | फोकस, एक्सपोज़र और लाभ |
+| [वीडियो → Color](../images/screenshots/1.1.2/hi/video-colour.png) | रंग, गामा, संतृप्ति और श्वेत संतुलन |
+| [वीडियो → प्रकाश और विवरण](../images/screenshots/1.1.2/hi/video-light-detail.png) | कुशाग्रता, बैकलाइट मुआवजा, चमक और कंट्रास्ट |
+| [वीडियो → दृश्य क्षेत्र](../images/screenshots/1.1.2/hi/field-of-view.png) | स्टार्टअप कोण और जब ऐप दृश्य का क्षेत्र बदल सकता है |
+| [Presets → स्थायी प्रीसेट](../images/screenshots/1.1.2/hi/presets.png) | स्थायी प्रीसेट और संपादन क्रियाएँ |
+| [प्रीसेट → ट्रांज़िशन](../images/screenshots/1.1.2/hi/transitions.png) | सहेजे गए पदों के बीच चाल के लिए निश्चित अवधि या गति |
+| [प्रोफाइल](../images/screenshots/1.1.2/hi/profiles.png) | प्रोफ़ाइल सूची और प्रोफ़ाइल बनाने, कॉपी करने या नाम बदलने की क्रियाएं |
+| [संपर्क और परिचय → संपर्क](../images/screenshots/1.1.2/hi/issues.png) | डायग्नोस्टिक लॉग और GitHub रिपोर्टिंग |
+| [संपर्क और परिचय → परिचय](../images/screenshots/1.1.2/hi/about.png) | संस्करण, डेवलपर क्रेडिट और प्रोजेक्ट लिंक |
 
 ## अन्य विंडो
 
-- [कैमरा स्रोत चुनें](../images/screenshots/1.1.1/hi/camera-source.png)
-- [प्रोफ़ाइल चुनें](../images/screenshots/1.1.1/hi/profile-picker.png)
-- [नाम और आइकन बदलें](../images/screenshots/1.1.1/hi/preset-editor.png)
-- [नई प्रोफ़ाइल](../images/screenshots/1.1.1/hi/text-entry.png)
-- [लॉग सेटिंग्स](../images/screenshots/1.1.1/hi/log-settings.png)
-- [काम पूरा नहीं हुआ। विवरण के लिए लॉग खोलें।](../images/screenshots/1.1.1/hi/error-dialog.png)
-- [मार्गदर्शिकाएँ खोलें](../images/screenshots/1.1.1/hi/guide-viewer.png)
+- [कैमरा स्रोत चुनें](../images/screenshots/1.1.2/hi/camera-source.png)
+- [प्रोफ़ाइल चुनें](../images/screenshots/1.1.2/hi/profile-picker.png)
+- [नाम और आइकन बदलें](../images/screenshots/1.1.2/hi/preset-editor.png)
+- [नई प्रोफ़ाइल](../images/screenshots/1.1.2/hi/text-entry.png)
+- [लॉग सेटिंग्स](../images/screenshots/1.1.2/hi/log-settings.png)
+- [काम पूरा नहीं हुआ। विवरण के लिए लॉग खोलें।](../images/screenshots/1.1.2/hi/error-dialog.png)
+- [मार्गदर्शिकाएँ खोलें](../images/screenshots/1.1.2/hi/guide-viewer.png)
 
 ## गाइड छवियाँ ताज़ा करें
 

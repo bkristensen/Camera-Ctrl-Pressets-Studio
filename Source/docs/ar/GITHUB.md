@@ -1,5 +1,7 @@
 # Camera Control Studio على GitHub
 
+*كُتب هذا الدليل للإصدار 1.1.2 من Camera Control Studio.*
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 افتح مشروع [ على GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) لقراءة التعليمات البرمجية والأدلة والإصدارات والتقارير العامة. قم بتسجيل الدخول لنشر أو اقتراح تغيير.

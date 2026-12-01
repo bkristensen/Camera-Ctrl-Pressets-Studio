@@ -1,5 +1,7 @@
 # 报告或关注问题
 
+*本指南适用于 Camera Control Studio 1.1.2。*
+
 *为Camera Control Studio 1.1.1.*编写
 
 [故障排除](TROUBLESHOOTING.md)

@@ -1,6 +1,6 @@
 # Denunciar ou acompanhar um problema
 
-*Escrito para Camera Control Studio 1.1.1.*
+*Guia escrito para Camera Control Studio 1.1.2.*
 
 [Solução de problemas](TROUBLESHOOTING.md)
 

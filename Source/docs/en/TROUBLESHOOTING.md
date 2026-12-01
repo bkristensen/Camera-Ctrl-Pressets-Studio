@@ -1,6 +1,6 @@
 # Troubleshooting
 
-*Written for Camera Control Studio 1.1.1.*
+*Written for Camera Control Studio 1.1.2.*
 
 A saved view is called a preset. Field of view means how much of the scene the camera can see.
 
@@ -56,7 +56,7 @@ The camera list is empty, the saved camera is unavailable or the controls stay d
 2. Check Windows camera privacy settings. Test the preview in Windows Camera and then close it.
 3. Use a camera control to reconnect after sleep. If the saved camera is missing, open the source list from the centre button and choose the camera again. By default, double-click the centre button to open the camera list.
 
-![Direction wheel with the camera source button in the centre](../images/screenshots/control%20wheel%20only.png)
+![Direction wheel with the camera source button in the centre](../images/screenshots/1.1.2/en/main.png)
 
 **Verification**\
 Make sure the footer shows the correct camera and a supported control changes the intended live picture.

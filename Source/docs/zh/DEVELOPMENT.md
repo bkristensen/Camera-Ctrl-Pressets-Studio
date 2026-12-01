@@ -2,6 +2,8 @@
 
 # 编辑界面和翻译
 
+*本指南适用于 Camera Control Studio 1.1.2。*
+
 *为Camera Control Studio 1.1.1.*编写
 
 ## 打开正确的文件
