@@ -1,6 +1,8 @@
 # Daglig användning
 
-*Skriven för Camera Control Studio 1.1.2.*
+![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden.](../images/quick-guide/sv.png)
+
+*Skriven för Camera Control Studio 1.1.3.*
 
 Rikta kameran och zooma i Camera Control Studio. Se eller spela in bilden i videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna.
 
@@ -30,8 +32,6 @@ Använd inre pilar för vanliga steg och yttre pilar för större steg. Diagonal
 - **Tangentbord**. Använd piltangenterna när hjulet har fokus. Håll Ctrl för fin rörelse eller Shift för snabb rörelse. Tryck på Esc för att stoppa panorering.
 
 Manuell panorering, lutning eller zoom avbryter övergången och rensar den aktiva färgen. [Synfält](SETUP.md#ställ-in-synfältet)
-
-![Markerade reglage för rörelse, zoom, förinställningar och hjälp](../images/screenshots/1.1.2/sv/quick-guide.png)
 
 ## Spara ett tillfälligt utsnitt
 

@@ -2,9 +2,9 @@
 
 # 日常使用
 
-*本指南适用于 Camera Control Studio 1.1.2。*
+![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/quick-guide/zh.png)
 
-![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/screenshots/1.1.2/zh/quick-guide.png)
+*本指南适用于 Camera Control Studio 1.1.3。*
 
 *为Camera Control Studio 1.1.1.*编写
 

@@ -1,6 +1,8 @@
 # Päivittäinen käyttö
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen.](../images/quick-guide/fi.png)
+
+*Kirjoitettu Camera Control Studion versiolle 1.1.3.*
 
 Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva videosovelluksessa. **Esiasetus** tallentaa rajauksen. **Profiili** kokoaa kameran ja asetukset.
 
@@ -30,8 +32,6 @@ Sisärenkaan nuolet liikuttavat normaalein askelin ja ulkorenkaan nuolet suuremm
 - **Näppäimistö**. Käytä nuolinäppäimiä, kun ohjauspyörä on valittu. Pidä Ctrl pohjassa hienosäätöön tai Shift nopeaan liikkeeseen. Pysäytä panorointi Esc-näppäimellä.
 
 Käsin tehty panorointi, kallistus tai zoomaus peruuttaa siirtymän ja poistaa aktiivisen värin. [Kuvakulma](SETUP.md#valitse-kuvakulma)
-
-![Korostetut liike-, zoomaus-, esiasetus- ja ohjauspainikkeet](../images/screenshots/1.1.2/fi/quick-guide.png)
 
 ## Tallenna tilapäinen rajaus
 

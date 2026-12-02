@@ -2,11 +2,9 @@
 
 # Uso diario
 
-*Escrita para Camera Control Studio 1.1.2.*
+![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/quick-guide/es.png)
 
-![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/screenshots/1.1.2/es/quick-guide.png)
-
-
+*Escrita para Camera Control Studio 1.1.3.*
 
 ![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/app-zoom-banner.png)
 

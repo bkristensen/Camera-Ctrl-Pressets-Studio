@@ -8,7 +8,7 @@ Use your video app to see or record the picture. Camera Control Studio controls 
 
 ![Main window with the camera arrows and zoom slider on the left and saved views on the right](docs/images/screenshots/1.1.2/en/main.png)
 
-**Source version 1.1.2.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
+**Source version 1.1.3.** See the [validation notes](docs/VALIDATION.md) for the checks that were run.
 
 | Language | Set up | Daily use |
 | --- | --- | --- |
