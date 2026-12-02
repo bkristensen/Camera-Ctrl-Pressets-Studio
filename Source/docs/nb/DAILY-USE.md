@@ -1,6 +1,8 @@
 # Daglig bruk
 
-*Skrevet for Camera Control Studio 1.1.2.*
+![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden.](../images/quick-guide/nb.png)
+
+*Skrevet for Camera Control Studio 1.1.3.*
 
 Beveg kameraet og zoom med Camera Control Studio. Se eller ta opp bildet i videoappen. En **forhåndsinnstilling** lagrer ett utsnitt. En **profil** samler kameraet og innstillingene.
 
@@ -30,8 +32,6 @@ Bruk de indre pilene for vanlige bevegelser og de ytre for større steg. Diagona
 - **Tastatur**. Bruk piltastene når hjulet har fokus. Hold Ctrl for finbevegelse eller Shift for rask bevegelse. Trykk Esc for å stoppe.
 
 Manuell panorering, vipping eller zoom avbryter en overgang og fjerner aktiv farge. [Synsfelt](SETUP.md#still-inn-synsfeltet)
-
-![Uthevede kontroller for bevegelse, zoom, forhåndsinnstillinger og hjelp](../images/screenshots/1.1.2/nb/quick-guide.png)
 
 ## Lagre et midlertidig utsnitt
 

@@ -2,9 +2,9 @@
 
 # Penggunaan sehari-hari
 
-![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap.](../images/screenshots/1.1.2/id/quick-guide.png)
+![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap.](../images/quick-guide/id.png)
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.3.*
 
 ![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/app-zoom-banner.png)
 

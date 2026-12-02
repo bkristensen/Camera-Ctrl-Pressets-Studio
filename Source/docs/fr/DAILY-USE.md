@@ -2,11 +2,9 @@
 
 # Utilisation quotidienne
 
-*Rédigé pour Camera Control Studio 1.1.2.*
+![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/quick-guide/fr.png)
 
-![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/screenshots/1.1.2/fr/quick-guide.png)
-
-
+*Rédigé pour Camera Control Studio 1.1.3.*
 
 ![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/app-zoom-banner.png)
 

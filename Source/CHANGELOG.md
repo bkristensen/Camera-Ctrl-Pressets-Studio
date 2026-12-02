@@ -1,3 +1,17 @@
+# 1.1.3
+
+## English
+
+- Restored the illustrated quick guide in Daily use. All 15 versions use the editable template, translated callouts, and a screenshot of the main window in the same language.
+
+## Dansk
+
+- Gendannet den illustrerede hurtigguide under Daglig brug. Alle 15 udgaver bruger den redigerbare skabelon med oversatte tekstbokse og et skærmbillede af hovedvinduet på samme sprog.
+
+## Deutsch
+
+- Die illustrierte Kurzanleitung ist wieder unter Tägliche Nutzung verfügbar. Alle 15 Fassungen nutzen die bearbeitbare Vorlage mit übersetzten Hinweisen und einem Screenshot des Hauptfensters in derselben Sprache.
+
 # 1.1.2
 
 ## English
