@@ -275,4 +275,16 @@
   <text key="Report a bug">报告问题</text>
   <text key="Request a feature">请求新功能</text>
   <text key="Settings for Camera Control Studio">Camera Control Studio 设置</text>
+  <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">我希望 Camera Control Studio 能帮助尽可能多的人。如果你觉得它也能帮到其他人，欢迎在 Microsoft Store 为它评分。</text>
+  <text key="Rate the app in Microsoft Store">在 Microsoft Store 为应用评分</text>
+  <text key="Keyboard shortcut">键盘快捷键</text>
+  <text key="No shortcut">无快捷键</text>
+  <text key="Works even when another app has focus.">其他应用处于活动状态时也能使用。</text>
+  <text key="Use Ctrl or Alt with a letter or number.">按住 Ctrl 或 Alt，再选一个字母或数字。</text>
+  <text key="This shortcut is already assigned to {0}.">此快捷键已分配给 {0}。</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">此快捷键不可用。Windows 或其他应用可能正在使用它。</text>
+  <text key="Confirm streaming before using a shortcut.">使用快捷键前，请先确认直播已开始。</text>
+  <text key="Shortcut unavailable">快捷键不可用</text>
+  <text key="Use arrow keys and mouse wheel for camera control">使用方向键和鼠标滚轮控制摄像头</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">在主窗口用方向键移动摄像头。按住 Shift 加快移动。将鼠标放在摄像头控件上并滚动滚轮来调节变焦。</text>
 </translations>

@@ -12,11 +12,20 @@ Use Zoom Workplace or your usual video app to see, share or record the picture. 
 
 ## Contents
 
+- [Why I built it](#why-i-built-it)
 - [Install](#install)
 - [Try your first camera move](#try-your-first-camera-move)
 - [Check camera compatibility](#check-camera-compatibility)
 - [Find a guide](#find-a-guide)
 - [About the project](#about-the-project)
+
+## Why I built it
+
+I’ve watched Zoom meetings where a conversation started at the café table and the camera was still pointed somewhere else. Our webcam hangs upside down, so it was easy to move it the wrong way. Getting the pan and zoom right during a meeting could take a few tries, and sometimes the shot still had too much empty space.
+
+I wanted people joining on Zoom to follow the conversation without thinking about the camera. With Camera Control Studio, you can frame the café table before the meeting, save the shot and bring it back with one click when the conversation moves there. Small movements help you fine-tune the shot, and you can reverse the controls if your camera hangs upside down.
+
+If that sounds familiar, you’re welcome to try it for free and see how it works in your own meetings.
 
 ## Install
 

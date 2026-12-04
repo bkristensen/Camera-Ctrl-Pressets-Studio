@@ -275,4 +275,16 @@
   <text key="Report a bug">Relatar um problema</text>
   <text key="Request a feature">Solicitar um novo recurso</text>
   <text key="Settings for Camera Control Studio">Configurações do Camera Control Studio</text>
+  <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Espero que o Camera Control Studio ajude o maior número possível de pessoas. Se você acha que o aplicativo pode ajudar outras pessoas, fique à vontade para avaliá-lo na Microsoft Store.</text>
+  <text key="Rate the app in Microsoft Store">Avaliar o aplicativo na Microsoft Store</text>
+  <text key="Keyboard shortcut">Atalho de teclado</text>
+  <text key="No shortcut">Sem atalho</text>
+  <text key="Works even when another app has focus.">Funciona mesmo quando outro aplicativo está em foco.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Use Ctrl ou Alt com uma letra ou um número.</text>
+  <text key="This shortcut is already assigned to {0}.">Este atalho já está atribuído à posição {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Este atalho não está disponível. O Windows ou outro aplicativo pode estar usando a combinação.</text>
+  <text key="Confirm streaming before using a shortcut.">Confirme que a transmissão começou antes de usar um atalho.</text>
+  <text key="Shortcut unavailable">Atalho indisponível</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Controlar a câmera com as setas e a roda do mouse</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Use as setas na janela principal para mover a câmera. Segure Shift para passos rápidos. Role sobre os controles da câmera para ajustar o zoom.</text>
 </translations>

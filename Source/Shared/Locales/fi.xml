@@ -275,4 +275,16 @@
   <text key="Report a bug">Ilmoita virheestä</text>
   <text key="Request a feature">Ehdota ominaisuutta</text>
   <text key="Settings for Camera Control Studio">Camera Control Studion asetukset</text>
+  <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Toivon, että Camera Control Studio auttaa mahdollisimman monia. Jos arvelet, että siitä olisi hyötyä muillekin, voit antaa sille arvion Microsoft Storessa.</text>
+  <text key="Rate the app in Microsoft Store">Arvioi sovellus Microsoft Storessa</text>
+  <text key="Keyboard shortcut">Pikanäppäin</text>
+  <text key="No shortcut">Ei pikanäppäintä</text>
+  <text key="Works even when another app has focus.">Toimii myös, kun jokin toinen sovellus on aktiivinen.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Käytä Ctrl- tai Alt-näppäintä kirjaimen tai numeron kanssa.</text>
+  <text key="This shortcut is already assigned to {0}.">Tämä pikanäppäin on jo käytössä kohdassa {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Pikanäppäin ei ole käytettävissä. Windows tai toinen sovellus saattaa käyttää sitä.</text>
+  <text key="Confirm streaming before using a shortcut.">Vahvista suoratoiston aloitus ennen pikanäppäimen käyttöä.</text>
+  <text key="Shortcut unavailable">Pikanäppäin ei ole käytettävissä</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Ohjaa kameraa nuolinäppäimillä ja hiiren rullalla</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Käännä kameraa pääikkunassa nuolinäppäimillä. Pidä Shift pohjassa nopeita askelia varten. Zoomaa vierittämällä kameran säätimien päällä.</text>
 </translations>

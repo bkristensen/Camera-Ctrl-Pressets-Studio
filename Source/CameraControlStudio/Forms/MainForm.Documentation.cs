@@ -94,7 +94,11 @@ namespace CameraControlStudio
                 ("video-light-detail", () => settings.imageCategories.SelectedTab = settings.lightTab),
                 ("field-of-view", () => settings.imageCategories.SelectedTab = settings.fieldOfViewTab),
                 ("profiles", () => settings.settingsTabs.SelectedTab = settings.profilesTab),
-                ("issues", () => settings.settingsTabs.SelectedTab = settings.aboutTab),
+                ("issues", () =>
+                {
+                    settings.settingsTabs.SelectedTab = settings.aboutTab;
+                    settings.contactCategories.SelectedTab = settings.contactTab;
+                }),
                 ("about", () => settings.contactCategories.SelectedTab = settings.aboutInfoTab)
             };
 

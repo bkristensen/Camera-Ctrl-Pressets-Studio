@@ -275,4 +275,16 @@
   <text key="Report a bug">مسئلے کی اطلاع دیں</text>
   <text key="Request a feature">نئی سہولت کی درخواست کریں</text>
   <text key="Settings for Camera Control Studio">Camera Control Studio کی ترتیبات</text>
+  <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">میری خواہش ہے کہ Camera Control Studio زیادہ سے زیادہ لوگوں کے کام آئے۔ اگر آپ سمجھتے ہیں کہ یہ ایپ دوسروں کے لیے بھی مفید ہو سکتی ہے تو آپ Microsoft Store میں اسے ریٹنگ دے سکتے ہیں۔</text>
+  <text key="Rate the app in Microsoft Store">Microsoft Store میں ایپ کو ریٹنگ دیں</text>
+  <text key="Keyboard shortcut">کی بورڈ شارٹ کٹ</text>
+  <text key="No shortcut">کوئی شارٹ کٹ نہیں</text>
+  <text key="Works even when another app has focus.">دوسری ایپ فعال ہو تو بھی کام کرتا ہے۔</text>
+  <text key="Use Ctrl or Alt with a letter or number.">کسی حرف یا نمبر کے ساتھ Ctrl یا Alt استعمال کریں۔</text>
+  <text key="This shortcut is already assigned to {0}.">یہ شارٹ کٹ پہلے سے پوزیشن {0} کے لیے مقرر ہے۔</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">یہ شارٹ کٹ دستیاب نہیں۔ ممکن ہے Windows یا کوئی دوسری ایپ اسے استعمال کر رہی ہو۔</text>
+  <text key="Confirm streaming before using a shortcut.">شارٹ کٹ استعمال کرنے سے پہلے تصدیق کریں کہ نشریات شروع ہو گئی ہیں۔</text>
+  <text key="Shortcut unavailable">شارٹ کٹ دستیاب نہیں</text>
+  <text key="Use arrow keys and mouse wheel for camera control">تیر کے بٹن اور ماؤس وہیل سے کیمرا چلائیں</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">مرکزی ونڈو میں کیمرا حرکت دینے کے لیے تیر کے بٹن استعمال کریں۔ تیز حرکت کے لیے Shift دبائے رکھیں۔ زوم بدلنے کے لیے کیمرا کنٹرولز پر ماؤس وہیل گھمائیں۔</text>
 </translations>

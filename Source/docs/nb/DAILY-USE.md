@@ -22,6 +22,14 @@ Klikk ▶ på raden, dobbeltklikk navnet eller marker raden og trykk Enter.
 
 Kontroller bildet i strømmingen. Hvis driveren ikke bekrefter i tide, blir raden blå. Les statusmeldingen nederst.
 
+### Hurtigtaster for posisjoner
+
+Velg **Legg til permanent forhåndsinnstilling** eller **Rediger forhåndsinnstilling** under **Innstillinger → Forhåndsinnstillinger**. Velg en **Hurtigtast**, for eksempel Ctrl+Shift+1, og lagre. Hurtigtasten henter posisjonen når Camera Control Studio kjører, selv om en annen app har fokus. Den gjelder for aktivt kamera og profil.
+
+Dialogen advarer hvis hurtigtasten allerede er tildelt, eller hvis Windows ikke kan registrere den. Velg en annen kombinasjon. Velg **Ingen hurtigtast** og lagre for å fjerne hurtigtasten.
+
+![Posisjonsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/shortcuts/nb/preset-editor.png)
+
 ## Finjuster utsnittet
 
 Bruk de indre pilene for vanlige bevegelser og de ytre for større steg. Diagonalene flytter kameraet sidelengs og opp eller ned samtidig. Hold pilen inne for å fortsette. Slipp for å stoppe. En retning stopper ved driverens grense.
@@ -29,7 +37,13 @@ Bruk de indre pilene for vanlige bevegelser og de ytre for større steg. Diagona
 - **Kameraknappen**. Dobbeltklikk for å velge kamera. Hold og dra vannrett for å panorere og loddrett for å vippe. Dra lenger for å øke hastigheten til opptil to ganger rask hastighet. Slipp eller dra tilbake til startpunktet for å stoppe. Endre dette under **Innstillinger → Panorering**.
 - **Zoom**. Trykk på forstørrelsesglassene eller hold inne for å gjenta. Dra skyveknappen for å velge zoom direkte.
 - **Full ramme**. Trykk på rammeknappen under Zoom ut. Kameraet går til minste zoom og videste tilgjengelige vinkel. Vinduet beholder størrelsen.
-- **Tastatur**. Bruk piltastene når hjulet har fokus. Hold Ctrl for finbevegelse eller Shift for rask bevegelse. Trykk Esc for å stoppe.
+### Piltaster og musehjul
+
+Slå på **Styr kameraet med piltaster og musehjul** under **Innstillinger → Panorering**. Innstillingen er av som standard. Kontrollen virker bare når hovedvinduet har fokus.
+
+Bruk piltastene til å panorere eller vippe kameraet i vanlige trinn. Hold Shift for raske trinn eller Ctrl for små trinn. Rull over kamerakontrollene for å zoome. Slipp piltasten eller trykk Esc for å stoppe.
+
+![Innstillingen for piltaster og musehjul er slått av](../images/screenshots/shortcuts/nb/motion-input.png)
 
 Manuell panorering, vipping eller zoom avbryter en overgang og fjerner aktiv farge. [Synsfelt](SETUP.md#still-inn-synsfeltet)
 

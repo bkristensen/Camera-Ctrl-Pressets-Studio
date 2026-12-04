@@ -208,6 +208,7 @@ namespace CameraControlStudio {
         readonly bool[] available = { true, true, true, true };
         int active = -1;
         Keys activeKey;
+        PanSpeed keyboardSpeed;
         Point sourceOrigin;
         bool sourcePressed, sourceDragged, sourceHovered;
         bool previousSourceClick, sourceDoubleClick;
@@ -228,6 +229,7 @@ namespace CameraControlStudio {
         }
 
         internal bool IsHoldingDirection => active >= 0 || activeKey != Keys.None;
+        internal bool IsHoldingKeyboardDirection => activeKey != Keys.None;
         float WheelSize => Math.Min(Width, Height) - 24;
 
         internal void SetDirectionAvailability(string axis, bool negative, bool positive) {
@@ -351,11 +353,6 @@ namespace CameraControlStudio {
             Invalidate();
         }
 
-        protected override bool IsInputKey(Keys key) {
-            var code = key & Keys.KeyCode;
-            return code == Keys.Up || code == Keys.Down || code == Keys.Left || code == Keys.Right || base.IsInputKey(key);
-        }
-
         protected override void OnKeyDown(KeyEventArgs e) {
             base.OnKeyDown(e);
             if (e.KeyCode == Keys.Space || e.KeyCode == Keys.Enter) {
@@ -364,20 +361,25 @@ namespace CameraControlStudio {
                 e.SuppressKeyPress = true;
                 return;
             }
-            int sector = e.KeyCode == Keys.Right ? 0 : e.KeyCode == Keys.Down ? 2 : e.KeyCode == Keys.Left ? 4 : e.KeyCode == Keys.Up ? 6 : -1;
-            if (sector < 0)
-                return;
-            e.Handled = true;
-            if (sourcePressed || active >= 0 || activeKey == e.KeyCode || !CanMove(sector))
-                return;
-            activeKey = e.KeyCode;
-            Trigger(sector, e.Shift ? PanSpeed.Fast : e.Control ? PanSpeed.Fine : PanSpeed.Normal);
         }
 
-        protected override void OnKeyUp(KeyEventArgs e) {
-            base.OnKeyUp(e);
-            if (e.KeyCode == activeKey)
-                CancelMovement();
+        internal bool TryKeyboardPan(Keys key, PanSpeed speed) {
+            int sector = key == Keys.Right ? 0 : key == Keys.Down ? 2 : key == Keys.Left ? 4 : key == Keys.Up ? 6 : -1;
+            if (sector < 0)
+                return false;
+            if (!sourcePressed && active < 0 && (activeKey != key || keyboardSpeed != speed) && CanMove(sector)) {
+                activeKey = key;
+                keyboardSpeed = speed;
+                Trigger(sector, speed);
+            }
+            return true;
+        }
+
+        internal bool ReleaseKeyboardPan(Keys key) {
+            if (key == Keys.None || key != activeKey)
+                return false;
+            CancelMovement();
+            return true;
         }
 
         protected override void OnLostFocus(EventArgs e) {

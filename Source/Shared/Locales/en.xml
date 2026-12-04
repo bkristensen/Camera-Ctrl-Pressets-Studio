@@ -275,4 +275,16 @@
   <text key="Report a bug">Report a bug</text>
   <text key="Request a feature">Request a feature</text>
   <text key="Settings for Camera Control Studio">Settings for Camera Control Studio</text>
+  <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.</text>
+  <text key="Rate the app in Microsoft Store">Rate the app in Microsoft Store</text>
+  <text key="Keyboard shortcut">Keyboard shortcut</text>
+  <text key="No shortcut">No shortcut</text>
+  <text key="Works even when another app has focus.">Works even when another app has focus.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Use Ctrl or Alt with a letter or number.</text>
+  <text key="This shortcut is already assigned to {0}.">This shortcut is already assigned to {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">This shortcut is unavailable. Windows or another app may be using it.</text>
+  <text key="Confirm streaming before using a shortcut.">Confirm streaming before using a shortcut.</text>
+  <text key="Shortcut unavailable">Shortcut unavailable</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Use arrow keys and mouse wheel for camera control</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.</text>
 </translations>

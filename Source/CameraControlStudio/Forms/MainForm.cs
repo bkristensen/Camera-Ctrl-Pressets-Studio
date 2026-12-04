@@ -50,6 +50,8 @@ namespace CameraControlStudio {
             WireFraming();
             RefreshActionButtons();
             RefreshMotionControls();
+            Application.AddMessageFilter(this);
+            Disposed += (sender, args) => Application.RemoveMessageFilter(this);
         }
         internal MainForm(ProfileEntry initialEntry, string initialProfile) : this() {
             entry = initialEntry;
@@ -61,7 +63,7 @@ namespace CameraControlStudio {
 
         Form CommandOwner => settings.Visible && ReferenceEquals(Form.ActiveForm, settings) ? (Form)settings : this;
 
-        void RunAction(Action action, bool fromSettings) {
+        void RunAction(Action action, bool fromSettings, bool showDialogs = true) {
             try {
                 action();
             } catch (OperationCanceledException) {
@@ -75,13 +77,13 @@ namespace CameraControlStudio {
                 RecoverAction(StopMotion);
                 DiagnosticLog.Current.Write("WARNING", "Handle application action", ex);
                 SetActionStatus(ex.Message, fromSettings);
-                if (!fromSettings)
+                if (!fromSettings && showDialogs)
                     ShowMessage(ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             } catch (Exception ex) {
                 RecoverAction(StopMotion);
                 var log = DiagnosticLog.Current.Write("ERROR", "Handle application action", ex);
                 SetActionStatus(ActionFailedMessage(), fromSettings);
-                if (!fromSettings)
+                if (!fromSettings && showDialogs)
                     ErrorDialog.Show(this, log ?? DiagnosticLog.Current.FindLatest());
             }
         }
@@ -234,8 +236,10 @@ namespace CameraControlStudio {
                 wheel.CancelMovement();
                 RecoverAction(StopMotion);
             };
-            Deactivate += (o, e) => { wheel.CancelMovement(); StopHeld(); };
+            Deactivate += (o, e) => { ResetLocalMotionInput(); wheel.CancelMovement(); StopHeld(); };
             Link(settings.coffeeLink, "https://buymeacoffee.com/brislingveo");
+            Link(settings.storeReviewLink, "ms-windows-store://review/?ProductId=9MT38S8KMWLV",
+                settings.storeReviewLink.AccessibleName);
             settings.versionLabel.Text = "MIT · " + DiagnosticLog.DisplayAppVersion;
             settings.versionLabel.AccessibleDescription = DiagnosticLog.AppVersion;
             mainToolTips.SetToolTip(settings.versionLabel, DiagnosticLog.AppVersion);

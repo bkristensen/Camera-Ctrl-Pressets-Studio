@@ -129,7 +129,8 @@ namespace CameraControlStudio
             if (!MovePan(pan, tilt, clickSteps, clickSteps) || !wheel.IsHoldingDirection)
                 return;
             double rate = speed == PanSpeed.Fine ? (double)(settings.panSteps.Value * settings.finePanPercent.Value / 100) : steps * share;
-            repeatHeld = () => RepeatPan(pan * rate, tilt * rate);
+            bool keyboard = wheel.IsHoldingKeyboardDirection;
+            repeatHeld = () => (!keyboard || CanUseLocalMotionInput) && RepeatPan(pan * rate, tilt * rate);
             held.Interval = PanMotion.Interval;
             held.Start();
         }

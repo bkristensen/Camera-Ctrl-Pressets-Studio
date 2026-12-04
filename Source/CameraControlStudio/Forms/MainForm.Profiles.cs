@@ -42,6 +42,7 @@ namespace CameraControlStudio
             config.ReverseHorizontal = settings.reverseX.Checked;
             config.ReverseVertical = settings.reverseY.Checked;
             config.PanWithCameraButton = settings.panWithCameraButton.Checked;
+            config.UseLocalMotionShortcuts = settings.localMotionShortcuts.Checked;
             config.DoubleClickForCameraSource = settings.doubleClickForCameraSource.Checked;
             config.RequireStreamingConfirmation = settings.streamingCheck.Checked;
             config.AlwaysOnTop = settings.alwaysTop.Checked;
@@ -74,6 +75,7 @@ namespace CameraControlStudio
                 settings.reverseX.Checked = config.ReverseHorizontal;
                 settings.reverseY.Checked = config.ReverseVertical;
                 settings.panWithCameraButton.Checked = config.PanWithCameraButton;
+                settings.localMotionShortcuts.Checked = config.UseLocalMotionShortcuts;
                 settings.doubleClickForCameraSource.Checked = config.DoubleClickForCameraSource;
                 settings.streamingCheck.Checked = config.RequireStreamingConfirmation;
                 settings.alwaysTop.Checked = config.AlwaysOnTop;

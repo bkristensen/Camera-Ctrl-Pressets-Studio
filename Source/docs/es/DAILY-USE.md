@@ -43,6 +43,14 @@ También puede seleccionar la fila y presionar Enter.
 
 Verde significa que el controlador informa la posición guardada y FOV, si se guarda. Comprueba la imagen en tu transmisión. Si el controlador no puede confirmar el disparo a tiempo, la fila se vuelve azul. Lea el mensaje de estado para ver qué sucedió.
 
+### Atajos para posiciones
+
+En **Configuración → Preajustes**, elige **Añadir preajuste permanente** o **Editar preajuste**. Configura un **Atajo de teclado**, como Ctrl+Mayús+1, y guarda. El atajo recupera esa posición mientras Camera Control Studio esté abierto, aunque otra aplicación tenga el foco. Se aplica a la cámara y al perfil activos.
+
+El editor avisa si el atajo ya está asignado o si Windows no puede registrarlo. Elige otra combinación. Para quitarlo, selecciona **Sin atajo** y guarda.
+
+![Editor de posiciones con Ctrl, Mayús y la tecla 1 seleccionados](../images/screenshots/shortcuts/es/preset-editor.png)
+
 ## 2. Afina el encuadre
 
 ### sartén
@@ -73,9 +81,13 @@ Presione Esc para detener una sartén en progreso.
 
 > La función de giro, inclinación o zoom manual cancela el movimiento al valor preestablecido y borra el color activo.
 
-### teclas de flecha
+### Teclas de flecha y rueda del ratón
 
-Utilice las teclas de flecha cuando la rueda esté enfocada. Mantenga presionado Ctrl para movimientos finos o Shift para movimientos rápidos.
+Activa **Controlar la cámara con las flechas y la rueda del ratón** en **Configuración → Paneo**. Está desactivado de forma predeterminada. Estos controles solo funcionan cuando la ventana principal tiene el foco.
+
+Usa las flechas para girar o inclinar la cámara en pasos normales. Mantén Mayús para pasos rápidos o Ctrl para pasos pequeños. Gira la rueda sobre los controles de cámara para ajustar el zoom. Suelta la flecha o pulsa Esc para parar.
+
+![Opción de control con flechas y rueda del ratón desactivada](../images/screenshots/shortcuts/es/motion-input.png)
 
 ## 3. Guarde un ajuste preestablecido temporal
 

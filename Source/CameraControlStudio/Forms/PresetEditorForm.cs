@@ -11,6 +11,19 @@ namespace CameraControlStudio
         readonly string originalIconId;
         public string PresetName => input.Text.Trim();
 
+        internal Keys Shortcut
+        {
+            get
+            {
+                if (shortcutKey.SelectedIndex <= 0)
+                    return Keys.None;
+                return PresetShortcut.Choices[shortcutKey.SelectedIndex]
+                    | (shortcutCtrl.Checked ? Keys.Control : Keys.None)
+                    | (shortcutAlt.Checked ? Keys.Alt : Keys.None)
+                    | (shortcutShift.Checked ? Keys.Shift : Keys.None);
+            }
+        }
+
         public string IconId
         {
             get
@@ -25,7 +38,11 @@ namespace CameraControlStudio
         {
         }
 
-        public PresetEditorForm(Preset preset, Func<string, bool> nameExists)
+        public PresetEditorForm(Preset preset, Func<string, bool> nameExists) : this(preset, nameExists, null)
+        {
+        }
+
+        internal PresetEditorForm(Preset preset, Func<string, bool> nameExists, Func<Keys, string> validateShortcut)
         {
             InitializeComponent();
             if (InDesigner)
@@ -33,6 +50,7 @@ namespace CameraControlStudio
             exists = nameExists;
             originalIconId = preset?.IconId;
             FormText.Translate(this);
+            ConfigureShortcut((Keys)(preset?.Shortcut ?? 0));
             choices.Items.AddRange(PresetIcons.Ids.ToArray());
             input.Text = preset?.Name ?? "";
             ok.Enabled = PresetName.Length != 0;
@@ -60,8 +78,40 @@ namespace CameraControlStudio
                     return;
                 }
 
+                var shortcut = Shortcut;
+                string warning = shortcut != Keys.None && !PresetShortcut.IsSupported(shortcut)
+                    ? UiText.Translate("Use Ctrl or Alt with a letter or number.", "Use Ctrl or Alt with a letter or number.")
+                    : validateShortcut?.Invoke(shortcut);
+                if (warning != null)
+                {
+                    shortcutHint.Text = warning;
+                    shortcutHint.ForeColor = Color.MistyRose;
+                    shortcutKey.Focus();
+                    return;
+                }
+
                 DialogResult = DialogResult.OK;
             };
+        }
+
+        void ConfigureShortcut(Keys shortcut)
+        {
+            string help = shortcutHint.Text;
+            Color helpColor = shortcutHint.ForeColor;
+            shortcutKey.Items.AddRange(PresetShortcut.Choices.Select(PresetShortcut.KeyName).Cast<object>().ToArray());
+            shortcutKey.SelectedIndex = Math.Max(0, Array.IndexOf(PresetShortcut.Choices, shortcut & Keys.KeyCode));
+            shortcutCtrl.Checked = (shortcut & Keys.Control) != 0;
+            shortcutAlt.Checked = (shortcut & Keys.Alt) != 0;
+            shortcutShift.Checked = (shortcut & Keys.Shift) != 0;
+            EventHandler resetHint = (sender, args) =>
+            {
+                shortcutHint.Text = help;
+                shortcutHint.ForeColor = helpColor;
+            };
+            shortcutKey.SelectedIndexChanged += resetHint;
+            shortcutCtrl.CheckedChanged += resetHint;
+            shortcutAlt.CheckedChanged += resetHint;
+            shortcutShift.CheckedChanged += resetHint;
         }
 
         void DrawIconChoice(object sender, DrawItemEventArgs e)

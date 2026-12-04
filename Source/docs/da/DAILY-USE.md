@@ -42,6 +42,14 @@ Du kan også markere rækken og trykke Enter.
 
 Grøn betyder, at driveren melder de gemte koordinater og et eventuelt gemt synsfelt tilbage. Tjek billedet i din udsendelse. Rækken bliver blå, hvis driveren ikke kan bekræfte udsnittet i tide. Læs statusbeskeden for at se hvorfor.
 
+### Genveje til positioner
+
+Vælg **Tilføj permanent position** eller **Rediger position** under **Indstillinger → Positioner**. Vælg en **Tastaturgenvej**, for eksempel Ctrl+Shift+1, og gem. Genvejen henter positionen, mens Camera Control Studio kører, også når et andet program har fokus. Den gælder for det aktive kamera og den aktive profil.
+
+Dialogen advarer, hvis genvejen allerede er tildelt, eller hvis Windows ikke kan registrere den. Vælg en anden kombination. Vælg **Ingen genvej**, og gem, hvis du vil fjerne genvejen.
+
+![Positionsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/shortcuts/da/preset-editor.png)
+
 ## 2. Finjustér billedudsnittet
 
 ### Panorering
@@ -69,8 +77,13 @@ Du kan afbryde en startet panorering ved at trykke på ESC.
 
 > Manuel panorering, lodret bevægelse eller zoom afbryder positionsskiftet og fjerner den aktive farve.
 
-### Piletaster
-Brug piletasterne, når hjulet har fokus. Hold Ctrl nede for fine bevægelser eller Shift for hurtige.
+### Piletaster og musehjul
+
+Slå **Styr kameraet med piletaster og musehjul** til under **Indstillinger → Panorering**. Indstillingen er slået fra som standard. Styringen virker kun, når hovedvinduet har fokus.
+
+Brug en piletast til at panorere eller vippe i normale trin. Hold Shift nede for hurtige trin eller Ctrl for fine trin. Rul med musehjulet over kamerastyringen for at zoome. Slip piletasten, eller tryk på Esc for at stoppe.
+
+![Indstillingen til piletaster og musehjul er slået fra](../images/screenshots/shortcuts/da/motion-input.png)
 
 ## 3. Gem en midlertidig position
 

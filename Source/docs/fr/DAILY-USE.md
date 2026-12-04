@@ -43,6 +43,14 @@ Vous pouvez également sélectionner la ligne et appuyer sur Entrée.
 
 Vert signifie que le conducteur signale la position enregistrée et FOV, si elle est enregistrée. Vérifiez l'image dans votre flux. Si le conducteur ne peut pas confirmer le tir à temps, la ligne devient bleue. Lisez le message d'état pour voir ce qui s'est passé.
 
+### Raccourcis des positions
+
+Dans **Paramètres → Préréglages**, choisissez **Ajouter un préréglage permanent** ou **Modifier le préréglage**. Définissez un **Raccourci clavier**, par exemple Ctrl+Maj+1, puis enregistrez. Le raccourci rappelle la position tant que Camera Control Studio est ouvert, même si une autre application est active. Il s’applique à la caméra et au profil actifs.
+
+L’éditeur vous avertit si le raccourci est déjà attribué ou si Windows ne peut pas l’enregistrer. Choisissez une autre combinaison. Pour le retirer, sélectionnez **Aucun raccourci**, puis enregistrez.
+
+![Éditeur de position avec Ctrl, Maj et la touche 1 sélectionnés](../images/screenshots/shortcuts/fr/preset-editor.png)
+
 ## 2. Affiner le cadrage
 
 ### Poêle
@@ -73,9 +81,13 @@ Appuyez sur Esc pour arrêter un panoramique en cours.
 
 > Le panoramique, l'inclinaison ou le zoom manuel annulent le passage au préréglage et effacent la couleur active.
 
-### Touches fléchées
+### Touches fléchées et molette
 
-Utilisez les touches fléchées lorsque la roue a le focus. Maintenez Ctrl pour des mouvements fins ou Shift pour des mouvements rapides.
+Activez **Piloter la caméra avec les flèches et la molette** dans **Paramètres → Panoramique**. Cette option est désactivée par défaut. Les commandes fonctionnent uniquement quand la fenêtre principale est active.
+
+Utilisez les flèches pour orienter ou incliner la caméra par pas normaux. Maintenez Maj pour les pas rapides ou Ctrl pour les petits pas. Faites défiler sur les commandes de la caméra pour zoomer. Relâchez la touche ou appuyez sur Échap pour arrêter.
+
+![Option de contrôle avec les flèches et la molette désactivée](../images/screenshots/shortcuts/fr/motion-input.png)
 
 ## 3. Enregistrez un préréglage temporaire
 

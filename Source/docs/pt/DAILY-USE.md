@@ -43,6 +43,14 @@ Você também pode selecionar a linha e pressionar Enter.
 
 Verde significa que o driver informa a posição salva e FOV, se salva. Verifique a imagem em seu stream. Se o piloto não conseguir confirmar o tiro a tempo, a linha fica azul. Leia a mensagem de status para ver o que aconteceu.
 
+### Atalhos para posições
+
+Em **Configurações → Predefinições**, escolha **Adicionar predefinição permanente** ou **Editar predefinição**. Defina um **Atalho de teclado**, como Ctrl+Shift+1, e salve. O atalho recupera a posição enquanto o Camera Control Studio estiver aberto, mesmo que outro aplicativo esteja em foco. Ele vale para a câmera e o perfil ativos.
+
+O editor avisa se o atalho já estiver atribuído ou se o Windows não conseguir registrá-lo. Escolha outra combinação. Para remover o atalho, selecione **Sem atalho** e salve.
+
+![Editor de posição com Ctrl, Shift e a tecla 1 selecionados](../images/screenshots/shortcuts/pt/preset-editor.png)
+
 ## 2. Ajuste o enquadramento
 
 ### Panela
@@ -73,9 +81,13 @@ Pressione Esc para interromper uma panorâmica em andamento.
 
 > Pan, tilt ou zoom manual cancela o movimento para a predefinição e limpa a cor ativa.
 
-### Teclas de seta
+### Teclas de seta e roda do mouse
 
-Use as teclas de seta quando a roda estiver em foco. Segure Ctrl para movimentos finos ou Shift para movimentos rápidos.
+Ative **Controlar a câmera com as setas e a roda do mouse** em **Configurações → Panorâmica**. A opção vem desativada. Os controles funcionam somente quando a janela principal está em foco.
+
+Use as setas para girar ou inclinar a câmera em passos normais. Segure Shift para passos rápidos ou Ctrl para passos pequenos. Role sobre os controles da câmera para ajustar o zoom. Solte a seta ou pressione Esc para parar.
+
+![Opção de controle com setas e roda do mouse desativada](../images/screenshots/shortcuts/pt/motion-input.png)
 
 ## 3. Salve uma predefinição temporária
 
