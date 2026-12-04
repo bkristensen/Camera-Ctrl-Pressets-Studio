@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Pintasan tidak tersedia</text>
   <text key="Use arrow keys and mouse wheel for camera control">Kontrol kamera dengan tombol panah dan roda mouse</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Gunakan tombol panah di jendela utama untuk menggerakkan kamera. Tahan Shift untuk langkah cepat. Gulir di atas kontrol kamera untuk memperbesar atau memperkecil.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Gunakan tombol panah untuk menggeser kamera saat jendela utama aktif. Tahan Shift agar gerakan lebih cepat.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Gulir roda mouse di atas kontrol kamera untuk memperbesar atau memperkecil tampilan saat jendela utama aktif.</text>
 </translations>

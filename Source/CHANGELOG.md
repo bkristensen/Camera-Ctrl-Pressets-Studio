@@ -4,6 +4,7 @@
 
 - Assign keyboard shortcuts when adding or editing a permanent position. They work while the app runs, even when another app has focus. The editor warns you when Windows cannot register the combination or another position already uses it.
 - Turn on arrow-key panning and mouse-wheel zoom under **Settings → Panning**. Hold Shift for faster moves. These controls are off by default and work only while the main window has focus.
+- Position tooltips show assigned shortcuts. The pan and zoom tooltips show the arrow keys and mouse wheel when enabled.
 - About now opens before Contact. The guides explain both types of shortcut and show the current app in all 15 languages.
 - Updated the Store listing features and release notes in all 15 languages.
 
@@ -11,6 +12,7 @@
 
 - Vælg en tastaturgenvej, når du tilføjer eller redigerer en fast position. Den virker, mens appen kører, også når et andet program har fokus. Dialogen advarer, hvis Windows ikke kan registrere kombinationen, eller en anden position allerede bruger den.
 - Slå panorering med piletaster og zoom med musehjul til under **Indstillinger → Panorering**. Hold Shift nede for hurtige trin. Styringen er slået fra som standard og virker kun, når hovedvinduet har fokus.
+- Positionernes tooltips viser deres tastaturgenveje. Tooltips til panorering og zoom viser piletaster og musehjul, når styringen er slået til.
 - Om åbner nu før Kontakt. Guiderne forklarer begge typer genveje og viser den aktuelle app på alle 15 sprog.
 - Opdateret features og versionsnoter i Microsoft Store-listen på alle 15 sprog.
 
@@ -18,6 +20,7 @@
 
 - Weisen Sie einer festen Position beim Hinzufügen oder Bearbeiten ein Tastenkürzel zu. Es funktioniert bei laufender App auch dann, wenn eine andere App den Fokus hat. Der Dialog warnt, wenn Windows die Kombination nicht registrieren kann oder eine andere Position sie bereits verwendet.
 - Aktivieren Sie unter **Einstellungen → Schwenken** die Pfeiltasten und den Mausradzoom. Halten Sie Umschalt für schnelle Schritte. Die Steuerung ist standardmäßig aus und funktioniert nur, wenn das Hauptfenster den Fokus hat.
+- Die Tooltips der Positionen zeigen die zugewiesenen Tastenkürzel. Die Tooltips für Schwenken und Zoom zeigen die Pfeiltasten und das Mausrad, wenn diese Steuerung aktiviert ist.
 - Über öffnet jetzt vor Kontakt. Die Anleitungen erklären beide Arten von Tastenkürzeln und zeigen die aktuelle App in allen 15 Sprachen.
 - Features und Versionshinweise im Microsoft Store in allen 15 Sprachen aktualisiert.
 

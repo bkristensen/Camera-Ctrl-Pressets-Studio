@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Pikanäppäin ei ole käytettävissä</text>
   <text key="Use arrow keys and mouse wheel for camera control">Ohjaa kameraa nuolinäppäimillä ja hiiren rullalla</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Käännä kameraa pääikkunassa nuolinäppäimillä. Pidä Shift pohjassa nopeita askelia varten. Zoomaa vierittämällä kameran säätimien päällä.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Panoroi nuolinäppäimillä, kun pääikkuna on aktiivinen. Pidä vaihtonäppäintä painettuna, jos haluat siirtää kuvaa nopeammin.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Zoomaa vierittämällä hiiren rullaa kameran säätimien päällä, kun pääikkuna on aktiivinen.</text>
 </translations>

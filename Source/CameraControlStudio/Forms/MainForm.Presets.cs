@@ -107,6 +107,7 @@ namespace CameraControlStudio
                 settings.permanentList.Items.Clear();
                 DataGridViewRow selectedRow = null;
                 string recall = UiText.T("Recall preset", "Kør til position");
+                string shortcutLabel = UiText.T("Keyboard shortcut", "Tastaturgenvej");
                 foreach (var pair in Permanent.Select(x => new RowItem { Preset = x, Temporary = false, DeviceId = CameraId }).Concat(Temporary.Select(x => new RowItem { Preset = x, Temporary = true, DeviceId = CameraId })))
                 {
                     int n = presetGrid.Rows.Add();
@@ -117,8 +118,13 @@ namespace CameraControlStudio
                     var shortcut = (Keys)pair.Preset.Shortcut;
                     string shortcutText = "";
                     if (!pair.Temporary && PresetShortcut.IsSupported(shortcut))
-                        shortcutText = "\n" + PresetShortcut.Format(shortcut) + (presetShortcuts.ContainsKey(ShortcutId(shortcut))
-                            ? "" : " · " + UiText.Translate("Shortcut unavailable", "Shortcut unavailable"));
+                    {
+                        shortcutText = "\n" + shortcutLabel + " · " + PresetShortcut.Format(shortcut);
+                        if (!documentationMode && !presetShortcuts.ContainsKey(ShortcutId(shortcut)))
+                            shortcutText += "\n" + UiText.Translate("Shortcut unavailable", "Shortcut unavailable");
+
+                        row.Cells[iconColumn.Index].ToolTipText = pair.Preset.Name + shortcutText;
+                    }
                     row.Cells[recallColumn.Index].ToolTipText = recall + shortcutText;
                     row.Cells[positionColumn.Index].ToolTipText = pair.Preset.Name + shortcutText;
                     row.DefaultCellStyle.Font = pair.Temporary ? presetGrid.Font : permanentFont;

@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">शॉर्टकट उपलब्ध नहीं है</text>
   <text key="Use arrow keys and mouse wheel for camera control">तीर कुंजियों और माउस व्हील से कैमरा चलाएँ</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">कैमरा घुमाने के लिए मुख्य विंडो में तीर कुंजियाँ दबाएँ। तेज़ गति के लिए Shift दबाए रखें। ज़ूम बदलने के लिए कैमरा नियंत्रणों पर माउस व्हील घुमाएँ।</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">मुख्य विंडो फ़ोकस में हो, तो कैमरा घुमाने के लिए तीर कुंजियाँ दबाएँ। तेज़ी से घुमाने के लिए Shift दबाए रखें।</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">मुख्य विंडो फ़ोकस में हो, तो ज़ूम करने के लिए कैमरा नियंत्रणों के ऊपर माउस व्हील घुमाएँ।</text>
 </translations>

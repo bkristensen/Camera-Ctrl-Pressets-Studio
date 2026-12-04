@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Atalho indisponível</text>
   <text key="Use arrow keys and mouse wheel for camera control">Controlar a câmera com as setas e a roda do mouse</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Use as setas na janela principal para mover a câmera. Segure Shift para passos rápidos. Role sobre os controles da câmera para ajustar o zoom.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Use as teclas de seta para mover a câmera quando a janela principal estiver em foco. Mantenha Shift pressionado para mover mais rápido.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Use a roda do mouse sobre os controles da câmera para ajustar o zoom quando a janela principal estiver em foco.</text>
 </translations>

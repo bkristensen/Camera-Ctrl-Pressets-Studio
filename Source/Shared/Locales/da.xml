@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Genvejen er ikke ledig</text>
   <text key="Use arrow keys and mouse wheel for camera control">Styr kameraet med piletaster og musehjul</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Brug piletasterne i hovedvinduet til at panorere. Hold Shift nede for hurtige trin. Rul over kamerastyringen for at zoome.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Brug piletasterne til at panorere, når hovedvinduet har fokus. Hold Shift nede for at flytte hurtigere.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Brug musehjulet over kamerastyringen til at zoome, når hovedvinduet har fokus.</text>
 </translations>

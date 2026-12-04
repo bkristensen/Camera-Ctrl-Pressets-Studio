@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Atajo no disponible</text>
   <text key="Use arrow keys and mouse wheel for camera control">Controlar la cámara con las flechas y la rueda del ratón</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Usa las flechas en la ventana principal para mover la cámara. Mantén Mayús para dar pasos rápidos. Usa la rueda del ratón sobre los controles de cámara para cambiar el zoom.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Usa las flechas para desplazar la cámara cuando la ventana principal tenga el foco. Mantén pulsada Mayús para moverla más rápido.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Usa la rueda del ratón sobre los controles de la cámara para hacer zoom cuando la ventana principal tenga el foco.</text>
 </translations>

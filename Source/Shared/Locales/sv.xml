@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">Kortkommandot är inte tillgängligt</text>
   <text key="Use arrow keys and mouse wheel for camera control">Styr kameran med piltangenter och mushjul</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Panorera med piltangenterna i huvudfönstret. Håll ned Shift för snabba steg. Rulla över kamerareglagen för att zooma.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Använd piltangenterna för att panorera när huvudfönstret har fokus. Håll ned Skift för att flytta snabbare.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Använd mushjulet över kamerareglagen för att zooma när huvudfönstret har fokus.</text>
 </translations>

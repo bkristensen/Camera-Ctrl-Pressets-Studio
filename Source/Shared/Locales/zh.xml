@@ -287,4 +287,6 @@
   <text key="Shortcut unavailable">快捷键不可用</text>
   <text key="Use arrow keys and mouse wheel for camera control">使用方向键和鼠标滚轮控制摄像头</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">在主窗口用方向键移动摄像头。按住 Shift 加快移动。将鼠标放在摄像头控件上并滚动滚轮来调节变焦。</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">主窗口处于焦点时，使用方向键转动摄像头。按住 Shift 键可加快移动。</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">主窗口处于焦点时，将指针移到摄像头控件上并滚动鼠标滚轮即可缩放。</text>
 </translations>
