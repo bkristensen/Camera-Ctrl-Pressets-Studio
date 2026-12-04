@@ -2,13 +2,13 @@
 
 ![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden.](../images/quick-guide/nb.png)
 
-*Skrevet for Camera Control Studio 1.1.3.*
+*Skrevet for Camera Control Studio 1.1.4.*
 
 Beveg kameraet og zoom med Camera Control Studio. Se eller ta opp bildet i videoappen. En **forhåndsinnstilling** lagrer ett utsnitt. En **profil** samler kameraet og innstillingene.
 
 Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltklikk kameraknappen midt i hjulet og velg samme kamera. Følg med på bildet mens du flytter kameraet.
 
-![Retningshjul, zoom og lagrede utsnitt](../images/screenshots/1.1.2/nb/main.png)
+![Retningshjul, zoom og lagrede utsnitt](../images/screenshots/1.1.4/nb/main.png)
 
 ## Bruk en forhåndsinnstilling
 
@@ -28,7 +28,7 @@ Velg **Legg til permanent forhåndsinnstilling** eller **Rediger forhåndsinnsti
 
 Dialogen advarer hvis hurtigtasten allerede er tildelt, eller hvis Windows ikke kan registrere den. Velg en annen kombinasjon. Velg **Ingen hurtigtast** og lagre for å fjerne hurtigtasten.
 
-![Posisjonsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/shortcuts/nb/preset-editor.png)
+![Posisjonsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/1.1.4/nb/preset-editor.png)
 
 ## Finjuster utsnittet
 
@@ -43,7 +43,7 @@ Slå på **Styr kameraet med piltaster og musehjul** under **Innstillinger → P
 
 Bruk piltastene til å panorere eller vippe kameraet i vanlige trinn. Hold Shift for raske trinn eller Ctrl for små trinn. Rull over kamerakontrollene for å zoome. Slipp piltasten eller trykk Esc for å stoppe.
 
-![Innstillingen for piltaster og musehjul er slått av](../images/screenshots/shortcuts/nb/motion-input.png)
+![Innstillingen for piltaster og musehjul er slått av](../images/screenshots/1.1.4/nb/settings.png)
 
 Manuell panorering, vipping eller zoom avbryter en overgang og fjerner aktiv farge. [Synsfelt](SETUP.md#still-inn-synsfeltet)
 
@@ -61,6 +61,6 @@ Meld feil eller foreslå funksjoner under **Kontakt og om → Kontakt**. Oppsett
 
 Lukk dialogen og prøv igjen. Åpne appen på nytt hvis den avsluttes. Velg å vise loggen i Filutforsker eller rapportere på GitHub. Appen kan lagre en støttepakke med dialogbilde, logger, profil- og vindusdata og systemrapport. Kontroller pakken før du legger den ved.
 
-![Feilvindu med GitHub-rapport, logg og lukkeknapp](../images/screenshots/1.1.2/nb/error-dialog.png)
+![Feilvindu med GitHub-rapport, logg og lukkeknapp](../images/screenshots/1.1.4/nb/error-dialog.png)
 
 [Oppsett](SETUP.md) · [Feilsøking](TROUBLESHOOTING.md)

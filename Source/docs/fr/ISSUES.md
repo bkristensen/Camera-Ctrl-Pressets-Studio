@@ -1,6 +1,6 @@
 # Signaler ou suivre un problème
 
-*Rédigé pour Camera Control Studio 1.1.2.*
+*Rédigé pour Camera Control Studio 1.1.4.*
 
 [Dépannage](TROUBLESHOOTING.md)
 

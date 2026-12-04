@@ -1,6 +1,6 @@
 # Byg og frigiv Camera Control Studio
 
-*Skrevet til Camera Control Studio 1.1.2.*
+*Skrevet til Camera Control Studio 1.1.4.*
 
 Kør kommandoerne fra den mappe, der indeholder `Camera-Control-Pressets-Studio.sln`. Brug Windows og PowerShell til installationsprogrammet og Windows-testning.
 

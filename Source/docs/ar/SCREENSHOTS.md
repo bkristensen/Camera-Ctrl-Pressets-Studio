@@ -1,36 +1,37 @@
 # لقطات شاشة التطبيق
 
-*Camera Control Studio*
+*Camera Control Studio 1.1.4*
 
 تعرض لقطات الشاشة ملف التعريف القياسي وكاميرا تجريبية وأمثلة على المواضع المحفوظة. يحدد برنامج تشغيل الكاميرا عناصر التحكم بالفيديو المتاحة. راجع [أدلة المستخدم](USER-GUIDES.md) للإعداد والاستخدام اليومي.
 
 | عرض | ما يظهر |
 | --- | --- |
-| [النافذة الرئيسية ](../images/screenshots/1.1.2/ar/main.png) | عجلة الاتجاه ومحدد الكاميرا والتكبير/التصغير والإعدادات المسبقة والحالة مع إغلاق الإعدادات |
-| [ النافذة الرئيسية مع فتح الإعدادات ](../images/screenshots/1.1.2/ar/main-settings.png) | جزء الإعدادات بجانب عناصر التحكم في الكاميرا وقائمة الإعدادات المسبقة |
-| إعدادات [ → التحريك ](../images/screenshots/1.1.2/ar/settings.png) | خطوات التحريك والإمالة وعكس الاتجاه وخيارات زر الكاميرا |
-| إعدادات [ → تكبير ](../images/screenshots/1.1.2/ar/zoom.png) | حجم الخطوة لأزرار التكبير/التصغير |
-| إعدادات [ → التطبيق](../images/screenshots/1.1.2/ar/application.png) | تأكيد البث والسلوك المتطور دائمًا ولغة الملف الشخصي · الاختصارات |
-| [الفيديو قبل تحميل الضوابط](../images/screenshots/1.1.2/ar/video.png) | مكان تحميل عناصر التحكم المتوفرة من برنامج تشغيل الكاميرا |
-| [فيديو → التركيز والتعرض](../images/screenshots/1.1.2/ar/image.png) | التركيز والتعرض والكسب |
-| [فيديو ← اللون](../images/screenshots/1.1.2/ar/video-colour.png) | هوى، جاما، التشبع وتوازن اللون الأبيض |
-| [فيديو → الضوء والتفاصيل](../images/screenshots/1.1.2/ar/video-light-detail.png) | الحدة وتعويض الإضاءة الخلفية والسطوع والتباين |
-| [فيديو → مجال الرؤية](../images/screenshots/1.1.2/ar/field-of-view.png) | زاوية بدء التشغيل ومتى قد يغير التطبيق مجال الرؤية |
-| [الإعدادات المسبقة → الإعدادات المسبقة الدائمة](../images/screenshots/1.1.2/ar/presets.png) | الإعدادات المسبقة الدائمة وإجراءات التحرير |
-| [الإعدادات المسبقة → التحولات](../images/screenshots/1.1.2/ar/transitions.png) | مدة أو سرعة ثابتة للتنقلات بين المواضع المحفوظة |
-| [الملفات الشخصية](../images/screenshots/1.1.2/ar/profiles.png) | قائمة الملفات الشخصية والإجراءات اللازمة لإنشاء ملف تعريف أو نسخه أو إعادة تسميته |
-| [التواصل وحول التطبيق → التواصل](../images/screenshots/1.1.2/ar/issues.png) | سجلات التشخيص وإعداد التقارير GitHub |
-| [التواصل وحول التطبيق → حول التطبيق](../images/screenshots/1.1.2/ar/about.png) | الإصدار وائتمان المطور وروابط المشروع |
+| [النافذة الرئيسية ](../images/screenshots/1.1.4/ar/main.png) | عجلة الاتجاه ومحدد الكاميرا والتكبير/التصغير والإعدادات المسبقة والحالة مع إغلاق الإعدادات |
+| [ النافذة الرئيسية مع فتح الإعدادات ](../images/screenshots/1.1.4/ar/main-settings.png) | جزء الإعدادات بجانب عناصر التحكم في الكاميرا وقائمة الإعدادات المسبقة |
+| إعدادات [ → التحريك ](../images/screenshots/1.1.4/ar/settings.png) | خطوات التحريك والإمالة وعكس الاتجاه وخيارات زر الكاميرا |
+| إعدادات [ → تكبير ](../images/screenshots/1.1.4/ar/zoom.png) | حجم الخطوة لأزرار التكبير/التصغير |
+| إعدادات [ → التطبيق](../images/screenshots/1.1.4/ar/application.png) | تأكيد البث والسلوك المتطور دائمًا ولغة الملف الشخصي · الاختصارات |
+| [الفيديو قبل تحميل الضوابط](../images/screenshots/1.1.4/ar/video.png) | مكان تحميل عناصر التحكم المتوفرة من برنامج تشغيل الكاميرا |
+| [فيديو → التركيز والتعرض](../images/screenshots/1.1.4/ar/image.png) | التركيز والتعرض والكسب |
+| [فيديو ← اللون](../images/screenshots/1.1.4/ar/video-colour.png) | هوى، جاما، التشبع وتوازن اللون الأبيض |
+| [فيديو → الضوء والتفاصيل](../images/screenshots/1.1.4/ar/video-light-detail.png) | الحدة وتعويض الإضاءة الخلفية والسطوع والتباين |
+| [فيديو → مجال الرؤية](../images/screenshots/1.1.4/ar/field-of-view.png) | زاوية بدء التشغيل ومتى قد يغير التطبيق مجال الرؤية |
+| [الإعدادات المسبقة → الإعدادات المسبقة الدائمة](../images/screenshots/1.1.4/ar/presets.png) | الإعدادات المسبقة الدائمة وإجراءات التحرير |
+| [الإعدادات المسبقة → التحولات](../images/screenshots/1.1.4/ar/transitions.png) | مدة أو سرعة ثابتة للتنقلات بين المواضع المحفوظة |
+| [الملفات الشخصية](../images/screenshots/1.1.4/ar/profiles.png) | قائمة الملفات الشخصية والإجراءات اللازمة لإنشاء ملف تعريف أو نسخه أو إعادة تسميته |
+| [التواصل وحول التطبيق → التواصل](../images/screenshots/1.1.4/ar/issues.png) | سجلات التشخيص وإعداد التقارير GitHub |
+| [التواصل وحول التطبيق → حول التطبيق](../images/screenshots/1.1.4/ar/about.png) | الإصدار وائتمان المطور وروابط المشروع |
 
 ## نوافذ أخرى
 
-- [اختيار مصدر الكاميرا](../images/screenshots/1.1.2/ar/camera-source.png)
-- [اختيار ملف تعريف](../images/screenshots/1.1.2/ar/profile-picker.png)
-- [تعديل الاسم والأيقونة](../images/screenshots/1.1.2/ar/preset-editor.png)
-- [ملف تعريف جديد](../images/screenshots/1.1.2/ar/text-entry.png)
-- [إعدادات السجلات](../images/screenshots/1.1.2/ar/log-settings.png)
-- [تعذّر تنفيذ الإجراء. راجع السجل.](../images/screenshots/1.1.2/ar/error-dialog.png)
-- [افتح الأدلة](../images/screenshots/1.1.2/ar/guide-viewer.png)
+- [اختيار مصدر الكاميرا](../images/screenshots/1.1.4/ar/camera-source.png)
+- [اختيار ملف تعريف](../images/screenshots/1.1.4/ar/profile-picker.png)
+- [إضافة إعداد مسبق دائم](../images/screenshots/1.1.4/ar/preset-add.png)
+- [تعديل الاسم والأيقونة](../images/screenshots/1.1.4/ar/preset-editor.png)
+- [ملف تعريف جديد](../images/screenshots/1.1.4/ar/text-entry.png)
+- [إعدادات السجلات](../images/screenshots/1.1.4/ar/log-settings.png)
+- [تعذّر تنفيذ الإجراء. راجع السجل.](../images/screenshots/1.1.4/ar/error-dialog.png)
+- [افتح الأدلة](../images/screenshots/1.1.4/ar/guide-viewer.png)
 
 ## قم بتحديث صور الدليل
 

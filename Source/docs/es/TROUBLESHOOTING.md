@@ -1,6 +1,6 @@
 # Solución de problemas
 
-*Escrita para Camera Control Studio 1.1.2.*
+*Escrita para Camera Control Studio 1.1.4.*
 
 Un preajuste es un encuadre guardado. El campo de visión indica cuánto puede ver la cámara de la escena.
 
@@ -56,7 +56,7 @@ La cámara no aparece o deja de responder tras la suspensión.
 2. Comprueba los permisos de cámara en Windows. Prueba la vista previa en Cámara de Windows y cierra esa aplicación.
 3. Usa un control para reconectar tras la suspensión. Si falta la cámara guardada, elígela con el botón central. De forma predeterminada, haz doble clic en el botón central para abrir la lista de cámaras.
 
-![Rueda de dirección con el selector de cámara en el centro](../images/screenshots/1.1.2/es/main.png)
+![Rueda de dirección con el selector de cámara en el centro](../images/screenshots/1.1.4/es/main.png)
 
 **Comprobación**\
 Confirma el nombre de la cámara abajo y prueba un control en la imagen en directo.

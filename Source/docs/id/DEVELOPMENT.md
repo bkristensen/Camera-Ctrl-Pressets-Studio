@@ -2,7 +2,7 @@
 
 # Edit antarmuka dan terjemahannya
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.4.*
 
 ## Buka file yang tepat
 

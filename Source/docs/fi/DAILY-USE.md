@@ -2,13 +2,13 @@
 
 ![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen.](../images/quick-guide/fi.png)
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.3.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva videosovelluksessa. **Esiasetus** tallentaa rajauksen. **Profiili** kokoaa kameran ja asetukset.
 
 Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alareunasta. Kaksoisnapsauta ohjauspyörän keskellä olevaa kamerapainiketta ja valitse sama kamera. Katso kuvaa, kun liikutat kameraa.
 
-![Ohjauspyörä, zoomaus ja tallennetut rajaukset](../images/screenshots/1.1.2/fi/main.png)
+![Ohjauspyörä, zoomaus ja tallennetut rajaukset](../images/screenshots/1.1.4/fi/main.png)
 
 ## Käytä esiasetusta
 
@@ -28,7 +28,7 @@ Valitse **Asetukset → Esiasetukset** ja sitten **Lisää pysyvä esiasetus** t
 
 Ikkuna varoittaa, jos pikanäppäin on jo käytössä tai Windows ei voi rekisteröidä sitä. Valitse toinen yhdistelmä. Poista pikanäppäin valitsemalla **Ei pikanäppäintä** ja tallenna.
 
-![Esiasetuksen muokkausikkuna, jossa Ctrl, Shift ja numero 1 ovat valittuina](../images/screenshots/shortcuts/fi/preset-editor.png)
+![Esiasetuksen muokkausikkuna, jossa Ctrl, Shift ja numero 1 ovat valittuina](../images/screenshots/1.1.4/fi/preset-editor.png)
 
 ## Hienosäädä rajausta
 
@@ -43,7 +43,7 @@ Ota **Ohjaa kameraa nuolinäppäimillä ja hiiren rullalla** käyttöön kohdass
 
 Käännä tai kallista kameraa normaalein askelin nuolinäppäimillä. Pidä Shift pohjassa nopeita askelia tai Ctrl pieniä askelia varten. Zoomaa vierittämällä kameran säätimien päällä. Pysäytä liike vapauttamalla nuolinäppäin tai painamalla Esc.
 
-![Kameraohjaus nuolinäppäimillä ja hiiren rullalla on pois päältä](../images/screenshots/shortcuts/fi/motion-input.png)
+![Kameraohjaus nuolinäppäimillä ja hiiren rullalla on pois päältä](../images/screenshots/1.1.4/fi/settings.png)
 
 Käsin tehty panorointi, kallistus tai zoomaus peruuttaa siirtymän ja poistaa aktiivisen värin. [Kuvakulma](SETUP.md#valitse-kuvakulma)
 
@@ -61,6 +61,6 @@ Ilmoita ongelmasta tai ehdota toimintoa kohdassa **Yhteystiedot ja tietoja → Y
 
 Sulje ikkuna ja yritä uudelleen. Avaa sovellus uudelleen, jos se sulkeutuu. Näytä loki Resurssienhallinnassa tai tee ilmoitus GitHubissa. Tukipaketti voi sisältää kuvan virheikkunasta, lokit, profiili- ja ikkunatiedot sekä järjestelmäraportin. Tarkista tiedot ennen liittämistä.
 
-![Virheikkuna, GitHub-ilmoitus, loki ja sulkeminen](../images/screenshots/1.1.2/fi/error-dialog.png)
+![Virheikkuna, GitHub-ilmoitus, loki ja sulkeminen](../images/screenshots/1.1.4/fi/error-dialog.png)
 
 [Asetukset](SETUP.md) · [Vianmääritys](TROUBLESHOOTING.md)

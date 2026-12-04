@@ -1,6 +1,6 @@
 # Penggunaan dan pengaturan
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.4.*
 
 [Pemecahan masalah](TROUBLESHOOTING.md)
 
@@ -8,7 +8,7 @@
 
 Mulai dulu rapat yang akan disiarkan, misalnya di Zoom. Setelah itu, buka **Camera Control Studio**.
 
-![Jendela utama dengan roda arah, zoom, dan daftar prasetel](../images/screenshots/1.1.2/id/main.png)
+![Jendela utama dengan roda arah, zoom, dan daftar prasetel](../images/screenshots/1.1.4/id/main.png)
 
 Klik **?** untuk membuka bantuan. Arahkan kursor ke tombol untuk melihat fungsinya. Setiap arah berhenti di batas terakhir kamera.
 
@@ -30,7 +30,7 @@ Klik **?** untuk membuka bantuan. Arahkan kursor ke tombol untuk melihat fungsin
 
    Gunakan cincin dalam untuk gerakan normal dan cincin luar untuk gerakan cepat. Panah diagonal menggerakkan dua sumbu pada arah 45°, dengan 45% kecepatan cincin pada tiap sumbu. Tahan panah untuk terus bergerak. Lepaskan untuk berhenti.
 
-   ![Roda arah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.2/id/main.png)
+   ![Roda arah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.4/id/main.png)
 
    **Tombol kamera di tengah roda**
 
@@ -79,13 +79,13 @@ Klik **?** untuk membuka bantuan. Arahkan kursor ke tombol untuk melihat fungsin
 
    Untuk menyimpan posisi secara permanen, buka ikon roda gigi di bagian bawah, pilih **Preset → Tambah preset permanen**, tentukan nama dan ikon, lalu simpan.
 
-   ![Preset permanen dan tombol pengelolaannya](../images/screenshots/1.1.2/id/presets.png)
+   ![Preset permanen dan tombol pengelolaannya](../images/screenshots/1.1.4/id/presets.png)
 
    Di Pengaturan, atur langkah, waktu transisi, dan pembalikan arah. Tab **Video** memuat kontrol yang tersedia pada driver. Gunakan tab **Profil** untuk membuat atau menyalin profil. Aktifkan konfirmasi siaran jika perangkat lunak perekaman perlu terhubung terlebih dahulu.
 
-   ![Tab Gerakan dengan pengaturan langkah dan waktu transisi](../images/screenshots/1.1.2/id/settings.png)
+   ![Tab Gerakan dengan pengaturan langkah dan waktu transisi](../images/screenshots/1.1.4/id/settings.png)
 
-   ![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/1.1.2/id/application.png)
+   ![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/1.1.4/id/application.png)
 
 6. Seret pemisah vertikal untuk mengatur lebar kedua area. Panel pengaturan selalu tertutup saat aplikasi dimulai. Pilih bahasa di **Pengaturan → Aplikasi → Bahasa profil**, lalu mulai ulang aplikasi. Arahkan kursor ke tombol kecil untuk melihat keterangannya.
 

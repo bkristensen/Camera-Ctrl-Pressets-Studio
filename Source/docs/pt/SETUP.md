@@ -2,7 +2,7 @@
 
 # Configure o aplicativo
 
-*Guia escrito para Camera Control Studio 1.1.2.*
+*Guia escrito para Camera Control Studio 1.1.4.*
 
 [Solução de problemas](TROUBLESHOOTING.md)
 
@@ -54,11 +54,11 @@ Aviso ![SmartScreen com mais informações, mostrado em dinamarquês](../images/
 
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
-![Janela de seleção com a lista de câmeras conectadas](../images/screenshots/1.1.2/pt/camera-source.png)
+![Janela de seleção com a lista de câmeras conectadas](../images/screenshots/1.1.4/pt/camera-source.png)
 
 Clique na engrenagem na parte inferior para abrir as configurações. As configurações abrem em uma janela separada. Você pode continuar usando a janela principal.
 
-![Janela principal ao lado da janela de configurações](../images/screenshots/1.1.2/pt/main-settings.png)
+![Janela principal ao lado da janela de configurações](../images/screenshots/1.1.4/pt/main-settings.png)
 
 As seções seguem a ordem das abas. Um botão cinza costuma pedir uma seleção. Em Vídeo, o driver decide quais controles aparecem. Confira o resultado no aplicativo de captura.
 
@@ -112,7 +112,7 @@ Você pode mudar esses ajustes antes de conectar. O driver define o tamanho do p
 
 Os atalhos abrem o Camera Control Studio e valem para todos os perfis. Confirme a fixação no Windows. Se o Windows não puder fixar pelo aplicativo, siga as etapas abaixo.
 
-![Aplicativo → Atalhos · Criar atalho na área de trabalho · Fixar na barra de tarefas · Fixar no menu Iniciar](../images/screenshots/1.1.2/pt/application.png)
+![Aplicativo → Atalhos · Criar atalho na área de trabalho · Fixar na barra de tarefas · Fixar no menu Iniciar](../images/screenshots/1.1.4/pt/application.png)
 
 - **Criar atalho na área de trabalho**
 - **Fixar na barra de tarefas**. Clique com o botão direito no ícone do aplicativo na barra de tarefas e selecione Fixar na barra de tarefas.
@@ -165,7 +165,7 @@ Por exemplo, numa Brio a 65° e com zoom mínimo, pressione − para tentar muda
 
 ### Contato
 
-![Contato](../images/screenshots/1.1.2/pt/issues.png)
+![Contato](../images/screenshots/1.1.4/pt/issues.png)
 
 - **Relatar um problema**. Abra o modelo de erro no GitHub. Se houver uma versão nova, o aplicativo oferece abri-la primeiro. Se você continuar, ele oferece um ZIP antes de abrir o rascunho.
 - **Solicitar um novo recurso**. Abra o modelo de sugestão. Se houver uma versão mais recente, teste primeiro. Ela talvez já inclua o recurso.
@@ -195,6 +195,6 @@ Para fazer backup, feche o aplicativo e copie `%LOCALAPPDATA%\CamPressets`. As p
 
 Se um erro inesperado interromper uma ação, feche a caixa e tente de novo. Se a mensagem indicar que o aplicativo será fechado, abra-o novamente.
 
-![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.2/pt/error-dialog.png)
+![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.4/pt/error-dialog.png)
 
 **Mostrar arquivo de log** seleciona o registro de diagnóstico no Explorador de Arquivos, quando disponível. **Relatar no GitHub** oferece a opção de salvar um ZIP de suporte e depois abre o modelo de relatório de erro no GitHub. O ZIP pode incluir uma captura da caixa de diálogo, logs, configurações de perfil e janela e um relatório do sistema. Revise o ZIP e anexe-o ao rascunho.

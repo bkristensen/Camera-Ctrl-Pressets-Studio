@@ -1,0 +1,28 @@
+# Skärmbilder
+
+*Camera Control Studio 1.1.4*
+
+- [Huvudfönster](../images/screenshots/1.1.4/sv/main.png)
+- [Huvudfönster med inställningar](../images/screenshots/1.1.4/sv/main-settings.png)
+- [Inställningar → Panorering](../images/screenshots/1.1.4/sv/settings.png)
+- [Inställningar → Zoom](../images/screenshots/1.1.4/sv/zoom.png)
+- [Inställningar → Program](../images/screenshots/1.1.4/sv/application.png)
+- [Video innan reglagen läses in](../images/screenshots/1.1.4/sv/video.png)
+- [Video → Fokus och exponering](../images/screenshots/1.1.4/sv/image.png)
+- [Video → Färg](../images/screenshots/1.1.4/sv/video-colour.png)
+- [Video → Ljus och detaljer](../images/screenshots/1.1.4/sv/video-light-detail.png)
+- [Video → Synfält](../images/screenshots/1.1.4/sv/field-of-view.png)
+- [Förinställningar → Permanenta förinställningar](../images/screenshots/1.1.4/sv/presets.png)
+- [Förinställningar → Övergångar](../images/screenshots/1.1.4/sv/transitions.png)
+- [Profiler](../images/screenshots/1.1.4/sv/profiles.png)
+- [Kontakt och om → Om](../images/screenshots/1.1.4/sv/about.png)
+- [Kontakt och om → Kontakt](../images/screenshots/1.1.4/sv/issues.png)
+- [Välj kamera](../images/screenshots/1.1.4/sv/camera-source.png)
+- [Välj profil](../images/screenshots/1.1.4/sv/profile-picker.png)
+- [Lägg till en fast position](../images/screenshots/1.1.4/sv/preset-add.png)
+- [Redigera position](../images/screenshots/1.1.4/sv/preset-editor.png)
+- [Ny profil](../images/screenshots/1.1.4/sv/text-entry.png)
+- [Logginställningar](../images/screenshots/1.1.4/sv/log-settings.png)
+- [Felmeddelande](../images/screenshots/1.1.4/sv/error-dialog.png)
+- [Öppna guider](../images/screenshots/1.1.4/sv/guide-viewer.png)
+- [Illustrerad snabbguide](../images/screenshots/1.1.4/sv/quick-guide.png)

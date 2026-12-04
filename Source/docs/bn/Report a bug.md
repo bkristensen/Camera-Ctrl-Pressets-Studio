@@ -1,6 +1,6 @@
 # সমস্যা জানান
 
-*এই নির্দেশিকা Camera Control Studio 1.1.2 সংস্করণের জন্য লেখা।*
+*এই নির্দেশিকা Camera Control Studio 1.1.4 সংস্করণের জন্য লেখা।*
 
 * Camera Control Studio 1.1.1.* এর জন্য লেখা
 
@@ -10,7 +10,7 @@
 
 গাইড ভিউয়ারেও একই GitHub বোতাম আছে।
 
-![GitHub ও সহায়তা ZIP-এর বোতামসহ যোগাযোগ ট্যাব](../images/screenshots/1.1.2/bn/issues.png)
+![GitHub ও সহায়তা ZIP-এর বোতামসহ যোগাযোগ ট্যাব](../images/screenshots/1.1.4/bn/issues.png)
 
 ## বিবরণ দিন ও ZIP সংযুক্ত করুন
 

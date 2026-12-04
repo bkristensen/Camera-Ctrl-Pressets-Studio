@@ -1,6 +1,6 @@
 # Dépannage
 
-*Rédigé pour Camera Control Studio 1.1.2.*
+*Rédigé pour Camera Control Studio 1.1.4.*
 
 Un préréglage est un cadrage enregistré. Le champ de vision indique quelle part de la scène apparaît à l’image.
 
@@ -56,7 +56,7 @@ La caméra manque dans la liste ou ne répond plus après la veille.
 2. Vérifiez les autorisations de la caméra dans Windows. Testez l’aperçu dans Caméra Windows, puis fermez cette application.
 3. Essayez une commande après la veille. Si la caméra enregistrée manque, choisissez-la de nouveau avec le bouton central. Par défaut, double-cliquez sur le bouton central pour ouvrir la liste des caméras.
 
-![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/1.1.2/fr/main.png)
+![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/1.1.4/fr/main.png)
 
 **Vérification**\
 Vérifiez le nom en bas de la fenêtre et testez une commande sur l’image en direct.

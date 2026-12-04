@@ -1,13 +1,13 @@
 # Ehdota toimintoa
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 1. Avaa asetukset alareunan rattaasta. Valitse **Yhteystiedot ja tietoja → Yhteystiedot**. Valitse **Ehdota uutta toimintoa**.
 2. Jos sovellus löytää uudemman version, avaa lataussivu valitsemalla **Kyllä**. Kokeile uutta versiota. Jatka luonnokseen valitsemalla **Ei**.
 
 Samat painikkeet löytyvät opasnäkymästä.
 
-![Yhteystietovälilehti, ilmoituspainikkeet ja tukipaketti](../images/screenshots/1.1.2/fi/issues.png)
+![Yhteystietovälilehti, ilmoituspainikkeet ja tukipaketti](../images/screenshots/1.1.4/fi/issues.png)
 
 ## Lisää tiedot ja liitteet
 

@@ -4,7 +4,7 @@
 
 ![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide.](../images/quick-guide/en.png)
 
-*Written for Camera Control Studio 1.1.3.*
+*Written for Camera Control Studio 1.1.4.*
 
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Use Camera Control Studio to move and zoom your camera. Use your meeting or vide
 
 Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
 
-![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.2/en/main.png)
+![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.4/en/main.png)
 
 ## Contents
 
@@ -49,7 +49,7 @@ Under **Settings → Presets**, choose **Add permanent preset** or **Edit preset
 
 If a shortcut is already assigned or Windows cannot register it, the editor shows a warning. Choose a different combination. To remove the shortcut, select **No shortcut** and save.
 
-![Preset editor with Ctrl, Shift and the 1 key selected](../images/screenshots/shortcuts/en/preset-editor.png)
+![Preset editor with Ctrl, Shift and the 1 key selected](../images/screenshots/1.1.4/en/preset-editor.png)
 
 ## 2. Fine-tune the framing
 
@@ -57,7 +57,7 @@ If a shortcut is already assigned or Windows cannot register it, the editor show
 
 Use the inner arrows for normal moves. Use the outer arrows for larger moves. The diagonal arrows move the camera sideways and up or down at the same time. Hold an arrow to keep moving, then release it to stop.
 
-![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/1.1.2/en/main.png)
+![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/1.1.4/en/main.png)
 
 ### Camera button in the centre of the wheel
 
@@ -87,7 +87,7 @@ In **Settings → Panning**, turn on **Use arrow keys and mouse wheel for camera
 
 Use an arrow key to pan or tilt in normal steps. Hold Shift for fast steps or Ctrl for fine steps. Scroll over the camera controls to zoom. Release the arrow key or press Esc to stop.
 
-![Camera controls option with arrow keys and mouse wheel turned off](../images/screenshots/shortcuts/en/motion-input.png)
+![Camera controls option with arrow keys and mouse wheel turned off](../images/screenshots/1.1.4/en/settings.png)
 
 ## 3. Save a temporary preset
 
@@ -113,6 +113,6 @@ See [Setup](SETUP.md) for camera direction, permanent presets, image settings, p
 
 Close the dialog and try again if an unexpected error stops an action. If the dialog says the app will close, open it again.
 
-![Error dialog with buttons to report the issue, find the log and close](../images/screenshots/1.1.2/en/error-dialog.png)
+![Error dialog with buttons to report the issue, find the log and close](../images/screenshots/1.1.4/en/error-dialog.png)
 
 **Show log file** selects the diagnostic log in File Explorer if a log is available. **Report on GitHub** offers to save a support ZIP, then opens GitHub’s bug template. The ZIP can include a screenshot of the dialog, logs, profile and window settings, and a system report. Review it and attach it to the draft yourself.

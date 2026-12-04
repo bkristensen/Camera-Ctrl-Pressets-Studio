@@ -1,6 +1,6 @@
 # Panduan pengguna Camera Control Studio
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.4.*
 
 ## Mulai di sini
 

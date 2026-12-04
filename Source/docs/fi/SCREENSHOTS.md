@@ -1,0 +1,28 @@
+# Kuvakaappaukset
+
+*Camera Control Studio 1.1.4*
+
+- [Pääikkuna](../images/screenshots/1.1.4/fi/main.png)
+- [Pääikkuna ja asetukset](../images/screenshots/1.1.4/fi/main-settings.png)
+- [Asetukset → Kääntö](../images/screenshots/1.1.4/fi/settings.png)
+- [Asetukset → Zoomaus](../images/screenshots/1.1.4/fi/zoom.png)
+- [Asetukset → Sovellus](../images/screenshots/1.1.4/fi/application.png)
+- [Video ennen säätimien lataamista](../images/screenshots/1.1.4/fi/video.png)
+- [Video → Tarkennus ja valotus](../images/screenshots/1.1.4/fi/image.png)
+- [Video → Väri](../images/screenshots/1.1.4/fi/video-colour.png)
+- [Video → Valo ja yksityiskohdat](../images/screenshots/1.1.4/fi/video-light-detail.png)
+- [Video → Kuvakulma](../images/screenshots/1.1.4/fi/field-of-view.png)
+- [Esiasetukset → Pysyvät esiasetukset](../images/screenshots/1.1.4/fi/presets.png)
+- [Esiasetukset → Siirtymät](../images/screenshots/1.1.4/fi/transitions.png)
+- [Profiilit](../images/screenshots/1.1.4/fi/profiles.png)
+- [Yhteys ja tietoja → Tietoja](../images/screenshots/1.1.4/fi/about.png)
+- [Yhteys ja tietoja → Yhteys](../images/screenshots/1.1.4/fi/issues.png)
+- [Valitse kamera](../images/screenshots/1.1.4/fi/camera-source.png)
+- [Valitse profiili](../images/screenshots/1.1.4/fi/profile-picker.png)
+- [Lisää pysyvä esiasetus](../images/screenshots/1.1.4/fi/preset-add.png)
+- [Muokkaa esiasetusta](../images/screenshots/1.1.4/fi/preset-editor.png)
+- [Uusi profiili](../images/screenshots/1.1.4/fi/text-entry.png)
+- [Lokiasetukset](../images/screenshots/1.1.4/fi/log-settings.png)
+- [Virheikkuna](../images/screenshots/1.1.4/fi/error-dialog.png)
+- [Avaa ohjeet](../images/screenshots/1.1.4/fi/guide-viewer.png)
+- [Kuvitettu pikaopas](../images/screenshots/1.1.4/fi/quick-guide.png)

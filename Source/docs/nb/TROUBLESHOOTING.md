@@ -1,6 +1,6 @@
 # Feilsøking
 
-*Skrevet for Camera Control Studio 1.1.2.*
+*Skrevet for Camera Control Studio 1.1.4.*
 
 En forhåndsinnstilling lagrer ett utsnitt. Synsfelt er den delen av scenen kameraet viser.
 
@@ -26,7 +26,7 @@ Saken gjaldt Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control og Ca
 
 Se etter riktig kamera nederst. Bruk en støttet kontroll og sjekk at riktig videobilde endres. Gjelder innebygde kameraer og USB-kameraer. Samtidig tilgang avhenger av driveren. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
 
-![Listen over kamerakilder](../images/screenshots/1.1.2/nb/camera-source.png)
+![Listen over kamerakilder](../images/screenshots/1.1.4/nb/camera-source.png)
 
 ## Kontroller mangler eller virker ulikt i ulike apper
 

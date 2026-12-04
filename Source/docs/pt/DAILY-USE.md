@@ -4,7 +4,7 @@
 
 ![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo.](../images/quick-guide/pt.png)
 
-*Guia escrito para Camera Control Studio 1.1.3.*
+*Guia escrito para Camera Control Studio 1.1.4.*
 
 ![Camera Control Studio mostra o botão central como joystick e como as posições salvas mudam o enquadramento em uma videochamada](../images/app-zoom-banner.png)
 
@@ -14,7 +14,7 @@ Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplic
 
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
-![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.2/pt/main.png)
+![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.4/pt/main.png)
 
 ## Sumário
 
@@ -49,7 +49,7 @@ Em **Configurações → Predefinições**, escolha **Adicionar predefinição p
 
 O editor avisa se o atalho já estiver atribuído ou se o Windows não conseguir registrá-lo. Escolha outra combinação. Para remover o atalho, selecione **Sem atalho** e salve.
 
-![Editor de posição com Ctrl, Shift e a tecla 1 selecionados](../images/screenshots/shortcuts/pt/preset-editor.png)
+![Editor de posição com Ctrl, Shift e a tecla 1 selecionados](../images/screenshots/1.1.4/pt/preset-editor.png)
 
 ## 2. Ajuste o enquadramento
 
@@ -57,7 +57,7 @@ O editor avisa se o atalho já estiver atribuído ou se o Windows não conseguir
 
 Use as setas internas para movimentos normais e as externas para movimentos maiores. As setas diagonais movem a câmera para o lado e para cima ou para baixo ao mesmo tempo. Mantenha uma seta pressionada para continuar. Solte para parar.
 
-![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/1.1.2/pt/main.png)
+![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/1.1.4/pt/main.png)
 
 ### Botão da câmera no centro da roda
 
@@ -87,7 +87,7 @@ Ative **Controlar a câmera com as setas e a roda do mouse** em **Configuraçõe
 
 Use as setas para girar ou inclinar a câmera em passos normais. Segure Shift para passos rápidos ou Ctrl para passos pequenos. Role sobre os controles da câmera para ajustar o zoom. Solte a seta ou pressione Esc para parar.
 
-![Opção de controle com setas e roda do mouse desativada](../images/screenshots/shortcuts/pt/motion-input.png)
+![Opção de controle com setas e roda do mouse desativada](../images/screenshots/1.1.4/pt/settings.png)
 
 ## 3. Salve uma predefinição temporária
 
@@ -113,6 +113,6 @@ Consulte [Setup](SETUP.md) para direção da câmera, predefinições permanente
 
 Se um erro inesperado interromper uma ação, feche a caixa e tente de novo. Se a mensagem indicar que o aplicativo será fechado, abra-o novamente.
 
-![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.2/pt/error-dialog.png)
+![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.4/pt/error-dialog.png)
 
 **Mostrar arquivo de log** seleciona o registro de diagnóstico no Explorador de Arquivos, quando disponível. **Relatar no GitHub** oferece a opção de salvar um ZIP de suporte e depois abre o modelo de relatório de erro no GitHub. O ZIP pode incluir uma captura da caixa de diálogo, logs, configurações de perfil e janela e um relatório do sistema. Revise o ZIP e anexe-o ao rascunho.

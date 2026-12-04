@@ -1,0 +1,28 @@
+# Skjermbilder
+
+*Camera Control Studio 1.1.4*
+
+- [Hovedvindu](../images/screenshots/1.1.4/nb/main.png)
+- [Hovedvindu med innstillinger](../images/screenshots/1.1.4/nb/main-settings.png)
+- [Innstillinger → Panorering](../images/screenshots/1.1.4/nb/settings.png)
+- [Innstillinger → Zoom](../images/screenshots/1.1.4/nb/zoom.png)
+- [Innstillinger → Program](../images/screenshots/1.1.4/nb/application.png)
+- [Video før kontrollene lastes](../images/screenshots/1.1.4/nb/video.png)
+- [Video → Fokus og eksponering](../images/screenshots/1.1.4/nb/image.png)
+- [Video → Farge](../images/screenshots/1.1.4/nb/video-colour.png)
+- [Video → Lys og detaljer](../images/screenshots/1.1.4/nb/video-light-detail.png)
+- [Video → Synsfelt](../images/screenshots/1.1.4/nb/field-of-view.png)
+- [Forhåndsinnstillinger → Permanente forhåndsinnstillinger](../images/screenshots/1.1.4/nb/presets.png)
+- [Forhåndsinnstillinger → Overganger](../images/screenshots/1.1.4/nb/transitions.png)
+- [Profiler](../images/screenshots/1.1.4/nb/profiles.png)
+- [Kontakt og om → Om](../images/screenshots/1.1.4/nb/about.png)
+- [Kontakt og om → Kontakt](../images/screenshots/1.1.4/nb/issues.png)
+- [Velg kamera](../images/screenshots/1.1.4/nb/camera-source.png)
+- [Velg profil](../images/screenshots/1.1.4/nb/profile-picker.png)
+- [Legg til fast posisjon](../images/screenshots/1.1.4/nb/preset-add.png)
+- [Rediger posisjon](../images/screenshots/1.1.4/nb/preset-editor.png)
+- [Ny profil](../images/screenshots/1.1.4/nb/text-entry.png)
+- [Logginnstillinger](../images/screenshots/1.1.4/nb/log-settings.png)
+- [Feilvindu](../images/screenshots/1.1.4/nb/error-dialog.png)
+- [Åpne veiledninger](../images/screenshots/1.1.4/nb/guide-viewer.png)
+- [Illustrert hurtigguide](../images/screenshots/1.1.4/nb/quick-guide.png)

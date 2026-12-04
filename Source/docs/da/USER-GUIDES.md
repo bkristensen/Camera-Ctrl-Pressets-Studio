@@ -1,6 +1,6 @@
 # Camera Control Studio brugervejledninger
 
-*Skrevet til Camera Control Studio 1.1.2.*
+*Skrevet til Camera Control Studio 1.1.4.*
 
 ## Start her
 

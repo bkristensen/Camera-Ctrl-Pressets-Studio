@@ -2,13 +2,13 @@
 
 ![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden.](../images/quick-guide/sv.png)
 
-*Skriven för Camera Control Studio 1.1.3.*
+*Skriven för Camera Control Studio 1.1.4.*
 
 Rikta kameran och zooma i Camera Control Studio. Se eller spela in bilden i videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna.
 
 Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden medan du flyttar kameran.
 
-![Riktningshjul, zoom och sparade utsnitt](../images/screenshots/1.1.2/sv/main.png)
+![Riktningshjul, zoom och sparade utsnitt](../images/screenshots/1.1.4/sv/main.png)
 
 ## Använd en förinställning
 
@@ -28,7 +28,7 @@ Välj **Lägg till permanent förinställning** eller **Redigera förinställnin
 
 Dialogrutan varnar om kortkommandot redan är tilldelat eller om Windows inte kan registrera det. Välj en annan kombination. Välj **Inget kortkommando** och spara för att ta bort kortkommandot.
 
-![Positionsdialog med Ctrl, Shift och tangenten 1 valda](../images/screenshots/shortcuts/sv/preset-editor.png)
+![Positionsdialog med Ctrl, Shift och tangenten 1 valda](../images/screenshots/1.1.4/sv/preset-editor.png)
 
 ## Finjustera utsnittet
 
@@ -43,7 +43,7 @@ Slå på **Styr kameran med piltangenter och mushjul** under **Inställningar �
 
 Använd piltangenterna för att panorera eller luta kameran i vanliga steg. Håll ned Shift för snabba steg eller Ctrl för små steg. Rulla över kamerareglagen för att zooma. Släpp piltangenten eller tryck på Esc för att stanna.
 
-![Inställningen för piltangenter och mushjul är av](../images/screenshots/shortcuts/sv/motion-input.png)
+![Inställningen för piltangenter och mushjul är av](../images/screenshots/1.1.4/sv/settings.png)
 
 Manuell panorering, lutning eller zoom avbryter övergången och rensar den aktiva färgen. [Synfält](SETUP.md#ställ-in-synfältet)
 
@@ -61,6 +61,6 @@ Rapportera problem eller föreslå funktioner under **Kontakt och om → Kontakt
 
 Stäng dialogen och försök igen. Öppna appen igen om den avslutas. Visa loggen i Utforskaren eller rapportera på GitHub. Appen kan spara ett supportpaket med dialogbild, loggar, profil- och fönsterdata samt systemrapport. Granska paketet innan du bifogar det.
 
-![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.2/sv/error-dialog.png)
+![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.4/sv/error-dialog.png)
 
 [Installation](SETUP.md) · [Felsökning](TROUBLESHOOTING.md)

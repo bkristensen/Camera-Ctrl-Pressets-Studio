@@ -1,6 +1,6 @@
 # Fel och förslag
 
-*Skriven för Camera Control Studio 1.1.2.*
+*Skriven för Camera Control Studio 1.1.4.*
 
 [Rapportera ett fel](Report%20a%20bug.md)
 

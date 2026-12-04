@@ -39,7 +39,7 @@ foreach ($language in 'en','da','de','ar','bn','es','fr','hi','id','pt','ur','zh
     $names = @(
         'main', 'quick-guide', 'main-settings', 'presets', 'transitions', 'settings', 'zoom', 'application',
         'video', 'image', 'video-colour', 'video-light-detail', 'field-of-view', 'profiles', 'issues', 'about',
-        'camera-source', 'profile-picker', 'preset-editor', 'text-entry', 'log-settings', 'error-dialog', 'guide-viewer'
+        'camera-source', 'profile-picker', 'preset-editor', 'preset-add', 'text-entry', 'log-settings', 'error-dialog', 'guide-viewer'
     )
     foreach ($name in $names) {
         if (-not (Test-Path -LiteralPath (Join-Path $output "$name.png") -PathType Leaf)) {
