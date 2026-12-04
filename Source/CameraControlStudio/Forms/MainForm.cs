@@ -236,6 +236,8 @@ namespace CameraControlStudio {
             };
             Deactivate += (o, e) => { wheel.CancelMovement(); StopHeld(); };
             Link(settings.coffeeLink, "https://buymeacoffee.com/brislingveo");
+            Link(settings.storeReviewLink, "ms-windows-store://review/?ProductId=9MT38S8KMWLV",
+                settings.storeReviewLink.AccessibleName);
             settings.versionLabel.Text = "MIT · " + DiagnosticLog.DisplayAppVersion;
             settings.versionLabel.AccessibleDescription = DiagnosticLog.AppVersion;
             mainToolTips.SetToolTip(settings.versionLabel, DiagnosticLog.AppVersion);

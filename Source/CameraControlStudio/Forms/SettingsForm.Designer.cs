@@ -150,6 +150,8 @@ namespace CameraControlStudio
             this.credit = new System.Windows.Forms.Label();
             this.coffeeLink = new System.Windows.Forms.LinkLabel();
             this.versionLabel = new System.Windows.Forms.Label();
+            this.reviewInvitation = new System.Windows.Forms.Label();
+            this.storeReviewLink = new System.Windows.Forms.LinkLabel();
             this.openGuideButton = new CameraControlStudio.BlueButton();
             this.developerLogo = new System.Windows.Forms.PictureBox();
             this.settingsFooter = new System.Windows.Forms.TableLayoutPanel();
@@ -2052,6 +2054,7 @@ namespace CameraControlStudio
             // 
             // aboutInfoTab
             // 
+            this.aboutInfoTab.AutoScroll = true;
             this.aboutInfoTab.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(9)))), ((int)(((byte)(52)))), ((int)(((byte)(94)))));
             this.aboutInfoTab.Controls.Add(this.aboutPanel);
             this.aboutInfoTab.Location = new System.Drawing.Point(4, 29);
@@ -2063,7 +2066,8 @@ namespace CameraControlStudio
             // 
             // aboutPanel
             // 
-            this.aboutPanel.AutoScroll = true;
+            this.aboutPanel.AutoSize = true;
+            this.aboutPanel.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.aboutPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(9)))), ((int)(((byte)(52)))), ((int)(((byte)(94)))));
             this.aboutPanel.ColumnCount = 2;
             this.aboutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
@@ -2072,8 +2076,10 @@ namespace CameraControlStudio
             this.aboutPanel.Controls.Add(this.coffeeLink, 0, 1);
             this.aboutPanel.Controls.Add(this.versionLabel, 0, 2);
             this.aboutPanel.Controls.Add(this.developerLogo, 1, 0);
+            this.aboutPanel.Controls.Add(this.reviewInvitation, 0, 3);
+            this.aboutPanel.Controls.Add(this.storeReviewLink, 0, 4);
             this.aboutPanel.Controls.Add(this.openGuideButton, 0, 5);
-            this.aboutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.aboutPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.aboutPanel.Location = new System.Drawing.Point(3, 3);
             this.aboutPanel.Margin = new System.Windows.Forms.Padding(4);
             this.aboutPanel.Name = "aboutPanel";
@@ -2082,9 +2088,9 @@ namespace CameraControlStudio
             this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 70F));
-            this.aboutPanel.Size = new System.Drawing.Size(502, 485);
+            this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.aboutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.aboutPanel.Size = new System.Drawing.Size(502, 314);
             this.aboutPanel.TabIndex = 0;
             // 
             // credit
@@ -2125,6 +2131,36 @@ namespace CameraControlStudio
             this.versionLabel.TabIndex = 4;
             this.versionLabel.Text = "MIT";
             // 
+            // reviewInvitation
+            //
+            this.reviewInvitation.AutoSize = true;
+            this.aboutPanel.SetColumnSpan(this.reviewInvitation, 2);
+            this.reviewInvitation.Location = new System.Drawing.Point(5, 113);
+            this.reviewInvitation.Margin = new System.Windows.Forms.Padding(5, 15, 5, 3);
+            this.reviewInvitation.MaximumSize = new System.Drawing.Size(325, 0);
+            this.reviewInvitation.Name = "reviewInvitation";
+            this.reviewInvitation.Size = new System.Drawing.Size(325, 80);
+            this.reviewInvitation.TabIndex = 5;
+            this.reviewInvitation.Text = "I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.";
+            //
+            // storeReviewLink
+            //
+            this.storeReviewLink.AccessibleName = "Rate the app in Microsoft Store";
+            this.storeReviewLink.ActiveLinkColor = System.Drawing.Color.White;
+            this.storeReviewLink.AutoSize = true;
+            this.aboutPanel.SetColumnSpan(this.storeReviewLink, 2);
+            this.storeReviewLink.Font = new System.Drawing.Font("Segoe UI Symbol", 14F);
+            this.storeReviewLink.LinkBehavior = System.Windows.Forms.LinkBehavior.HoverUnderline;
+            this.storeReviewLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.storeReviewLink.Location = new System.Drawing.Point(5, 199);
+            this.storeReviewLink.Margin = new System.Windows.Forms.Padding(5, 3, 5, 6);
+            this.storeReviewLink.Name = "storeReviewLink";
+            this.storeReviewLink.Size = new System.Drawing.Size(152, 32);
+            this.storeReviewLink.TabIndex = 6;
+            this.storeReviewLink.TabStop = true;
+            this.storeReviewLink.Text = "☆ ☆ ☆ ☆ ☆";
+            this.storeReviewLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            //
             // openGuideButton
             // 
             this.openGuideButton.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
@@ -2135,7 +2171,8 @@ namespace CameraControlStudio
             this.openGuideButton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.openGuideButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.openGuideButton.ForeColor = System.Drawing.Color.White;
-            this.openGuideButton.Location = new System.Drawing.Point(3, 418);
+            this.openGuideButton.Location = new System.Drawing.Point(3, 245);
+            this.openGuideButton.Margin = new System.Windows.Forms.Padding(3, 14, 3, 3);
             this.openGuideButton.MinimumSize = new System.Drawing.Size(0, 60);
             this.openGuideButton.Name = "openGuideButton";
             this.openGuideButton.Primary = false;
@@ -2151,7 +2188,7 @@ namespace CameraControlStudio
             this.developerLogo.Location = new System.Drawing.Point(408, 8);
             this.developerLogo.Margin = new System.Windows.Forms.Padding(6, 8, 6, 8);
             this.developerLogo.Name = "developerLogo";
-            this.aboutPanel.SetRowSpan(this.developerLogo, 4);
+            this.aboutPanel.SetRowSpan(this.developerLogo, 3);
             this.developerLogo.Size = new System.Drawing.Size(88, 88);
             this.developerLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.developerLogo.TabIndex = 8;
@@ -2385,6 +2422,8 @@ namespace CameraControlStudio
         internal Label credit;
         internal LinkLabel coffeeLink;
         internal Label versionLabel;
+        private Label reviewInvitation;
+        internal LinkLabel storeReviewLink;
         internal BlueTabControl settingsCategories;
         internal TabPage motionTab;
         internal TabPage applicationTab;
