@@ -1,3 +1,7 @@
+# Git
+
+- Work directly on `main` unless the user explicitly requests a branch.
+
 # Windows Forms
 
 - Define every fixed WinForms control and component in its form's `*.Designer.cs` file. Keep the control hierarchy, layout, captions, columns and tab order editable in the Visual Studio Designer.
