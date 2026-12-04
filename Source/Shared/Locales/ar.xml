@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">إعدادات Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">آمل أن يساعد Camera Control Studio أكبر عدد ممكن من الناس. إذا كنت ترى أن التطبيق قد يفيد أشخاصًا آخرين، يمكنك تقييمه في Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">قيّم التطبيق في Microsoft Store</text>
+  <text key="Keyboard shortcut">اختصار لوحة المفاتيح</text>
+  <text key="No shortcut">بلا اختصار</text>
+  <text key="Works even when another app has focus.">يعمل أيضًا عندما يكون تطبيق آخر نشطًا.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">استخدم Ctrl أو Alt مع حرف أو رقم.</text>
+  <text key="This shortcut is already assigned to {0}.">هذا الاختصار معيّن بالفعل للموضع {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">هذا الاختصار غير متاح. قد يستخدمه Windows أو تطبيق آخر.</text>
+  <text key="Confirm streaming before using a shortcut.">أكّد بدء البث قبل استخدام الاختصار.</text>
+  <text key="Shortcut unavailable">الاختصار غير متاح</text>
+  <text key="Use arrow keys and mouse wheel for camera control">تحكم بالكاميرا بمفاتيح الأسهم وعجلة الفأرة</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">حرّك الكاميرا بمفاتيح الأسهم في النافذة الرئيسية. اضغط على Shift لتحريكها بسرعة أكبر. مرّر عجلة الفأرة فوق عناصر التحكم لتغيير التقريب.</text>
 </translations>

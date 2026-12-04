@@ -43,6 +43,14 @@ Anda juga dapat memilih baris dan tekan Enter.
 
 Hijau berarti driver melaporkan posisi yang disimpan dan FOV, jika disimpan. Periksa gambar di aliran Anda. Jika driver tidak dapat mengkonfirmasi tembakan tepat waktu, baris akan berubah menjadi biru. Baca pesan status untuk melihat apa yang terjadi.
 
+### Pintasan untuk posisi tersimpan
+
+Di **Pengaturan → Preset**, pilih **Tambah preset permanen** atau **Edit preset**. Atur **Pintasan keyboard**, seperti Ctrl+Shift+1, lalu simpan. Pintasan mengembalikan posisi selama Camera Control Studio berjalan, meski aplikasi lain sedang aktif. Pintasan berlaku untuk kamera dan profil aktif.
+
+Editor memberi peringatan jika pintasan sudah ditetapkan atau Windows tidak bisa mendaftarkannya. Pilih kombinasi lain. Untuk menghapus pintasan, pilih **Tanpa pintasan**, lalu simpan.
+
+![Editor posisi dengan Ctrl, Shift, dan tombol 1 dipilih](../images/screenshots/shortcuts/id/preset-editor.png)
+
 ## 2. Sempurnakan pembingkaiannya
 
 ### Pan
@@ -73,9 +81,13 @@ Tekan Esc untuk menghentikan proses menggeser.
 
 > Geser, miringkan, atau zoom secara manual membatalkan perpindahan ke preset dan menghapus warna aktif.
 
-### Tombol panah
+### Tombol panah dan roda mouse
 
-Gunakan tombol panah saat roda sudah fokus. Tahan Ctrl untuk gerakan halus atau Shift untuk gerakan cepat.
+Aktifkan **Kontrol kamera dengan tombol panah dan roda mouse** di **Pengaturan → Geser kamera**. Opsi ini nonaktif secara bawaan. Kontrol hanya berfungsi saat jendela utama aktif.
+
+Gunakan tombol panah untuk memutar atau memiringkan kamera dengan langkah normal. Tahan Shift untuk langkah cepat atau Ctrl untuk langkah kecil. Gulir di atas kontrol kamera untuk mengatur zoom. Lepaskan tombol panah atau tekan Esc untuk berhenti.
+
+![Opsi kontrol dengan tombol panah dan roda mouse dinonaktifkan](../images/screenshots/shortcuts/id/motion-input.png)
 
 ## 3. Simpan preset sementara
 

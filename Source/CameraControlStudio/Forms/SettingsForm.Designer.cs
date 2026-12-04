@@ -56,6 +56,7 @@ namespace CameraControlStudio
             this.cameraButtonSeparator = new CameraControlStudio.MainViewSeparator();
             this.panWithCameraButton = new CameraControlStudio.BlueCheckBox();
             this.doubleClickForCameraSource = new CameraControlStudio.BlueCheckBox();
+            this.localMotionShortcuts = new CameraControlStudio.BlueCheckBox();
             this.zoomTab = new System.Windows.Forms.TabPage();
             this.zoomFields = new System.Windows.Forms.TableLayoutPanel();
             this.zoomStepsLabel = new System.Windows.Forms.Label();
@@ -655,11 +656,12 @@ namespace CameraControlStudio
             this.generalFields.Controls.Add(this.cameraButtonSeparator, 0, 6);
             this.generalFields.Controls.Add(this.panWithCameraButton, 0, 7);
             this.generalFields.Controls.Add(this.doubleClickForCameraSource, 0, 8);
+            this.generalFields.Controls.Add(this.localMotionShortcuts, 0, 9);
             this.generalFields.Dock = System.Windows.Forms.DockStyle.Top;
             this.generalFields.Location = new System.Drawing.Point(0, 0);
             this.generalFields.Margin = new System.Windows.Forms.Padding(0);
             this.generalFields.Name = "generalFields";
-            this.generalFields.RowCount = 9;
+            this.generalFields.RowCount = 10;
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 46F));
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 36F));
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 36F));
@@ -669,7 +671,8 @@ namespace CameraControlStudio
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 12F));
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 42F));
             this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 42F));
-            this.generalFields.Size = new System.Drawing.Size(498, 310);
+            this.generalFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 42F));
+            this.generalFields.Size = new System.Drawing.Size(498, 352);
             this.generalFields.TabIndex = 0;
             // 
             // finePanLabel
@@ -858,6 +861,20 @@ namespace CameraControlStudio
             this.doubleClickForCameraSource.TabIndex = 11;
             this.doubleClickForCameraSource.Text = "Double-click the camera button to choose a source";
             this.doubleClickForCameraSource.UseVisualStyleBackColor = false;
+            //
+            // localMotionShortcuts
+            //
+            this.localMotionShortcuts.BackColor = System.Drawing.Color.FromArgb(9, 52, 94);
+            this.generalFields.SetColumnSpan(this.localMotionShortcuts, 2);
+            this.localMotionShortcuts.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.localMotionShortcuts.ForeColor = System.Drawing.Color.White;
+            this.localMotionShortcuts.Location = new System.Drawing.Point(4, 314);
+            this.localMotionShortcuts.Margin = new System.Windows.Forms.Padding(4);
+            this.localMotionShortcuts.Name = "localMotionShortcuts";
+            this.localMotionShortcuts.Size = new System.Drawing.Size(490, 34);
+            this.localMotionShortcuts.TabIndex = 12;
+            this.localMotionShortcuts.Text = "Use arrow keys and mouse wheel for camera control";
+            this.localMotionShortcuts.UseVisualStyleBackColor = false;
             // 
             // zoomTab
             // 
@@ -2396,6 +2413,7 @@ namespace CameraControlStudio
         internal BlueNumericUpDown transitionSpeedPercent;
         internal BlueCheckBox reverseX;
         internal BlueCheckBox panWithCameraButton;
+        internal BlueCheckBox localMotionShortcuts;
         internal BlueCheckBox doubleClickForCameraSource;
         internal BlueCheckBox reverseY;
         internal BlueCheckBox streamingCheck;

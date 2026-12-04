@@ -43,6 +43,14 @@ You can also select the row and press Enter.
 
 Green means the driver reports the saved position and FOV, if saved. Check the picture in your stream. If the driver cannot confirm the shot in time, the row turns blue. Read the status message to see what happened.
 
+### Position shortcuts
+
+Under **Settings → Presets**, choose **Add permanent preset** or **Edit preset**. Set a **Keyboard shortcut**, such as Ctrl+Shift+1, and save. Use the shortcut to recall that position while Camera Control Studio is running, even if another app has focus. The shortcut applies to the active camera and profile.
+
+If a shortcut is already assigned or Windows cannot register it, the editor shows a warning. Choose a different combination. To remove the shortcut, select **No shortcut** and save.
+
+![Preset editor with Ctrl, Shift and the 1 key selected](../images/screenshots/shortcuts/en/preset-editor.png)
+
 ## 2. Fine-tune the framing
 
 ### Pan
@@ -73,9 +81,13 @@ Press Esc to stop a pan in progress.
 
 > Manual pan, tilt or zoom cancels the move to the preset and clears the active colour.
 
-### Arrow keys
+### Arrow keys and mouse wheel
 
-Use the arrow keys when the wheel has focus. Hold Ctrl for fine moves or Shift for fast moves.
+In **Settings → Panning**, turn on **Use arrow keys and mouse wheel for camera control**. It is off by default. These controls work only when the main window has focus.
+
+Use an arrow key to pan or tilt in normal steps. Hold Shift for fast steps or Ctrl for fine steps. Scroll over the camera controls to zoom. Release the arrow key or press Esc to stop.
+
+![Camera controls option with arrow keys and mouse wheel turned off](../images/screenshots/shortcuts/en/motion-input.png)
 
 ## 3. Save a temporary preset
 

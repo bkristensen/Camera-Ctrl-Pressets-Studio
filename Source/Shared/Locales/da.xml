@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">Indstillinger for Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Jeg håber, at Camera Control Studio kan hjælpe så mange som muligt. Hvis du tror, at andre også kan få glæde af det, er du velkommen til at give appen en vurdering i Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">Vurder appen i Microsoft Store</text>
+  <text key="Keyboard shortcut">Tastaturgenvej</text>
+  <text key="No shortcut">Ingen genvej</text>
+  <text key="Works even when another app has focus.">Virker også, når et andet program har fokus.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Brug Ctrl eller Alt sammen med et bogstav eller tal.</text>
+  <text key="This shortcut is already assigned to {0}.">Genvejen bruges allerede af positionen {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Genvejen er ikke ledig. Windows eller et andet program bruger den muligvis.</text>
+  <text key="Confirm streaming before using a shortcut.">Bekræft streaming, før du bruger en genvej.</text>
+  <text key="Shortcut unavailable">Genvejen er ikke ledig</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Styr kameraet med piletaster og musehjul</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Brug piletasterne i hovedvinduet til at panorere. Hold Shift nede for hurtige trin. Rul over kamerastyringen for at zoome.</text>
 </translations>

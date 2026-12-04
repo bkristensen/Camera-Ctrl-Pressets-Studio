@@ -92,15 +92,19 @@ class Program {
   var cameraButtonDefaults = new SavedData();
   Check(cameraButtonDefaults.PanWithCameraButton && cameraButtonDefaults.DoubleClickForCameraSource,
    "new profiles enable dragging and require a double-click to choose a camera");
+  Check(!cameraButtonDefaults.UseLocalMotionShortcuts, "new profiles opt out of local camera shortcuts");
   cameraButtonDefaults.PanWithCameraButton = false;
   cameraButtonDefaults.DoubleClickForCameraSource = false;
+  cameraButtonDefaults.UseLocalMotionShortcuts = true;
   var cameraButtonCopy = ProfileStore.Copy(cameraButtonDefaults);
   Check(!cameraButtonCopy.PanWithCameraButton && !cameraButtonCopy.DoubleClickForCameraSource,
    "explicit camera button choices survive profile serialization");
+  Check(cameraButtonCopy.UseLocalMotionShortcuts, "opting into local camera shortcuts survives a profile copy");
   using (var oldProfile = new MemoryStream(Encoding.UTF8.GetBytes("{\"Seconds\":2.5}"))) {
    var old = (SavedData)serializer.ReadObject(oldProfile);
    Check(old.PanWithCameraButton && old.DoubleClickForCameraSource,
     "older profiles receive the camera button defaults");
+   Check(!old.UseLocalMotionShortcuts, "older profiles keep local camera shortcuts off");
    Check(!old.UseTransitionSpeed && old.Seconds == 2.5m && old.TransitionSpeedPercent == 30 && old.FinePanPercent == 50,
     "old profiles keep fixed duration and receive speed defaults");
   }
@@ -114,6 +118,10 @@ class Program {
   using (var stream = new MemoryStream(Encoding.UTF8.GetBytes(legacy))) {
    var profile = (SavedData)serializer.ReadObject(stream);
    var preset = profile.Cameras["camera"][0];
+   Check(preset.Shortcut == 0, "older presets have no global shortcut");
+   preset.Shortcut = 0x50031; // Ctrl+Shift+1
+   Check(ProfileStore.Copy(profile).Cameras["camera"][0].Shortcut == preset.Shortcut,
+    "a preset shortcut survives profile serialization");
    Check(profile.StartupFieldOfView == 0 && !profile.AllowFieldOfViewChange && profile.AdjustFieldOfViewAtLimits,
     "legacy profiles use the widest startup FOV and enable automatic changes");
    Check(!preset.FieldOfView.HasValue && preset.Position["Zoom"] == 100, "legacy presets keep their zoom without inventing an FOV");

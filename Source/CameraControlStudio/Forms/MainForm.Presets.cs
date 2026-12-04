@@ -97,6 +97,7 @@ namespace CameraControlStudio
         {
             if (config == null)
                 return;
+            SyncPresetShortcuts();
             var selected = SelectedPresetRow;
             string edited = (settings.permanentList.SelectedItem as Preset)?.Name;
             refreshingPresets = true;
@@ -113,7 +114,13 @@ namespace CameraControlStudio
                     row.Cells[iconColumn.Index].Value = pair.Temporary ? null : IconImage(pair.Preset.IconId);
                     row.Cells[positionColumn.Index].Value = pair.Preset.Name;
                     row.Tag = pair;
-                    row.Cells[recallColumn.Index].ToolTipText = recall;
+                    var shortcut = (Keys)pair.Preset.Shortcut;
+                    string shortcutText = "";
+                    if (!pair.Temporary && PresetShortcut.IsSupported(shortcut))
+                        shortcutText = "\n" + PresetShortcut.Format(shortcut) + (presetShortcuts.ContainsKey(ShortcutId(shortcut))
+                            ? "" : " · " + UiText.Translate("Shortcut unavailable", "Shortcut unavailable"));
+                    row.Cells[recallColumn.Index].ToolTipText = recall + shortcutText;
+                    row.Cells[positionColumn.Index].ToolTipText = pair.Preset.Name + shortcutText;
                     row.DefaultCellStyle.Font = pair.Temporary ? presetGrid.Font : permanentFont;
                     if (selected != null && pair.DeviceId == selected.DeviceId
                         && pair.Temporary == selected.Temporary && pair.Preset.Name == selected.Preset.Name)
@@ -206,18 +213,24 @@ namespace CameraControlStudio
         void AddPermanent()
         {
             NeedCamera();
-            using (var dialog = new PresetEditorForm(null, x => NameExists(x)))
+            using (var dialog = new PresetEditorForm(null, x => NameExists(x), shortcut => ValidatePresetShortcut(shortcut)))
             {
+                dialog.Text = UiText.Translate("Add permanent preset", "Add permanent preset");
                 if (dialog.ShowDialog(CommandOwner) != DialogResult.OK)
                     return;
-                var p = new Preset { Name = dialog.PresetName, IconId = dialog.IconId, Position = ReadPose(), FieldOfView = ReadFieldOfView() };
-                Permanent.Add(p);
                 try
                 {
-                    SaveCurrent();
+                    var p = new Preset { Name = dialog.PresetName, IconId = dialog.IconId, Shortcut = (int)dialog.Shortcut,
+                        Position = ReadPose(), FieldOfView = ReadFieldOfView() };
+                    Permanent.Add(p);
+                    try
+                    {
+                        SaveCurrent();
+                    }
+                    catch { Permanent.Remove(p); throw; }
+                    SelectPermanentPreset(p.Name);
                 }
-                catch { Permanent.Remove(p); throw; }
-                SelectPermanentPreset(p.Name);
+                finally { SyncPresetShortcuts(); }
             }
         }
         void EditPermanent()
@@ -225,18 +238,21 @@ namespace CameraControlStudio
             var p = settings.permanentList.SelectedItem as Preset;
             if (p == null)
                 return;
-            using (var dialog = new PresetEditorForm(p, x => NameExists(x, p)))
+            using (var dialog = new PresetEditorForm(p, x => NameExists(x, p), shortcut => ValidatePresetShortcut(shortcut, p)))
             {
                 if (dialog.ShowDialog(CommandOwner) != DialogResult.OK)
                     return;
                 string old = p.Name, icon = p.IconId;
+                int oldShortcut = p.Shortcut;
                 p.Name = dialog.PresetName;
                 p.IconId = dialog.IconId;
+                p.Shortcut = (int)dialog.Shortcut;
                 try
                 {
                     SaveCurrent();
                 }
-                catch { p.Name = old; p.IconId = icon; throw; }
+                catch { p.Name = old; p.IconId = icon; p.Shortcut = oldShortcut; throw; }
+                finally { SyncPresetShortcuts(); }
                 if (activity.Name == old)
                     StopMotion();
             }

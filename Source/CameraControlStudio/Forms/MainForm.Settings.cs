@@ -12,6 +12,11 @@ namespace CameraControlStudio {
         void WireSettings() {
             settings.panWithCameraButton.CheckedChanged += (sender, args) => RunSettings(ApplyCameraButtonSettings);
             settings.doubleClickForCameraSource.CheckedChanged += (sender, args) => RunSettings(ApplyCameraButtonSettings);
+            settings.localMotionShortcuts.CheckedChanged += (sender, args) =>
+            {
+                ResetLocalMotionInput();
+                MarkDirty();
+            };
             WireContact();
             settings.openGuideButton.Click += (sender, args) => RunSettings(OpenGuide);
             helpButton.Click += (sender, args) => Run(OpenGuide);
@@ -64,7 +69,7 @@ namespace CameraControlStudio {
 
         void ConfigureSettingsToolTips() {
             SetMainToolTip(settings.addPermanent, UiText.T("Add permanent preset", "Tilføj fast position"));
-            SetMainToolTip(settings.editPermanent, UiText.T("Edit name and symbol", "Ret navn og symbol"));
+            SetMainToolTip(settings.editPermanent, UiText.Translate("Edit preset", "Edit preset"));
             SetMainToolTip(settings.updatePermanent, UiText.T("Replace with current position", "Erstat med aktuel position"));
             SetMainToolTip(settings.deletePermanent, UiText.T("Delete permanent preset", "Slet fast position"));
             SetMainToolTip(settings.movePermanentUp, UiText.T("Move selected preset up", "Flyt valgt position op"));
@@ -80,6 +85,9 @@ namespace CameraControlStudio {
             SetMainToolTip(helpButton, UiText.T("User guides", "Brugervejledninger"));
             SetMainToolTip(settings.adjustFovAtLimits, settings.adjustFovAtLimits.Text,
                 UiText.T("Keep moving when the lens view offers more room.", "Fortsæt bevægelsen, når et andet synsfelt giver mere plads."));
+            SetMainToolTip(settings.localMotionShortcuts, settings.localMotionShortcuts.Text,
+                UiText.Translate("In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.",
+                    "In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom."));
         }
 
         void WireVideoControls() {

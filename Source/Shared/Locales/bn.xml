@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">Camera Control Studio-এর সেটিংস</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">আমি চাই Camera Control Studio যত বেশি সম্ভব মানুষের কাজে লাগুক। আপনার মনে হলে অ্যাপটি অন্যদেরও কাজে আসতে পারে, Microsoft Store-এ রেটিং দিতে পারেন।</text>
   <text key="Rate the app in Microsoft Store">Microsoft Store-এ অ্যাপটিকে রেটিং দিন</text>
+  <text key="Keyboard shortcut">কিবোর্ড শর্টকাট</text>
+  <text key="No shortcut">কোনো শর্টকাট নেই</text>
+  <text key="Works even when another app has focus.">অন্য অ্যাপ সক্রিয় থাকলেও কাজ করে।</text>
+  <text key="Use Ctrl or Alt with a letter or number.">একটি অক্ষর বা সংখ্যার সঙ্গে Ctrl বা Alt ব্যবহার করুন।</text>
+  <text key="This shortcut is already assigned to {0}.">এই শর্টকাটটি আগে থেকেই {0} পজিশনের জন্য ঠিক করা আছে।</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">শর্টকাটটি ব্যবহার করা যাচ্ছে না। Windows বা অন্য কোনো অ্যাপ এটি ব্যবহার করে থাকতে পারে।</text>
+  <text key="Confirm streaming before using a shortcut.">শর্টকাট ব্যবহারের আগে নিশ্চিত করুন যে স্ট্রিমিং শুরু হয়েছে।</text>
+  <text key="Shortcut unavailable">শর্টকাটটি ব্যবহার করা যাচ্ছে না</text>
+  <text key="Use arrow keys and mouse wheel for camera control">তীর কী ও মাউসের চাকা দিয়ে ক্যামেরা চালান</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">মূল উইন্ডোতে ক্যামেরা সরাতে তীর কী চাপুন। দ্রুত সরাতে Shift ধরে রাখুন। জুম বদলাতে ক্যামেরা নিয়ন্ত্রণের ওপর মাউসের চাকা ঘোরান।</text>
 </translations>

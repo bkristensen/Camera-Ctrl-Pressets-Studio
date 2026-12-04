@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">Inställningar för Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Jag hoppas att Camera Control Studio kan hjälpa så många som möjligt. Om du tror att andra också kan ha nytta av appen får du gärna ge den ett betyg i Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">Betygsätt appen i Microsoft Store</text>
+  <text key="Keyboard shortcut">Kortkommando</text>
+  <text key="No shortcut">Inget kortkommando</text>
+  <text key="Works even when another app has focus.">Fungerar även när ett annat program har fokus.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Använd Ctrl eller Alt med en bokstav eller siffra.</text>
+  <text key="This shortcut is already assigned to {0}.">Kortkommandot används redan av positionen {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Kortkommandot är inte tillgängligt. Windows eller en annan app kan använda det.</text>
+  <text key="Confirm streaming before using a shortcut.">Bekräfta att strömningen har startat innan du använder ett kortkommando.</text>
+  <text key="Shortcut unavailable">Kortkommandot är inte tillgängligt</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Styr kameran med piltangenter och mushjul</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Panorera med piltangenterna i huvudfönstret. Håll ned Shift för snabba steg. Rulla över kamerareglagen för att zooma.</text>
 </translations>

@@ -22,6 +22,14 @@ Napsauta ▶, kaksoisnapsauta nimeä tai valitse rivi ja paina Enter.
 
 Tarkista lähetyksen kuva. Jos ohjain ei vahvista ajoissa, rivi muuttuu siniseksi. Lue alareunan tilaviesti.
 
+### Esiasetusten pikanäppäimet
+
+Valitse **Asetukset → Esiasetukset** ja sitten **Lisää pysyvä esiasetus** tai **Muokkaa esiasetusta**. Aseta **Pikanäppäin**, esimerkiksi Ctrl+Shift+1, ja tallenna. Pikanäppäin palauttaa rajauksen, kun Camera Control Studio on käynnissä. Toinen sovellus voi olla aktiivinen. Pikanäppäin koskee aktiivista kameraa ja profiilia.
+
+Ikkuna varoittaa, jos pikanäppäin on jo käytössä tai Windows ei voi rekisteröidä sitä. Valitse toinen yhdistelmä. Poista pikanäppäin valitsemalla **Ei pikanäppäintä** ja tallenna.
+
+![Esiasetuksen muokkausikkuna, jossa Ctrl, Shift ja numero 1 ovat valittuina](../images/screenshots/shortcuts/fi/preset-editor.png)
+
 ## Hienosäädä rajausta
 
 Sisärenkaan nuolet liikuttavat normaalein askelin ja ulkorenkaan nuolet suuremmin askelin. Viistonuolet liikuttavat sivulle ja ylös tai alas samaan aikaan. Jatka pitämällä nuolta painettuna. Vapauta pysäyttääksesi. Liike pysähtyy ohjaimen rajalle.
@@ -29,7 +37,13 @@ Sisärenkaan nuolet liikuttavat normaalein askelin ja ulkorenkaan nuolet suuremm
 - **Kamerapainike**. Valitse kamera kaksoisnapsauttamalla. Pidä painettuna ja vedä sivulle panoroidaksesi tai ylös ja alas kallistaaksesi. Pidempi veto nopeuttaa enintään kaksinkertaiseen nopeaan vauhtiin asti. Vapauta tai vedä takaisin aloituskohtaan pysäyttääksesi. Muuta käytöstä kohdassa **Asetukset → Panorointi**.
 - **Zoomaus**. Paina suurennuslasipainiketta kerran tai toista pitämällä sitä painettuna. Valitse zoomaus vetämällä liukusäädintä.
 - **Koko kuva**. Paina kehyskuvaketta pienennyspainikkeen alla. Kamera valitsee pienimmän zoomauksen ja laajimman tuetun kuvakulman. Ikkunan koko säilyy.
-- **Näppäimistö**. Käytä nuolinäppäimiä, kun ohjauspyörä on valittu. Pidä Ctrl pohjassa hienosäätöön tai Shift nopeaan liikkeeseen. Pysäytä panorointi Esc-näppäimellä.
+### Nuolinäppäimet ja hiiren rulla
+
+Ota **Ohjaa kameraa nuolinäppäimillä ja hiiren rullalla** käyttöön kohdassa **Asetukset → Kääntö**. Asetus on oletusarvoisesti pois päältä. Ohjaus toimii vain, kun pääikkuna on aktiivinen.
+
+Käännä tai kallista kameraa normaalein askelin nuolinäppäimillä. Pidä Shift pohjassa nopeita askelia tai Ctrl pieniä askelia varten. Zoomaa vierittämällä kameran säätimien päällä. Pysäytä liike vapauttamalla nuolinäppäin tai painamalla Esc.
+
+![Kameraohjaus nuolinäppäimillä ja hiiren rullalla on pois päältä](../images/screenshots/shortcuts/fi/motion-input.png)
 
 Käsin tehty panorointi, kallistus tai zoomaus peruuttaa siirtymän ja poistaa aktiivisen värin. [Kuvakulma](SETUP.md#valitse-kuvakulma)
 

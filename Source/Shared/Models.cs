@@ -7,6 +7,7 @@ namespace CameraControlStudio {
         [DataMember] public string Name;
         [DataMember(EmitDefaultValue = false)] public string IconId;
         [DataMember(EmitDefaultValue = false)] public int? FieldOfView;
+        [DataMember(EmitDefaultValue = false)] public int Shortcut;
         [DataMember] public Dictionary<string, int> Position = new Dictionary<string, int>();
         public override string ToString() {
             return Name;
@@ -43,6 +44,7 @@ namespace CameraControlStudio {
         [DataMember] public int PanSteps, FastPanSteps, ZoomSteps;
         [DataMember] public bool ReverseHorizontal, ReverseVertical, AlwaysOnTop;
         [DataMember] public bool PanWithCameraButton, DoubleClickForCameraSource;
+        [DataMember(EmitDefaultValue = false)] public bool UseLocalMotionShortcuts;
         // Zero selects the widest supported FOV. Minus one leaves the device unchanged.
         [DataMember(EmitDefaultValue = false)] public int StartupFieldOfView;
         [DataMember(EmitDefaultValue = false)] public bool AllowFieldOfViewChange;

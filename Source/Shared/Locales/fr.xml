@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">Paramètres de Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">J’espère que Camera Control Studio pourra aider le plus de monde possible. Si vous pensez que l’application peut être utile à d’autres, vous pouvez lui donner une note dans le Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">Donner une note dans le Microsoft Store</text>
+  <text key="Keyboard shortcut">Raccourci clavier</text>
+  <text key="No shortcut">Aucun raccourci</text>
+  <text key="Works even when another app has focus.">Fonctionne même quand une autre application est active.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Utilisez Ctrl ou Alt avec une lettre ou un chiffre.</text>
+  <text key="This shortcut is already assigned to {0}.">Ce raccourci est déjà attribué à {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Ce raccourci est indisponible. Windows ou une autre application l’utilise peut-être.</text>
+  <text key="Confirm streaming before using a shortcut.">Confirmez que la diffusion a commencé avant d’utiliser un raccourci.</text>
+  <text key="Shortcut unavailable">Raccourci indisponible</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Piloter la caméra avec les flèches et la molette</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Utilisez les flèches dans la fenêtre principale pour orienter la caméra. Maintenez Maj pour des mouvements rapides. Faites défiler sur les commandes de la caméra pour zoomer.</text>
 </translations>

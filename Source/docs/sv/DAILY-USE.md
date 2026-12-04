@@ -22,6 +22,14 @@ Klicka på ▶, dubbelklicka på namnet eller markera raden och tryck på Enter.
 
 Kontrollera bilden i strömmen. Om drivrutinen inte bekräftar i tid blir raden blå. Läs statusmeddelandet längst ned.
 
+### Kortkommandon för positioner
+
+Välj **Lägg till permanent förinställning** eller **Redigera förinställning** under **Inställningar → Förinställningar**. Välj ett **Kortkommando**, till exempel Ctrl+Shift+1, och spara. Kortkommandot tar fram positionen när Camera Control Studio körs, även om en annan app har fokus. Det gäller den aktiva kameran och profilen.
+
+Dialogrutan varnar om kortkommandot redan är tilldelat eller om Windows inte kan registrera det. Välj en annan kombination. Välj **Inget kortkommando** och spara för att ta bort kortkommandot.
+
+![Positionsdialog med Ctrl, Shift och tangenten 1 valda](../images/screenshots/shortcuts/sv/preset-editor.png)
+
 ## Finjustera utsnittet
 
 Använd inre pilar för vanliga steg och yttre pilar för större steg. Diagonalpilarna flyttar kameran åt sidan och upp eller ned samtidigt. Håll ned pilen för att fortsätta, och släpp för att stanna. En riktning stannar vid drivrutinens gräns.
@@ -29,7 +37,13 @@ Använd inre pilar för vanliga steg och yttre pilar för större steg. Diagonal
 - **Kameraknappen**. Dubbelklicka för att välja kamera. Håll ned och dra åt sidan för att panorera eller upp och ned för att luta. Dra längre för att öka hastigheten till upp till dubbel snabb hastighet. Släpp knappen eller dra tillbaka till startpunkten för att stanna. Ändra beteendet under **Inställningar → Panorering**.
 - **Zoom**. Tryck på förstoringsglasen eller håll ned för att upprepa. Dra reglaget för att välja zoom direkt.
 - **Full bild**. Klicka på ramknappen under Zooma ut. Kameran väljer minsta zoom och bredaste tillgängliga vinkel. Fönstret behåller sin storlek.
-- **Tangentbord**. Använd piltangenterna när hjulet har fokus. Håll Ctrl för fin rörelse eller Shift för snabb rörelse. Tryck på Esc för att stoppa panorering.
+### Piltangenter och mushjul
+
+Slå på **Styr kameran med piltangenter och mushjul** under **Inställningar → Panorering**. Inställningen är av som standard. Kontrollerna fungerar bara när huvudfönstret har fokus.
+
+Använd piltangenterna för att panorera eller luta kameran i vanliga steg. Håll ned Shift för snabba steg eller Ctrl för små steg. Rulla över kamerareglagen för att zooma. Släpp piltangenten eller tryck på Esc för att stanna.
+
+![Inställningen för piltangenter och mushjul är av](../images/screenshots/shortcuts/sv/motion-input.png)
 
 Manuell panorering, lutning eller zoom avbryter övergången och rensar den aktiva färgen. [Synfält](SETUP.md#ställ-in-synfältet)
 

@@ -43,6 +43,14 @@ Sie können die Zeile auch auswählen und die Eingabetaste drücken.
 
 Grün bedeutet, dass der Treiber die gespeicherte Position und gegebenenfalls das Sichtfeld meldet. Prüfen Sie das Bild im Stream. Kann der Treiber den Ausschnitt nicht rechtzeitig bestätigen, wird die Zeile blau. Lesen Sie die Statusmeldung.
 
+### Tastenkürzel für Positionen
+
+Wählen Sie unter **Einstellungen → Positionen** die Option **Dauerhaftes Preset hinzufügen** oder **Preset bearbeiten**. Wählen Sie ein **Tastenkürzel**, etwa Strg+Umschalt+1, und speichern Sie. Es ruft die Position auf, solange Camera Control Studio läuft. Dabei kann eine andere App den Fokus haben. Das Kürzel gilt für die aktive Kamera und das aktive Profil.
+
+Der Dialog warnt, wenn das Tastenkürzel schon vergeben ist oder Windows es nicht registrieren kann. Wählen Sie eine andere Kombination. Zum Entfernen wählen Sie **Kein Tastenkürzel** und speichern.
+
+![Positionsdialog mit ausgewählten Tasten Strg, Umschalt und 1](../images/screenshots/shortcuts/de/preset-editor.png)
+
 ## 2. Bildausschnitt feinjustieren
 
 ### Schwenken
@@ -73,9 +81,13 @@ Drücken Sie Esc, um einen laufenden Schwenk abzubrechen.
 
 > Manuelles Schwenken, Neigen oder Zoomen bricht den Positionswechsel ab und hebt die farbliche Markierung der aktiven Position auf.
 
-### Pfeiltasten
+### Pfeiltasten und Mausrad
 
-Nutzen Sie die Pfeiltasten, wenn das Kamerarad den Fokus hat. Halten Sie Strg für feine oder Umschalt für schnelle Bewegungen.
+Aktivieren Sie **Kamera mit Pfeiltasten und Mausrad steuern** unter **Einstellungen → Schwenken**. Die Option ist standardmäßig aus. Die Steuerung funktioniert nur, wenn das Hauptfenster den Fokus hat.
+
+Mit den Pfeiltasten schwenken und neigen Sie in normalen Schritten. Halten Sie Umschalt für schnelle oder Strg für feine Schritte. Zoomen Sie mit dem Mausrad über der Kamerasteuerung. Lassen Sie zum Anhalten die Pfeiltaste los oder drücken Sie Esc.
+
+![Die Kamerasteuerung mit Pfeiltasten und Mausrad ist deaktiviert](../images/screenshots/shortcuts/de/motion-input.png)
 
 ## 3. Temporäre Position speichern
 

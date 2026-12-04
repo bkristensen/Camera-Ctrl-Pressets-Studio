@@ -277,4 +277,14 @@
   <text key="Settings for Camera Control Studio">Pengaturan Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Saya berharap Camera Control Studio bisa membantu sebanyak mungkin orang. Jika menurut Anda aplikasi ini juga bisa membantu orang lain, silakan beri penilaian di Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">Beri penilaian di Microsoft Store</text>
+  <text key="Keyboard shortcut">Pintasan keyboard</text>
+  <text key="No shortcut">Tanpa pintasan</text>
+  <text key="Works even when another app has focus.">Tetap berfungsi saat aplikasi lain aktif.</text>
+  <text key="Use Ctrl or Alt with a letter or number.">Gunakan Ctrl atau Alt bersama satu huruf atau angka.</text>
+  <text key="This shortcut is already assigned to {0}.">Pintasan ini sudah ditetapkan untuk {0}.</text>
+  <text key="This shortcut is unavailable. Windows or another app may be using it.">Pintasan ini tidak tersedia. Windows atau aplikasi lain mungkin menggunakannya.</text>
+  <text key="Confirm streaming before using a shortcut.">Konfirmasi bahwa siaran sudah dimulai sebelum memakai pintasan.</text>
+  <text key="Shortcut unavailable">Pintasan tidak tersedia</text>
+  <text key="Use arrow keys and mouse wheel for camera control">Kontrol kamera dengan tombol panah dan roda mouse</text>
+  <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Gunakan tombol panah di jendela utama untuk menggerakkan kamera. Tahan Shift untuk langkah cepat. Gulir di atas kontrol kamera untuk memperbesar atau memperkecil.</text>
 </translations>
