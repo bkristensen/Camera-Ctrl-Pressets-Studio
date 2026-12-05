@@ -295,4 +295,5 @@
   <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Die ausgewählte Kamera ist nicht verfügbar. Schließen Sie sie erneut an oder wählen Sie mit der mittleren Taste eine andere Kamera aus.</text>
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Die Vorschau konnte kein Bild anzeigen. Möglicherweise verwendet eine Besprechungs- oder Streaming-App die Kamera bereits. Schalten Sie dort die Kamera aus oder schließen Sie die App und versuchen Sie es erneut.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows hat den Kamerazugriff verweigert. Prüfen Sie in den Windows-Einstellungen den Kamerazugriff für Desktop-Apps und versuchen Sie es erneut.</text>
+  <text key="Test your hardware">Hardware testen</text>
 </translations>

@@ -1,5 +1,7 @@
 # Ställ in programmet
 
+**[Ställ in utsnitt utan ett möte](#kameraf%C3%B6rhandsvisning)**
+
 *Skriven för Camera Control Studio 1.1.4.*
 
 Använd Camera Control Studio för att rikta kameran och zooma. Se eller spela in bilden i mötes- eller videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna för en uppställning.
@@ -20,7 +22,7 @@ Installera [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/mic
 
 ## Anslut kameran
 
-Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden i videoappen när du flyttar kameran.
+Välj profil längst ned i huvudfönstret. Anslut kameran och välj den med mittknappen i hjulet. Med standardinställningen dubbelklickar du på mittknappen. Om appen frågar om strömningen har startat kan du stänga av frågan i inställningarna under testet.
 
 ![Kameraval med en lista över anslutna kameror](../images/screenshots/1.1.4/sv/camera-source.png)
 
@@ -34,9 +36,14 @@ Klicka på kugghjulet längst ned. Inställningarna öppnas i ett eget fönster.
 
 Använd förhandsvisningen för att kontrollera utsnittet när du vrider kameran, zoomar och sparar förinställningar utan att starta ett möte.
 
-Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
+1. Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster.
+2. Rikta kameran med pilarna och ställ in zoomen medan du tittar på bilden.
+3. Lägg till en fast förinställning i inställningarna. Namnge och spara den. Använd + i huvudfönstret om den bara behövs under den här sessionen.
+4. Flytta kameran. Klicka på **▶** bredvid förinställningen för att välja den. Kontrollera bilden i förhandsvisningen.
 
-[Kameraförhandsvisning](DAILY-USE.md#kameraf%C3%B6rhandsvisning)
+Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
+
+[Kameraförhandsvisning](DAILY-USE.md#kameraf%C3%B6rhandsvisning) · [Testa din kamera](HARDWARE-TEST.md)
 
 ## Förinställningar
 

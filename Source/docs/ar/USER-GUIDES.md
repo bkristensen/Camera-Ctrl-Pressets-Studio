@@ -1,5 +1,7 @@
 # أدلة المستخدم Camera Control Studio
 
+[اختبر الكاميرا](HARDWARE-TEST.md)
+
 *كُتب هذا الدليل للإصدار 1.1.4 من Camera Control Studio.*
 
 * مكتوب لـ Camera Control Studio 1.1.1.*

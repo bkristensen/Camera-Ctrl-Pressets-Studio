@@ -31,7 +31,7 @@ Las capturas muestran el perfil Estándar, una cámara de demostración y posici
 - [Nuevo perfil](../images/screenshots/1.1.4/es/text-entry.png)
 - [Configuración de registros](../images/screenshots/1.1.4/es/log-settings.png)
 - [La acción falló. Abre el registro para ver los detalles.](../images/screenshots/1.1.4/es/error-dialog.png)
-- [Abrir guías](../images/screenshots/1.1.4/es/guide-viewer.png)
+- [Abrir guías](../images/screenshots/hardware-test/es/guide-viewer.png)
 
 ## Actualizar las imágenes de la guía.
 

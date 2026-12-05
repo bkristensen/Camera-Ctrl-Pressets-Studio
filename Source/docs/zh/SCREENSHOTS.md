@@ -31,7 +31,7 @@
 - [新建配置](../images/screenshots/1.1.4/zh/text-entry.png)
 - [日志设置](../images/screenshots/1.1.4/zh/log-settings.png)
 - [操作失败。请查看日志。](../images/screenshots/1.1.4/zh/error-dialog.png)
-- [打开指南](../images/screenshots/1.1.4/zh/guide-viewer.png)
+- [打开指南](../images/screenshots/hardware-test/zh/guide-viewer.png)
 
 ## 刷新引导图像
 

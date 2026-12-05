@@ -2,6 +2,8 @@
 
 # Siapkan aplikasi
 
+**[Atur preset tanpa memulai rapat](#pratinjau-kamera)**
+
 *Ditulis untuk Camera Control Studio 1.1.4.*
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Peringatan ![SmartScreen dengan Info lebih lanjut, ditampilkan dalam bahasa Denm
 
 ## Pilih kamera
 
-Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
+Pilih profil di bagian bawah jendela utama. Sambungkan kamera dan pilih lewat tombol tengah roda. Pada pengaturan bawaan, klik dua kali tombol tengah. Jika muncul permintaan konfirmasi bahwa streaming sudah dimulai, matikan opsi itu di pengaturan selama pengujian.
 
 ![Jendela pemilihan kamera dengan daftar kamera yang terhubung](../images/screenshots/1.1.4/id/camera-source.png)
 
@@ -68,9 +70,14 @@ Urutan bagian mengikuti tab di jendela Pengaturan. Tombol yang redup sering kali
 
 Gunakan pratinjau untuk memeriksa bingkai saat mengarahkan kamera, memperbesar gambar, dan menyimpan preset tanpa memulai rapat.
 
-Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
+1. Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah.
+2. Arahkan kamera dan atur zoom sambil melihat pratinjau.
+3. Tambahkan preset tetap di Pengaturan. Beri nama dan simpan. Gunakan + di jendela utama jika preset hanya diperlukan untuk sesi ini.
+4. Gerakkan kamera. Klik **▶** di samping preset untuk mengaktifkannya. Periksa bingkainya di pratinjau.
 
-[Pratinjau kamera](DAILY-USE.md#pratinjau-kamera)
+Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
+
+[Pratinjau kamera](DAILY-USE.md#pratinjau-kamera) · [Uji kamera Anda](HARDWARE-TEST.md)
 
 ## Preset
 

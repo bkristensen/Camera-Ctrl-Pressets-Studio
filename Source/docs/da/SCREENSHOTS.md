@@ -31,7 +31,7 @@ Skærmbillederne viser standardprofilen, et demokamera og eksempler på gemte po
 - [Ny profil](../images/screenshots/1.1.4/da/text-entry.png)
 - [Logindstillinger](../images/screenshots/1.1.4/da/log-settings.png)
 - [Handlingen mislykkedes. Åbn loggen for at se hvorfor.](../images/screenshots/1.1.4/da/error-dialog.png)
-- [Åbn vejledninger](../images/screenshots/1.1.4/da/guide-viewer.png)
+- [Åbn vejledninger](../images/screenshots/hardware-test/da/guide-viewer.png)
 
 ## Opdater guidebillederne
 

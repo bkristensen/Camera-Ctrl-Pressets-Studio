@@ -1,5 +1,7 @@
 # Camera Control Studio 用户指南
 
+[测试摄像头](HARDWARE-TEST.md)
+
 *本指南适用于 Camera Control Studio 1.1.4。*
 
 *为Camera Control Studio 1.1.1.*编写

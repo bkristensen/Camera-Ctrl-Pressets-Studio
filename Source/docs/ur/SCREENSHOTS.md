@@ -31,7 +31,7 @@
 - [نیا پروفائل](../images/screenshots/1.1.4/ur/text-entry.png)
 - [لاگ کی ترتیبات](../images/screenshots/1.1.4/ur/log-settings.png)
 - [یہ عمل ناکام ہو گیا۔ تفصیل کے لیے لاگ کھولیں۔](../images/screenshots/1.1.4/ur/error-dialog.png)
-- [رہنما کھولیں](../images/screenshots/1.1.4/ur/guide-viewer.png)
+- [رہنما کھولیں](../images/screenshots/hardware-test/ur/guide-viewer.png)
 
 ## گائیڈ امیجز کو ریفریش کریں۔
 

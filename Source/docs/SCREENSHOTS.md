@@ -31,7 +31,7 @@ The screenshots show the Standard profile, a demo camera and sample presets. The
 - [New profile](images/screenshots/1.1.4/en/text-entry.png)
 - [Log settings](images/screenshots/1.1.4/en/log-settings.png)
 - [The action failed. Open the log for details.](images/screenshots/1.1.4/en/error-dialog.png)
-- [Open guides](images/screenshots/1.1.4/en/guide-viewer.png)
+- [Open guides](images/screenshots/hardware-test/en/guide-viewer.png)
 
 ## Refresh the guide images
 

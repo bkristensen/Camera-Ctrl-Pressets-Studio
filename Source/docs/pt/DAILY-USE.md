@@ -2,7 +2,9 @@
 
 # Uso diário
 
-![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo.](../images/quick-guide/pt.png)
+**[Veja a câmera sem iniciar uma reunião](#pr%C3%A9via-da-c%C3%A2mera)**
+
+![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo. Uma indicação amarela aponta para o olho na parte inferior, que abre a prévia da câmera.](../images/quick-guide/pt.png)
 
 *Guia escrito para Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Clique em **?** para obter ajuda. Passe o mouse sobre um botão para ver seu nom
 
 Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
 
-[Conexão e compatibilidade](TROUBLESHOOTING.md#pr%C3%A9via-da-c%C3%A2mera)
+[Conexão e compatibilidade](TROUBLESHOOTING.md#pr%C3%A9via-da-c%C3%A2mera) · [Teste sua câmera](HARDWARE-TEST.md)
 
 ## 1. Ative uma predefinição
 

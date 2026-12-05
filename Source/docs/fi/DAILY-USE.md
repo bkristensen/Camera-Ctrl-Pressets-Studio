@@ -1,6 +1,8 @@
 # Päivittäinen käyttö
 
-![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen.](../images/quick-guide/fi.png)
+**[Katso kamerakuvaa aloittamatta kokousta](#kameran-esikatselu)**
+
+![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen. Keltainen nuoli osoittaa alareunan silmäpainiketta, joka avaa kameran esikatselun.](../images/quick-guide/fi.png)
 
 *Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
@@ -14,7 +16,7 @@ Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alare
 
 Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
 
-[Kamera puuttuu tai ei ole käytettävissä](TROUBLESHOOTING.md#kameran-esikatselu)
+[Kamera puuttuu tai ei ole käytettävissä](TROUBLESHOOTING.md#kameran-esikatselu) · [Testaa kamerasi](HARDWARE-TEST.md)
 
 ## Käytä esiasetusta
 

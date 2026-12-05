@@ -1,5 +1,7 @@
 # Guides d'utilisation du Camera Control Studio
 
+[Tester votre caméra](HARDWARE-TEST.md)
+
 *Rédigé pour Camera Control Studio 1.1.4.*
 
 ## Par où commencer

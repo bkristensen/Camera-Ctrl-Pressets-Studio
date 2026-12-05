@@ -1,6 +1,8 @@
 # Daglig bruk
 
-![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden.](../images/quick-guide/nb.png)
+**[Se kamerabildet uten å starte et møte](#kameraforh%C3%A5ndsvisning)**
+
+![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden. En gul pil peker på øyet nederst, som åpner kameraforhåndsvisningen.](../images/quick-guide/nb.png)
 
 *Skrevet for Camera Control Studio 1.1.4.*
 
@@ -14,7 +16,7 @@ Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltkl
 
 Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
 
-[Kameraet mangler eller er utilgjengelig](TROUBLESHOOTING.md#kameraforh%C3%A5ndsvisning)
+[Kameraet mangler eller er utilgjengelig](TROUBLESHOOTING.md#kameraforh%C3%A5ndsvisning) · [Test kameraet ditt](HARDWARE-TEST.md)
 
 ## Bruk en forhåndsinnstilling
 

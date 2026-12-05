@@ -31,7 +31,7 @@
 - [नई प्रोफ़ाइल](../images/screenshots/1.1.4/hi/text-entry.png)
 - [लॉग सेटिंग्स](../images/screenshots/1.1.4/hi/log-settings.png)
 - [काम पूरा नहीं हुआ। विवरण के लिए लॉग खोलें।](../images/screenshots/1.1.4/hi/error-dialog.png)
-- [मार्गदर्शिकाएँ खोलें](../images/screenshots/1.1.4/hi/guide-viewer.png)
+- [मार्गदर्शिकाएँ खोलें](../images/screenshots/hardware-test/hi/guide-viewer.png)
 
 ## गाइड छवियाँ ताज़ा करें
 

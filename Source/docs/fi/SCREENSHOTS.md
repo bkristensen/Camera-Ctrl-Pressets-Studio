@@ -24,5 +24,5 @@
 - [Uusi profiili](../images/screenshots/1.1.4/fi/text-entry.png)
 - [Lokiasetukset](../images/screenshots/1.1.4/fi/log-settings.png)
 - [Virheikkuna](../images/screenshots/1.1.4/fi/error-dialog.png)
-- [Avaa ohjeet](../images/screenshots/1.1.4/fi/guide-viewer.png)
+- [Avaa ohjeet](../images/screenshots/hardware-test/fi/guide-viewer.png)
 - [Kuvitettu pikaopas](../images/screenshots/1.1.4/fi/quick-guide.png)

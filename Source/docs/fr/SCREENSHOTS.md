@@ -31,7 +31,7 @@ Les captures montrent le profil Standard, une caméra de démonstration et des p
 - [Nouveau profil](../images/screenshots/1.1.4/fr/text-entry.png)
 - [Paramètres des journaux](../images/screenshots/1.1.4/fr/log-settings.png)
 - [L’action a échoué. Consultez le journal.](../images/screenshots/1.1.4/fr/error-dialog.png)
-- [Ouvrir les guides](../images/screenshots/1.1.4/fr/guide-viewer.png)
+- [Ouvrir les guides](../images/screenshots/hardware-test/fr/guide-viewer.png)
 
 ## Actualiser les images du guide
 

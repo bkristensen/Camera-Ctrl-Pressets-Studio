@@ -2,6 +2,8 @@
 
 # Configurer l'application
 
+**[Régler les préréglages sans réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
+
 *Rédigé pour Camera Control Studio 1.1.4.*
 
 [Dépannage](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Si la visionneuse de guide a besoin de WebView2, téléchargez le runtime depuis
 
 ## Choisir une caméra
 
-Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
+Choisissez votre profil en bas de la fenêtre principale. Branchez la caméra et choisissez-la avec le bouton central de la molette. Avec le réglage par défaut, double-cliquez sur le bouton central. Si l’application vous demande de confirmer le démarrage de la diffusion, désactivez cette option dans les paramètres le temps du test.
 
 ![Fenêtre de sélection avec la liste des caméras connectées](../images/screenshots/1.1.4/fr/camera-source.png)
 
@@ -68,9 +70,14 @@ Les sections suivent l’ordre des onglets. Un bouton grisé demande souvent de 
 
 Utilisez l’aperçu pour vérifier le cadrage en orientant la caméra, en zoomant ou en enregistrant des préréglages, sans lancer de réunion.
 
-Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
+1. Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée.
+2. Orientez la caméra et réglez le zoom en regardant l’aperçu.
+3. Ajoutez un préréglage permanent dans les paramètres. Nommez-le et enregistrez-le. Pour la session en cours, utilisez + dans la fenêtre principale.
+4. Déplacez la caméra. Cliquez sur **▶** à côté du préréglage pour le rappeler. Vérifiez le cadrage dans l’aperçu.
 
-[Aperçu de la caméra](DAILY-USE.md#aper%C3%A7u-de-la-cam%C3%A9ra)
+Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
+
+[Aperçu de la caméra](DAILY-USE.md#aper%C3%A7u-de-la-cam%C3%A9ra) · [Tester votre caméra](HARDWARE-TEST.md)
 
 ## Préréglages
 

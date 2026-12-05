@@ -295,4 +295,5 @@
   <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">所选摄像头不可用。请重新连接摄像头，或用中间的按钮选择另一台。</text>
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">预览无法显示画面。会议或直播应用可能正在使用此摄像头。请关闭该应用或关闭其中的摄像头，然后重试。</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows 拒绝了摄像头访问。请在 Windows 设置中检查桌面应用的摄像头访问权限，然后重试。</text>
+  <text key="Test your hardware">测试摄像头</text>
 </translations>

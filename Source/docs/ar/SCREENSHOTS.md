@@ -31,7 +31,7 @@
 - [ملف تعريف جديد](../images/screenshots/1.1.4/ar/text-entry.png)
 - [إعدادات السجلات](../images/screenshots/1.1.4/ar/log-settings.png)
 - [تعذّر تنفيذ الإجراء. راجع السجل.](../images/screenshots/1.1.4/ar/error-dialog.png)
-- [افتح الأدلة](../images/screenshots/1.1.4/ar/guide-viewer.png)
+- [افتح الأدلة](../images/screenshots/hardware-test/ar/guide-viewer.png)
 
 ## قم بتحديث صور الدليل
 

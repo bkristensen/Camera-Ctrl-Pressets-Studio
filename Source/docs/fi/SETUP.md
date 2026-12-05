@@ -1,5 +1,7 @@
 # Määritä sovellus
 
+**[Säädä esiasetuksia aloittamatta kokousta](#kameran-esikatselu)**
+
 *Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva kokous- tai videosovelluksessa. **Esiasetus** tallentaa yhden rajauksen. **Profiili** kokoaa kameran ja yhden kokoonpanon asetukset.
@@ -20,7 +22,7 @@ Asenna [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microso
 
 ## Yhdistä kamera
 
-Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alareunasta. Kaksoisnapsauta ohjauspyörän keskellä olevaa kamerapainiketta ja valitse sama kamera. Katso videosovelluksen kuvaa, kun liikutat kameraa.
+Valitse profiili pääikkunan alareunasta. Kytke kamera ja valitse se ohjauspyörän keskipainikkeella. Oletusasetuksella kaksoisnapsauta keskipainiketta. Jos sovellus pyytää vahvistamaan suoratoiston aloituksen, poista kysely asetuksista testin ajaksi.
 
 ![Kameran valinta ja liitettyjen kameroiden luettelo](../images/screenshots/1.1.4/fi/camera-source.png)
 
@@ -34,9 +36,14 @@ Muuta ikkunoiden kokoa tai vedä pääikkunan jakajaa. Profiili muistaa molempie
 
 Tarkista rajaus kameran esikatselussa, kun käännät kameraa, zoomaat tai tallennat esiasetuksia. Voit tehdä sen aloittamatta kokousta.
 
-Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
+1. Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa.
+2. Suuntaa kamera nuolilla ja säädä zoomausta. Seuraa kuvaa esikatselussa.
+3. Lisää pysyvä esiasetus asetuksissa. Nimeä ja tallenna se. Jos tarvitset rajauksen vain tämän istunnon ajaksi, käytä pääikkunan pluspainiketta.
+4. Käännä kameraa. Palauta rajaus napsauttamalla esiasetuksen vieressä olevaa **▶**-painiketta. Tarkista kuva esikatselussa.
 
-[Kameran esikatselu](DAILY-USE.md#kameran-esikatselu)
+Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
+
+[Kameran esikatselu](DAILY-USE.md#kameran-esikatselu) · [Testaa kamerasi](HARDWARE-TEST.md)
 
 ## Esiasetukset
 

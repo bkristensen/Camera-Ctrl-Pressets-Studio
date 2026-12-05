@@ -45,12 +45,13 @@ A **preset** is a saved view. A **profile** keeps the settings for one camera se
 
 ## Check camera compatibility
 
-The Windows camera driver determines which controls work. Camera Control Studio was tested with three webcams in Zoom Workplace. Try the controls in the app you plan to use. If you can’t move or zoom the camera, see [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md) or read about [camera compatibility](Source/docs/PROJECT.md).
+Start with the built-in camera preview to check the picture, pan, tilt, zoom and presets without a meeting. The Windows camera driver and your meeting or streaming app can affect the result. Share what works and where you ran into trouble. [Test your hardware](Source/docs/en/HARDWARE-TEST.md) · [Reported camera compatibility](Source/docs/COMPATIBILITY.md)
 
 ## Find a guide
 
 | I want to | Guide |
 | --- | --- |
+| Check whether my webcam works without starting a meeting | [Test your hardware](Source/docs/en/HARDWARE-TEST.md) |
 | Install the app and choose a camera | [Setup](Source/docs/en/SETUP.md) |
 | Move the camera and use saved views | [Daily use](Source/docs/en/DAILY-USE.md) |
 | Find a missing camera or fix a control | [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md) |

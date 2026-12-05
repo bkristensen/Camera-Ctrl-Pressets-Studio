@@ -1,6 +1,8 @@
 # Daglig användning
 
-![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden.](../images/quick-guide/sv.png)
+**[Visa kamerabilden utan att starta ett möte](#kameraf%C3%B6rhandsvisning)**
+
+![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden. En gul pil pekar på ögat längst ned, som öppnar kameraförhandsvisningen.](../images/quick-guide/sv.png)
 
 *Skriven för Camera Control Studio 1.1.4.*
 
@@ -14,7 +16,7 @@ Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dub
 
 Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
 
-[Kameran saknas eller är otillgänglig](TROUBLESHOOTING.md#kameraf%C3%B6rhandsvisning)
+[Kameran saknas eller är otillgänglig](TROUBLESHOOTING.md#kameraf%C3%B6rhandsvisning) · [Testa din kamera](HARDWARE-TEST.md)
 
 ## Använd en förinställning
 

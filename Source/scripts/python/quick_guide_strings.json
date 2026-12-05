@@ -6,7 +6,8 @@
     "Vælg en gemt position",
     "Hold midterknappen nede, og træk",
     "Åbn guiden",
-    "Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide."
+    "Se kameraet live",
+    "Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide. En gul pil peger på øjeknappen nederst, som åbner kameravisningen."
   ],
   "en": [
     "Quick Guide",
@@ -15,7 +16,8 @@
     "Recall a preset",
     "Hold the centre button and drag",
     "Open the guide",
-    "Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide."
+    "Preview the camera",
+    "Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide. A yellow callout points to the eye button at the bottom, which opens the camera preview."
   ],
   "de": [
     "Kurzanleitung",
@@ -24,7 +26,8 @@
     "Position abrufen",
     "Mittlere Taste gedrückt halten und ziehen",
     "Anleitung öffnen",
-    "Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung."
+    "Kamerabild ansehen",
+    "Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung. Ein gelber Hinweis zeigt auf das Auge unten, mit dem sich die Kameravorschau öffnen lässt."
   ],
   "es": [
     "Guía rápida",
@@ -33,7 +36,8 @@
     "Activa una posición guardada",
     "Mantén pulsado el botón central y arrastra",
     "Abre la guía",
-    "Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa."
+    "Ver la cámara",
+    "Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa. Una llamada amarilla señala el ojo de la parte inferior, que abre la vista previa de la cámara."
   ],
   "fr": [
     "Guide rapide",
@@ -42,7 +46,8 @@
     "Activez un préréglage",
     "Maintenez le bouton central enfoncé et glissez",
     "Ouvrez le guide",
-    "Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet."
+    "Voir la caméra",
+    "Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet. Un encadré jaune désigne l’œil en bas de la fenêtre, qui ouvre l’aperçu de la caméra."
   ],
   "pt": [
     "Guia rápido",
@@ -51,7 +56,8 @@
     "Ative uma posição salva",
     "Segure o botão central e arraste",
     "Abra o guia",
-    "Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo."
+    "Veja a câmera",
+    "Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo. Uma indicação amarela aponta para o olho na parte inferior, que abre a prévia da câmera."
   ],
   "id": [
     "Panduan cepat",
@@ -60,7 +66,8 @@
     "Aktifkan posisi tersimpan",
     "Tahan tombol tengah dan seret",
     "Buka panduan",
-    "Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap."
+    "Lihat kamera",
+    "Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera."
   ],
   "nb": [
     "Hurtigguide",
@@ -69,7 +76,8 @@
     "Hent et lagret utsnitt",
     "Hold midtknappen inne og dra",
     "Åpne guiden",
-    "Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden."
+    "Se kamerabildet",
+    "Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden. En gul pil peker på øyet nederst, som åpner kameraforhåndsvisningen."
   ],
   "sv": [
     "Snabbguide",
@@ -78,7 +86,8 @@
     "Välj en förinställning",
     "Håll mittknappen nere och dra",
     "Öppna guiden",
-    "Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden."
+    "Visa kamerabilden",
+    "Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden. En gul pil pekar på ögat längst ned, som öppnar kameraförhandsvisningen."
   ],
   "fi": [
     "Pikaopas",
@@ -87,7 +96,8 @@
     "Valitse tallennettu rajaus",
     "Pidä keskipainiketta pohjassa ja vedä",
     "Avaa opas",
-    "Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen."
+    "Esikatsele kamerakuvaa",
+    "Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen. Keltainen nuoli osoittaa alareunan silmäpainiketta, joka avaa kameran esikatselun."
   ],
   "zh": [
     "快速指南",
@@ -96,7 +106,8 @@
     "调用预设",
     "按住中央按钮拖动",
     "打开指南",
-    "快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。"
+    "查看摄像头画面",
+    "快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。 黄色提示指向窗口底部用于打开摄像头预览的眼睛图标。"
   ],
   "hi": [
     "त्वरित गाइड",
@@ -105,7 +116,8 @@
     "सहेजी गई पोज़िशन चुनें",
     "बीच का बटन दबाए रखें और खींचें",
     "गाइड खोलें",
-    "कैमरा घुमाने, ज़ूम बदलने, सहेजी गई पोज़िशन चुनने, बीच के बटन से खींचने और पूरी गाइड खोलने की त्वरित गाइड।"
+    "कैमरे की छवि देखें",
+    "कैमरा घुमाने, ज़ूम बदलने, सहेजी गई पोज़िशन चुनने, बीच के बटन से खींचने और पूरी गाइड खोलने की त्वरित गाइड। पीली पट्टी नीचे आँख के बटन की ओर इशारा करती है, जिससे कैमरे का पूर्वावलोकन खुलता है।"
   ],
   "bn": [
     "দ্রুত নির্দেশিকা",
@@ -114,7 +126,8 @@
     "সংরক্ষিত প্রিসেট বেছে নিন",
     "মাঝের বোতাম চেপে ধরে টানুন",
     "গাইড খুলুন",
-    "ক্যামেরা ঘোরানো, জুম বদলানো, সংরক্ষিত প্রিসেট বেছে নেওয়া, মাঝের বোতাম চেপে টানা ও পুরো নির্দেশিকা খোলার দ্রুত নির্দেশিকা।"
+    "ক্যামেরার ছবি দেখুন",
+    "ক্যামেরা ঘোরানো, জুম বদলানো, সংরক্ষিত প্রিসেট বেছে নেওয়া, মাঝের বোতাম চেপে টানা ও পুরো নির্দেশিকা খোলার দ্রুত নির্দেশিকা। হলুদ চিহ্নটি নিচের চোখের বোতাম দেখায়। বোতামটি ক্যামেরার পূর্বরূপ খোলে।"
   ],
   "ar": [
     "دليل سريع",
@@ -123,7 +136,8 @@
     "استدعِ إعدادًا مسبقًا",
     "اضغط مطولًا على الزر الأوسط واسحب",
     "افتح الدليل",
-    "دليل سريع لتحريك الكاميرا وضبط التقريب واستدعاء إعداد مسبق والسحب بالزر الأوسط وفتح الدليل الكامل."
+    "شاهد صورة الكاميرا",
+    "دليل سريع لتحريك الكاميرا وضبط التقريب واستدعاء إعداد مسبق والسحب بالزر الأوسط وفتح الدليل الكامل. يشير تعليق أصفر إلى رمز العين أسفل النافذة لفتح معاينة الكاميرا."
   ],
   "ur": [
     "مختصر رہنما",
@@ -132,6 +146,7 @@
     "محفوظ پری سیٹ منتخب کریں",
     "درمیانی بٹن دبائے رکھیں اور کھینچیں",
     "رہنما کھولیں",
-    "کیمرا گھمانے، زوم بدلنے، محفوظ پری سیٹ منتخب کرنے، درمیانی بٹن سے کھینچنے اور مکمل رہنما کھولنے کی مختصر رہنمائی۔"
+    "کیمرے کی تصویر دیکھیں",
+    "کیمرا گھمانے، زوم بدلنے، محفوظ پری سیٹ منتخب کرنے، درمیانی بٹن سے کھینچنے اور مکمل رہنما کھولنے کی مختصر رہنمائی۔ پیلا نشان نیچے آنکھ کے بٹن کی طرف اشارہ کرتا ہے، جو کیمرے کا پیش منظر کھولتا ہے۔"
   ]
 }

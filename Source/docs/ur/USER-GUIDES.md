@@ -1,5 +1,7 @@
 # Camera Control Studio صارف کے رہنما
 
+[اپنا کیمرا آزمائیں](HARDWARE-TEST.md)
+
 *یہ رہنما Camera Control Studio 1.1.4 کے لیے لکھا گیا ہے۔*
 
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا

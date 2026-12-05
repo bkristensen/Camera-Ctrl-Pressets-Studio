@@ -1,5 +1,7 @@
 # Camera Control Studio ব্যবহারকারীর নির্দেশিকা
 
+[আপনার ক্যামেরা পরীক্ষা করুন](HARDWARE-TEST.md)
+
 *এই নির্দেশিকা Camera Control Studio 1.1.4 সংস্করণের জন্য লেখা।*
 
 * Camera Control Studio 1.1.1.* এর জন্য লেখা

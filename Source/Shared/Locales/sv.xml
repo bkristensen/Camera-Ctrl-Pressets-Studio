@@ -295,4 +295,5 @@
   <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Den valda kameran är inte tillgänglig. Anslut den igen eller välj en annan med mittknappen.</text>
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Förhandsvisningen kunde inte visa video. En mötes- eller strömningsapp använder kanske redan kameran. Stäng av kameran i den andra appen eller stäng appen och försök igen.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows nekade kameraåtkomst. Kontrollera kameraåtkomsten för skrivbordsappar i Windows-inställningarna och försök igen.</text>
+  <text key="Test your hardware">Testa din kamera</text>
 </translations>

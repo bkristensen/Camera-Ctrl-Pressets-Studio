@@ -31,7 +31,7 @@ Die Screenshots zeigen das Standardprofil, eine Demokamera und Beispielpositione
 - [Neues Profil](../images/screenshots/1.1.4/de/text-entry.png)
 - [Protokolleinstellungen](../images/screenshots/1.1.4/de/log-settings.png)
 - [Die Aktion ist fehlgeschlagen. Details stehen im Protokoll.](../images/screenshots/1.1.4/de/error-dialog.png)
-- [Anleitungen öffnen](../images/screenshots/1.1.4/de/guide-viewer.png)
+- [Anleitungen öffnen](../images/screenshots/hardware-test/de/guide-viewer.png)
 
 ## Aktualisieren Sie die Leitbilder
 

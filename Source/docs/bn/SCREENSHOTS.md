@@ -31,7 +31,7 @@
 - [নতুন প্রোফাইল](../images/screenshots/1.1.4/bn/text-entry.png)
 - [লগ সেটিংস](../images/screenshots/1.1.4/bn/log-settings.png)
 - [কাজটি হয়নি। বিস্তারিত জানতে লগ খুলুন।](../images/screenshots/1.1.4/bn/error-dialog.png)
-- [নির্দেশিকা খুলুন](../images/screenshots/1.1.4/bn/guide-viewer.png)
+- [নির্দেশিকা খুলুন](../images/screenshots/hardware-test/bn/guide-viewer.png)
 
 ## গাইড ইমেজ রিফ্রেশ
 

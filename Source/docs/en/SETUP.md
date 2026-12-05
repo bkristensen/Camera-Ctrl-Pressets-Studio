@@ -2,6 +2,8 @@
 
 # Set up the application
 
+**[Set up presets without a meeting](#camera-preview)**
+
 *Written for Camera Control Studio 1.1.4.*
 
 [Troubleshooting](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ If the guide viewer needs WebView2, download the runtime from Microsoft.\
 
 ## Connect your camera
 
-Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
+Choose your profile at the bottom of the main window. Connect your webcam and select it with the centre camera button in the wheel. With the default setting, double-click the centre button. If the app asks whether streaming has started, turn off that prompt under Settings → Application for the test.
 
 ![Camera selection window with a list of connected cameras](../images/screenshots/1.1.4/en/camera-source.png)
 
@@ -68,9 +70,14 @@ The tabs below follow the order in the Settings window. If a button is grey, try
 
 Use the camera preview to check framing as you pan, zoom and save presets without starting a meeting.
 
-Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
+1. Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window.
+2. Use the arrows and zoom while watching the picture. Frame the speaker, lectern or desk as you want it to appear.
+3. Choose **Settings → Presets → Add permanent preset**. Name the view and save it. Use **+** in the main window if you only need it for this session.
+4. Aim at something else. Click **▶** beside the preset to recall it. Check in the preview that the camera returns to the framing you saved.
 
-[Camera preview](DAILY-USE.md#camera-preview)
+Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
+
+[Camera preview](DAILY-USE.md#camera-preview) · [Test your hardware](HARDWARE-TEST.md)
 
 ## Presets
 

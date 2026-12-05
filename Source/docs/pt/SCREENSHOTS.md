@@ -31,7 +31,7 @@ As capturas mostram o perfil Padrão, uma câmera de demonstração e posições
 - [Novo perfil](../images/screenshots/1.1.4/pt/text-entry.png)
 - [Configurações de logs](../images/screenshots/1.1.4/pt/log-settings.png)
 - [A ação falhou. Abra o log para ver os detalhes.](../images/screenshots/1.1.4/pt/error-dialog.png)
-- [Abrir guias](../images/screenshots/1.1.4/pt/guide-viewer.png)
+- [Abrir guias](../images/screenshots/hardware-test/pt/guide-viewer.png)
 
 ## Atualize as imagens do guia
 

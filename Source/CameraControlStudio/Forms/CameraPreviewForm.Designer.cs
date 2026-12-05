@@ -19,6 +19,7 @@ namespace CameraControlStudio
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CameraPreviewForm));
             this.layout = new System.Windows.Forms.TableLayoutPanel();
             this.picture = new System.Windows.Forms.PictureBox();
             this.message = new System.Windows.Forms.Label();
@@ -79,6 +80,7 @@ namespace CameraControlStudio
             this.CancelButton = this.closeButton;
             this.ClientSize = new System.Drawing.Size(540, 390);
             this.Controls.Add(this.layout);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MinimumSize = new System.Drawing.Size(360, 280);
             this.Name = "CameraPreviewForm";
             this.ShowInTaskbar = false;

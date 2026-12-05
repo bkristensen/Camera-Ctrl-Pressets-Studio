@@ -1,5 +1,7 @@
 # Käyttöoppaat
 
+[Testaa kamerasi](HARDWARE-TEST.md)
+
 *Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 Valitse opas alta. Avaa oppaat sovelluksen **?**-painikkeella. Voit vaihtaa kielen opasikkunassa.

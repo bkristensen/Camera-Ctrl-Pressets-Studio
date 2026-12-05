@@ -2,7 +2,9 @@
 
 # Penggunaan sehari-hari
 
-![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap.](../images/quick-guide/id.png)
+**[Lihat kamera tanpa memulai rapat](#pratinjau-kamera)**
+
+![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera.](../images/quick-guide/id.png)
 
 *Ditulis untuk Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Klik **?** untuk bantuan. Arahkan kursor ke tombol untuk melihat nama dan tindak
 
 Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
 
-[Koneksi dan kompatibilitas](TROUBLESHOOTING.md#pratinjau-kamera)
+[Koneksi dan kompatibilitas](TROUBLESHOOTING.md#pratinjau-kamera) · [Uji kamera Anda](HARDWARE-TEST.md)
 
 ## 1. Aktifkan preset
 

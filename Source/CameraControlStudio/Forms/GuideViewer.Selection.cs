@@ -13,6 +13,7 @@ namespace CameraControlStudio
     public partial class GuideViewer
     {
         const string DailyGuide = "DAILY-USE.md";
+        const string HardwareTestGuide = "HARDWARE-TEST.md";
         const string SetupGuide = "SETUP.md";
         const string CombinedGuide = "USER-GUIDE.md";
         const string IssuesGuide = "ISSUES.md";
@@ -63,7 +64,7 @@ namespace CameraControlStudio
             await ShowSelectedGuide();
         }
 
-        void StartGuides() => SelectGuide(openSetup ? SetupGuide : DailyGuide, setupSection: openSetup);
+        void StartGuides() => SelectGuide(openSetup ? SetupGuide : HardwareTestGuide, setupSection: openSetup);
 
         static IEnumerable<string> GuidePaths(string guide, string language)
         {

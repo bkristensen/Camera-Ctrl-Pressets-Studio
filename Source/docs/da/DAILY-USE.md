@@ -2,7 +2,9 @@
 
 # Daglig brug
 
-![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide.](../images/quick-guide/da.png)
+**[Se kameraet uden at starte et møde](#kameravisning)**
+
+![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide. En gul pil peger på øjeknappen nederst, som åbner kameravisningen.](../images/quick-guide/da.png)
 
 *Skrevet til Camera Control Studio 1.1.4.*
 
@@ -34,7 +36,7 @@ Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den g�
 
 Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
 
-[Forbindelse og kompatibilitet](TROUBLESHOOTING.md#kameravisning)
+[Forbindelse og kompatibilitet](TROUBLESHOOTING.md#kameravisning) · [Test dit kamera](HARDWARE-TEST.md)
 
 ## 1. Aktivér en position
 

@@ -31,7 +31,7 @@ Tangkapan layar menampilkan profil Standar, kamera demo, dan posisi contoh. Driv
 - [Profil baru](../images/screenshots/1.1.4/id/text-entry.png)
 - [Pengaturan log](../images/screenshots/1.1.4/id/log-settings.png)
 - [Tindakan gagal. Buka log untuk melihat rinciannya.](../images/screenshots/1.1.4/id/error-dialog.png)
-- [Buka panduan](../images/screenshots/1.1.4/id/guide-viewer.png)
+- [Buka panduan](../images/screenshots/hardware-test/id/guide-viewer.png)
 
 ## Segarkan gambar panduan
 

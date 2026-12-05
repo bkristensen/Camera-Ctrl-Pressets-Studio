@@ -1,5 +1,7 @@
 # Panduan pengguna Camera Control Studio
 
+[Uji kamera Anda](HARDWARE-TEST.md)
+
 *Ditulis untuk Camera Control Studio 1.1.4.*
 
 ## Mulai di sini

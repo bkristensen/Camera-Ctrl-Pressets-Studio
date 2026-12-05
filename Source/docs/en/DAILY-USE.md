@@ -2,7 +2,9 @@
 
 # Daily use
 
-![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide.](../images/quick-guide/en.png)
+**[See your camera without starting a meeting](#camera-preview)**
+
+![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide. A yellow callout points to the eye button at the bottom, which opens the camera preview.](../images/quick-guide/en.png)
 
 *Written for Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Click **?** for help. Hover over a button to see its name and action. A directio
 
 Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
 
-[Camera connection and compatibility](TROUBLESHOOTING.md#camera-preview)
+[Camera connection and compatibility](TROUBLESHOOTING.md#camera-preview) · [Test your hardware](HARDWARE-TEST.md)
 
 ## 1. Activate a preset
 

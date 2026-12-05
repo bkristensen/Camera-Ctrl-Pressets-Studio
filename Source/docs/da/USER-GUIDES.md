@@ -1,5 +1,7 @@
 # Camera Control Studio brugervejledninger
 
+[Test dit kamera](HARDWARE-TEST.md)
+
 *Skrevet til Camera Control Studio 1.1.4.*
 
 ## Start her

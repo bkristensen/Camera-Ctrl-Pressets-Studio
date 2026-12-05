@@ -2,7 +2,9 @@
 
 # Tägliche Nutzung
 
-![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung.](../images/quick-guide/de.png)
+**[Kamerabild ohne Besprechung ansehen](#kameravorschau)**
+
+![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung. Ein gelber Hinweis zeigt auf das Auge unten, mit dem sich die Kameravorschau öffnen lässt.](../images/quick-guide/de.png)
 
 *Geschrieben für Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Klicken Sie auf **?**, um die Hilfe zu öffnen. Zeigen Sie auf eine Taste, um ih
 
 Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster. Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
 
-[Kameraverbindung und Kompatibilität](TROUBLESHOOTING.md#kameravorschau)
+[Kameraverbindung und Kompatibilität](TROUBLESHOOTING.md#kameravorschau) · [Hardware testen](HARDWARE-TEST.md)
 
 ## 1. Position aktivieren
 

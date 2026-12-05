@@ -2,7 +2,9 @@
 
 # Uso diario
 
-![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/quick-guide/es.png)
+**[Ver la cámara sin iniciar una reunión](#vista-previa-de-la-c%C3%A1mara)**
+
+![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa. Una llamada amarilla señala el ojo de la parte inferior, que abre la vista previa de la cámara.](../images/quick-guide/es.png)
 
 *Escrita para Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Haga clic en **?** para obtener ayuda. Pase el cursor sobre un botón para ver s
 
 Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
 
-[Conexión y compatibilidad](TROUBLESHOOTING.md#vista-previa-de-la-c%C3%A1mara)
+[Conexión y compatibilidad](TROUBLESHOOTING.md#vista-previa-de-la-c%C3%A1mara) · [Prueba tu cámara](HARDWARE-TEST.md)
 
 ## 1. Activar un preajuste
 

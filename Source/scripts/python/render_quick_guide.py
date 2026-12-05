@@ -22,6 +22,7 @@ LABEL_AREAS = (
     ("Callout-Text2", 126.322, 222),
     ("Callout-Text3", 126.322, 331),
     ("Callout-Text4", 126.322, 143),
+    ("Callout-Text5", 948, 245),
 )
 FIT_TEXT = r"""
 const svg = document.querySelector('svg');
@@ -157,7 +158,7 @@ def main():
             if struct.unpack(">II", data[16:24]) != (1504, 1046):
                 raise ValueError(f"Unexpected rendered dimensions for {locale}")
             (args.output / f"{locale}.png").write_bytes(data)
-            print(f"{locale}: all six labels fit")
+            print(f"{locale}: all labels fit")
 
 
 if __name__ == "__main__":

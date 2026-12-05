@@ -1,5 +1,7 @@
 # Sett opp programmet
 
+**[Still inn utsnitt uten et møte](#kameraforh%C3%A5ndsvisning)**
+
 *Skrevet for Camera Control Studio 1.1.4.*
 
 Bruk Camera Control Studio til å bevege kameraet og zoome. Se eller ta opp bildet i møte- eller videoappen. En **forhåndsinnstilling** lagrer ett utsnitt. En **profil** samler kameraet og innstillingene for ett oppsett.
@@ -20,7 +22,7 @@ Hvis veiledningsvinduet krever WebView2, installer [Microsoft Edge WebView2 Runt
 
 ## Koble til kameraet
 
-Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltklikk kameraknappen midt i hjulet og velg samme kamera. Følg med på bildet i videoappen når du flytter kameraet.
+Velg profil nederst i hovedvinduet. Koble til kameraet og velg det med midtknappen i hjulet. Med standardinnstillingen dobbeltklikker du på midtknappen. Hvis appen spør om strømming er startet, kan du slå av spørsmålet i innstillingene mens du tester.
 
 ![Kameravalg med listen over tilkoblede kameraer](../images/screenshots/1.1.4/nb/camera-source.png)
 
@@ -34,9 +36,14 @@ Endre størrelsen på vinduene eller dra skillelinjen i hovedvinduet. Profilen h
 
 Bruk forhåndsvisningen til å sjekke utsnittet når du dreier kameraet, zoomer og lagrer utsnitt. Du kan gjøre det uten å starte et møte.
 
-Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
+1. Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu.
+2. Drei kameraet og juster zoomen mens du ser på forhåndsvisningen.
+3. Legg til et fast utsnitt i innstillingene. Gi det et navn og lagre. Bruk + i hovedvinduet hvis du bare trenger utsnittet i denne økten.
+4. Flytt kameraet. Klikk på **▶** ved utsnittet for å hente det. Sjekk bildet i forhåndsvisningen.
 
-[Kameraforhåndsvisning](DAILY-USE.md#kameraforh%C3%A5ndsvisning)
+Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
+
+[Kameraforhåndsvisning](DAILY-USE.md#kameraforh%C3%A5ndsvisning) · [Test kameraet ditt](HARDWARE-TEST.md)
 
 ## Forhåndsinnstillinger
 

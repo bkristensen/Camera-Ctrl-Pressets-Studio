@@ -149,7 +149,7 @@ namespace CameraControlStudio
             CaptureDialog(new TextEntryForm(UiText.T("New profile", "Ny profil"), exampleProfile), "text-entry");
             CaptureDialog(new LoggingDialog(), "log-settings");
             CaptureDialog(new ErrorDialog(), "error-dialog");
-            using (var viewer = new GuideViewer(setup: true))
+            using (var viewer = new GuideViewer())
                 await viewer.CaptureDocumentationAsync(this, documentationDirectory);
         }
 

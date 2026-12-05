@@ -24,5 +24,5 @@
 - [Ny profil](../images/screenshots/1.1.4/nb/text-entry.png)
 - [Logginnstillinger](../images/screenshots/1.1.4/nb/log-settings.png)
 - [Feilvindu](../images/screenshots/1.1.4/nb/error-dialog.png)
-- [Åpne veiledninger](../images/screenshots/1.1.4/nb/guide-viewer.png)
+- [Åpne veiledninger](../images/screenshots/hardware-test/nb/guide-viewer.png)
 - [Illustrert hurtigguide](../images/screenshots/1.1.4/nb/quick-guide.png)

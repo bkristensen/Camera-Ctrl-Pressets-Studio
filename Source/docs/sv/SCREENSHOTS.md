@@ -24,5 +24,5 @@
 - [Ny profil](../images/screenshots/1.1.4/sv/text-entry.png)
 - [Logginställningar](../images/screenshots/1.1.4/sv/log-settings.png)
 - [Felmeddelande](../images/screenshots/1.1.4/sv/error-dialog.png)
-- [Öppna guider](../images/screenshots/1.1.4/sv/guide-viewer.png)
+- [Öppna guider](../images/screenshots/hardware-test/sv/guide-viewer.png)
 - [Illustrerad snabbguide](../images/screenshots/1.1.4/sv/quick-guide.png)

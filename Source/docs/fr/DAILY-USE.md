@@ -2,7 +2,9 @@
 
 # Utilisation quotidienne
 
-![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/quick-guide/fr.png)
+**[Voir la caméra sans lancer de réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
+
+![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet. Un encadré jaune désigne l’œil en bas de la fenêtre, qui ouvre l’aperçu de la caméra.](../images/quick-guide/fr.png)
 
 *Rédigé pour Camera Control Studio 1.1.4.*
 
@@ -35,7 +37,7 @@ Cliquez sur **?** pour obtenir de l'aide. Passez la souris sur un bouton pour vo
 
 Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
 
-[Connexion et compatibilité](TROUBLESHOOTING.md#aper%C3%A7u-de-la-cam%C3%A9ra)
+[Connexion et compatibilité](TROUBLESHOOTING.md#aper%C3%A7u-de-la-cam%C3%A9ra) · [Tester votre caméra](HARDWARE-TEST.md)
 
 ## 1. Activez un préréglage
 

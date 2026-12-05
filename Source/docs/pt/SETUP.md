@@ -2,6 +2,8 @@
 
 # Configure o aplicativo
 
+**[Ajuste predefinições sem iniciar uma reunião](#pr%C3%A9via-da-c%C3%A2mera)**
+
 *Guia escrito para Camera Control Studio 1.1.4.*
 
 [Solução de problemas](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Aviso ![SmartScreen com mais informações, mostrado em dinamarquês](../images/
 
 ## Escolha a câmera
 
-Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
+Escolha seu perfil na parte inferior da janela principal. Conecte a câmera e selecione-a com o botão central do seletor. Com a configuração padrão, clique duas vezes no botão central. Se o aplicativo pedir para confirmar o início da transmissão, desative esse aviso nas configurações durante o teste.
 
 ![Janela de seleção com a lista de câmeras conectadas](../images/screenshots/1.1.4/pt/camera-source.png)
 
@@ -68,9 +70,14 @@ As seções seguem a ordem das abas. Um botão cinza costuma pedir uma seleção
 
 Use a prévia para conferir o enquadramento ao mover a câmera, ajustar o zoom e salvar predefinições sem iniciar uma reunião.
 
-Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
+1. Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada.
+2. Oriente a câmera e ajuste o zoom enquanto confere a prévia.
+3. Adicione uma predefinição permanente nas configurações. Dê um nome e salve. Use + na janela principal se só precisar dela nesta sessão.
+4. Mova a câmera. Clique em **▶** ao lado da predefinição para ativá-la. Confira o enquadramento na prévia.
 
-[Prévia da câmera](DAILY-USE.md#pr%C3%A9via-da-c%C3%A2mera)
+Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
+
+[Prévia da câmera](DAILY-USE.md#pr%C3%A9via-da-c%C3%A2mera) · [Teste sua câmera](HARDWARE-TEST.md)
 
 ## Predefinições
 

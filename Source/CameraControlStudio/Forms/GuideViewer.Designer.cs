@@ -18,6 +18,7 @@ namespace CameraControlStudio
         private LinkLabel translationsLink;
         private LinkLabel githubLink;
         private LinkLabel issuesLink;
+        private LinkLabel hardwareTestLink;
         private LinkLabel dailyLink;
         private LinkLabel setupLink;
         private LinkLabel troubleshootingLink;
@@ -51,6 +52,7 @@ namespace CameraControlStudio
             this.guideLanguage = new System.Windows.Forms.ComboBox();
             this.useOnlineGuides = new System.Windows.Forms.CheckBox();
             this.guidesHeading = new System.Windows.Forms.Label();
+            this.hardwareTestLink = new System.Windows.Forms.LinkLabel();
             this.dailyLink = new System.Windows.Forms.LinkLabel();
             this.setupLink = new System.Windows.Forms.LinkLabel();
             this.troubleshootingLink = new System.Windows.Forms.LinkLabel();
@@ -112,6 +114,7 @@ namespace CameraControlStudio
             this.sidebar.Controls.Add(this.guideLanguage);
             this.sidebar.Controls.Add(this.useOnlineGuides);
             this.sidebar.Controls.Add(this.guidesHeading);
+            this.sidebar.Controls.Add(this.hardwareTestLink);
             this.sidebar.Controls.Add(this.dailyLink);
             this.sidebar.Controls.Add(this.setupLink);
             this.sidebar.Controls.Add(this.troubleshootingLink);
@@ -178,6 +181,18 @@ namespace CameraControlStudio
             this.guidesHeading.TabIndex = 2;
             this.guidesHeading.Text = "Guides";
             // 
+            // hardwareTestLink
+            //
+            this.hardwareTestLink.ActiveLinkColor = System.Drawing.Color.White;
+            this.hardwareTestLink.AutoSize = true;
+            this.hardwareTestLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.hardwareTestLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.hardwareTestLink.Name = "hardwareTestLink";
+            this.hardwareTestLink.TabIndex = 2;
+            this.hardwareTestLink.TabStop = true;
+            this.hardwareTestLink.Text = "Test your hardware";
+            this.hardwareTestLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            //
             // dailyLink
             // 
             this.dailyLink.ActiveLinkColor = System.Drawing.Color.White;
@@ -187,7 +202,7 @@ namespace CameraControlStudio
             this.dailyLink.Location = new System.Drawing.Point(13, 131);
             this.dailyLink.Name = "dailyLink";
             this.dailyLink.Size = new System.Drawing.Size(69, 20);
-            this.dailyLink.TabIndex = 2;
+            this.dailyLink.TabIndex = 3;
             this.dailyLink.TabStop = true;
             this.dailyLink.Text = "Daily use";
             this.dailyLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -201,7 +216,7 @@ namespace CameraControlStudio
             this.setupLink.Location = new System.Drawing.Point(13, 151);
             this.setupLink.Name = "setupLink";
             this.setupLink.Size = new System.Drawing.Size(89, 20);
-            this.setupLink.TabIndex = 3;
+            this.setupLink.TabIndex = 4;
             this.setupLink.TabStop = true;
             this.setupLink.Text = "Setup guide";
             this.setupLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -215,7 +230,7 @@ namespace CameraControlStudio
             this.troubleshootingLink.Location = new System.Drawing.Point(13, 171);
             this.troubleshootingLink.Name = "troubleshootingLink";
             this.troubleshootingLink.Size = new System.Drawing.Size(117, 20);
-            this.troubleshootingLink.TabIndex = 4;
+            this.troubleshootingLink.TabIndex = 5;
             this.troubleshootingLink.TabStop = true;
             this.troubleshootingLink.Text = "Troubleshooting";
             this.troubleshootingLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -230,7 +245,7 @@ namespace CameraControlStudio
             this.bugGuideLink.MaximumSize = new System.Drawing.Size(170, 0);
             this.bugGuideLink.Name = "bugGuideLink";
             this.bugGuideLink.Size = new System.Drawing.Size(96, 20);
-            this.bugGuideLink.TabIndex = 5;
+            this.bugGuideLink.TabIndex = 6;
             this.bugGuideLink.TabStop = true;
             this.bugGuideLink.Text = "Report a bug";
             this.bugGuideLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -244,7 +259,7 @@ namespace CameraControlStudio
             this.featureGuideLink.Location = new System.Drawing.Point(13, 211);
             this.featureGuideLink.Name = "featureGuideLink";
             this.featureGuideLink.Size = new System.Drawing.Size(125, 20);
-            this.featureGuideLink.TabIndex = 6;
+            this.featureGuideLink.TabIndex = 7;
             this.featureGuideLink.TabStop = true;
             this.featureGuideLink.Text = "Request a feature";
             this.featureGuideLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -269,7 +284,7 @@ namespace CameraControlStudio
             this.githubActions.Location = new System.Drawing.Point(13, 275);
             this.githubActions.Name = "githubActions";
             this.githubActions.Size = new System.Drawing.Size(237, 306);
-            this.githubActions.TabIndex = 7;
+            this.githubActions.TabIndex = 8;
             // 
             // developmentHeading
             // 
@@ -292,7 +307,7 @@ namespace CameraControlStudio
             this.developmentLink.Location = new System.Drawing.Point(13, 625);
             this.developmentLink.Name = "developmentLink";
             this.developmentLink.Size = new System.Drawing.Size(141, 20);
-            this.developmentLink.TabIndex = 8;
+            this.developmentLink.TabIndex = 9;
             this.developmentLink.TabStop = true;
             this.developmentLink.Text = "Development guide";
             this.developmentLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -306,7 +321,7 @@ namespace CameraControlStudio
             this.buildReleaseLink.Location = new System.Drawing.Point(13, 645);
             this.buildReleaseLink.Name = "buildReleaseLink";
             this.buildReleaseLink.Size = new System.Drawing.Size(165, 20);
-            this.buildReleaseLink.TabIndex = 9;
+            this.buildReleaseLink.TabIndex = 10;
             this.buildReleaseLink.TabStop = true;
             this.buildReleaseLink.Text = "Build and release guide";
             this.buildReleaseLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -320,7 +335,7 @@ namespace CameraControlStudio
             this.translationsLink.Location = new System.Drawing.Point(13, 665);
             this.translationsLink.Name = "translationsLink";
             this.translationsLink.Size = new System.Drawing.Size(123, 20);
-            this.translationsLink.TabIndex = 10;
+            this.translationsLink.TabIndex = 11;
             this.translationsLink.TabStop = true;
             this.translationsLink.Text = "Translate the app";
             this.translationsLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -334,7 +349,7 @@ namespace CameraControlStudio
             this.githubLink.Location = new System.Drawing.Point(13, 685);
             this.githubLink.Name = "githubLink";
             this.githubLink.Size = new System.Drawing.Size(149, 20);
-            this.githubLink.TabIndex = 11;
+            this.githubLink.TabIndex = 12;
             this.githubLink.TabStop = true;
             this.githubLink.Text = "GitHub project guide";
             this.githubLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -350,7 +365,7 @@ namespace CameraControlStudio
             this.issuesLink.Location = new System.Drawing.Point(13, 705);
             this.issuesLink.Name = "issuesLink";
             this.issuesLink.Size = new System.Drawing.Size(237, 20);
-            this.issuesLink.TabIndex = 12;
+            this.issuesLink.TabIndex = 13;
             this.issuesLink.TabStop = true;
             this.issuesLink.Text = "Report or follow an issue";
             this.issuesLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;

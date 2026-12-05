@@ -2,6 +2,8 @@
 
 # Sæt programmet op
 
+**[Indstil positioner uden et møde](#kameravisning)**
+
 *Skrevet til Camera Control Studio 1.1.4.*
 
 [Fejlfinding](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 
 ## Vælg dit kamera
 
-Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
+Vælg din profil nederst i hovedvinduet. Tilslut kameraet, og vælg det med kameraknappen midt i hjulet. Dobbeltklik på midterknappen, hvis du bruger standardindstillingen. Hvis appen spørger, om streaming er startet, kan du slå dette spørgsmål fra under Indstillinger → Program til testen.
 
 ![Vinduet til valg af kamera med en liste over tilsluttede kameraer](../images/screenshots/1.1.4/da/camera-source.png)
 
@@ -68,9 +70,14 @@ Afsnittene følger fanernes rækkefølge i indstillingsvinduet. En nedtonet knap
 
 Brug kameravisningen til at se billedudsnittet, mens du drejer kameraet, zoomer og gemmer positioner. Du kan gøre det uden at starte et møde.
 
-Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
+1. Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue.
+2. Ret kameraet med pilene, og justér zoom, mens du ser billedet. Placér personen, talerstolen eller arbejdsbordet, som du vil have det i billedet.
+3. Vælg **Indstillinger → Positioner → Tilføj permanent position**. Giv udsnittet et navn, og gem. Brug **+** i hovedvinduet, hvis positionen kun skal bruges denne gang.
+4. Ret kameraet mod et andet motiv. Klik på **▶** ud for positionen for at hente den. Se i kameravisningen, om billedet vender tilbage til det udsnit, du ville gemme.
 
-[Kameravisning](DAILY-USE.md#kameravisning)
+Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
+
+[Kameravisning](DAILY-USE.md#kameravisning) · [Test dit kamera](HARDWARE-TEST.md)
 
 ## Positioner
 

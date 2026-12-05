@@ -55,6 +55,7 @@ namespace CameraControlStudio
             print.AccessibleName = UiText.T("Print", "Udskriv");
             print.Text = "\U0001F5A8  " + print.AccessibleName;
             InitializeGuideSelection();
+            BindGuideLink(hardwareTestLink, HardwareTestGuide);
             BindGuideLink(dailyLink, DailyGuide);
             BindGuideLink(setupLink, SetupGuide);
             BindGuideLink(troubleshootingLink, TroubleshootingFile);

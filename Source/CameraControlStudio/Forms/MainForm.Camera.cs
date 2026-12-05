@@ -57,6 +57,7 @@ namespace CameraControlStudio
             string framingWarning = ApplyStartupFieldOfView();
             RefreshMotionControls();
             cameraStatus.Text = UiText.T("Camera", "Kamera") + ": " + device.Name;
+            mainToolTips.SetToolTip(cameraStatus, device.Name);
             ApplyImageValues();
             BuildImageControls();
             RefreshPresets();
@@ -91,6 +92,7 @@ namespace CameraControlStudio
             RefreshActionButtons();
             SetVideoTabs(Array.Empty<TabPage>());
             cameraStatus.Text = UiText.T("Camera: not connected", "Kamera: ikke tilsluttet");
+            mainToolTips.SetToolTip(cameraStatus, null);
         }
         void StopMotion()
         {

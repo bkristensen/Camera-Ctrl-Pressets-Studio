@@ -2,6 +2,8 @@
 
 # Configurar la aplicación
 
+**[Ajusta posiciones sin iniciar una reunión](#vista-previa-de-la-c%C3%A1mara)**
+
 *Escrita para Camera Control Studio 1.1.4.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Si el visor de la guía necesita WebView2, descargue el tiempo de ejecución de 
 
 ## Elegir la cámara
 
-Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
+Elige tu perfil al pie de la ventana principal. Conecta la cámara y selecciónala con el botón central de la rueda. Con la configuración predeterminada, haz doble clic en el botón central. Si la aplicación pide confirmar que la emisión ha empezado, desactiva ese aviso en Configuración durante la prueba.
 
 ![Ventana para elegir una cámara de la lista de dispositivos conectados](../images/screenshots/1.1.4/es/camera-source.png)
 
@@ -68,9 +70,14 @@ Los apartados siguen el orden de las pestañas. Un botón atenuado suele requeri
 
 Usa la vista previa para comprobar el encuadre al mover la cámara, hacer zoom o guardar preajustes sin iniciar una reunión.
 
-Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
+1. Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte.
+2. Mueve y acerca la cámara con las flechas y el zoom mientras miras el encuadre.
+3. Añade un preajuste permanente en Configuración. Ponle un nombre y guárdalo. Usa + en la ventana principal si solo lo necesitas durante esta sesión.
+4. Mueve la cámara. Haz clic en **▶** junto al preajuste para activarlo. Comprueba el encuadre en la vista previa.
 
-[Vista previa de la cámara](DAILY-USE.md#vista-previa-de-la-c%C3%A1mara)
+Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
+
+[Vista previa de la cámara](DAILY-USE.md#vista-previa-de-la-c%C3%A1mara) · [Prueba tu cámara](HARDWARE-TEST.md)
 
 ## Preajustes
 

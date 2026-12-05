@@ -2,6 +2,8 @@
 
 # Anwendung einrichten
 
+**[Positionen ohne Besprechung einrichten](#kameravorschau)**
+
 *Geschrieben für Camera Control Studio 1.1.4.*
 
 [Fehlerbehebung](TROUBLESHOOTING.md)
@@ -52,7 +54,7 @@ Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microso
 
 ## Kamera auswählen
 
-Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
+Wählen Sie Ihr Profil unten im Hauptfenster. Schließen Sie die Kamera an und wählen Sie sie mit der mittleren Kamerataste. In der Standardeinstellung doppelklicken Sie auf die mittlere Taste. Falls die App nach einer laufenden Übertragung fragt, schalten Sie diese Abfrage für den Test in den Einstellungen aus.
 
 ![Fenster zur Kameraauswahl mit einer Liste der angeschlossenen Kameras](../images/screenshots/1.1.4/de/camera-source.png)
 
@@ -68,9 +70,14 @@ Die Abschnitte folgen der Reihenfolge im Einstellungsfenster. Ist eine Taste gra
 
 Prüfen Sie den Bildausschnitt beim Schwenken, Zoomen und Speichern von Positionen in der Kameravorschau. Dafür brauchen Sie keine Besprechung zu starten.
 
-Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster. Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
+1. Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster.
+2. Richten Sie die Kamera mit den Pfeilen und dem Zoom aus. Prüfen Sie den Bildausschnitt in der Vorschau.
+3. Fügen Sie in den Einstellungen eine feste Position hinzu. Geben Sie ihr einen Namen und speichern Sie sie. Für die aktuelle Sitzung genügt + im Hauptfenster.
+4. Bewegen Sie die Kamera. Klicken Sie zum Abrufen auf **▶** neben der Position. Prüfen Sie das Bild in der Vorschau.
 
-[Kameravorschau](DAILY-USE.md#kameravorschau)
+Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
+
+[Kameravorschau](DAILY-USE.md#kameravorschau) · [Hardware testen](HARDWARE-TEST.md)
 
 ## Positionen
 
