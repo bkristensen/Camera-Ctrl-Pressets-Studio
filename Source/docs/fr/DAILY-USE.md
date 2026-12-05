@@ -14,11 +14,12 @@ Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre a
 
 Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
 
-![Molette de direction et curseur de zoom à côté de la liste des préréglages](../images/screenshots/1.1.2/fr/main.png)
+![Molette de direction et curseur de zoom à côté de la liste des préréglages · Aperçu de la caméra](../images/screenshots/camera-preview/fr/main.png)
 
 ## Sommaire
 
 - [Général](#général)
+- [Aperçu de la caméra](#aper%C3%A7u-de-la-cam%C3%A9ra)
 - [1. Activez un préréglage](#1-activez-un-préréglage)
 - [2. Affiner le cadrage](#2-affiner-le-cadrage)
 - [3. Enregistrez un préréglage temporaire](#3-enregistrez-un-préréglage-temporaire)
@@ -29,6 +30,12 @@ Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control 
 ## Général
 
 Cliquez sur **?** pour obtenir de l'aide. Passez la souris sur un bouton pour voir son nom et son action. Une direction se verrouille à la dernière limite que la caméra peut atteindre. [Comment fonctionne le FOV automatique](SETUP.md#d%C3%A9finir-le-champ-de-vision)
+
+## Aperçu de la caméra
+
+Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
+
+[Connexion et compatibilité](TROUBLESHOOTING.md#aper%C3%A7u-de-la-cam%C3%A9ra)
 
 ## 1. Activez un préréglage
 
@@ -57,7 +64,7 @@ L’éditeur vous avertit si le raccourci est déjà attribué ou si Windows ne 
 
 Utilisez les flèches intérieures pour les déplacements normaux et les flèches extérieures pour les mouvements plus amples. Les flèches diagonales déplacent la caméra sur le côté et vers le haut ou le bas en même temps. Maintenez la flèche pour continuer. Relâchez-la pour arrêter.
 
-![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/1.1.2/fr/main.png)
+![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/camera-preview/fr/main.png)
 
 ### Bouton caméra au centre de la roue
 

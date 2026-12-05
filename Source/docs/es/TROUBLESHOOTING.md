@@ -1,6 +1,6 @@
 # Solución de problemas
 
-*Escrita para Camera Control Studio 1.1.2.*
+*Escrita para Camera Control Studio 1.1.3.*
 
 Un preajuste es un encuadre guardado. El campo de visión indica cuánto puede ver la cámara de la escena.
 
@@ -42,6 +42,18 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control y Camera Control S
 
 ## 2. Conexión y compatibilidad
 
+### Vista previa de la cámara
+
+La vista previa no pudo mostrar el vídeo. Es posible que una aplicación de reuniones o emisiones ya esté usando la cámara.
+
+1. Cierra la vista previa si está abierta.
+2. Desactiva la cámara en las aplicaciones de reuniones, emisiones o navegadores que la estén usando.
+3. Vuelve a abrir la vista previa y comprueba la imagen.
+
+Windows denegó el acceso a la cámara. Comprueba el acceso de las aplicaciones de escritorio a la cámara en Configuración de Windows y vuelve a intentarlo.
+
+[Vista previa de la cámara](DAILY-USE.md#vista-previa-de-la-c%C3%A1mara) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
+
 ### Cámara ausente o no disponible
 
 **Síntomas**\
@@ -56,7 +68,7 @@ La cámara no aparece o deja de responder tras la suspensión.
 2. Comprueba los permisos de cámara en Windows. Prueba la vista previa en Cámara de Windows y cierra esa aplicación.
 3. Usa un control para reconectar tras la suspensión. Si falta la cámara guardada, elígela con el botón central. De forma predeterminada, haz doble clic en el botón central para abrir la lista de cámaras.
 
-![Rueda de dirección con el selector de cámara en el centro](../images/screenshots/1.1.2/es/main.png)
+![Rueda de dirección con el selector de cámara en el centro](../images/screenshots/camera-preview/es/main.png)
 
 **Comprobación**\
 Confirma el nombre de la cámara abajo y prueba un control en la imagen en directo.

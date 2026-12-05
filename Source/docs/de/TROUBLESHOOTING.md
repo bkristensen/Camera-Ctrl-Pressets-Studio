@@ -1,6 +1,6 @@
 # Fehlerbehebung
 
-*Geschrieben für Camera Control Studio 1.1.2.*
+*Geschrieben für Camera Control Studio 1.1.3.*
 
 Eine Position ist ein gespeicherter Bildausschnitt. Das Sichtfeld gibt an, wie viel von der Szene die Kamera zeigt.
 
@@ -42,6 +42,18 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control und Camera Control
 
 ## 2. Kameraverbindung und Kompatibilität
 
+### Kameravorschau
+
+Die Vorschau konnte kein Bild anzeigen. Möglicherweise verwendet eine Besprechungs- oder Streaming-App die Kamera bereits.
+
+1. Schließen Sie die Vorschau.
+2. Schalten Sie die Kamera in Besprechungs- und Streaming-Apps sowie im Browser aus.
+3. Öffnen Sie die Vorschau erneut und prüfen Sie das Livebild.
+
+Windows hat den Kamerazugriff verweigert. Prüfen Sie in den Windows-Einstellungen den Kamerazugriff für Desktop-Apps und versuchen Sie es erneut.
+
+[Kameravorschau](DAILY-USE.md#kameravorschau) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
+
 ### Kamera fehlt oder ist nicht verfügbar
 
 **Symptome**\
@@ -56,7 +68,7 @@ Die Kameraliste ist leer, die gespeicherte Kamera fehlt oder die Steuerung reagi
 2. Prüfen Sie die Kamera-Berechtigungen in Windows. Testen Sie die Vorschau in der Windows-Kamera-App und schließen Sie sie danach.
 3. Nutzen Sie nach dem Ruhezustand eine Kamerataste, um erneut zu verbinden. Fehlt die gespeicherte Kamera, öffnen Sie die Quellenauswahl über die mittlere Taste und wählen Sie sie erneut. Standardmäßig öffnet ein Doppelklick auf die mittlere Taste die Kameraliste.
 
-![Kamerarad mit der Taste für die Kameraauswahl in der Mitte](../images/screenshots/1.1.2/de/main.png)
+![Kamerarad mit der Taste für die Kameraauswahl in der Mitte](../images/screenshots/camera-preview/de/main.png)
 
 **Überprüfung**\
 Prüfen Sie den Kameranamen unten im Fenster. Testen Sie, ob ein unterstütztes Steuerelement das Livebild ändert.

@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Shortcut unavailable</text>
   <text key="Use arrow keys and mouse wheel for camera control">Use arrow keys and mouse wheel for camera control</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.</text>
+  <text key="Camera preview">Camera preview</text>
+  <text key="Opening camera…">Opening camera…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">The selected camera is unavailable. Reconnect it or choose another camera with the center button.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.</text>
 </translations>

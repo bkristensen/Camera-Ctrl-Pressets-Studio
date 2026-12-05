@@ -13,6 +13,8 @@ namespace CameraControlStudio
         {
             if (!loaded)
                 throw new InvalidOperationException(UiText.T("Load a profile first.", "Indlæs først en profil."));
+            if (preview?.HasLiveVideo == true && (CameraId == "" || preview.CameraId == CameraId))
+                return;
             if (!permission.Allow(settings.streamingCheck.Checked, () => MessageBox.Show(CommandOwner, UiText.T("Has streaming started? Choose Yes to enable camera controls.", "Er streaming startet? Vælg Ja for at aktivere kamerastyringen."), UiText.T("Confirm streaming", "Bekræft streaming"), MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2, MessageDirection) == DialogResult.Yes))
                 throw new OperationCanceledException();
         }
@@ -31,8 +33,9 @@ namespace CameraControlStudio
             if (camera != null)
                 return;
             EnumerateDevices();
-            var d = devices.FirstOrDefault(x => x.Id == CameraId);
-            if (d == null && !string.IsNullOrEmpty(CameraId))
+            string requested = CameraId == "" && preview?.HasLiveVideo == true ? preview.CameraId : CameraId;
+            var d = devices.FirstOrDefault(x => x.Id == requested);
+            if (d == null && !string.IsNullOrEmpty(requested))
                 throw new InvalidOperationException(UiText.T("The saved camera is unavailable. Select another source using the center button.", "Det gemte kamera er ikke tilgængeligt. Vælg en anden kilde med midterknappen."));
             d = d ?? devices.FirstOrDefault();
             if (d == null)
@@ -50,6 +53,7 @@ namespace CameraControlStudio
             if (CameraId != device.Id)
                 ClearPresetSelection();
             config.CameraId = device.Id;
+            RefreshPreviewButton();
             string framingWarning = ApplyStartupFieldOfView();
             RefreshMotionControls();
             cameraStatus.Text = UiText.T("Camera", "Kamera") + ": " + device.Name;
@@ -62,6 +66,7 @@ namespace CameraControlStudio
         }
         void ChooseCamera()
         {
+            preview?.Close();
             StopMotion();
             EnumerateDevices();
             using (var dialog = new CameraSourceForm(devices, CameraId))

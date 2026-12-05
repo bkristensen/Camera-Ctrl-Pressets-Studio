@@ -1,6 +1,6 @@
 # Feilsøking
 
-*Skrevet for Camera Control Studio 1.1.2.*
+*Skrevet for Camera Control Studio 1.1.3.*
 
 En forhåndsinnstilling lagrer ett utsnitt. Synsfelt er den delen av scenen kameraet viser.
 
@@ -17,6 +17,18 @@ En forhåndsinnstilling lagrer ett utsnitt. Synsfelt er den delen av scenen kame
 Saken gjaldt Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control og Camera Control Studio 0.7.0-beta.8. Versjonene av Zoom, driver og fastvare ble ikke registrert. [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080877) · [GitHub #5](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/5)
 
 ## Kameraet mangler eller er utilgjengelig
+
+### Kameraforhåndsvisning
+
+Forhåndsvisningen kunne ikke vise video. En møte- eller strømmeapp bruker kanskje kameraet allerede.
+
+1. Lukk forhåndsvisningen hvis den er åpen.
+2. Slå av kameraet i møteapper, strømmeapper og nettlesere som bruker det.
+3. Åpne forhåndsvisningen igjen og se om bildet vises.
+
+Windows nektet tilgang til kameraet. Sjekk kameratilgang for skrivebordsapper i Windows-innstillingene, og prøv igjen.
+
+[Kameraforhåndsvisning](DAILY-USE.md#kameraforh%C3%A5ndsvisning) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
 
 **Symptom.** Listen er tom, et lagret kamera mangler eller kontrollene kobler seg ikke til etter hvilemodus. Mulige årsaker er USB, tillatelser, en annen app eller ventende strømmingsbekreftelse.
 

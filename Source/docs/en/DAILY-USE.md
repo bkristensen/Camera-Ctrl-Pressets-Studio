@@ -14,11 +14,12 @@ Use Camera Control Studio to move and zoom your camera. Use your meeting or vide
 
 Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
 
-![Direction wheel and zoom slider beside the preset list](../images/screenshots/1.1.2/en/main.png)
+![Direction wheel and zoom slider beside the preset list · Camera preview](../images/screenshots/camera-preview/en/main.png)
 
 ## Contents
 
 - [General](#general)
+- [Camera preview](#camera-preview)
 - [1. Activate a preset](#1-activate-a-preset)
 - [2. Fine-tune the framing](#2-fine-tune-the-framing)
 - [3. Save a temporary preset](#3-save-a-temporary-preset)
@@ -29,6 +30,12 @@ Open your meeting or video app and choose your camera. Open Camera Control Studi
 ## General
 
 Click **?** for help. Hover over a button to see its name and action. A direction locks at the last limit the camera can reach. [How the camera changes its viewing angle](SETUP.md#set-the-field-of-view)
+
+## Camera preview
+
+Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
+
+[Camera connection and compatibility](TROUBLESHOOTING.md#camera-preview)
 
 ## 1. Activate a preset
 
@@ -57,7 +64,7 @@ If a shortcut is already assigned or Windows cannot register it, the editor show
 
 Use the inner arrows for normal moves. Use the outer arrows for larger moves. The diagonal arrows move the camera sideways and up or down at the same time. Hold an arrow to keep moving, then release it to stop.
 
-![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/1.1.2/en/main.png)
+![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/camera-preview/en/main.png)
 
 ### Camera button in the centre of the wheel
 

@@ -14,11 +14,12 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
-![Kamerahjul og zoomskyder ved siden af positionslisten](../images/screenshots/1.1.2/da/main.png)
+![Kamerahjul og zoomskyder ved siden af positionslisten · Kameravisning](../images/screenshots/camera-preview/da/main.png)
 
 ## Indholdsfortegnelse
 
 - [Generelt](#generelt)
+- [Kameravisning](#kameravisning)
 - [1. Aktivér en position](#1-aktivér-en-position)
 - [2. Finjustér billedudsnittet](#2-finjustér-billedudsnittet)
 - [3. Gem en midlertidig position](#3-gem-en-midlertidig-position)
@@ -28,6 +29,12 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 
 ## Generelt
 Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den gør. En retning stopper ved den sidste grænse, kameraet kan nå. [Sådan virker automatisk synsfelt](SETUP.md#indstil-synsfeltet)
+
+## Kameravisning
+
+Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
+
+[Forbindelse og kompatibilitet](TROUBLESHOOTING.md#kameravisning)
 
 ## 1. Aktivér en position
 
@@ -55,7 +62,7 @@ Dialogen advarer, hvis genvejen allerede er tildelt, eller hvis Windows ikke kan
 ### Panorering
 Brug de inderste pile til normale bevægelser og de yderste til større bevægelser. De skrå pile flytter kameraet til siden og op eller ned på samme tid. Hold en pil nede for at fortsætte, og slip for at stoppe.
 
-![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/1.1.2/da/main.png)
+![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/camera-preview/da/main.png)
 
 ### Kameraknappen midt i hjulet
 

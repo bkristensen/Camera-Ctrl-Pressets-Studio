@@ -14,11 +14,12 @@ Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu apli
 
 Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
 
-![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida](../images/screenshots/1.1.2/es/main.png)
+![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida · Vista previa de la cámara](../images/screenshots/camera-preview/es/main.png)
 
 ## Índice
 
 - [generales](#generales)
+- [Vista previa de la cámara](#vista-previa-de-la-c%C3%A1mara)
 - [1. Activar un preajuste](#1-activar-un-preajuste)
 - [2. Afina el encuadre](#2-afina-el-encuadre)
 - [3. Guarde un ajuste preestablecido temporal](#3-guarde-un-ajuste-preestablecido-temporal)
@@ -29,6 +30,12 @@ Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y s
 ## generales
 
 Haga clic en **?** para obtener ayuda. Pase el cursor sobre un botón para ver su nombre y acción. Una dirección se bloquea en el último límite que puede alcanzar la cámara. [Cómo funciona el FOV automático](SETUP.md#establecer-el-campo-de-visi%C3%B3n)
+
+## Vista previa de la cámara
+
+Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
+
+[Conexión y compatibilidad](TROUBLESHOOTING.md#vista-previa-de-la-c%C3%A1mara)
 
 ## 1. Activar un preajuste
 
@@ -57,7 +64,7 @@ El editor avisa si el atajo ya está asignado o si Windows no puede registrarlo.
 
 Usa las flechas interiores para movimientos normales y las exteriores para movimientos más amplios. Las flechas diagonales mueven la cámara a un lado y hacia arriba o abajo a la vez. Mantén pulsada una flecha para seguir moviéndola. Suéltala para parar.
 
-![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/1.1.2/es/main.png)
+![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/camera-preview/es/main.png)
 
 ### Botón de cámara en el centro de la rueda.
 

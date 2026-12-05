@@ -2,7 +2,7 @@
 
 # Configure o aplicativo
 
-*Guia escrito para Camera Control Studio 1.1.2.*
+*Guia escrito para Camera Control Studio 1.1.3.*
 
 [Solução de problemas](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e 
 
 Clique na engrenagem na parte inferior para abrir as configurações. As configurações abrem em uma janela separada. Você pode continuar usando a janela principal.
 
-![Janela principal ao lado da janela de configurações](../images/screenshots/1.1.2/pt/main-settings.png)
+![Janela principal ao lado da janela de configurações](../images/screenshots/camera-preview/pt/main-settings.png)
 
 As seções seguem a ordem das abas. Um botão cinza costuma pedir uma seleção. Em Vídeo, o driver decide quais controles aparecem. Confira o resultado no aplicativo de captura.
 
 **Fechar**. Mova e redimensione as duas janelas ou arraste o divisor da janela principal. O perfil guarda esses valores. Clique em Fechar na parte inferior para fechar as configurações. A janela principal continua aberta.
+
+### Prévia da câmera
+
+Use a prévia para conferir o enquadramento ao mover a câmera, ajustar o zoom e salvar predefinições sem iniciar uma reunião.
+
+Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
+
+[Prévia da câmera](DAILY-USE.md#pr%C3%A9via-da-c%C3%A2mera)
 
 ## Predefinições
 

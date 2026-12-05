@@ -6,7 +6,9 @@ Camera Control Studio guarda y recupera tomas de cámara en Windows. Úselo en u
 
 ## Comportamiento central
 
-Utilice el anillo interior para movimientos normales y el anillo exterior para movimientos rápidos. Cada anillo tiene flechas diagonales. Haga doble clic en el botón central para elegir una cámara o arrástrela para dirigirla. Puede cambiar ambos gestos en Configuración → Panorámica. Los botones de zoom se mueven en el paso establecido. El control deslizante establece el zoom dentro del FOV actual. La aplicación no abre ninguna vista previa del vídeo. [Establecer movimiento y FOV](SETUP.md#establecer-el-campo-de-visi%C3%B3n)
+Utilice el anillo interior para movimientos normales y el anillo exterior para movimientos rápidos. Cada anillo tiene flechas diagonales. Haga doble clic en el botón central para elegir una cámara o arrástrela para dirigirla. Puede cambiar ambos gestos en Configuración → Panorámica. Los botones de zoom se mueven en el paso establecido. El control deslizante establece el zoom dentro del FOV actual. [Establecer movimiento y FOV](SETUP.md#establecer-el-campo-de-visi%C3%B3n)
+
+[Vista previa de la cámara](DAILY-USE.md#vista-previa-de-la-c%C3%A1mara)
 
 Las posiciones permanentes almacenan un nombre, un ID de símbolo estable y el movimiento horizontal, vertical, zoom y FOV que informa el controlador. Los símbolos combinados muestran sujetos de izquierda a derecha. Los puestos permanentes aparecen primero en negrita. Las posiciones temporales no tienen ícono y duran hasta que cierras la aplicación. Utilice Reproducir o haga doble clic para recuperar cualquiera de los tipos.
 

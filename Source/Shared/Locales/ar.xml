@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">الاختصار غير متاح</text>
   <text key="Use arrow keys and mouse wheel for camera control">تحكم بالكاميرا بمفاتيح الأسهم وعجلة الفأرة</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">حرّك الكاميرا بمفاتيح الأسهم في النافذة الرئيسية. اضغط على Shift لتحريكها بسرعة أكبر. مرّر عجلة الفأرة فوق عناصر التحكم لتغيير التقريب.</text>
+  <text key="Camera preview">معاينة الكاميرا</text>
+  <text key="Opening camera…">جارٍ فتح الكاميرا…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">قد تؤثر المعاينة على تطبيقات الاجتماعات أو البث التي تستخدم هذه الكاميرا. أغلق المعاينة قبل استخدام الكاميرا في تطبيق آخر. هل تريد فتح المعاينة؟</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">الكاميرا المختارة غير متاحة. أعد توصيلها أو اختر كاميرا أخرى بالزر الأوسط.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">تعذر عرض صورة الكاميرا. ربما يستخدمها تطبيق اجتماعات أو بث بالفعل. أغلق التطبيق الآخر أو أوقف الكاميرا فيه وحاول مجددًا.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">منع Windows الوصول إلى الكاميرا. تحقق من إذن الكاميرا لتطبيقات سطح المكتب في إعدادات Windows وحاول مجددًا.</text>
 </translations>

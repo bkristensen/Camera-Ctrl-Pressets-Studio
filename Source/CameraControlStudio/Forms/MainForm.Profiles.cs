@@ -67,6 +67,7 @@ namespace CameraControlStudio
             applying = true;
             try
             {
+                preview?.Close();
                 Disconnect();
                 DiagnosticLog.Current.CameraName = null;
                 permission.Reset();
@@ -89,6 +90,7 @@ namespace CameraControlStudio
                 ApplySplitter();
                 profileButton.Text = profile + " ▾";
                 RefreshPresets();
+                RefreshPreviewButton();
             }
             finally { applying = false; }
         }

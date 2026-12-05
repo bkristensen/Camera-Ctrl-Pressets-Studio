@@ -2,7 +2,7 @@
 
 # Sæt programmet op
 
-*Skrevet til Camera Control Studio 1.1.2.*
+*Skrevet til Camera Control Studio 1.1.3.*
 
 [Fejlfinding](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 
 Klik på tandhjulet nederst for at åbne Indstillinger. Indstillinger åbner i et separat vindue. Du kan stadig bruge hovedvinduet.
 
-![Hovedvinduet ved siden af det separate indstillingsvindue](../images/screenshots/1.1.2/da/main-settings.png)
+![Hovedvinduet ved siden af det separate indstillingsvindue](../images/screenshots/camera-preview/da/main-settings.png)
 
 Afsnittene følger fanernes rækkefølge i indstillingsvinduet. En nedtonet knap kræver ofte, at du vælger noget først. Under Video afgør kameradriveren, hvilke valg du ser. Tjek ændringerne i dit optageprogram.
 
 **Luk**. Tilpas begge vinduer, eller træk skillelinjen i hovedvinduet. Profilen husker begge vinduers placering og størrelse samt skillelinjen. Klik på Luk nederst i Indstillinger. Hovedvinduet forbliver åbent.
+
+### Kameravisning
+
+Brug kameravisningen til at se billedudsnittet, mens du drejer kameraet, zoomer og gemmer positioner. Du kan gøre det uden at starte et møde.
+
+Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
+
+[Kameravisning](DAILY-USE.md#kameravisning)
 
 ## Positioner
 

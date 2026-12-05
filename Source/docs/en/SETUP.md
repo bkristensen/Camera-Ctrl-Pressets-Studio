@@ -2,7 +2,7 @@
 
 # Set up the application
 
-*Written for Camera Control Studio 1.1.2.*
+*Written for Camera Control Studio 1.1.3.*
 
 [Troubleshooting](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Open your meeting or video app and choose your camera. Open Camera Control Studi
 
 Click the gear at the bottom to open Settings. Settings opens in a separate window. You can still use the main window.
 
-![Main window beside the separate Settings window](../images/screenshots/1.1.2/en/main-settings.png)
+![Main window beside the separate Settings window](../images/screenshots/camera-preview/en/main-settings.png)
 
 The tabs below follow the order in the Settings window. If a button is grey, try selecting a row first. Under Video, the camera driver decides which controls appear. Check changes in your capture app.
 
 **Close**. Resize either window or drag the divider in the main window. The profile remembers both window positions and sizes and the divider position. Select Close at the bottom of Settings. The main window stays open.
+
+### Camera preview
+
+Use the camera preview to check framing as you pan, zoom and save presets without starting a meeting.
+
+Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
+
+[Camera preview](DAILY-USE.md#camera-preview)
 
 ## Presets
 

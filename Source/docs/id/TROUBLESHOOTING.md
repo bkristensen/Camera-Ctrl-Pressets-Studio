@@ -1,6 +1,6 @@
 # Pemecahan masalah
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.3.*
 
 Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.
 
@@ -42,6 +42,18 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control, dan Camera Contro
 
 ## 2. Koneksi dan kompatibilitas
 
+### Pratinjau kamera
+
+Pratinjau gagal menampilkan video. Aplikasi rapat atau streaming mungkin sudah memakai kamera ini.
+
+1. Tutup pratinjau jika terbuka.
+2. Matikan kamera di aplikasi rapat, streaming, atau browser yang sedang memakainya.
+3. Buka kembali pratinjau dan periksa apakah video muncul.
+
+Windows menolak akses kamera. Periksa akses kamera untuk aplikasi desktop di Pengaturan Windows, lalu coba lagi.
+
+[Pratinjau kamera](DAILY-USE.md#pratinjau-kamera) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
+
 ### Kamera hilang atau tidak tersedia
 
 **Gejala**\
@@ -56,7 +68,7 @@ Kamera tidak ada dalam daftar atau berhenti merespons setelah mode tidur.
 2. Periksa izin kamera Windows. Uji pratinjau di aplikasi Kamera Windows, lalu tutup aplikasi itu.
 3. Coba satu kontrol untuk menyambungkan kembali. Jika kamera tersimpan tidak muncul, pilih kamera lewat tombol tengah. Secara bawaan, klik dua kali tombol tengah untuk membuka daftar kamera.
 
-![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/1.1.2/id/main.png)
+![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/camera-preview/id/main.png)
 
 **Pemeriksaan**\
 Cek nama kamera di bawah jendela dan coba satu kontrol pada gambar langsung.

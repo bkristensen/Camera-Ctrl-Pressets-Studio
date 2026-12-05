@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">快捷键不可用</text>
   <text key="Use arrow keys and mouse wheel for camera control">使用方向键和鼠标滚轮控制摄像头</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">在主窗口用方向键移动摄像头。按住 Shift 加快移动。将鼠标放在摄像头控件上并滚动滚轮来调节变焦。</text>
+  <text key="Camera preview">摄像头预览</text>
+  <text key="Opening camera…">正在打开摄像头…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">打开预览可能会影响使用此摄像头的会议或直播应用。在其他应用中使用摄像头之前，请关闭预览。要打开预览吗？</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">所选摄像头不可用。请重新连接摄像头，或用中间的按钮选择另一台。</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">预览无法显示画面。会议或直播应用可能正在使用此摄像头。请关闭该应用或关闭其中的摄像头，然后重试。</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows 拒绝了摄像头访问。请在 Windows 设置中检查桌面应用的摄像头访问权限，然后重试。</text>
 </translations>

@@ -2,7 +2,7 @@
 
 # Configurar la aplicación
 
-*Escrita para Camera Control Studio 1.1.2.*
+*Escrita para Camera Control Studio 1.1.3.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y s
 
 Haz clic en el engranaje de la parte inferior para abrir la configuración. La configuración se abre en otra ventana. Puedes seguir usando la ventana principal.
 
-![Ventana principal junto a la ventana de configuración independiente](../images/screenshots/1.1.2/es/main-settings.png)
+![Ventana principal junto a la ventana de configuración independiente](../images/screenshots/camera-preview/es/main-settings.png)
 
 Los apartados siguen el orden de las pestañas. Un botón atenuado suele requerir una selección. En Vídeo, el controlador decide qué ajustes aparecen. Comprueba el resultado en tu aplicación de captura.
 
 **Cerrar**. Cambia el tamaño o la posición de las ventanas y arrastra el separador de la ventana principal. El perfil recuerda esos valores. Cerrar cierra la ventana de configuración. La principal sigue abierta.
+
+### Vista previa de la cámara
+
+Usa la vista previa para comprobar el encuadre al mover la cámara, hacer zoom o guardar preajustes sin iniciar una reunión.
+
+Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
+
+[Vista previa de la cámara](DAILY-USE.md#vista-previa-de-la-c%C3%A1mara)
 
 ## Preajustes
 

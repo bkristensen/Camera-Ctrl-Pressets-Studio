@@ -8,7 +8,13 @@ Rikta kameran och zooma i Camera Control Studio. Se eller spela in bilden i vide
 
 Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden medan du flyttar kameran.
 
-![Riktningshjul, zoom och sparade utsnitt](../images/screenshots/1.1.2/sv/main.png)
+![Riktningshjul, zoom och sparade utsnitt · Kameraförhandsvisning](../images/screenshots/camera-preview/sv/main.png)
+
+## Kameraförhandsvisning
+
+Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
+
+[Kameran saknas eller är otillgänglig](TROUBLESHOOTING.md#kameraf%C3%B6rhandsvisning)
 
 ## Använd en förinställning
 

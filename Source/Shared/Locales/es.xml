@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Atajo no disponible</text>
   <text key="Use arrow keys and mouse wheel for camera control">Controlar la cámara con las flechas y la rueda del ratón</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Usa las flechas en la ventana principal para mover la cámara. Mantén Mayús para dar pasos rápidos. Usa la rueda del ratón sobre los controles de cámara para cambiar el zoom.</text>
+  <text key="Camera preview">Vista previa de la cámara</text>
+  <text key="Opening camera…">Abriendo la cámara…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara. Cierra la vista previa antes de usar la cámara en otra aplicación. ¿Abrir la vista previa?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">La cámara seleccionada no está disponible. Vuelve a conectarla o elige otra con el botón central.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">La vista previa no pudo mostrar el vídeo. Es posible que una aplicación de reuniones o emisiones ya esté usando la cámara. Cierra esa aplicación o desactiva su cámara y vuelve a intentarlo.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows denegó el acceso a la cámara. Comprueba el acceso de las aplicaciones de escritorio a la cámara en Configuración de Windows y vuelve a intentarlo.</text>
 </translations>

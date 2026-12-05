@@ -1,6 +1,6 @@
 # Ställ in programmet
 
-*Skriven för Camera Control Studio 1.1.2.*
+*Skriven för Camera Control Studio 1.1.3.*
 
 Använd Camera Control Studio för att rikta kameran och zooma. Se eller spela in bilden i mötes- eller videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna för en uppställning.
 
@@ -26,9 +26,17 @@ Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dub
 
 Klicka på kugghjulet längst ned. Inställningarna öppnas i ett eget fönster. Huvudfönstret går fortfarande att använda. Välj en rad om en knapp är grå. Kameradrivrutinen avgör vilka videoreglage som visas.
 
-![Huvudfönstret bredvid inställningarna](../images/screenshots/1.1.2/sv/main-settings.png)
+![Huvudfönstret bredvid inställningarna](../images/screenshots/camera-preview/sv/main-settings.png)
 
 Ändra storlek på fönstren eller dra avdelaren i huvudfönstret. Profilen minns fönstrens positioner och storlekar samt avdelarens position. Välj **Stäng** längst ned i inställningarna. Huvudfönstret är kvar.
+
+### Kameraförhandsvisning
+
+Använd förhandsvisningen för att kontrollera utsnittet när du vrider kameran, zoomar och sparar förinställningar utan att starta ett möte.
+
+Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
+
+[Kameraförhandsvisning](DAILY-USE.md#kameraf%C3%B6rhandsvisning)
 
 ## Förinställningar
 

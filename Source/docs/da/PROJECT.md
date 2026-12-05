@@ -6,7 +6,9 @@ Camera Control Studio gemmer og genkalder kamerabilleder på Windows. Brug den i
 
 ## Kerneadfærd
 
-Brug den indre ring til normale træk og den ydre ring til hurtige træk. Hver ring har diagonale pile. Dobbeltklik på midterknappen for at vælge et kamera, eller træk det for at styre. Du kan ændre begge bevægelser under Indstillinger → Panorering. Zoomknapperne flyttes med det indstillede trin. Skyderen indstiller zoom inden for den aktuelle FOV. Appen åbner ingen videoforhåndsvisning. [Indstil bevægelse og synsfelt](SETUP.md#indstil-synsfeltet)
+Brug den indre ring til normale træk og den ydre ring til hurtige træk. Hver ring har diagonale pile. Dobbeltklik på midterknappen for at vælge et kamera, eller træk det for at styre. Du kan ændre begge bevægelser under Indstillinger → Panorering. Zoomknapperne flyttes med det indstillede trin. Skyderen indstiller zoom inden for den aktuelle FOV. [Indstil bevægelse og synsfelt](SETUP.md#indstil-synsfeltet)
+
+[Kameravisning](DAILY-USE.md#kameravisning)
 
 Permanente positioner gemmer et navn, et stabilt symbol-id og panorering, tilt, zoom og FOV, som føreren rapporterer. Kombinerede symboler viser motiver fra venstre mod højre. Faste stillinger vises først med fed skrift. Midlertidige positioner har intet ikon og varer, indtil du lukker appen. Brug Afspil eller dobbeltklik for at genkalde begge typer.
 

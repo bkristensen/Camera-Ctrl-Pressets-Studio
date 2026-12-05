@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Pikanäppäin ei ole käytettävissä</text>
   <text key="Use arrow keys and mouse wheel for camera control">Ohjaa kameraa nuolinäppäimillä ja hiiren rullalla</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Käännä kameraa pääikkunassa nuolinäppäimillä. Pidä Shift pohjassa nopeita askelia varten. Zoomaa vierittämällä kameran säätimien päällä.</text>
+  <text key="Camera preview">Kameran esikatselu</text>
+  <text key="Opening camera…">Avataan kameraa…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa. Sulje esikatselu ennen kuin käytät kameraa toisessa sovelluksessa. Avataanko esikatselu?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Valittu kamera ei ole käytettävissä. Kytke se uudelleen tai valitse toinen kamera keskipainikkeella.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Esikatselu ei voinut näyttää videota. Kokous- tai suoratoistosovellus saattaa jo käyttää kameraa. Sulje toinen sovellus tai kytke kamera siinä pois päältä ja yritä uudelleen.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows esti kameran käytön. Tarkista työpöytäsovellusten kameran käyttöoikeus Windowsin asetuksista ja yritä uudelleen.</text>
 </translations>

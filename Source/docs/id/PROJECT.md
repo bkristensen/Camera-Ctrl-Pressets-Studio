@@ -6,7 +6,9 @@ Camera Control Studio menyimpan dan mengingat kembali hasil jepretan kamera di W
 
 ## Perilaku inti
 
-Gunakan ring bagian dalam untuk gerakan normal dan ring bagian luar untuk gerakan cepat. Setiap cincin memiliki panah diagonal. Klik dua kali tombol tengah untuk memilih kamera, atau seret untuk mengarahkan. Anda dapat mengubah kedua gerakan di bawah Pengaturan → Menggeser. Tombol zoom bergerak sesuai langkah yang ditetapkan. Penggeser mengatur zoom dalam FOV saat ini. Aplikasi ini tidak membuka pratinjau video. Gerakan [Set dan FOV](SETUP.md#atur-bidang-pandang)
+Gunakan ring bagian dalam untuk gerakan normal dan ring bagian luar untuk gerakan cepat. Setiap cincin memiliki panah diagonal. Klik dua kali tombol tengah untuk memilih kamera, atau seret untuk mengarahkan. Anda dapat mengubah kedua gerakan di bawah Pengaturan → Menggeser. Tombol zoom bergerak sesuai langkah yang ditetapkan. Penggeser mengatur zoom dalam FOV saat ini. Gerakan [Set dan FOV](SETUP.md#atur-bidang-pandang)
+
+[Pratinjau kamera](DAILY-USE.md#pratinjau-kamera)
 
 Posisi permanen menyimpan nama, ID simbol stabil, dan geser, miringkan, zoom, dan FOV yang dilaporkan driver. Simbol gabungan menunjukkan subjek dari kiri ke kanan. Posisi permanen muncul pertama kali dalam huruf tebal. Posisi sementara tidak memiliki ikon dan bertahan hingga Anda menutup aplikasi. Gunakan Putar atau klik dua kali untuk mengingat salah satu jenis.
 

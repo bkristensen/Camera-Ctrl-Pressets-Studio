@@ -1,6 +1,6 @@
 # Dépannage
 
-*Rédigé pour Camera Control Studio 1.1.2.*
+*Rédigé pour Camera Control Studio 1.1.3.*
 
 Un préréglage est un cadrage enregistré. Le champ de vision indique quelle part de la scène apparaît à l’image.
 
@@ -42,6 +42,18 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control et Camera Control 
 
 ## 2. Connexion et compatibilité
 
+### Aperçu de la caméra
+
+L’aperçu n’a pas pu afficher la vidéo. Une application de réunion ou de diffusion utilise peut-être déjà la caméra.
+
+1. Fermez l’aperçu s’il est ouvert.
+2. Désactivez la caméra dans les applications de réunion et de diffusion ou dans les navigateurs qui l’utilisent.
+3. Rouvrez l’aperçu et vérifiez que l’image s’affiche.
+
+Windows a refusé l’accès à la caméra. Vérifiez l’accès à la caméra des applications de bureau dans les paramètres Windows, puis réessayez.
+
+[Aperçu de la caméra](DAILY-USE.md#aper%C3%A7u-de-la-cam%C3%A9ra) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
+
 ### Caméra introuvable ou indisponible
 
 **Symptômes**\
@@ -56,7 +68,7 @@ La caméra manque dans la liste ou ne répond plus après la veille.
 2. Vérifiez les autorisations de la caméra dans Windows. Testez l’aperçu dans Caméra Windows, puis fermez cette application.
 3. Essayez une commande après la veille. Si la caméra enregistrée manque, choisissez-la de nouveau avec le bouton central. Par défaut, double-cliquez sur le bouton central pour ouvrir la liste des caméras.
 
-![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/1.1.2/fr/main.png)
+![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/camera-preview/fr/main.png)
 
 **Vérification**\
 Vérifiez le nom en bas de la fenêtre et testez une commande sur l’image en direct.

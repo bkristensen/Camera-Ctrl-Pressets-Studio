@@ -51,6 +51,8 @@ namespace CameraControlStudio {
             this.releaseNotice = new System.Windows.Forms.LinkLabel();
             this.status = new System.Windows.Forms.Label();
             this.profileButton = new CameraControlStudio.BlueButton();
+            this.previewButton = new CameraControlStudio.BlueButton();
+            this.previewDevicesTimer = new System.Windows.Forms.Timer(this.components);
             this.helpButton = new CameraControlStudio.BlueButton();
             this.settingsButton = new CameraControlStudio.BlueButton();
             this.root.SuspendLayout();
@@ -335,8 +337,9 @@ namespace CameraControlStudio {
             resources.ApplyResources(this.footer, "footer");
             this.footer.Controls.Add(this.footerLabels, 0, 0);
             this.footer.Controls.Add(this.profileButton, 1, 0);
-            this.footer.Controls.Add(this.helpButton, 2, 0);
-            this.footer.Controls.Add(this.settingsButton, 3, 0);
+            this.footer.Controls.Add(this.previewButton, 2, 0);
+            this.footer.Controls.Add(this.helpButton, 3, 0);
+            this.footer.Controls.Add(this.settingsButton, 4, 0);
             this.footer.Name = "footer";
             //
             // footerLabels
@@ -381,6 +384,22 @@ namespace CameraControlStudio {
             this.profileButton.Name = "profileButton";
             this.profileButton.Primary = false;
             this.profileButton.UseVisualStyleBackColor = false;
+            //
+            // previewButton
+            //
+            this.previewButton.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.previewButton.Enabled = false;
+            this.previewButton.Font = new System.Drawing.Font("Segoe MDL2 Assets", 15F);
+            this.previewButton.Margin = new System.Windows.Forms.Padding(3, 10, 3, 10);
+            this.previewButton.Name = "previewButton";
+            this.previewButton.Primary = false;
+            this.previewButton.TabIndex = 2;
+            this.previewButton.Text = "\uE890";
+            this.mainToolTips.SetToolTip(this.previewButton, "Camera preview");
+            //
+            // previewDevicesTimer
+            //
+            this.previewDevicesTimer.Interval = 3000;
             //
             // helpButton
             //
@@ -451,6 +470,8 @@ namespace CameraControlStudio {
         private TableLayoutPanel footer;
         private MainViewSeparator footerSeparator;
         private ToolTip mainToolTips;
+        private BlueButton previewButton;
+        private Timer previewDevicesTimer;
         private Timer movement;
         private Timer held;
         private Timer saveTimer;

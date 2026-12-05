@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Pintasan tidak tersedia</text>
   <text key="Use arrow keys and mouse wheel for camera control">Kontrol kamera dengan tombol panah dan roda mouse</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Gunakan tombol panah di jendela utama untuk menggerakkan kamera. Tahan Shift untuk langkah cepat. Gulir di atas kontrol kamera untuk memperbesar atau memperkecil.</text>
+  <text key="Camera preview">Pratinjau kamera</text>
+  <text key="Opening camera…">Membuka kamera…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini. Tutup pratinjau sebelum memakai kamera di aplikasi lain. Buka pratinjau?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Kamera yang dipilih tidak tersedia. Sambungkan kembali atau pilih kamera lain dengan tombol tengah.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Pratinjau gagal menampilkan video. Aplikasi rapat atau streaming mungkin sudah memakai kamera ini. Tutup aplikasi tersebut atau matikan kameranya, lalu coba lagi.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows menolak akses kamera. Periksa akses kamera untuk aplikasi desktop di Pengaturan Windows, lalu coba lagi.</text>
 </translations>

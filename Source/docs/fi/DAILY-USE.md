@@ -8,7 +8,13 @@ Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva vide
 
 Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alareunasta. Kaksoisnapsauta ohjauspyörän keskellä olevaa kamerapainiketta ja valitse sama kamera. Katso kuvaa, kun liikutat kameraa.
 
-![Ohjauspyörä, zoomaus ja tallennetut rajaukset](../images/screenshots/1.1.2/fi/main.png)
+![Ohjauspyörä, zoomaus ja tallennetut rajaukset · Kameran esikatselu](../images/screenshots/camera-preview/fi/main.png)
+
+## Kameran esikatselu
+
+Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
+
+[Kamera puuttuu tai ei ole käytettävissä](TROUBLESHOOTING.md#kameran-esikatselu)
 
 ## Käytä esiasetusta
 

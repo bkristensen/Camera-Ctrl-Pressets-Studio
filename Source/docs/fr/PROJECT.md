@@ -6,7 +6,9 @@ Camera Control Studio enregistre et rappelle les prises de vue de la caméra sou
 
 ## Comportement de base
 
-Utilisez l'anneau intérieur pour les mouvements normaux et l'anneau extérieur pour les mouvements rapides. Chaque anneau a des flèches diagonales. Double-cliquez sur le bouton central pour choisir une caméra ou faites-la glisser pour la diriger. Vous pouvez modifier les deux gestes sous Paramètres → Panoramique. Les boutons de zoom se déplacent selon le pas défini. Le curseur définit le zoom dans le FOV actuel. L'application n'ouvre aucun aperçu vidéo. Mouvement [Set et FOV](SETUP.md#d%C3%A9finir-le-champ-de-vision)
+Utilisez l'anneau intérieur pour les mouvements normaux et l'anneau extérieur pour les mouvements rapides. Chaque anneau a des flèches diagonales. Double-cliquez sur le bouton central pour choisir une caméra ou faites-la glisser pour la diriger. Vous pouvez modifier les deux gestes sous Paramètres → Panoramique. Les boutons de zoom se déplacent selon le pas défini. Le curseur définit le zoom dans le FOV actuel. Mouvement [Set et FOV](SETUP.md#d%C3%A9finir-le-champ-de-vision)
+
+[Aperçu de la caméra](DAILY-USE.md#aper%C3%A7u-de-la-cam%C3%A9ra)
 
 Les positions permanentes stockent un nom, un ID de symbole stable et les valeurs de panoramique, d'inclinaison, de zoom et FOV signalées par le conducteur. Les symboles combinés montrent les sujets de gauche à droite. Les postes permanents apparaissent en premier en gras. Les positions temporaires n'ont pas d'icône et durent jusqu'à ce que vous fermiez l'application. Utilisez Play ou double-cliquez pour rappeler l’un ou l’autre type.
 

@@ -8,7 +8,13 @@ Beveg kameraet og zoom med Camera Control Studio. Se eller ta opp bildet i video
 
 Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltklikk kameraknappen midt i hjulet og velg samme kamera. Følg med på bildet mens du flytter kameraet.
 
-![Retningshjul, zoom og lagrede utsnitt](../images/screenshots/1.1.2/nb/main.png)
+![Retningshjul, zoom og lagrede utsnitt · Kameraforhåndsvisning](../images/screenshots/camera-preview/nb/main.png)
+
+## Kameraforhåndsvisning
+
+Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
+
+[Kameraet mangler eller er utilgjengelig](TROUBLESHOOTING.md#kameraforh%C3%A5ndsvisning)
 
 ## Bruk en forhåndsinnstilling
 

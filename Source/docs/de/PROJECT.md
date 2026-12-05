@@ -6,7 +6,9 @@ Camera Control Studio speichert und ruft Kameraaufnahmen unter Windows ab. Verwe
 
 ## Kernverhalten
 
-Verwenden Sie den Innenring für normale Bewegungen und den Außenring für schnelle Bewegungen. Jeder Ring hat diagonale Pfeile. Doppelklicken Sie auf die mittlere Schaltfläche, um eine Kamera auszuwählen, oder ziehen Sie sie zum Steuern. Beide Gesten können Sie unter Einstellungen → Schwenken ändern. Die Zoomtasten bewegen sich im eingestellten Schritt. Der Schieberegler stellt den Zoom innerhalb des aktuellen FOV ein. Die App öffnet keine Videovorschau. [Bewegung und FOV](SETUP.md#sichtfeld-einstellen) einstellen
+Verwenden Sie den Innenring für normale Bewegungen und den Außenring für schnelle Bewegungen. Jeder Ring hat diagonale Pfeile. Doppelklicken Sie auf die mittlere Schaltfläche, um eine Kamera auszuwählen, oder ziehen Sie sie zum Steuern. Beide Gesten können Sie unter Einstellungen → Schwenken ändern. Die Zoomtasten bewegen sich im eingestellten Schritt. Der Schieberegler stellt den Zoom innerhalb des aktuellen FOV ein. [Bewegung und FOV](SETUP.md#sichtfeld-einstellen) einstellen
+
+[Kameravorschau](DAILY-USE.md#kameravorschau)
 
 Permanente Positionen speichern einen Namen, eine stabile Symbol-ID sowie die Schwenk-, Neige-, Zoom- und FOV-Meldungen des Treibers. Kombinierte Symbole zeigen Themen von links nach rechts. Festanstellungen erscheinen zuerst in Fettdruck. Temporäre Positionen haben kein Symbol und bleiben bestehen, bis Sie die App schließen. Verwenden Sie „Play“ oder doppelklicken Sie, um einen der beiden Typen abzurufen.
 

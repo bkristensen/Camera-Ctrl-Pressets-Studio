@@ -14,11 +14,12 @@ Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunak
 
 Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
 
-![Roda arah dan penggeser zoom di samping daftar preset](../images/screenshots/1.1.2/id/main.png)
+![Roda arah dan penggeser zoom di samping daftar preset · Pratinjau kamera](../images/screenshots/camera-preview/id/main.png)
 
 ## Daftar isi
 
 - [Umum](#umum)
+- [Pratinjau kamera](#pratinjau-kamera)
 - [1. Aktifkan preset](#1-aktifkan-preset)
 - [2. Sempurnakan pembingkaiannya](#2-sempurnakan-pembingkaiannya)
 - [3. Simpan preset sementara](#3-simpan-preset-sementara)
@@ -29,6 +30,12 @@ Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profi
 ## Umum
 
 Klik **?** untuk bantuan. Arahkan kursor ke tombol untuk melihat nama dan tindakannya. Arah terkunci pada batas terakhir yang dapat dijangkau kamera. [Cara kerja FOV otomatis](SETUP.md#atur-bidang-pandang)
+
+## Pratinjau kamera
+
+Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
+
+[Koneksi dan kompatibilitas](TROUBLESHOOTING.md#pratinjau-kamera)
 
 ## 1. Aktifkan preset
 
@@ -57,7 +64,7 @@ Editor memberi peringatan jika pintasan sudah ditetapkan atau Windows tidak bisa
 
 Gunakan panah dalam untuk gerakan normal dan panah luar untuk gerakan yang lebih besar. Panah diagonal menggerakkan kamera ke samping sekaligus ke atas atau ke bawah. Tahan panah agar kamera terus bergerak. Lepaskan untuk berhenti.
 
-![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.2/id/main.png)
+![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/camera-preview/id/main.png)
 
 ### Tombol kamera di tengah kemudi
 

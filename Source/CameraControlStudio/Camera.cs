@@ -27,6 +27,7 @@ namespace CameraControlStudio {
     }
     public sealed class Device : IDisposable {
         public string Name, Id; internal IMoniker Moniker;
+        internal string VideoDevicePath { get; set; }
         public override string ToString() {
             return Name;
         }
@@ -81,7 +82,8 @@ namespace CameraControlStudio {
                         Marshal.ThrowExceptionForHR(((IPropertyBag)bag).Read("FriendlyName", out name, IntPtr.Zero));
                         string id;
                         one[0].GetDisplayName(null, null, out id);
-                        result.Add(new Device { Name = Convert.ToString(name), Id = id, Moniker = one[0] });
+                        ((IPropertyBag)bag).Read("DevicePath", out object path, IntPtr.Zero);
+                        result.Add(new Device { Name = Convert.ToString(name), Id = id, Moniker = one[0], VideoDevicePath = path as string });
                         keep = true;
                     } catch (COMException) { } finally { if (bag != null) Marshal.ReleaseComObject(bag); if (!keep) Marshal.ReleaseComObject(one[0]); }
                 }

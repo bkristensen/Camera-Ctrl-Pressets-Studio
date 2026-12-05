@@ -48,6 +48,7 @@ namespace CameraControlStudio {
             ConfigureSettingsToolTips();
             WireEvents();
             WireFraming();
+            WirePreview();
             RefreshActionButtons();
             RefreshMotionControls();
             Application.AddMessageFilter(this);
@@ -277,6 +278,7 @@ namespace CameraControlStudio {
             SetMainToolTip(deleteTemporaryButton, UiText.T("Delete temporary preset", "Slet midlertidig position"));
             SetMainToolTip(settingsButton, UiText.T("Settings", "Indstillinger"));
             SetMainToolTip(profileButton, UiText.T("Choose profile", "Vælg profil"));
+            SetMainToolTip(previewButton, UiText.Translate("Camera preview", "Camera preview"));
             UpdateWheelToolTip();
             wheel.SourceHoverChanged += overSource => UpdateWheelToolTip(overSource);
             SetMainToolTip(fullFrame, UiText.T("Restore full frame", "Gendan fuldt billede"),

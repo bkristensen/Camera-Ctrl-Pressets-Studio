@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Tastenkürzel nicht verfügbar</text>
   <text key="Use arrow keys and mouse wheel for camera control">Kamera mit Pfeiltasten und Mausrad steuern</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Nutzen Sie im Hauptfenster die Pfeiltasten zum Schwenken. Halten Sie Umschalt für schnelle Schritte. Zoomen Sie mit dem Mausrad über der Kamerasteuerung.</text>
+  <text key="Camera preview">Kameravorschau</text>
+  <text key="Opening camera…">Kamera wird geöffnet …</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden. Schließen Sie die Vorschau, bevor Sie die Kamera in einer anderen App verwenden. Vorschau öffnen?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Die ausgewählte Kamera ist nicht verfügbar. Schließen Sie sie erneut an oder wählen Sie mit der mittleren Taste eine andere Kamera aus.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Die Vorschau konnte kein Bild anzeigen. Möglicherweise verwendet eine Besprechungs- oder Streaming-App die Kamera bereits. Schalten Sie dort die Kamera aus oder schließen Sie die App und versuchen Sie es erneut.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows hat den Kamerazugriff verweigert. Prüfen Sie in den Windows-Einstellungen den Kamerazugriff für Desktop-Apps und versuchen Sie es erneut.</text>
 </translations>

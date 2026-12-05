@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Hurtigtasten er ikke tilgjengelig</text>
   <text key="Use arrow keys and mouse wheel for camera control">Styr kameraet med piltaster og musehjul</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Bruk piltastene i hovedvinduet til å panorere. Hold Shift for raske trinn. Rull over kamerakontrollene for å zoome.</text>
+  <text key="Camera preview">Kameraforhåndsvisning</text>
+  <text key="Opening camera…">Åpner kameraet …</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet. Lukk forhåndsvisningen før du bruker kameraet i en annen app. Vil du åpne forhåndsvisningen?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">Det valgte kameraet er utilgjengelig. Koble det til igjen, eller velg et annet med midtknappen.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Forhåndsvisningen kunne ikke vise video. En møte- eller strømmeapp bruker kanskje kameraet allerede. Slå av kameraet i den andre appen eller lukk appen, og prøv igjen.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows nektet tilgang til kameraet. Sjekk kameratilgang for skrivebordsapper i Windows-innstillingene, og prøv igjen.</text>
 </translations>

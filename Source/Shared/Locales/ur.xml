@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">شارٹ کٹ دستیاب نہیں</text>
   <text key="Use arrow keys and mouse wheel for camera control">تیر کے بٹن اور ماؤس وہیل سے کیمرا چلائیں</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">مرکزی ونڈو میں کیمرا حرکت دینے کے لیے تیر کے بٹن استعمال کریں۔ تیز حرکت کے لیے Shift دبائے رکھیں۔ زوم بدلنے کے لیے کیمرا کنٹرولز پر ماؤس وہیل گھمائیں۔</text>
+  <text key="Camera preview">کیمرے کا پیش منظر</text>
+  <text key="Opening camera…">کیمرہ کھل رہا ہے…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">پیش منظر اس کیمرے کو استعمال کرنے والی میٹنگ یا اسٹریمنگ ایپس میں خلل ڈال سکتا ہے۔ کسی دوسری ایپ میں کیمرہ استعمال کرنے سے پہلے پیش منظر بند کریں۔ کیا پیش منظر کھولیں؟</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">منتخب کیمرہ دستیاب نہیں ہے۔ اسے دوبارہ جوڑیں یا درمیان والے بٹن سے دوسرا کیمرہ منتخب کریں۔</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">پیش منظر میں ویڈیو نہیں دکھائی جا سکی۔ ممکن ہے کوئی میٹنگ یا اسٹریمنگ ایپ پہلے سے کیمرہ استعمال کر رہی ہو۔ اسے بند کریں یا اس میں کیمرہ بند کر کے دوبارہ کوشش کریں۔</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows نے کیمرے تک رسائی نہیں دی۔ Windows کی ترتیبات میں ڈیسک ٹاپ ایپس کے لیے کیمرے کی اجازت چیک کریں اور دوبارہ کوشش کریں۔</text>
 </translations>

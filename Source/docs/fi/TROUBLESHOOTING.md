@@ -18,6 +18,18 @@ Tapaus koski Windowsia, Zoom Workplacea, Logitech BRIOta, Logitech BRIO Controli
 
 ## Kamera puuttuu tai ei ole käytettävissä
 
+### Kameran esikatselu
+
+Esikatselu ei voinut näyttää videota. Kokous- tai suoratoistosovellus saattaa jo käyttää kameraa.
+
+1. Sulje esikatselu.
+2. Kytke kamera pois päältä sitä käyttävissä kokous- ja suoratoistosovelluksissa sekä selaimessa.
+3. Avaa esikatselu uudelleen ja tarkista, näkyykö kuva.
+
+Windows esti kameran käytön. Tarkista työpöytäsovellusten kameran käyttöoikeus Windowsin asetuksista ja yritä uudelleen.
+
+[Kameran esikatselu](DAILY-USE.md#kameran-esikatselu) · [Microsoft Learn](https://learn.microsoft.com/windows/apps/develop/camera/process-media-frames-with-mediaframereader)
+
 **Oire.** Kameraluettelo on tyhjä, aiempi kamera puuttuu tai säätimet eivät yhdistä lepotilan jälkeen. Mahdollisia syitä ovat USB, käyttöoikeudet, toinen sovellus tai lähetysvahvistus.
 
 1. Tarkista USB-kaapeli. Aloita lähetys ennen **Kyllä**-valintaa, jos sovellus odottaa vahvistusta.

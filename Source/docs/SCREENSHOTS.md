@@ -6,8 +6,8 @@ The screenshots show the Standard profile, a demo camera and sample presets. The
 
 | View | What it shows |
 | --- | --- |
-| [Main window](images/screenshots/1.1.2/en/main.png) | Direction wheel, camera selector, zoom, presets and status with Settings closed |
-| [Main window with Settings open](images/screenshots/1.1.2/en/main-settings.png) | The separate Settings window alongside the main window |
+| [Main window](images/screenshots/camera-preview/en/main.png) | Direction wheel, camera selector, zoom, presets, status and the camera preview button |
+| [Main window with Settings open](images/screenshots/camera-preview/en/main-settings.png) | The separate Settings window alongside the main window |
 | [Settings → Panning](images/screenshots/1.1.2/en/settings.png) | Pan and tilt steps, direction reversal and camera button options |
 | [Settings → Zoom](images/screenshots/1.1.2/en/zoom.png) | Step size for the zoom buttons |
 | [Settings → Application](images/screenshots/1.1.2/en/application.png) | Streaming confirmation, always-on-top behaviour and profile language · Shortcuts |

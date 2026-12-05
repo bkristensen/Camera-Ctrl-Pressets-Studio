@@ -2,7 +2,7 @@
 
 # Siapkan aplikasi
 
-*Ditulis untuk Camera Control Studio 1.1.2.*
+*Ditulis untuk Camera Control Studio 1.1.3.*
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profi
 
 Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pengaturan terbuka di jendela terpisah. Anda tetap dapat menggunakan jendela utama.
 
-![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/1.1.2/id/main-settings.png)
+![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/camera-preview/id/main-settings.png)
 
 Urutan bagian mengikuti tab di jendela Pengaturan. Tombol yang redup sering kali perlu pilihan lebih dulu. Di Video, driver menentukan pengaturan yang muncul. Periksa perubahan di aplikasi perekaman.
 
 **Tutup**. Atur ukuran dan posisi kedua jendela atau seret pemisah jendela utama. Profil mengingat semua nilai ini. Klik Tutup di bagian bawah untuk menutup Pengaturan. Jendela utama tetap terbuka.
+
+### Pratinjau kamera
+
+Gunakan pratinjau untuk memeriksa bingkai saat mengarahkan kamera, memperbesar gambar, dan menyimpan preset tanpa memulai rapat.
+
+Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
+
+[Pratinjau kamera](DAILY-USE.md#pratinjau-kamera)
 
 ## Preset
 

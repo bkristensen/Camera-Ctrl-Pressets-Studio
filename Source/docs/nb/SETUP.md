@@ -1,6 +1,6 @@
 # Sett opp programmet
 
-*Skrevet for Camera Control Studio 1.1.2.*
+*Skrevet for Camera Control Studio 1.1.3.*
 
 Bruk Camera Control Studio til å bevege kameraet og zoome. Se eller ta opp bildet i møte- eller videoappen. En **forhåndsinnstilling** lagrer ett utsnitt. En **profil** samler kameraet og innstillingene for ett oppsett.
 
@@ -26,9 +26,17 @@ Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltkl
 
 Klikk på tannhjulet nederst. Innstillingene åpnes i et eget vindu. Du kan fortsatt bruke hovedvinduet. Velg en rad hvis en knapp er grå. Kameradriveren avgjør hvilke videokontroller som vises.
 
-![Hovedvinduet ved siden av innstillingsvinduet](../images/screenshots/1.1.2/nb/main-settings.png)
+![Hovedvinduet ved siden av innstillingsvinduet](../images/screenshots/camera-preview/nb/main-settings.png)
 
 Endre størrelsen på vinduene eller dra skillelinjen i hovedvinduet. Profilen husker begge vindusplasseringene, størrelsene og plasseringen av skillelinjen. Velg **Lukk** nederst i innstillingene. Hovedvinduet forblir åpent.
+
+### Kameraforhåndsvisning
+
+Bruk forhåndsvisningen til å sjekke utsnittet når du dreier kameraet, zoomer og lagrer utsnitt. Du kan gjøre det uten å starte et møte.
+
+Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
+
+[Kameraforhåndsvisning](DAILY-USE.md#kameraforh%C3%A5ndsvisning)
 
 ## Forhåndsinnstillinger
 

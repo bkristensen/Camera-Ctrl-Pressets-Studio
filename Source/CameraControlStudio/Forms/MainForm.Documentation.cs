@@ -64,6 +64,7 @@ namespace CameraControlStudio
             status.Text = UiText.T("Ready", "Klar");
             settings.versionLabel.Text = "MIT · " + DiagnosticLog.DisplayAppVersion;
             RefreshPresets();
+            previewButton.Enabled = true;
             mainToolTips.Active = false;
 
             var area = Screen.FromControl(this).WorkingArea;

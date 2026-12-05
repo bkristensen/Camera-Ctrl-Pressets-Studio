@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">শর্টকাটটি ব্যবহার করা যাচ্ছে না</text>
   <text key="Use arrow keys and mouse wheel for camera control">তীর কী ও মাউসের চাকা দিয়ে ক্যামেরা চালান</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">মূল উইন্ডোতে ক্যামেরা সরাতে তীর কী চাপুন। দ্রুত সরাতে Shift ধরে রাখুন। জুম বদলাতে ক্যামেরা নিয়ন্ত্রণের ওপর মাউসের চাকা ঘোরান।</text>
+  <text key="Camera preview">ক্যামেরার পূর্বরূপ</text>
+  <text key="Opening camera…">ক্যামেরা খোলা হচ্ছে…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">পূর্বরূপ চালু করলে এই ক্যামেরা ব্যবহারকারী মিটিং বা স্ট্রিমিং অ্যাপে সমস্যা হতে পারে। অন্য অ্যাপে ক্যামেরা ব্যবহারের আগে পূর্বরূপ বন্ধ করুন। পূর্বরূপ খুলবেন?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">বাছাই করা ক্যামেরাটি পাওয়া যাচ্ছে না। আবার সংযোগ দিন অথবা মাঝের বোতাম দিয়ে অন্য ক্যামেরা বেছে নিন।</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">পূর্বরূপে ভিডিও দেখানো যায়নি। কোনো মিটিং বা স্ট্রিমিং অ্যাপ হয়তো ক্যামেরাটি ব্যবহার করছে। অন্য অ্যাপটি বন্ধ করুন বা সেখানে ক্যামেরা বন্ধ করে আবার চেষ্টা করুন।</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows ক্যামেরা ব্যবহারের অনুমতি দেয়নি। Windows সেটিংসে ডেস্কটপ অ্যাপের ক্যামেরা ব্যবহারের অনুমতি দেখে আবার চেষ্টা করুন।</text>
 </translations>

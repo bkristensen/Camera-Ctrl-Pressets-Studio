@@ -2,7 +2,7 @@
 
 # Anwendung einrichten
 
-*Geschrieben für Camera Control Studio 1.1.2.*
+*Geschrieben für Camera Control Studio 1.1.3.*
 
 [Fehlerbehebung](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microso
 
 Klicken Sie unten auf das Zahnrad, um die Einstellungen zu öffnen. Die Einstellungen öffnen sich in einem eigenen Fenster. Sie können das Hauptfenster weiter nutzen.
 
-![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/1.1.2/de/main-settings.png)
+![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/camera-preview/de/main-settings.png)
 
 Die Abschnitte folgen der Reihenfolge im Einstellungsfenster. Ist eine Taste grau, fehlt oft eine Auswahl. Unter Video bestimmt der Kameratreiber, welche Regler erscheinen. Prüfen Sie das Ergebnis in Ihrer Aufnahme-App.
 
 **Schließen**. Ändern Sie Größe und Position beider Fenster und ziehen Sie die Trennlinie im Hauptfenster. Das Profil merkt sich alles. Schließen schließt das Einstellungsfenster. Das Hauptfenster bleibt offen.
+
+### Kameravorschau
+
+Prüfen Sie den Bildausschnitt beim Schwenken, Zoomen und Speichern von Positionen in der Kameravorschau. Dafür brauchen Sie keine Besprechung zu starten.
+
+Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster. Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
+
+[Kameravorschau](DAILY-USE.md#kameravorschau)
 
 ## Positionen
 

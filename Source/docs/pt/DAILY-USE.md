@@ -14,11 +14,12 @@ Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplic
 
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
-![Roda de direção e controle deslizante de zoom ao lado da lista predefinida](../images/screenshots/1.1.2/pt/main.png)
+![Roda de direção e controle deslizante de zoom ao lado da lista predefinida · Prévia da câmera](../images/screenshots/camera-preview/pt/main.png)
 
 ## Sumário
 
 - [Geral](#geral)
+- [Prévia da câmera](#pr%C3%A9via-da-c%C3%A2mera)
 - [1. Ative uma predefinição](#1-ative-uma-predefinição)
 - [2. Ajuste o enquadramento](#2-ajuste-o-enquadramento)
 - [3. Salve uma predefinição temporária](#3-salve-uma-predefinição-temporária)
@@ -29,6 +30,12 @@ Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e 
 ## Geral
 
 Clique em **?** para obter ajuda. Passe o mouse sobre um botão para ver seu nome e ação. Uma direção é bloqueada no último limite que a câmera pode alcançar. [Como funciona o FOV automático](SETUP.md#defina-o-campo-de-vis%C3%A3o)
+
+## Prévia da câmera
+
+Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
+
+[Conexão e compatibilidade](TROUBLESHOOTING.md#pr%C3%A9via-da-c%C3%A2mera)
 
 ## 1. Ative uma predefinição
 
@@ -57,7 +64,7 @@ O editor avisa se o atalho já estiver atribuído ou se o Windows não conseguir
 
 Use as setas internas para movimentos normais e as externas para movimentos maiores. As setas diagonais movem a câmera para o lado e para cima ou para baixo ao mesmo tempo. Mantenha uma seta pressionada para continuar. Solte para parar.
 
-![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/1.1.2/pt/main.png)
+![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/camera-preview/pt/main.png)
 
 ### Botão da câmera no centro da roda
 

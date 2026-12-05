@@ -528,7 +528,7 @@ Use the widest view and minimum zoom.</value>
     <value>1</value>
   </data>
   <data name="footer.ColumnCount" type="System.Int32, mscorlib">
-    <value>4</value>
+    <value>5</value>
   </data>
   <data name="&gt;&gt;footerLabels.Name" xml:space="preserve">
     <value>footerLabels</value>
@@ -567,7 +567,7 @@ Use the widest view and minimum zoom.</value>
     <value>footer</value>
   </data>
   <data name="&gt;&gt;helpButton.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="&gt;&gt;settingsButton.Name" xml:space="preserve">
     <value>settingsButton</value>
@@ -579,7 +579,7 @@ Use the widest view and minimum zoom.</value>
     <value>footer</value>
   </data>
   <data name="&gt;&gt;settingsButton.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="footer.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
@@ -612,7 +612,7 @@ Use the widest view and minimum zoom.</value>
     <value>2</value>
   </data>
   <data name="footer.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="footerLabels" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="profileButton" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="helpButton" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;Control Name="settingsButton" Row="0" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,150,Absolute,48,Absolute,59" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="footerLabels" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="profileButton" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="previewButton" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;Control Name="helpButton" Row="0" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;Control Name="settingsButton" Row="0" RowSpan="1" Column="4" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,150,Absolute,48,Absolute,48,Absolute,59" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="root.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
@@ -1185,7 +1185,7 @@ Use the widest view and minimum zoom.</value>
     <value>42, 46</value>
   </data>
   <data name="helpButton.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="helpButton.Text" xml:space="preserve">
     <value>?</value>
@@ -1209,7 +1209,7 @@ Use the widest view and minimum zoom.</value>
     <value>53, 46</value>
   </data>
   <data name="settingsButton.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="settingsButton.Text" xml:space="preserve">
     <value>⚙</value>

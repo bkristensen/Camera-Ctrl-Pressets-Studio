@@ -26,9 +26,17 @@ Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alare
 
 Napsauta alareunan ratasta. Asetukset avautuvat omaan ikkunaansa. Voit edelleen käyttää pääikkunaa. Valitse rivi, jos painike on harmaa. Kameran ohjain määrää näkyvät videosäätimet.
 
-![Pääikkuna erillisen asetusikkunan vieressä](../images/screenshots/1.1.2/fi/main-settings.png)
+![Pääikkuna erillisen asetusikkunan vieressä](../images/screenshots/camera-preview/fi/main-settings.png)
 
 Muuta ikkunoiden kokoa tai vedä pääikkunan jakajaa. Profiili muistaa molempien ikkunoiden koon ja sijainnin sekä jakajan paikan. Valitse asetusten alareunassa **Sulje**. Pääikkuna jää auki.
+
+### Kameran esikatselu
+
+Tarkista rajaus kameran esikatselussa, kun käännät kameraa, zoomaat tai tallennat esiasetuksia. Voit tehdä sen aloittamatta kokousta.
+
+Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
+
+[Kameran esikatselu](DAILY-USE.md#kameran-esikatselu)
 
 ## Esiasetukset
 

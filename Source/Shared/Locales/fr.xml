@@ -287,4 +287,10 @@
   <text key="Shortcut unavailable">Raccourci indisponible</text>
   <text key="Use arrow keys and mouse wheel for camera control">Piloter la caméra avec les flèches et la molette</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Utilisez les flèches dans la fenêtre principale pour orienter la caméra. Maintenez Maj pour des mouvements rapides. Faites défiler sur les commandes de la caméra pour zoomer.</text>
+  <text key="Camera preview">Aperçu de la caméra</text>
+  <text key="Opening camera…">Ouverture de la caméra…</text>
+  <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra. Fermez l’aperçu avant d’utiliser la caméra dans une autre application. Ouvrir l’aperçu ?</text>
+  <text key="The selected camera is unavailable. Reconnect it or choose another camera with the center button.">La caméra sélectionnée est indisponible. Rebranchez-la ou choisissez-en une autre avec le bouton central.</text>
+  <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">L’aperçu n’a pas pu afficher la vidéo. Une application de réunion ou de diffusion utilise peut-être déjà la caméra. Fermez cette application ou désactivez-y la caméra, puis réessayez.</text>
+  <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows a refusé l’accès à la caméra. Vérifiez l’accès à la caméra des applications de bureau dans les paramètres Windows, puis réessayez.</text>
 </translations>

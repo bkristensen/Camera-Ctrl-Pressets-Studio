@@ -2,7 +2,7 @@
 
 # Configurer l'application
 
-*Rédigé pour Camera Control Studio 1.1.2.*
+*Rédigé pour Camera Control Studio 1.1.3.*
 
 [Dépannage](TROUBLESHOOTING.md)
 
@@ -58,11 +58,19 @@ Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control 
 
 Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Les paramètres s’ouvrent dans une fenêtre séparée. Vous pouvez continuer à utiliser la fenêtre principale.
 
-![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/1.1.2/fr/main-settings.png)
+![Fenêtre principale à côté de la fenêtre des paramètres](../images/screenshots/camera-preview/fr/main-settings.png)
 
 Les sections suivent l’ordre des onglets. Un bouton grisé demande souvent de sélectionner un élément. Sous Vidéo, le pilote détermine les réglages visibles. Vérifiez le résultat dans votre application de capture.
 
 **Fermer**. Redimensionnez ou déplacez les deux fenêtres. Glissez le séparateur de la fenêtre principale. Le profil mémorise ces valeurs. Fermer ferme les paramètres. La fenêtre principale reste ouverte.
+
+### Aperçu de la caméra
+
+Utilisez l’aperçu pour vérifier le cadrage en orientant la caméra, en zoomant ou en enregistrant des préréglages, sans lancer de réunion.
+
+Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
+
+[Aperçu de la caméra](DAILY-USE.md#aper%C3%A7u-de-la-cam%C3%A9ra)
 
 ## Préréglages
 
