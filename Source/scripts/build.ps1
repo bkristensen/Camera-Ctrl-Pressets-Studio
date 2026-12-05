@@ -10,7 +10,7 @@ $root = Split-Path $PSScriptRoot -Parent
 Push-Location $root
 try {
     & "$PSScriptRoot/check-translations.ps1"
-    & dotnet build Camera-Control-Pressets-Studio.sln -c $Configuration --nologo -p:RestoreLockedMode=true
+    & dotnet build Camera-Control-Pressets-Studio.sln -c $Configuration --nologo --disable-build-servers -m:1 -p:RestoreLockedMode=true
     if ($LASTEXITCODE -ne 0) {
         throw 'Build failed.'
     }

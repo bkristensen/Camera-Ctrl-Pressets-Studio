@@ -1,6 +1,6 @@
 # Solução de problemas
 
-*Guia escrito para Camera Control Studio 1.1.4.*
+*Guia escrito para Camera Control Studio 1.1.5.*
 
 Uma predefinição é um enquadramento salvo. O campo de visão indica quanto da cena a câmera consegue mostrar.
 
@@ -42,7 +42,13 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control e Camera Control S
 
 ## 2. Conexão e compatibilidade
 
-### Prévia da câmera
+#### O zoom não volta ao valor salvo
+
+Teste o zoom na prévia. Feche-a e repita o teste no aplicativo de vídeo. Uma câmera integrada testada não voltou ao zoom mínimo informado, com ou sem a prévia. Confira a imagem e informe o modelo e a versão do Windows.
+
+[Teste sua câmera](HARDWARE-TEST.md)
+
+## Prévia da câmera
 
 A prévia não conseguiu mostrar o vídeo. Um aplicativo de reunião ou transmissão talvez já esteja usando a câmera.
 
@@ -68,7 +74,7 @@ A câmera não aparece ou para de responder depois da suspensão.
 2. Revise as permissões da câmera no Windows. Abra e feche a prévia no aplicativo Câmera do Windows.
 3. Use um controle para reconectar após a suspensão. Se a câmera salva não aparecer, selecione-a pelo botão central. Por padrão, clique duas vezes no botão central para abrir a lista de câmeras.
 
-![Seletor de direção com o botão da câmera no centro](../images/screenshots/camera-preview/pt/main.png)
+![Seletor de direção com o botão da câmera no centro](../images/screenshots/1.1.5/pt/main.png)
 
 **Verificação**\
 Confira o nome da câmera no rodapé e teste um controle na imagem ao vivo.

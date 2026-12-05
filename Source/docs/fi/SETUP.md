@@ -2,7 +2,7 @@
 
 **[Säädä esiasetuksia aloittamatta kokousta](#kameran-esikatselu)**
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva kokous- tai videosovelluksessa. **Esiasetus** tallentaa yhden rajauksen. **Profiili** kokoaa kameran ja yhden kokoonpanon asetukset.
 
@@ -24,11 +24,11 @@ Asenna [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microso
 
 Valitse profiili pääikkunan alareunasta. Kytke kamera ja valitse se ohjauspyörän keskipainikkeella. Oletusasetuksella kaksoisnapsauta keskipainiketta. Jos sovellus pyytää vahvistamaan suoratoiston aloituksen, poista kysely asetuksista testin ajaksi.
 
-![Kameran valinta ja liitettyjen kameroiden luettelo](../images/screenshots/1.1.4/fi/camera-source.png)
+![Kameran valinta ja liitettyjen kameroiden luettelo](../images/screenshots/1.1.5/fi/camera-source.png)
 
 Napsauta alareunan ratasta. Asetukset avautuvat omaan ikkunaansa. Voit edelleen käyttää pääikkunaa. Valitse rivi, jos painike on harmaa. Kameran ohjain määrää näkyvät videosäätimet.
 
-![Pääikkuna erillisen asetusikkunan vieressä](../images/screenshots/camera-preview/fi/main-settings.png)
+![Pääikkuna erillisen asetusikkunan vieressä](../images/screenshots/1.1.5/fi/main-settings.png)
 
 Muuta ikkunoiden kokoa tai vedä pääikkunan jakajaa. Profiili muistaa molempien ikkunoiden koon ja sijainnin sekä jakajan paikan. Valitse asetusten alareunassa **Sulje**. Pääikkuna jää auki.
 
@@ -59,7 +59,7 @@ Suuntaa kamera ensin. Pysyvä esiasetus tallentaa kameran tukemat panorointi-, k
 
 Valitse rivi, jotta voit muokata, korvata, poistaa tai siirtää sitä. Lisääminen ja korvaaminen vaativat profiilin ja kameran, jonka vähintään yhtä liikesuuntaa voi lukea ja säätää. Sovellus voi yrittää muodostaa yhteyden.
 
-![Pysyvät esiasetukset ja muokkauspainikkeet](../images/screenshots/1.1.4/fi/presets.png)
+![Pysyvät esiasetukset ja muokkauspainikkeet](../images/screenshots/1.1.5/fi/presets.png)
 
 ### Siirtymät
 
@@ -67,7 +67,7 @@ Valitse rivi, jotta voit muokata, korvata, poistaa tai siirtää sitä. Lisääm
 - **Siirtymän kesto**. Oletus on 1 sekunti. Kenttä on harmaa nopeustilassa.
 - **Siirtymän nopeus**. Oletus on 30 % liikkeen määräävän akselin alueesta sekunnissa. Kenttä on harmaa, kun käytössä on kiinteä kesto.
 
-![Siirtymän kesto ja nopeus](../images/screenshots/1.1.4/fi/transitions.png)
+![Siirtymän kesto ja nopeus](../images/screenshots/1.1.5/fi/transitions.png)
 
 ## Asetukset
 
@@ -82,7 +82,7 @@ Valitse rivi, jotta voit muokata, korvata, poistaa tai siirtää sitä. Lisääm
 
 Asetuksia voi muuttaa ennen yhdistämistä. Kameran ohjain määrää askelpituuden, liikesuunnat ja rajat.
 
-![Panoroinnin askel- ja suuntavalinnat](../images/screenshots/1.1.4/fi/settings.png)
+![Panoroinnin askel- ja suuntavalinnat](../images/screenshots/1.1.5/fi/settings.png)
 
 ### Zoomaus
 
@@ -95,7 +95,7 @@ Valitse plus- ja miinuspainikkeen askel. Oletus on yksi ohjaimen askel. Arvon vo
 - **Profiilin kieli**. Valitse 15 kielestä. Automaattinen käyttää tuettua Windowsin kieltä tai englantia. Käynnistä sovellus uudelleen. Valinta kuuluu profiilille.
 - **Pikakuvakkeet**. Luo työpöydän pikakuvake tai pyydä Windowsia kiinnittämään sovellus tehtäväpalkkiin tai aloitusvalikkoon. Valinnat koskevat kaikkia profiileja. Vahvista Windowsissa. Kiinnitä käsin napsauttamalla sovelluskuvaketta hiiren kakkospainikkeella tehtäväpalkissa tai aloitusvalikossa. Kannettavan version tiedostoa voi napsauttaa Resurssienhallinnassa.
 
-![Sovellus-välilehti, profiilin kieli ja pikakuvakkeet](../images/screenshots/1.1.4/fi/application.png)
+![Sovellus-välilehti, profiilin kieli ja pikakuvakkeet](../images/screenshots/1.1.5/fi/application.png)
 
 ## Video
 
@@ -117,7 +117,7 @@ Suurempi kulma näyttää enemmän. Zoom rajaa kuvaa valitun kulman sisällä.
 
 Kun Brio on 65 asteessa ja pienimmällä zoomilla, pienennyspainike voi vaihtaa 78 asteeseen. Paina uudelleen käyttääksesi uutta kuvakulmaa. Kehyspainike kokeilee laajinta kulmaa ja pienintä zoomia samalla painalluksella. Tarkista tulos videosovelluksessa.
 
-![Kuvakulman asetukset käynnistykseen ja liikerajoille](../images/screenshots/1.1.4/fi/field-of-view.png)
+![Kuvakulman asetukset käynnistykseen ja liikerajoille](../images/screenshots/1.1.5/fi/field-of-view.png)
 
 ## Profiilit
 
@@ -128,7 +128,7 @@ Kun Brio on 65 asteessa ja pienimmällä zoomilla, pienennyspainike voi vaihtaa 
 
 ## Yhteystiedot ja tietoja
 
-![Yhteystietovälilehden ilmoituspainikkeet ja tukipaketti](../images/screenshots/1.1.4/fi/issues.png)
+![Yhteystietovälilehden ilmoituspainikkeet ja tukipaketti](../images/screenshots/1.1.5/fi/issues.png)
 
 - **Ilmoita ongelmasta** tai **ehdota toimintoa**. Avaa GitHubin lomake. Sovellus tarjoaa ensin uudempaa versiota, jos sellainen on. Virhettä varten voit tallentaa tukipaketin ennen luonnoksen avaamista.
 - **Tallenna tukipaketti**. ZIP sisältää kuvakaappauksen, lokit, profiilitiedot ja ikkunoiden asettelun. Tarkista yksityiset tiedot ja liitä paketti itse. Painikkeet ovat harmaita toiminnon aikana.
@@ -148,6 +148,6 @@ Katso asennettu versio ja kehittäjä. Siirrä osoitin version päälle nähdäk
 
 Sulje ikkuna ja yritä uudelleen. Avaa sovellus uudelleen, jos se sulkeutuu. Näytä loki Resurssienhallinnassa tai tee ilmoitus GitHubissa. Tukipaketti voi sisältää kuvan virheikkunasta, lokit, profiili- ja ikkunatiedot sekä järjestelmäraportin. Tarkista paketti ennen liittämistä.
 
-![Virheikkuna, GitHub-ilmoitus, loki ja sulkeminen](../images/screenshots/1.1.4/fi/error-dialog.png)
+![Virheikkuna, GitHub-ilmoitus, loki ja sulkeminen](../images/screenshots/1.1.5/fi/error-dialog.png)
 
 [Päivittäinen käyttö](DAILY-USE.md) · [Vianmääritys](TROUBLESHOOTING.md)

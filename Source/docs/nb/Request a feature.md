@@ -1,13 +1,13 @@
 # Foreslå en funksjon
 
-*Skrevet for Camera Control Studio 1.1.4.*
+*Skrevet for Camera Control Studio 1.1.5.*
 
 1. Åpne innstillingene med tannhjulet nederst. Velg **Kontakt og om → Kontakt**. Velg **Foreslå en funksjon**.
 2. Hvis appen finner en nyere versjon, velg **Ja** for å åpne nedlastingen. Prøv den nye versjonen. Velg **Nei** for å gå videre til utkastet.
 
 De samme knappene finnes i veiledningsvinduet.
 
-![Kontaktfanen med rapportering og støttepakke](../images/screenshots/1.1.4/nb/issues.png)
+![Kontaktfanen med rapportering og støttepakke](../images/screenshots/1.1.5/nb/issues.png)
 
 ## Legg til detaljer og vedlegg
 

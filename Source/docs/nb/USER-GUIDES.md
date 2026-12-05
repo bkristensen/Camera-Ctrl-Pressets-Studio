@@ -2,7 +2,7 @@
 
 [Test kameraet ditt](HARDWARE-TEST.md)
 
-*Skrevet for Camera Control Studio 1.1.4.*
+*Skrevet for Camera Control Studio 1.1.5.*
 
 Velg en veiledning nedenfor. I appen åpner du veiledningene med **?**. Du kan velge et annet språk i veiledningsvinduet.
 

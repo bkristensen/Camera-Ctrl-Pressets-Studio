@@ -27,7 +27,7 @@ OLDER_LABELS = {
     "pt": "Escrito para Camera Control Studio {0}.",
 }
 GUIDE_NAMES = {
-    "SETUP.md", "DAILY-USE.md", "USER-GUIDE.md", "USER-GUIDES.md", "TROUBLESHOOTING.md",
+    "SETUP.md", "DAILY-USE.md", "HARDWARE-TEST.md", "USER-GUIDE.md", "USER-GUIDES.md", "TROUBLESHOOTING.md",
     "Report a bug.md", "Request a feature.md",
     "DEVELOPMENT.md", "BUILD-AND-RELEASE.md", "TRANSLATIONS.md", "GITHUB.md", "ISSUES.md",
 }

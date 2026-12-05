@@ -6,7 +6,7 @@
 
 ![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide. En gul pil peger på øjeknappen nederst, som åbner kameravisningen.](../images/quick-guide/da.png)
 
-*Skrevet til Camera Control Studio 1.1.4.*
+*Skrevet til Camera Control Studio 1.1.5.*
 
 ![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/app-zoom-banner.png)
 
@@ -16,7 +16,7 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
-![Kamerahjul og zoomskyder ved siden af positionslisten · Kameravisning](../images/screenshots/camera-preview/da/main.png)
+![Kamerahjul og zoomskyder ved siden af positionslisten · Kameravisning](../images/screenshots/1.1.5/da/main.png)
 
 ## Indholdsfortegnelse
 
@@ -57,14 +57,14 @@ Vælg **Tilføj permanent position** eller **Rediger position** under **Indstill
 
 Dialogen advarer, hvis genvejen allerede er tildelt, eller hvis Windows ikke kan registrere den. Vælg en anden kombination. Vælg **Ingen genvej**, og gem, hvis du vil fjerne genvejen.
 
-![Positionsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/1.1.4/da/preset-editor.png)
+![Positionsdialog med Ctrl, Shift og tasten 1 valgt](../images/screenshots/1.1.5/da/preset-editor.png)
 
 ## 2. Finjustér billedudsnittet
 
 ### Panorering
 Brug de inderste pile til normale bevægelser og de yderste til større bevægelser. De skrå pile flytter kameraet til siden og op eller ned på samme tid. Hold en pil nede for at fortsætte, og slip for at stoppe.
 
-![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/camera-preview/da/main.png)
+![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/1.1.5/da/main.png)
 
 ### Kameraknappen midt i hjulet
 
@@ -92,7 +92,7 @@ Slå **Styr kameraet med piletaster og musehjul** til under **Indstillinger → 
 
 Brug en piletast til at panorere eller vippe i normale trin. Hold Shift nede for hurtige trin eller Ctrl for fine trin. Rul med musehjulet over kamerastyringen for at zoome. Slip piletasten, eller tryk på Esc for at stoppe.
 
-![Indstillingen til piletaster og musehjul er slået fra](../images/screenshots/1.1.4/da/settings.png)
+![Indstillingen til piletaster og musehjul er slået fra](../images/screenshots/1.1.5/da/settings.png)
 
 ## 3. Gem en midlertidig position
 
@@ -117,6 +117,6 @@ Se [Opsætning](SETUP.md) for kamera retning, permanente positioner, billedindst
 
 Luk dialogen, og prøv igen, hvis en uventet fejl stopper en handling. Hvis dialogen siger, at programmet lukker, skal du åbne det igen.
 
-![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.4/da/error-dialog.png)
+![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.5/da/error-dialog.png)
 
 **Vis logfil** markerer diagnoseloggen i Stifinder, når den er tilgængelig. **Rapportér på GitHub** tilbyder at gemme en support-ZIP og åbner derefter fejlskabelonen på GitHub. ZIP-filen kan indeholde et skærmbillede af dialogen, logfiler, profil- og vinduesindstillinger samt en systemrapport. Gennemgå filen, og vedhæft den selv til kladden.

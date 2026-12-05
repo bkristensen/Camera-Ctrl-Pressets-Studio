@@ -1,6 +1,6 @@
 # الإبلاغ عن مشكلة
 
-*كُتب هذا الدليل للإصدار 1.1.4 من Camera Control Studio.*
+*كُتب هذا الدليل للإصدار 1.1.5 من Camera Control Studio.*
 
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
@@ -10,7 +10,7 @@
 
 يمكنك أيضًا استخدام أزرار GitHub نفسها في عارض الأدلة.
 
-![تبويب التواصل مع أزرار GitHub وملف الدعم ZIP](../images/screenshots/1.1.4/ar/issues.png)
+![تبويب التواصل مع أزرار GitHub وملف الدعم ZIP](../images/screenshots/1.1.5/ar/issues.png)
 
 ## إضافة التفاصيل وإرفاق ملف ZIP
 

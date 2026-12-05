@@ -2,7 +2,7 @@
 
 [Hardware testen](HARDWARE-TEST.md)
 
-*Geschrieben für Camera Control Studio 1.1.4.*
+*Geschrieben für Camera Control Studio 1.1.5.*
 
 ## Hier anfangen
 

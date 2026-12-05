@@ -1,5 +1,7 @@
 # Test dit kamera
 
+*Skrevet til Camera Control Studio 1.1.5.*
+
 Se, om dit kamera virker med Camera Control Studio. Begynd med appens kameravisning.
 
 ## Åbn kameravisningen

@@ -4,7 +4,7 @@
 
 **[Atur preset tanpa memulai rapat](#pratinjau-kamera)**
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 
@@ -56,11 +56,11 @@ Peringatan ![SmartScreen dengan Info lebih lanjut, ditampilkan dalam bahasa Denm
 
 Pilih profil di bagian bawah jendela utama. Sambungkan kamera dan pilih lewat tombol tengah roda. Pada pengaturan bawaan, klik dua kali tombol tengah. Jika muncul permintaan konfirmasi bahwa streaming sudah dimulai, matikan opsi itu di pengaturan selama pengujian.
 
-![Jendela pemilihan kamera dengan daftar kamera yang terhubung](../images/screenshots/1.1.4/id/camera-source.png)
+![Jendela pemilihan kamera dengan daftar kamera yang terhubung](../images/screenshots/1.1.5/id/camera-source.png)
 
 Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pengaturan terbuka di jendela terpisah. Anda tetap dapat menggunakan jendela utama.
 
-![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/camera-preview/id/main-settings.png)
+![Jendela utama di samping jendela Pengaturan yang terpisah](../images/screenshots/1.1.5/id/main-settings.png)
 
 Urutan bagian mengikuti tab di jendela Pengaturan. Tombol yang redup sering kali perlu pilihan lebih dulu. Di Video, driver menentukan pengaturan yang muncul. Periksa perubahan di aplikasi perekaman.
 
@@ -127,7 +127,7 @@ Anda dapat mengatur gerakan sebelum tersambung. Driver menentukan ukuran langkah
 
 Pintasan membuka Camera Control Studio dan berlaku untuk semua profil. Konfirmasikan penyematan di Windows. Jika Windows tidak dapat menyematkan dari aplikasi, ikuti langkah di bawah.
 
-![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/1.1.4/id/application.png)
+![Aplikasi → Pintasan · Buat pintasan di desktop · Sematkan ke bilah tugas · Sematkan ke menu Mulai](../images/screenshots/1.1.5/id/application.png)
 
 - **Buat pintasan di desktop**
 - **Sematkan ke bilah tugas**. Klik kanan ikon aplikasi di bilah tugas, lalu pilih Sematkan ke bilah tugas.
@@ -180,7 +180,7 @@ Contoh pada Brio dengan sudut 65° dan zoom minimum. Tekan − untuk mencoba 78�
 
 ### Kontak
 
-![Kontak](../images/screenshots/1.1.4/id/issues.png)
+![Kontak](../images/screenshots/1.1.5/id/issues.png)
 
 - **Laporkan masalah**. Buka templat bug GitHub. Jika ada versi baru, aplikasi menawarkan untuk membukanya lebih dulu. Jika dilanjutkan, aplikasi menawarkan ZIP sebelum membuka draf.
 - **Usulkan fitur baru**. Buka templat permintaan fitur. Jika ada versi baru, coba lebih dulu. Fitur mungkin sudah ada.
@@ -210,6 +210,6 @@ Untuk membuat cadangan, tutup aplikasi dan salin `%LOCALAPPDATA%\CamPressets`. P
 
 Jika kesalahan tak terduga menghentikan tindakan, tutup dialog dan coba lagi. Jika dialog menyatakan aplikasi akan ditutup, buka kembali aplikasi.
 
-![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.4/id/error-dialog.png)
+![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.5/id/error-dialog.png)
 
 **Tampilkan file log** memilih log diagnostik di File Explorer jika tersedia. **Laporkan di GitHub** menawarkan untuk menyimpan ZIP dukungan, lalu membuka templat laporan bug di GitHub. ZIP dapat berisi tangkapan layar dialog, log, pengaturan profil dan jendela, serta laporan sistem. Periksa ZIP lalu lampirkan sendiri ke draf.

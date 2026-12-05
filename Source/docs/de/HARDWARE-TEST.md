@@ -1,5 +1,7 @@
 # Hardware testen
 
+*Geschrieben für Camera Control Studio 1.1.5.*
+
 Prüfen Sie Ihre Kamera mit Camera Control Studio. Beginnen Sie mit der Kameravorschau der App.
 
 ## Kameravorschau öffnen

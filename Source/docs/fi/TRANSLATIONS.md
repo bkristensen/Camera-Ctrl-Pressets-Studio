@@ -1,6 +1,6 @@
 # Camera Control Studion kääntäminen
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 ## Muokkaa olemassa olevaa kieltä
 

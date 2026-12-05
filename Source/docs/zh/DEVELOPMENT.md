@@ -2,7 +2,7 @@
 
 # 编辑界面和翻译
 
-*本指南适用于 Camera Control Studio 1.1.4。*
+*本指南适用于 Camera Control Studio 1.1.5。*
 
 *为Camera Control Studio 1.1.1.*编写
 

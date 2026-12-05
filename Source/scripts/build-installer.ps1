@@ -34,8 +34,9 @@ if (-not $IsccPath -or -not (Test-Path -LiteralPath $IsccPath -PathType Leaf)) {
 }
 & "$PSScriptRoot/build.ps1" -CertificateThumbprint $CertificateThumbprint -SignToolPath $SignToolPath
 $baseName = "CamCtrlStudio-Setup-$Version"
+$fileVersion = ($Version -split '-', 2)[0] + '.0'
 $installer = Join-Path $root "artifacts/installers/$baseName.exe"
-& $IsccPath "/DAppVersion=$Version" "/F$baseName" (Join-Path $root 'installer/CameraControlStudio.iss')
+& $IsccPath "/DAppVersion=$Version" "/DAppFileVersion=$fileVersion" "/F$baseName" (Join-Path $root 'installer/CameraControlStudio.iss')
 if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed.' }
 if (-not (Test-Path -LiteralPath $installer -PathType Leaf)) { throw "Installer output missing: $installer" }
 if ($CertificateThumbprint) {

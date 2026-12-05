@@ -1,6 +1,6 @@
 # 故障排查
 
-*本指南适用于 Camera Control Studio 1.1.4。*
+*本指南适用于 Camera Control Studio 1.1.5。*
 
 预设是已保存的取景画面。视野指摄像头能拍到多大范围。
 
@@ -42,7 +42,13 @@ Windows、Zoom Workplace、Logitech BRIO、Logitech BRIO Control 和 Camera Cont
 
 ## 2. 连接与兼容性
 
-### 摄像头预览
+#### 变焦无法恢复到保存值
+
+在预览中试用变焦。关闭预览后，在视频应用中重复测试。有一款受测内置摄像头在预览开启和关闭时都无法回到设备报告的最小变焦值。请检查画面，并报告摄像头型号和 Windows 版本。
+
+[测试摄像头](HARDWARE-TEST.md)
+
+## 摄像头预览
 
 预览无法显示画面。会议或直播应用可能正在使用此摄像头。
 
@@ -68,7 +74,7 @@ Windows 拒绝了摄像头访问。请在 Windows 设置中检查桌面应用的
 2. 检查 Windows 摄像头权限。在 Windows 相机中试看片刻，然后关闭它。
 3. 从睡眠恢复后，用任一摄像头控制重连。如果已保存的摄像头不在列表中，请用中央按钮重新选择。 默认情况下，双击中央按钮即可打开摄像头列表。
 
-![方向轮和中央的摄像头选择按钮](../images/screenshots/camera-preview/zh/main.png)
+![方向轮和中央的摄像头选择按钮](../images/screenshots/1.1.5/zh/main.png)
 
 **验证**\
 确认窗口底部的摄像头名称正确，并测试一个支持的控制能否改变实时画面。

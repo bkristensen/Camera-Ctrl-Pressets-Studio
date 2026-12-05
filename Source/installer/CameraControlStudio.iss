@@ -1,7 +1,10 @@
 ; Build from Windows with scripts/build-installer.ps1.
 ; This installer is unsigned until a publisher signing process is configured.
 #ifndef AppVersion
-  #define AppVersion "1.1.4"
+  #define AppVersion "1.1.5"
+#endif
+#ifndef AppFileVersion
+  #define AppFileVersion "1.1.5.0"
 #endif
 #define RepoRoot AddBackslash(SourcePath) + ".."
 
@@ -14,6 +17,7 @@ AppPublisherURL=https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio
 AppSupportURL=https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue
 AppUpdatesURL=https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/releases
 VersionInfoCompany=Brian Kristensen
+VersionInfoVersion={#AppFileVersion}
 VersionInfoCopyright=Copyright (c) 2026 Cam Pressets contributors
 DefaultDirName={localappdata}\Programs\CamCtrlStudio
 DefaultGroupName=Camera Control Studio

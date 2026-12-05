@@ -1,6 +1,6 @@
 # Käyttöliittymän ja käännösten muokkaus
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 ## Avaa oikea tiedosto
 

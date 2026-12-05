@@ -1,6 +1,6 @@
 # Laporkan atau ikuti suatu masalah
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)
 

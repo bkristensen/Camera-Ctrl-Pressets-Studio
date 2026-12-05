@@ -1,6 +1,6 @@
 # Uso y configuración
 
-*Escrita para Camera Control Studio 1.1.4.*
+*Escrita para Camera Control Studio 1.1.5.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
 
@@ -8,7 +8,7 @@
 
 Inicia primero la reunión que vas a transmitir, por ejemplo, en Zoom. Luego abre **Camera Control Studio**.
 
-![Ventana principal con la rueda de dirección, el zoom y la lista de preajustes](../images/screenshots/1.1.4/es/main.png)
+![Ventana principal con la rueda de dirección, el zoom y la lista de preajustes](../images/screenshots/1.1.5/es/main.png)
 
 Pulsa **?** para abrir la ayuda. Pasa el cursor sobre un botón para ver qué hace. Cada dirección se detiene al alcanzar el último límite de la cámara.
 
@@ -30,7 +30,7 @@ Pulsa **?** para abrir la ayuda. Pasa el cursor sobre un botón para ver qué ha
 
    Usa el anillo interior para el movimiento normal y el exterior para el rápido. Las flechas diagonales mueven ambos ejes a 45°, al 45 % de la velocidad del anillo por eje. Mantén pulsada una flecha para seguir. Suéltala para parar.
 
-   ![Rueda de dirección con dos anillos de flechas y el botón de cámara en el centro](../images/screenshots/1.1.4/es/main.png)
+   ![Rueda de dirección con dos anillos de flechas y el botón de cámara en el centro](../images/screenshots/1.1.5/es/main.png)
 
    **Botón de cámara en el centro de la rueda**
 
@@ -79,13 +79,13 @@ Pulsa **?** para abrir la ayuda. Pasa el cursor sobre un botón para ver qué ha
 
    Para guardar una posición de forma permanente, abre el engranaje inferior, selecciona **Preajustes → Añadir preajuste permanente**, elige un nombre y un icono y guarda.
 
-   ![Preajustes permanentes y botones de gestión](../images/screenshots/1.1.4/es/presets.png)
+   ![Preajustes permanentes y botones de gestión](../images/screenshots/1.1.5/es/presets.png)
 
    En Configuración puedes ajustar los pasos de movimiento y zoom, el tiempo de transición y las direcciones. **Vídeo** muestra los controles disponibles del controlador. **Perfiles** permite crear o copiar perfiles. Activa la confirmación de transmisión si el programa de captura debe conectarse antes.
 
-   ![Pestaña Movimiento con los pasos y el tiempo de transición](../images/screenshots/1.1.4/es/settings.png)
+   ![Pestaña Movimiento con los pasos y el tiempo de transición](../images/screenshots/1.1.5/es/settings.png)
 
-   ![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/1.1.4/es/application.png)
+   ![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/1.1.5/es/application.png)
 
 6. Arrastra el separador vertical para cambiar el ancho de ambas zonas. La configuración está cerrada al arrancar. Cambia el idioma en **Configuración → Aplicación → Idioma del perfil** y reinicia la aplicación. Sitúa el cursor sobre los botones pequeños para ver su función.
 

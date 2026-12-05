@@ -1,6 +1,6 @@
 # Dépannage
 
-*Rédigé pour Camera Control Studio 1.1.4.*
+*Rédigé pour Camera Control Studio 1.1.5.*
 
 Un préréglage est un cadrage enregistré. Le champ de vision indique quelle part de la scène apparaît à l’image.
 
@@ -42,7 +42,13 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control et Camera Control 
 
 ## 2. Connexion et compatibilité
 
-### Aperçu de la caméra
+#### Le zoom ne revient pas à la valeur enregistrée
+
+Essayez le zoom dans l’aperçu. Fermez-le et recommencez dans votre application vidéo. Une caméra intégrée n’a pas retrouvé le zoom minimal annoncé, avec ou sans aperçu. Vérifiez le cadrage et indiquez le modèle et la version de Windows.
+
+[Tester votre caméra](HARDWARE-TEST.md)
+
+## Aperçu de la caméra
 
 L’aperçu n’a pas pu afficher la vidéo. Une application de réunion ou de diffusion utilise peut-être déjà la caméra.
 
@@ -68,7 +74,7 @@ La caméra manque dans la liste ou ne répond plus après la veille.
 2. Vérifiez les autorisations de la caméra dans Windows. Testez l’aperçu dans Caméra Windows, puis fermez cette application.
 3. Essayez une commande après la veille. Si la caméra enregistrée manque, choisissez-la de nouveau avec le bouton central. Par défaut, double-cliquez sur le bouton central pour ouvrir la liste des caméras.
 
-![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/camera-preview/fr/main.png)
+![Molette avec le bouton de sélection de la caméra au centre](../images/screenshots/1.1.5/fr/main.png)
 
 **Vérification**\
 Vérifiez le nom en bas de la fenêtre et testez une commande sur l’image en direct.

@@ -1,13 +1,13 @@
 # Föreslå en funktion
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 1. Öppna inställningarna med kugghjulet längst ned. Välj **Kontakt och om → Kontakt**. Välj **Föreslå en ny funktion**.
 2. Välj **Ja** om appen hittar en ny version och du vill öppna hämtningen. Prova versionen. Välj **Nej** för att gå vidare till utkastet.
 
 Samma knappar finns i guidevisaren.
 
-![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.4/sv/issues.png)
+![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.5/sv/issues.png)
 
 ## Lägg till detaljer och bilagor
 

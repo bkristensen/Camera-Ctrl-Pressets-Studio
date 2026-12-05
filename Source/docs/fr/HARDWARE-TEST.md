@@ -1,5 +1,7 @@
 # Tester votre caméra
 
+*Rédigé pour Camera Control Studio 1.1.5.*
+
 Vérifiez que votre caméra fonctionne avec Camera Control Studio. Commencez par l’aperçu de l’application.
 
 ## Ouvrir l’aperçu

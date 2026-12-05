@@ -2,7 +2,7 @@
 
 [Prueba tu cámara](HARDWARE-TEST.md)
 
-*Escrita para Camera Control Studio 1.1.4.*
+*Escrita para Camera Control Studio 1.1.5.*
 
 ## Por dónde empezar
 

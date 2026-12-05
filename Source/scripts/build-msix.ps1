@@ -54,7 +54,7 @@ Push-Location $root
 try {
     & "$PSScriptRoot/build.ps1"
     # Package an explicit x64 build; portable builds retain their original target.
-    & dotnet build CameraControlStudio/CameraControlStudio.csproj -c Release --no-restore -p:PlatformTarget=x64 -p:RuntimeIdentifier= -o artifacts/msix-bin --nologo
+    & dotnet build CameraControlStudio/CameraControlStudio.csproj -c Release --no-restore --disable-build-servers -m:1 -p:PlatformTarget=x64 -p:RuntimeIdentifier= -o artifacts/msix-bin --nologo
     if ($LASTEXITCODE -ne 0) { throw 'x64 build failed.' }
     $stage = Join-Path $root 'artifacts/msix-stage'
     if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }

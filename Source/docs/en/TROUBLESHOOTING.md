@@ -1,6 +1,6 @@
 # Troubleshooting
 
-*Written for Camera Control Studio 1.1.4.*
+*Written for Camera Control Studio 1.1.5.*
 
 A saved view is called a preset. Field of view means how much of the scene the camera can see.
 
@@ -42,7 +42,13 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control and Camera Control
 
 ## 2. Camera connection and compatibility
 
-### Camera preview
+#### Zoom changes but does not return to a saved value
+
+Try zooming in and out with the preview open. Close it and repeat in your video app. One tested integrated camera failed to return to its reported minimum zoom with the preview open or closed. Check the picture and report your camera model and Windows version if you see the same result.
+
+[Test your hardware](HARDWARE-TEST.md)
+
+## Camera preview
 
 The preview could not show video. A meeting or streaming app may already be using this camera.
 
@@ -68,7 +74,7 @@ The camera list is empty, the saved camera is unavailable or the controls stay d
 2. Check Windows camera privacy settings. Test the preview in Windows Camera and then close it.
 3. Use a camera control to reconnect after sleep. If the saved camera is missing, open the source list from the centre button and choose the camera again. By default, double-click the centre button to open the camera list.
 
-![Direction wheel with the camera source button in the centre](../images/screenshots/camera-preview/en/main.png)
+![Direction wheel with the camera source button in the centre](../images/screenshots/1.1.5/en/main.png)
 
 **Verification**\
 Make sure the footer shows the correct camera and a supported control changes the intended live picture.

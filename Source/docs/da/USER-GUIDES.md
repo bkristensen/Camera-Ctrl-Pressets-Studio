@@ -2,7 +2,7 @@
 
 [Test dit kamera](HARDWARE-TEST.md)
 
-*Skrevet til Camera Control Studio 1.1.4.*
+*Skrevet til Camera Control Studio 1.1.5.*
 
 ## Start her
 

@@ -1,6 +1,6 @@
 # Camera Control Studion koostaminen ja julkaisu
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 Suorita komennot kansiosta, jossa on `Camera-Control-Pressets-Studio.sln`. Käytä Windowsia ja PowerShelliä asennusohjelman luomiseen ja Windows-testaukseen.
 

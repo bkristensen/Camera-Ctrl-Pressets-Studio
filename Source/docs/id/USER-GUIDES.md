@@ -2,7 +2,7 @@
 
 [Uji kamera Anda](HARDWARE-TEST.md)
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 ## Mulai di sini
 

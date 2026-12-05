@@ -2,7 +2,7 @@
 
 **[Ställ in utsnitt utan ett möte](#kameraf%C3%B6rhandsvisning)**
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 Använd Camera Control Studio för att rikta kameran och zooma. Se eller spela in bilden i mötes- eller videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna för en uppställning.
 
@@ -24,11 +24,11 @@ Installera [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/mic
 
 Välj profil längst ned i huvudfönstret. Anslut kameran och välj den med mittknappen i hjulet. Med standardinställningen dubbelklickar du på mittknappen. Om appen frågar om strömningen har startat kan du stänga av frågan i inställningarna under testet.
 
-![Kameraval med en lista över anslutna kameror](../images/screenshots/1.1.4/sv/camera-source.png)
+![Kameraval med en lista över anslutna kameror](../images/screenshots/1.1.5/sv/camera-source.png)
 
 Klicka på kugghjulet längst ned. Inställningarna öppnas i ett eget fönster. Huvudfönstret går fortfarande att använda. Välj en rad om en knapp är grå. Kameradrivrutinen avgör vilka videoreglage som visas.
 
-![Huvudfönstret bredvid inställningarna](../images/screenshots/camera-preview/sv/main-settings.png)
+![Huvudfönstret bredvid inställningarna](../images/screenshots/1.1.5/sv/main-settings.png)
 
 Ändra storlek på fönstren eller dra avdelaren i huvudfönstret. Profilen minns fönstrens positioner och storlekar samt avdelarens position. Välj **Stäng** längst ned i inställningarna. Huvudfönstret är kvar.
 
@@ -59,7 +59,7 @@ Rikta kameran först. En permanent förinställning sparar tillgänglig panoreri
 
 Välj en rad för att aktivera redigering, ersättning, borttagning och tillgängliga pilar. Lägg till och Ersätt kräver en profil och en kamera som kan läsa och ändra minst en axel. Appen kan försöka ansluta om kameran är frånkopplad.
 
-![Permanenta förinställningar och redigeringsknappar](../images/screenshots/1.1.4/sv/presets.png)
+![Permanenta förinställningar och redigeringsknappar](../images/screenshots/1.1.5/sv/presets.png)
 
 ### Övergångar
 
@@ -67,7 +67,7 @@ Välj en rad för att aktivera redigering, ersättning, borttagning och tillgän
 - **Övergångstid**. Standard är 1 sekund. Fältet är grått i hastighetsläge.
 - **Övergångshastighet**. Standard är 30 % av rörelseområdet för den styrande axeln per sekund. Fältet är grått i tidsläge.
 
-![Övergångar med tid och hastighet](../images/screenshots/1.1.4/sv/transitions.png)
+![Övergångar med tid och hastighet](../images/screenshots/1.1.5/sv/transitions.png)
 
 ## Inställningar
 
@@ -82,7 +82,7 @@ Välj en rad för att aktivera redigering, ersättning, borttagning och tillgän
 
 Du kan ändra valen före anslutning. Drivrutinen avgör stegens storlek, tillgängliga axlar och gränser.
 
-![Panorering med steg och riktningsval](../images/screenshots/1.1.4/sv/settings.png)
+![Panorering med steg och riktningsval](../images/screenshots/1.1.5/sv/settings.png)
 
 ### Zoom
 
@@ -95,7 +95,7 @@ Välj hur långt plus- och minusknapparna zoomar per tryck. Standard är ett dri
 - **Profilspråk**. Välj bland 15 språk. Automatiskt följer Windows språk om det stöds, annars engelska. Starta om appen. Valet gäller profilen.
 - **Genvägar**. Skapa en skrivbordsgenväg eller be Windows fästa appen i aktivitetsfältet eller på Start-menyn. Valen gäller alla profiler. Bekräfta i Windows. För att fästa manuellt högerklickar du på ikonen i aktivitetsfältet eller på Start-menyn. För en portabel kopia kan du högerklicka på filen i Utforskaren.
 
-![Programfliken med profilspråk och genvägar](../images/screenshots/1.1.4/sv/application.png)
+![Programfliken med profilspråk och genvägar](../images/screenshots/1.1.5/sv/application.png)
 
 ## Video
 
@@ -117,7 +117,7 @@ En större vinkel visar mer av scenen. Zoom beskär bilden inom vinkeln.
 
 På en Brio kan zooma ut vid 65° och minsta zoom pröva 78°. Tryck igen för att zooma ut i det nya synfältet. Ramknappen prövar bredaste vinkeln och minsta zoom på en gång. Kontrollera bilden i videoappen.
 
-![Synfält med val vid start och vid gränser](../images/screenshots/1.1.4/sv/field-of-view.png)
+![Synfält med val vid start och vid gränser](../images/screenshots/1.1.5/sv/field-of-view.png)
 
 ## Profiler
 
@@ -128,7 +128,7 @@ På en Brio kan zooma ut vid 65° och minsta zoom pröva 78°. Tryck igen för a
 
 ## Kontakt och om
 
-![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.4/sv/issues.png)
+![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.5/sv/issues.png)
 
 - **Rapportera ett problem** eller **föreslå en funktion**. Öppna rätt GitHub-formulär. Appen erbjuder en nyare version först om en sådan finns. Vid fel kan du spara ett supportpaket innan utkastet öppnas.
 - **Spara supportpaket**. ZIP-filen innehåller en skärmbild, loggar, profildata och fönsterlayout. Kontrollera privata uppgifter och bifoga filen själv. Knapparna är grå medan en åtgärd pågår.
@@ -148,6 +148,6 @@ Se installerad version och utvecklare. Håll pekaren över versionen för fullst
 
 Stäng dialogen och försök igen. Öppna appen igen om den avslutas. Visa loggen i Utforskaren eller rapportera på GitHub. Appen kan spara en ZIP-fil med skärmbild, loggar, profil- och fönsterdata samt systemrapport. Granska den före bifogning.
 
-![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.4/sv/error-dialog.png)
+![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.5/sv/error-dialog.png)
 
 [Daglig användning](DAILY-USE.md) · [Felsökning](TROUBLESHOOTING.md)

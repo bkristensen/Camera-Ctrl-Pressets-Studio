@@ -1,6 +1,6 @@
 # Vianmääritys
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 Esiasetus tallentaa rajauksen. Kuvakulma määrää, kuinka paljon kamera näyttää.
 
@@ -18,7 +18,13 @@ Tapaus koski Windowsia, Zoom Workplacea, Logitech BRIOta, Logitech BRIO Controli
 
 ## Kamera puuttuu tai ei ole käytettävissä
 
-### Kameran esikatselu
+#### Zoomaus ei palaa tallennettuun arvoon
+
+Kokeile zoomausta esikatselussa. Sulje esikatselu ja toista koe videosovelluksessa. Yksi testattu sisäinen kamera ei palannut ilmoittamaansa pienimpään suurennukseen esikatselun kanssa eikä ilman sitä. Tarkista kuva ja ilmoita kameran malli ja Windows-versio.
+
+[Testaa kamerasi](HARDWARE-TEST.md)
+
+## Kameran esikatselu
 
 Esikatselu ei voinut näyttää videota. Kokous- tai suoratoistosovellus saattaa jo käyttää kameraa.
 
@@ -38,7 +44,7 @@ Windows esti kameran käytön. Tarkista työpöytäsovellusten kameran käyttöo
 
 Tarkista kameran nimi alareunasta ja varmista, että säädin muuttaa oikeaa kuvaa. Tämä koskee sisäisiä ja USB-kameroita. Samanaikainen käyttö riippuu ohjaimesta. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
 
-![Kameralähteiden luettelo](../images/screenshots/1.1.4/fi/camera-source.png)
+![Kameralähteiden luettelo](../images/screenshots/1.1.5/fi/camera-source.png)
 
 ## Säätimiä puuttuu tai sovellukset toimivat eri tavoin
 

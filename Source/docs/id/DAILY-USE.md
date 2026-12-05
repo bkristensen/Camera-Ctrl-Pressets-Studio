@@ -6,7 +6,7 @@
 
 ![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera.](../images/quick-guide/id.png)
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 ![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/app-zoom-banner.png)
 
@@ -16,7 +16,7 @@ Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunak
 
 Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
 
-![Roda arah dan penggeser zoom di samping daftar preset · Pratinjau kamera](../images/screenshots/camera-preview/id/main.png)
+![Roda arah dan penggeser zoom di samping daftar preset · Pratinjau kamera](../images/screenshots/1.1.5/id/main.png)
 
 ## Daftar isi
 
@@ -58,7 +58,7 @@ Di **Pengaturan → Preset**, pilih **Tambah preset permanen** atau **Edit prese
 
 Editor memberi peringatan jika pintasan sudah ditetapkan atau Windows tidak bisa mendaftarkannya. Pilih kombinasi lain. Untuk menghapus pintasan, pilih **Tanpa pintasan**, lalu simpan.
 
-![Editor posisi dengan Ctrl, Shift, dan tombol 1 dipilih](../images/screenshots/1.1.4/id/preset-editor.png)
+![Editor posisi dengan Ctrl, Shift, dan tombol 1 dipilih](../images/screenshots/1.1.5/id/preset-editor.png)
 
 ## 2. Sempurnakan pembingkaiannya
 
@@ -66,7 +66,7 @@ Editor memberi peringatan jika pintasan sudah ditetapkan atau Windows tidak bisa
 
 Gunakan panah dalam untuk gerakan normal dan panah luar untuk gerakan yang lebih besar. Panah diagonal menggerakkan kamera ke samping sekaligus ke atas atau ke bawah. Tahan panah agar kamera terus bergerak. Lepaskan untuk berhenti.
 
-![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/camera-preview/id/main.png)
+![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.5/id/main.png)
 
 ### Tombol kamera di tengah kemudi
 
@@ -96,7 +96,7 @@ Aktifkan **Kontrol kamera dengan tombol panah dan roda mouse** di **Pengaturan �
 
 Gunakan tombol panah untuk memutar atau memiringkan kamera dengan langkah normal. Tahan Shift untuk langkah cepat atau Ctrl untuk langkah kecil. Gulir di atas kontrol kamera untuk mengatur zoom. Lepaskan tombol panah atau tekan Esc untuk berhenti.
 
-![Opsi kontrol dengan tombol panah dan roda mouse dinonaktifkan](../images/screenshots/1.1.4/id/settings.png)
+![Opsi kontrol dengan tombol panah dan roda mouse dinonaktifkan](../images/screenshots/1.1.5/id/settings.png)
 
 ## 3. Simpan preset sementara
 
@@ -122,6 +122,6 @@ Lihat [Setup](SETUP.md) untuk arah kamera, preset permanen, pengaturan gambar, p
 
 Jika kesalahan tak terduga menghentikan tindakan, tutup dialog dan coba lagi. Jika dialog menyatakan aplikasi akan ditutup, buka kembali aplikasi.
 
-![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.4/id/error-dialog.png)
+![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.5/id/error-dialog.png)
 
 **Tampilkan file log** memilih log diagnostik di File Explorer jika tersedia. **Laporkan di GitHub** menawarkan untuk menyimpan ZIP dukungan, lalu membuka templat laporan bug di GitHub. ZIP dapat berisi tangkapan layar dialog, log, pengaturan profil dan jendela, serta laporan sistem. Periksa ZIP lalu lampirkan sendiri ke draf.

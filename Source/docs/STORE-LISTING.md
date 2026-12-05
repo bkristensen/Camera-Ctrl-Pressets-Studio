@@ -1,10 +1,10 @@
 # Microsoft Store listing · Camera Control Studio
 
-*Copy for version 1.1.4.*
+*Copy for version 1.1.5.*
 
 Copy the fields for the matching language into Partner Center. Each keyword line uses tabs to separate entries. Product features go in one at a time.
 
-The release notes below describe the changes since the 1.1.3 Store release.
+The release notes below cover changes in 1.1.4 and 1.1.5 since the 1.1.3 Store release.
 
 At each release, update the version and **What's new in this version** in all 15 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
 
@@ -33,6 +33,12 @@ The app is designed for everyday video meetings with a webcam. Your camera and i
 If that sounds familiar, you’re welcome to try it for free. I’d love to hear how it works for you.
 
 ### What's new in this version
+
+1.1.5
+
+Open the eye button for a live camera preview. Frame, save and check presets without starting a meeting. The app asks before opening the camera and warns about conflicts with other video apps.
+
+The new hardware test is the first guide. It explains how to check your setup and share what works. Setup, Daily use and the illustrated Quick Guide have been refreshed.
 
 1.1.4
 
@@ -109,6 +115,12 @@ Hvis du genkender situationen, er du velkommen til at prøve programmet gratis. 
 
 ### What's new in this version
 
+1.1.5
+
+Klik på øjet for at åbne kameravisningen. Indstil, gem og kontrollér positioner uden at starte et møde. Appen spørger først og advarer om mulige konflikter med andre videoprogrammer.
+
+Hardwaretesten ligger først i guideviseren. Den viser, hvordan du tester dit udstyr og fortæller, hvad der virker. Opsætning, Daglig brug og hurtigguiden er opdateret.
+
 1.1.4
 
 Tildel en tastaturgenvej, når du tilføjer eller redigerer en fast position. Hent positionen frem, mens Camera Control Studio kører, også når et andet program har fokus. Dialogen advarer, hvis genvejen er optaget.
@@ -183,6 +195,12 @@ Die App ist für gewöhnliche Videokonferenzen mit Webcam gedacht. Deine Kamera 
 Wenn du die Situation kennst, kannst du die App gerne kostenlos ausprobieren. Ich freue mich über Rückmeldungen und würde gerne wissen, wie sie bei dir funktioniert.
 
 ### What's new in this version
+
+1.1.5
+
+Klicken Sie auf das Auge, um die Kameravorschau zu öffnen. Richten Sie Positionen ein, speichern und prüfen Sie sie ohne Besprechung. Die App fragt vor dem Öffnen nach und warnt vor möglichen Konflikten mit anderen Video-Apps.
+
+Die Hardwareprüfung steht an erster Stelle. Sie zeigt, wie Sie Ihre Ausstattung testen und Ergebnisse melden. Einrichtung, tägliche Nutzung und Kurzanleitung wurden aktualisiert.
 
 1.1.4
 
@@ -259,6 +277,12 @@ Si te suena esta situación, puedes probarlo gratis. Me gustaría saber qué tal
 
 ### What's new in this version
 
+1.1.5
+
+Haz clic en el ojo para abrir la vista previa. Encuadra, guarda y verifica preajustes sin iniciar una reunión. La aplicación pide confirmación y avisa de posibles conflictos con otras aplicaciones de vídeo.
+
+La prueba de hardware aparece primero en las guías. Explica cómo probar tu equipo y compartir el resultado. Se actualizaron Configuración, Uso diario y la guía rápida.
+
 1.1.4
 
 Asigna un atajo de teclado al añadir o editar una posición permanente. Recupérala mientras Camera Control Studio esté abierto, aunque otra aplicación tenga el foco. El editor avisa si el atajo no está disponible.
@@ -333,6 +357,12 @@ Le logiciel est conçu pour les réunions vidéo courantes avec une webcam. Votr
 Si vous reconnaissez cette situation, vous pouvez essayer le logiciel gratuitement. Vos retours sont les bienvenus. J’aimerais savoir comment il fonctionne chez vous.
 
 ### What's new in this version
+
+1.1.5
+
+Cliquez sur l’œil pour ouvrir l’aperçu. Cadrez, enregistrez et vérifiez des préréglages sans lancer de réunion. L’application vous demande de confirmer et signale les conflits possibles avec d’autres applications vidéo.
+
+Le test de la caméra s’ouvre en premier dans les guides. Il explique comment vérifier votre matériel et partager les résultats. Les guides de configuration, d’utilisation quotidienne et de démarrage rapide ont été mis à jour.
 
 1.1.4
 
@@ -409,6 +439,12 @@ Se você já passou por isso, fique à vontade para experimentar o programa grat
 
 ### What's new in this version
 
+1.1.5
+
+Clique no olho para abrir a prévia da câmera. Ajuste o enquadramento, salve e confira predefinições sem iniciar uma reunião. O aplicativo pede confirmação e avisa sobre conflitos com outros aplicativos de vídeo.
+
+O teste de câmera é o primeiro guia. Veja como testar seu equipamento e enviar o resultado. Os guias de configuração, uso diário e início rápido foram atualizados.
+
 1.1.4
 
 Atribua um atalho de teclado ao adicionar ou editar uma posição permanente. Use-o enquanto o Camera Control Studio estiver aberto, mesmo que outro aplicativo esteja em foco. O editor avisa se o atalho não estiver disponível.
@@ -483,6 +519,12 @@ Program ini dibuat untuk rapat video sehari-hari dengan webcam. Kamera dan drive
 Jika Anda pernah mengalami hal serupa, silakan coba program ini secara gratis. Saya ingin tahu bagaimana program ini bekerja untuk Anda.
 
 ### What's new in this version
+
+1.1.5
+
+Klik ikon mata untuk membuka pratinjau kamera. Atur bingkai, simpan preset, dan periksa hasilnya tanpa memulai rapat. Aplikasi meminta konfirmasi dan memperingatkan jika aplikasi video lain mungkin terganggu.
+
+Panduan uji kamera tampil pertama. Pelajari cara menguji perangkat dan mengirim hasilnya. Panduan penyiapan, penggunaan harian, dan panduan cepat telah diperbarui.
 
 1.1.4
 
@@ -559,6 +601,12 @@ Brian Kristensen
 
 ### What's new in this version
 
+1.1.5
+
+点击眼睛图标打开摄像头预览。无需开会即可取景、保存并检查预设。应用会先征求确认，并提醒预览可能影响其他视频应用。
+
+指南默认打开摄像头测试，介绍如何检查设备并分享结果。设置、日常使用和快速指南均已更新。
+
 1.1.4
 
 添加或编辑永久位置时，可以分配键盘快捷键。只要 Camera Control Studio 正在运行，即使其他应用处于活动状态，也能用快捷键恢复该位置。快捷键不可用时，编辑窗口会提醒你。
@@ -633,6 +681,12 @@ Camera Control Studio से वीडियो मीटिंग के दौ
 अगर आपके साथ भी ऐसा हुआ है, तो आप प्रोग्राम को मुफ़्त में आज़मा सकते हैं। मुझे यह जानकर खुशी होगी कि यह आपके लिए कैसा काम करता है।
 
 ### What's new in this version
+
+1.1.5
+
+कैमरे का पूर्वावलोकन खोलने के लिए आँख के बटन पर क्लिक करें। मीटिंग शुरू किए बिना फ़्रेम ठीक करें, प्रीसेट सहेजें और उन्हें जाँचें। ऐप पहले पुष्टि माँगता है और दूसरे वीडियो ऐप से टकराव की चेतावनी देता है।
+
+कैमरा जाँच की गाइड पहले खुलती है। इसमें उपकरण जाँचने और नतीजे भेजने का तरीका है। सेटअप, दैनिक उपयोग और त्वरित गाइड अपडेट की गई हैं।
 
 1.1.4
 
@@ -709,6 +763,12 @@ Zoom Workplace-এ একটি মিটিং দেখার সময় আ
 
 ### What's new in this version
 
+1.1.5
+
+ক্যামেরার পূর্বরূপ খুলতে চোখের বোতামে ক্লিক করুন। মিটিং শুরু না করে ফ্রেম ঠিক করুন, প্রিসেট সেভ করুন এবং পরীক্ষা করুন। অ্যাপটি আগে নিশ্চিত হতে চায় এবং অন্য ভিডিও অ্যাপের সঙ্গে সমস্যা হতে পারে বলে জানায়।
+
+ক্যামেরা পরীক্ষার গাইডটি প্রথমে খোলে। এতে যন্ত্র পরীক্ষা করা ও ফল জানানো দেখানো হয়েছে। সেটআপ, দৈনন্দিন ব্যবহার ও দ্রুত গাইড আপডেট করা হয়েছে।
+
 1.1.4
 
 স্থায়ী পজিশন যোগ বা বদলানোর সময় একটি কিবোর্ড শর্টকাট ঠিক করুন। Camera Control Studio চালু থাকলে অন্য অ্যাপ সক্রিয় থাকলেও শর্টকাট দিয়ে পজিশনটি ফিরিয়ে আনতে পারবেন। শর্টকাটটি ব্যবহার করা না গেলে এডিটর সতর্ক করবে।
@@ -783,6 +843,12 @@ Brian Kristensen
 إذا مررت بموقف مشابه، يمكنك تجربة البرنامج مجانًا. يسعدني أن أعرف كيف يعمل لديك.
 
 ### What's new in this version
+
+1.1.5
+
+انقر على رمز العين لفتح معاينة الكاميرا. اضبط الإطار واحفظ الإعدادات وتحقق منها دون بدء اجتماع. يطلب التطبيق تأكيداً قبل فتح الكاميرا ويحذر من التعارض مع تطبيقات الفيديو الأخرى.
+
+يظهر دليل اختبار الكاميرا أولاً. يوضح كيفية اختبار معداتك وإرسال النتائج. حُدّثت أدلة الإعداد والاستخدام اليومي والدليل السريع.
 
 1.1.4
 
@@ -859,6 +925,12 @@ Camera Control Studio سے ویڈیو میٹنگ کے دوران کیمرے کا
 
 ### What's new in this version
 
+1.1.5
+
+کیمرے کا پیش منظر کھولنے کے لیے آنکھ کے بٹن پر کلک کریں۔ میٹنگ شروع کیے بغیر فریم درست کریں، پیش سیٹ محفوظ کریں اور جانچیں۔ ایپ پہلے تصدیق مانگتی ہے اور دوسری ویڈیو ایپس سے ممکنہ ٹکراؤ کی خبر دیتی ہے۔
+
+کیمرے کی جانچ کی رہنما پہلے کھلتی ہے۔ اس میں سامان آزمانے اور نتیجہ بتانے کا طریقہ ہے۔ سیٹ اپ، روزمرہ استعمال اور مختصر رہنما اپ ڈیٹ ہیں۔
+
 1.1.4
 
 مستقل پوزیشن شامل یا تبدیل کرتے وقت کی بورڈ شارٹ کٹ مقرر کریں۔ Camera Control Studio چل رہا ہو تو دوسری ایپ فعال ہونے پر بھی اس پوزیشن پر واپس جا سکتے ہیں۔ شارٹ کٹ دستیاب نہ ہو تو ایڈیٹر خبردار کرے گا۔
@@ -933,6 +1005,12 @@ Programmet er laget for vanlige videomøter med webkamera. Kameraet og Windows-d
 Hvis du kjenner igjen situasjonen, kan du gjerne prøve programmet gratis. Jeg vil gjerne høre hvordan det fungerer for deg.
 
 ### What's new in this version
+
+1.1.5
+
+Klikk på øyet for å åpne kameraforhåndsvisningen. Still inn, lagre og sjekk utsnitt uten å starte et møte. Appen spør først og varsler om mulige konflikter med andre videoapper.
+
+Kameratesten er den første guiden. Den forklarer hvordan du tester utstyret og deler resultatet. Oppsett, daglig bruk og hurtigguiden er oppdatert.
 
 1.1.4
 
@@ -1010,6 +1088,12 @@ Om du känner igen situationen får du gärna prova programmet gratis. Berätta 
 
 ### What's new in this version
 
+1.1.5
+
+Klicka på ögat för att öppna kameraförhandsvisningen. Ställ in, spara och kontrollera utsnitt utan att starta ett möte. Appen frågar först och varnar för möjliga konflikter med andra videoappar.
+
+Kameratestet ligger först bland guiderna. Där kan du läsa hur du testar din utrustning och delar resultatet. Installationsguiden, daglig användning och snabbguiden har uppdaterats.
+
 1.1.4
 
 Tilldela ett kortkommando när du lägger till eller ändrar en fast position. Använd det medan Camera Control Studio körs, även om en annan app har fokus. Dialogrutan varnar om kortkommandot är upptaget.
@@ -1085,6 +1169,12 @@ Ohjelma on tehty tavallisiin videokokouksiin verkkokameralla. Kamerasi ja sen Wi
 Jos tilanne kuulostaa tutulta, voit kokeilla ohjelmaa maksutta. Kuulisin mielelläni, miten se toimii sinulla.
 
 ### What's new in this version
+
+1.1.5
+
+Avaa kameran esikatselu napsauttamalla silmäpainiketta. Rajaa kuva sekä tallenna ja tarkista esiasetukset aloittamatta kokousta. Sovellus pyytää vahvistusta ja varoittaa mahdollisista ristiriidoista muiden videosovellusten kanssa.
+
+Kameratesti on ensimmäinen opas. Se neuvoo laitteiston testaamisessa ja tulosten lähettämisessä. Asennusopas, päivittäisen käytön opas ja pikaopas on päivitetty.
 
 1.1.4
 

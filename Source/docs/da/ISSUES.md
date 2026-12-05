@@ -1,6 +1,6 @@
 # Indberet eller følg en sag
 
-*Skrevet til Camera Control Studio 1.1.4.*
+*Skrevet til Camera Control Studio 1.1.5.*
 
 [Fejlfinding](TROUBLESHOOTING.md)
 

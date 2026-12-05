@@ -1,6 +1,6 @@
 # Oversæt Camera Control Studio
 
-*Skrevet til Camera Control Studio 1.1.4.*
+*Skrevet til Camera Control Studio 1.1.5.*
 
 ## Ret en oversættelse
 

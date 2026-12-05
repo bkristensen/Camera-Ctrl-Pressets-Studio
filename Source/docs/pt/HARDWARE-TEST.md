@@ -1,5 +1,7 @@
 # Teste sua câmera
 
+*Guia escrito para Camera Control Studio 1.1.5.*
+
 Veja se a câmera funciona com o Camera Control Studio. Comece pela prévia do aplicativo.
 
 ## Abra a prévia

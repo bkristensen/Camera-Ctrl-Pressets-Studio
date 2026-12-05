@@ -1,6 +1,6 @@
 # Bygg och publicera Camera Control Studio
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 Kör kommandona i mappen med `Camera-Control-Pressets-Studio.sln`. Använd Windows och PowerShell för installationsprogram och Windows-tester.
 

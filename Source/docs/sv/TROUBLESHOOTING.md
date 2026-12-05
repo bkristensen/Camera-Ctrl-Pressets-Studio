@@ -1,6 +1,6 @@
 # Felsökning
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 En förinställning sparar ett utsnitt. Synfält är den del av scenen som kameran visar.
 
@@ -26,9 +26,15 @@ Fallet gällde Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control och
 
 Kontrollera kamerans namn längst ned och att ett reglage ändrar rätt bild. Gäller inbyggda kameror och USB-kameror. Samtidig åtkomst beror på drivrutinen. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
 
-![Listan över kamerakällor](../images/screenshots/1.1.4/sv/camera-source.png)
+![Listan över kamerakällor](../images/screenshots/1.1.5/sv/camera-source.png)
 
-### Kameraförhandsvisning
+#### Zoomen återgår inte till det sparade värdet
+
+Prova zoomen i förhandsvisningen. Stäng den och upprepa i videoappen. En testad inbyggd kamera återgick inte till sitt rapporterade minsta zoomläge med eller utan förhandsvisning. Kontrollera bilden och ange modell och Windows-version.
+
+[Testa din kamera](HARDWARE-TEST.md)
+
+## Kameraförhandsvisning
 
 Förhandsvisningen kunde inte visa video. En mötes- eller strömningsapp använder kanske redan kameran.
 
@@ -48,7 +54,7 @@ Windows nekade kameraåtkomst. Kontrollera kameraåtkomsten för skrivbordsappar
 
 Kontrollera kamerans namn längst ned och att ett reglage ändrar rätt bild. Gäller inbyggda kameror och USB-kameror. Samtidig åtkomst beror på drivrutinen. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
 
-![Listan över kamerakällor](../images/screenshots/1.1.2/sv/camera-source.png)
+![Listan över kamerakällor](../images/screenshots/1.1.5/sv/camera-source.png)
 
 ## Reglage saknas eller fungerar olika i olika appar
 

@@ -1,5 +1,7 @@
 # Test your hardware
 
+*Written for Camera Control Studio 1.1.5.*
+
 Check that your webcam works with Camera Control Studio. Start with the app’s camera preview.
 
 ## Open camera preview

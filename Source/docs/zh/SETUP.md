@@ -4,7 +4,7 @@
 
 **[无需开会即可设置预设](#%E6%91%84%E5%83%8F%E5%A4%B4%E9%A2%84%E8%A7%88)**
 
-*本指南适用于 Camera Control Studio 1.1.4。*
+*本指南适用于 Camera Control Studio 1.1.5。*
 
 *为Camera Control Studio 1.1.1.*编写
 
@@ -58,11 +58,11 @@
 
 在主窗口底部选择配置。连接摄像头，用方向轮中间的按钮选择它。默认设置下，请双击中央按钮。如果应用询问直播是否已开始，可在设置中暂时关闭此提示。
 
-![摄像头选择窗口显示已连接的摄像头列表](../images/screenshots/1.1.4/zh/camera-source.png)
+![摄像头选择窗口显示已连接的摄像头列表](../images/screenshots/1.1.5/zh/camera-source.png)
 
 点击底部的齿轮按钮打开设置。 设置在独立窗口中打开。你可以继续使用主窗口。
 
-![主窗口和旁边的独立设置窗口](../images/screenshots/camera-preview/zh/main-settings.png)
+![主窗口和旁边的独立设置窗口](../images/screenshots/1.1.5/zh/main-settings.png)
 
 下文按设置窗口的选项卡顺序介绍。按钮变灰时，通常要先选择一项。视频选项由相机驱动程序提供。请在采集软件中查看效果。
 
@@ -129,7 +129,7 @@
 
 快捷方式可打开 Camera Control Studio，适用于所有配置文件。请在 Windows 中确认固定请求。如果无法从应用固定，请按以下步骤操作。
 
-![应用程序 → 快捷方式 · 创建桌面快捷方式 · 固定到任务栏 · 固定到开始菜单](../images/screenshots/1.1.4/zh/application.png)
+![应用程序 → 快捷方式 · 创建桌面快捷方式 · 固定到任务栏 · 固定到开始菜单](../images/screenshots/1.1.5/zh/application.png)
 
 - **创建桌面快捷方式**
 - **固定到任务栏**. 右键单击任务栏上的应用图标，然后选择“固定到任务栏”。
@@ -182,7 +182,7 @@
 
 ### 联系
 
-![联系](../images/screenshots/1.1.4/zh/issues.png)
+![联系](../images/screenshots/1.1.5/zh/issues.png)
 
 - **报告问题**. 打开 GitHub 错误报告模板。如有新版本，应用先询问是否打开。若继续报告，应用会在打开草稿前询问是否保存支持 ZIP。
 - **请求新功能**. 打开 GitHub 功能请求模板。如有新版本，请先试用。所需功能可能已经加入。
@@ -212,6 +212,6 @@
 
 如果意外错误中断了操作，请关闭对话框并重试。如果对话框提示应用将关闭，请重新打开应用。
 
-![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.4/zh/error-dialog.png)
+![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.5/zh/error-dialog.png)
 
 如果有诊断日志，点击 **显示日志文件** 会在文件资源管理器中选中它。点击 **在 GitHub 上报告** 后，应用会询问是否保存支持 ZIP，然后打开 GitHub 的错误报告模板。ZIP 可能包含对话框截图、日志、配置文件和窗口设置，以及系统报告。请先检查 ZIP，再自行将它附加到草稿。

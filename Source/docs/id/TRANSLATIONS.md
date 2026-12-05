@@ -1,6 +1,6 @@
 # Terjemahkan Camera Control Studio
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 ## Edit bahasa yang ada
 

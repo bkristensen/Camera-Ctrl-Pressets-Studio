@@ -1,6 +1,6 @@
 # Traduire Camera Control Studio
 
-*Rédigé pour Camera Control Studio 1.1.4.*
+*Rédigé pour Camera Control Studio 1.1.5.*
 
 ## Modifier une langue existante
 

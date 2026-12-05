@@ -2,7 +2,7 @@
 
 # Edit the interface and translations
 
-*Written for Camera Control Studio 1.1.4.*
+*Written for Camera Control Studio 1.1.5.*
 
 ## Open the right file
 

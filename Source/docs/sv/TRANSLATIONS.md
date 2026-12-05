@@ -1,6 +1,6 @@
 # Översätt Camera Control Studio
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 ## Redigera ett språk
 

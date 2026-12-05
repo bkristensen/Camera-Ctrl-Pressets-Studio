@@ -6,7 +6,7 @@
 
 ![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung. Ein gelber Hinweis zeigt auf das Auge unten, mit dem sich die Kameravorschau öffnen lässt.](../images/quick-guide/de.png)
 
-*Geschrieben für Camera Control Studio 1.1.4.*
+*Geschrieben für Camera Control Studio 1.1.5.*
 
 ![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/app-zoom-banner.png)
 
@@ -16,7 +16,7 @@ Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild u
 
 Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
 
-![Kamerarad und Zoomregler neben der Positionsliste · Kameravorschau](../images/screenshots/camera-preview/de/main.png)
+![Kamerarad und Zoomregler neben der Positionsliste · Kameravorschau](../images/screenshots/1.1.5/de/main.png)
 
 ## Inhaltsverzeichnis
 
@@ -58,7 +58,7 @@ Wählen Sie unter **Einstellungen → Positionen** die Option **Dauerhaftes Pres
 
 Der Dialog warnt, wenn das Tastenkürzel schon vergeben ist oder Windows es nicht registrieren kann. Wählen Sie eine andere Kombination. Zum Entfernen wählen Sie **Kein Tastenkürzel** und speichern.
 
-![Positionsdialog mit ausgewählten Tasten Strg, Umschalt und 1](../images/screenshots/1.1.4/de/preset-editor.png)
+![Positionsdialog mit ausgewählten Tasten Strg, Umschalt und 1](../images/screenshots/1.1.5/de/preset-editor.png)
 
 ## 2. Bildausschnitt feinjustieren
 
@@ -66,7 +66,7 @@ Der Dialog warnt, wenn das Tastenkürzel schon vergeben ist oder Windows es nich
 
 Nutze die inneren Pfeile für normale Bewegungen und die äußeren für größere Schritte. Die schrägen Pfeile bewegen die Kamera gleichzeitig seitlich und nach oben oder unten. Halte einen Pfeil gedrückt, um weiterzufahren. Lass ihn zum Anhalten los.
 
-![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/camera-preview/de/main.png)
+![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/1.1.5/de/main.png)
 
 ### Kamerataste in der Mitte des Kamerarads
 
@@ -96,7 +96,7 @@ Aktivieren Sie **Kamera mit Pfeiltasten und Mausrad steuern** unter **Einstellun
 
 Mit den Pfeiltasten schwenken und neigen Sie in normalen Schritten. Halten Sie Umschalt für schnelle oder Strg für feine Schritte. Zoomen Sie mit dem Mausrad über der Kamerasteuerung. Lassen Sie zum Anhalten die Pfeiltaste los oder drücken Sie Esc.
 
-![Die Kamerasteuerung mit Pfeiltasten und Mausrad ist deaktiviert](../images/screenshots/1.1.4/de/settings.png)
+![Die Kamerasteuerung mit Pfeiltasten und Mausrad ist deaktiviert](../images/screenshots/1.1.5/de/settings.png)
 
 ## 3. Temporäre Position speichern
 
@@ -122,6 +122,6 @@ Siehe [Einrichtung](SETUP.md) für Kamerarichtung, feste Positionen, Bildeinstel
 
 Wenn ein unerwarteter Fehler einen Vorgang stoppt, schließe den Dialog und versuche es erneut. Wenn der Dialog das Ende der App ankündigt, starte sie neu.
 
-![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.4/de/error-dialog.png)
+![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.5/de/error-dialog.png)
 
 **Protokolldatei anzeigen** markiert das Diagnoseprotokoll im Datei-Explorer, sofern es vorhanden ist. **Auf GitHub melden** bietet an, eine Support-ZIP zu speichern, und öffnet dann die Fehlervorlage auf GitHub. Die ZIP-Datei kann ein Bildschirmfoto des Dialogs, Protokolle, Profil- und Fenstereinstellungen sowie einen Systembericht enthalten. Prüfe die Datei und hänge sie selbst an den Entwurf an.

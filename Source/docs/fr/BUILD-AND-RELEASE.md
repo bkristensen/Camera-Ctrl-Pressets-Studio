@@ -1,6 +1,6 @@
 # Construire et publier Camera Control Studio
 
-*Rédigé pour Camera Control Studio 1.1.4.*
+*Rédigé pour Camera Control Studio 1.1.5.*
 
 Exécutez les commandes à partir du répertoire contenant `Camera-Control-Pressets-Studio.sln`. Utilisez Windows et PowerShell pour le programme d'installation et les tests Windows.
 

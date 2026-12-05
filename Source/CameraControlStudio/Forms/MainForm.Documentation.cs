@@ -149,8 +149,34 @@ namespace CameraControlStudio
             CaptureDialog(new TextEntryForm(UiText.T("New profile", "Ny profil"), exampleProfile), "text-entry");
             CaptureDialog(new LoggingDialog(), "log-settings");
             CaptureDialog(new ErrorDialog(), "error-dialog");
+            using (var previewExample = new CameraPreviewForm())
+                CaptureDocumentationPreview(previewExample);
             using (var viewer = new GuideViewer())
                 await viewer.CaptureDocumentationAsync(this, documentationDirectory);
+        }
+
+        void CaptureDocumentationPreview(CameraPreviewForm previewExample)
+        {
+            var picture = (PictureBox)previewExample.Controls.Find("picture", true)[0];
+            var message = previewExample.Controls.Find("message", true)[0];
+            var colours = new[] { Brushes.WhiteSmoke, Brushes.Gold, Brushes.Cyan, Brushes.Green,
+                Brushes.Magenta, Brushes.Red, Brushes.RoyalBlue };
+            const int barWidth = 72;
+            using (var sample = new Bitmap(colours.Length * barWidth, 288))
+            {
+                using (var graphics = Graphics.FromImage(sample))
+                {
+                    for (int i = 0; i < colours.Length; i++)
+                        graphics.FillRectangle(colours[i], i * barWidth, 0, barWidth, sample.Height);
+                }
+                picture.Image = sample;
+                message.Visible = false;
+                previewExample.Text += " · Logitech BRIO";
+                previewExample.Show(this);
+                using (var bitmap = CaptureForm(previewExample))
+                    bitmap.Save(Path.Combine(documentationDirectory, "camera-preview.png"), ImageFormat.Png);
+                picture.Image = null;
+            }
         }
 
         void CaptureDialog(Form dialog, string name)

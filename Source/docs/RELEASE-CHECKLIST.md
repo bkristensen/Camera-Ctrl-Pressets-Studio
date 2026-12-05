@@ -1,6 +1,6 @@
 # Release checklist
 
-*Written for Camera Control Studio 1.1.2.*
+*Written for Camera Control Studio 1.1.5.*
 
 Use the [build and release guide](en/BUILD-AND-RELEASE.md) for commands and output paths.
 

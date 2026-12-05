@@ -1,6 +1,6 @@
 # Oversett Camera Control Studio
 
-*Skrevet for Camera Control Studio 1.1.4.*
+*Skrevet for Camera Control Studio 1.1.5.*
 
 ## Rediger et språk
 

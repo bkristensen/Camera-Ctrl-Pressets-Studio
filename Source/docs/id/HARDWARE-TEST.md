@@ -1,5 +1,7 @@
 # Uji kamera Anda
 
+*Ditulis untuk Camera Control Studio 1.1.5.*
+
 Periksa apakah kamera Anda berfungsi di Camera Control Studio. Mulai dari pratinjau kamera di aplikasi.
 
 ## Buka pratinjau kamera

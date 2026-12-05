@@ -4,7 +4,7 @@
 
 **[Positionen ohne Besprechung einrichten](#kameravorschau)**
 
-*Geschrieben für Camera Control Studio 1.1.4.*
+*Geschrieben für Camera Control Studio 1.1.5.*
 
 [Fehlerbehebung](TROUBLESHOOTING.md)
 
@@ -56,11 +56,11 @@ Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microso
 
 Wählen Sie Ihr Profil unten im Hauptfenster. Schließen Sie die Kamera an und wählen Sie sie mit der mittleren Kamerataste. In der Standardeinstellung doppelklicken Sie auf die mittlere Taste. Falls die App nach einer laufenden Übertragung fragt, schalten Sie diese Abfrage für den Test in den Einstellungen aus.
 
-![Fenster zur Kameraauswahl mit einer Liste der angeschlossenen Kameras](../images/screenshots/1.1.4/de/camera-source.png)
+![Fenster zur Kameraauswahl mit einer Liste der angeschlossenen Kameras](../images/screenshots/1.1.5/de/camera-source.png)
 
 Klicken Sie unten auf das Zahnrad, um die Einstellungen zu öffnen. Die Einstellungen öffnen sich in einem eigenen Fenster. Sie können das Hauptfenster weiter nutzen.
 
-![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/camera-preview/de/main-settings.png)
+![Hauptfenster neben dem separaten Einstellungsfenster](../images/screenshots/1.1.5/de/main-settings.png)
 
 Die Abschnitte folgen der Reihenfolge im Einstellungsfenster. Ist eine Taste grau, fehlt oft eine Auswahl. Unter Video bestimmt der Kameratreiber, welche Regler erscheinen. Prüfen Sie das Ergebnis in Ihrer Aufnahme-App.
 
@@ -113,7 +113,7 @@ Wählen Sie zuerst eine Position für Bearbeiten, Ersetzen, Löschen oder Versch
 
 Sie können die Werte vor dem Verbinden ändern. Der Treiber bestimmt die Schrittgröße, die verfügbaren Achsen und ihre Grenzen.
 
-![Schwenken](../images/screenshots/1.1.4/de/settings.png)
+![Schwenken](../images/screenshots/1.1.5/de/settings.png)
 
 ### Zoomschritte einstellen
 
@@ -129,7 +129,7 @@ Sie können die Werte vor dem Verbinden ändern. Der Treiber bestimmt die Schrit
 
 Die Verknüpfungen öffnen Camera Control Studio und gelten für alle Profile. Bestätigen Sie das Anheften in Windows. Falls Windows die App nicht direkt anheften kann, folgen Sie den Schritten unten.
 
-![Anwendung → Verknüpfungen · Desktopverknüpfung erstellen · An Taskleiste anheften · An Startmenü anheften](../images/screenshots/1.1.4/de/application.png)
+![Anwendung → Verknüpfungen · Desktopverknüpfung erstellen · An Taskleiste anheften · An Startmenü anheften](../images/screenshots/1.1.5/de/application.png)
 
 - **Desktopverknüpfung erstellen**
 - **An Taskleiste anheften**. Klicken Sie mit der rechten Maustaste auf das App-Symbol in der Taskleiste und wählen Sie An Taskleiste anheften.
@@ -182,7 +182,7 @@ Bei einer Brio mit 65° und kleinstem Zoom kann ein Druck auf Zoom − zu 78° w
 
 ### Kontakt
 
-![Kontakt](../images/screenshots/1.1.4/de/issues.png)
+![Kontakt](../images/screenshots/1.1.5/de/issues.png)
 
 - **Fehler melden**. Öffnen Sie die Fehlervorlage auf GitHub. Bei einer neueren Version bietet die App zuerst den Download an. Wenn Sie fortfahren, bietet sie vor dem Entwurf eine Support-ZIP an.
 - **Neue Funktion vorschlagen**. Öffnen Sie die Vorlage für Funktionswünsche. Prüfen Sie eine neuere Version zuerst, falls sie die Funktion schon enthält.
@@ -212,6 +212,6 @@ Schließen Sie die App und kopieren Sie `%LOCALAPPDATA%\CamPressets` für eine S
 
 Wenn ein unerwarteter Fehler einen Vorgang stoppt, schließe den Dialog und versuche es erneut. Wenn der Dialog das Ende der App ankündigt, starte sie neu.
 
-![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.4/de/error-dialog.png)
+![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.5/de/error-dialog.png)
 
 **Protokolldatei anzeigen** markiert das Diagnoseprotokoll im Datei-Explorer, sofern es vorhanden ist. **Auf GitHub melden** bietet an, eine Support-ZIP zu speichern, und öffnet dann die Fehlervorlage auf GitHub. Die ZIP-Datei kann ein Bildschirmfoto des Dialogs, Protokolle, Profil- und Fenstereinstellungen sowie einen Systembericht enthalten. Prüfe die Datei und hänge sie selbst an den Entwurf an.

@@ -1,6 +1,6 @@
 # Solicitar um novo recurso
 
-*Guia escrito para Camera Control Studio 1.1.4.*
+*Guia escrito para Camera Control Studio 1.1.5.*
 
 1. Clique na engrenagem na parte inferior para abrir as configurações. Selecione **Contato e sobre → Contato → Solicitar um novo recurso**.
 2. Se houver uma versão mais recente, escolha **Sim** para abrir a página de download. Instale-a e verifique se ela já inclui o recurso. Escolha **Não** para continuar no rascunho do GitHub.
@@ -8,7 +8,7 @@
 
 O visualizador de guias oferece os mesmos botões do GitHub.
 
-![Aba de contato com os botões do GitHub e do ZIP de suporte](../images/screenshots/1.1.4/pt/issues.png)
+![Aba de contato com os botões do GitHub e do ZIP de suporte](../images/screenshots/1.1.5/pt/issues.png)
 
 ## Anexe um exemplo
 

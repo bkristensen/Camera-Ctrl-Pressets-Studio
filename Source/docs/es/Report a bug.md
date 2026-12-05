@@ -1,6 +1,6 @@
 # Informar de un problema
 
-*Escrita para Camera Control Studio 1.1.4.*
+*Escrita para Camera Control Studio 1.1.5.*
 
 1. Haz clic en el engranaje de la parte inferior para abrir la configuración. Elige **Contacto y acerca de → Contacto → Informar de un problema**.
 2. Si hay una versión más reciente, elige **Sí** para abrir la página de descarga. Instálala y comprueba si puedes reproducir el fallo. Elige **No** para continuar al borrador de GitHub.
@@ -8,7 +8,7 @@
 
 Los mismos botones de GitHub están disponibles en el visor de guías.
 
-![Pestaña de contacto con los botones de GitHub y del ZIP de soporte](../images/screenshots/1.1.4/es/issues.png)
+![Pestaña de contacto con los botones de GitHub y del ZIP de soporte](../images/screenshots/1.1.5/es/issues.png)
 
 ## Añadir detalles y adjuntar el ZIP
 

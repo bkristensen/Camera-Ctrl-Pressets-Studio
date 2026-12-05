@@ -1,3 +1,29 @@
+# 1.1.5
+
+## English
+
+- Open a live preview with the eye button. Set up and check camera positions without starting a meeting. The app asks before opening the camera and explains when another app may be blocking it.
+- The guide viewer opens with **Test your hardware**. It covers the live picture, pan, tilt, zoom, presets and a separate check in your meeting or streaming app.
+- Hover over the connected camera name to see the model. The hardware guide explains how to report successes and problems, and how to attach a support ZIP.
+- Updated Setup, Daily use and the illustrated Quick Guide. Refreshed screenshots in all 15 languages, including the camera preview window.
+- Prepared Store release notes that include the shortcut and tooltip changes from 1.1.4.
+
+## Dansk
+
+- Klik på øjet for at åbne kameravisningen. Indstil og kontrollér positioner uden at starte et møde. Appen spørger først og forklarer, hvis et andet program muligvis blokerer kameraet.
+- Guideviseren åbner med **Test dit kamera**. Guiden forklarer, hvordan du tester billedet, panorering, vipning, zoom og positioner samt din møde- eller streamingapp.
+- Hold musen over kameranavnet for at se modellen. Hardwareguiden forklarer, hvordan du melder tilbage om det, der virker, og vedhæfter en support-ZIP ved fejl.
+- Opdateret Opsætning, Daglig brug og den illustrerede hurtigguide. Nye skærmbilleder på alle 15 sprog, også af kameravinduet.
+- Store-noterne dækker også genveje og værktøjstip fra 1.1.4.
+
+## Deutsch
+
+- Öffnen Sie das Livebild über die Augenschaltfläche. Richten Sie Positionen ein und prüfen Sie sie ohne Besprechung. Die App fragt vor dem Öffnen nach und weist auf mögliche Konflikte mit anderen Apps hin.
+- Die Anleitungen öffnen mit **Hardware testen**. Der Test umfasst das Livebild, Schwenken, Neigen, Zoom und Positionen. Sie können auch Ihre Besprechungs- oder Streaming-App prüfen.
+- Das Kameramodell erscheint, wenn Sie den Mauszeiger über den Kameranamen halten. Die Anleitung erklärt, wie Sie Ergebnisse melden und bei Problemen ein Support-ZIP anhängen.
+- Einrichtung, tägliche Nutzung und Kurzanleitung wurden überarbeitet. Neue Screenshots in allen 15 Sprachen zeigen auch die Kameravorschau.
+- Die Store-Versionshinweise enthalten auch die Tastenkürzel und Tooltips aus 1.1.4.
+
 # 1.1.4
 
 ## English

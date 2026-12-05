@@ -2,7 +2,7 @@
 
 [Testa din kamera](HARDWARE-TEST.md)
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 Välj en guide nedan. Klicka på **?** i appen för att öppna guiderna. Du kan byta språk i guidefönstret.
 

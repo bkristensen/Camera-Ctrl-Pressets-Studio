@@ -1,6 +1,6 @@
 # Redigera gränssnittet och översättningarna
 
-*Skriven för Camera Control Studio 1.1.4.*
+*Skriven för Camera Control Studio 1.1.5.*
 
 ## Öppna rätt fil
 

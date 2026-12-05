@@ -1,6 +1,6 @@
 # नई सुविधा का अनुरोध करें
 
-*यह गाइड Camera Control Studio 1.1.4 के लिए लिखी गई है।*
+*यह गाइड Camera Control Studio 1.1.5 के लिए लिखी गई है।*
 
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
@@ -10,7 +10,7 @@
 
 गाइड व्यूअर में भी वही GitHub बटन हैं।
 
-![GitHub और सहायता ZIP के बटन वाला संपर्क टैब](../images/screenshots/1.1.4/hi/issues.png)
+![GitHub और सहायता ZIP के बटन वाला संपर्क टैब](../images/screenshots/1.1.5/hi/issues.png)
 
 ## एक उदाहरण संलग्न करें
 

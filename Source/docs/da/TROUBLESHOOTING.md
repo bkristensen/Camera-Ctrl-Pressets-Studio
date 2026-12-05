@@ -1,6 +1,6 @@
 # Fejlfinding
 
-*Skrevet til Camera Control Studio 1.1.4.*
+*Skrevet til Camera Control Studio 1.1.5.*
 
 Appen kalder et gemt udsnit en position. Synsfelt er, hvor meget af scenen kameraet kan se.
 
@@ -42,7 +42,13 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control og Camera Control 
 
 ## 2. Forbindelse og kompatibilitet
 
-### Kameravisning
+#### Zoom ændrer sig, men vender ikke tilbage til den gemte værdi
+
+Test zoom ind og ud i kameravisningen. Luk visningen, og gentag testen i dit videoprogram. Et testet integreret kamera vendte ikke tilbage til det rapporterede zoomminimum, med eller uden kameravisningen. Kontrollér billedet, og indberet kameramodel og Windows-version, hvis du ser det samme.
+
+[Test dit kamera](HARDWARE-TEST.md)
+
+## Kameravisning
 
 Kameravisningen kunne ikke vise billedet. Et møde- eller streamingprogram bruger muligvis allerede kameraet.
 
@@ -68,7 +74,7 @@ Kameralisten er tom, det gemte kamera mangler, eller styringen virker ikke efter
 2. Kontrollér kameraadgangen i Windows. Test billedet i appen Kamera, og luk den bagefter.
 3. Brug en kameraknap til at oprette forbindelsen igen efter dvale. Åbn kildelisten med midterknappen, og vælg kameraet igen, hvis det gemte kamera mangler. Som standard skal du dobbeltklikke på midterknappen for at åbne kameralisten.
 
-![Kamerahjulet med knappen til valg af kamera i midten](../images/screenshots/camera-preview/da/main.png)
+![Kamerahjulet med knappen til valg af kamera i midten](../images/screenshots/1.1.5/da/main.png)
 
 **Kontrol**\
 Tjek, at det rigtige kamera står nederst, og at en understøttet knap ændrer det levende billede.

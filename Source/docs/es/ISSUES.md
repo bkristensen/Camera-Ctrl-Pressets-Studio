@@ -1,6 +1,6 @@
 # Informar o seguir un problema
 
-*Escrita para Camera Control Studio 1.1.4.*
+*Escrita para Camera Control Studio 1.1.5.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
 

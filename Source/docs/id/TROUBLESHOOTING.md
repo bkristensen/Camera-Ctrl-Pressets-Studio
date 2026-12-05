@@ -1,6 +1,6 @@
 # Pemecahan masalah
 
-*Ditulis untuk Camera Control Studio 1.1.4.*
+*Ditulis untuk Camera Control Studio 1.1.5.*
 
 Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.
 
@@ -42,7 +42,13 @@ Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control, dan Camera Contro
 
 ## 2. Koneksi dan kompatibilitas
 
-### Pratinjau kamera
+#### Zoom tidak kembali ke nilai tersimpan
+
+Coba zoom di pratinjau. Tutup pratinjau lalu ulangi di aplikasi video. Satu kamera bawaan yang diuji gagal kembali ke zoom minimum yang dilaporkan, dengan atau tanpa pratinjau. Periksa gambar dan laporkan model kamera serta versi Windows.
+
+[Uji kamera Anda](HARDWARE-TEST.md)
+
+## Pratinjau kamera
 
 Pratinjau gagal menampilkan video. Aplikasi rapat atau streaming mungkin sudah memakai kamera ini.
 
@@ -68,7 +74,7 @@ Kamera tidak ada dalam daftar atau berhenti merespons setelah mode tidur.
 2. Periksa izin kamera Windows. Uji pratinjau di aplikasi Kamera Windows, lalu tutup aplikasi itu.
 3. Coba satu kontrol untuk menyambungkan kembali. Jika kamera tersimpan tidak muncul, pilih kamera lewat tombol tengah. Secara bawaan, klik dua kali tombol tengah untuk membuka daftar kamera.
 
-![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/camera-preview/id/main.png)
+![Roda arah dengan tombol pemilihan kamera di tengah](../images/screenshots/1.1.5/id/main.png)
 
 **Pemeriksaan**\
 Cek nama kamera di bawah jendela dan coba satu kontrol pada gambar langsung.
