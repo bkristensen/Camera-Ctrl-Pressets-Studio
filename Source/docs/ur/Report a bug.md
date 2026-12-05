@@ -1,6 +1,6 @@
 # مسئلے کی اطلاع دیں
 
-*یہ رہنما Camera Control Studio 1.1.2 کے لیے لکھا گیا ہے۔*
+*یہ رہنما Camera Control Studio 1.1.4 کے لیے لکھا گیا ہے۔*
 
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
@@ -10,7 +10,7 @@
 
 گائیڈ ویوئر میں بھی یہی GitHub بٹن ہیں۔
 
-![GitHub اور معاونت کی ZIP کے بٹنوں والا رابطہ ٹیب](../images/screenshots/1.1.2/ur/issues.png)
+![GitHub اور معاونت کی ZIP کے بٹنوں والا رابطہ ٹیب](../images/screenshots/1.1.4/ur/issues.png)
 
 ## تفصیل لکھیں اور ZIP منسلک کریں
 

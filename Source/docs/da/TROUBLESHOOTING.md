@@ -1,6 +1,6 @@
 # Fejlfinding
 
-*Skrevet til Camera Control Studio 1.1.3.*
+*Skrevet til Camera Control Studio 1.1.4.*
 
 Appen kalder et gemt udsnit en position. Synsfelt er, hvor meget af scenen kameraet kan se.
 

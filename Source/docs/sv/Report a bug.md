@@ -1,6 +1,6 @@
 # Rapportera ett fel
 
-*Skriven för Camera Control Studio 1.1.2.*
+*Skriven för Camera Control Studio 1.1.4.*
 
 1. Öppna inställningarna med kugghjulet längst ned. Välj **Kontakt och om → Kontakt**. Välj **Rapportera ett problem**.
 2. Välj **Ja** om appen hittar en ny version och du vill öppna hämtningen. Prova versionen. Välj **Nej** för att gå vidare till utkastet.
@@ -8,7 +8,7 @@
 
 Samma knappar finns i guidevisaren.
 
-![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.2/sv/issues.png)
+![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.4/sv/issues.png)
 
 ## Lägg till detaljer och bilagor
 

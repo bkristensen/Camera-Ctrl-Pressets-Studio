@@ -1,6 +1,6 @@
 # Pemecahan masalah
 
-*Ditulis untuk Camera Control Studio 1.1.3.*
+*Ditulis untuk Camera Control Studio 1.1.4.*
 
 Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.
 

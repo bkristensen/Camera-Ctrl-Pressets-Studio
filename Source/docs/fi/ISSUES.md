@@ -1,6 +1,6 @@
 # Virheet ja ehdotukset
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 [Ilmoita virheestä](Report%20a%20bug.md)
 

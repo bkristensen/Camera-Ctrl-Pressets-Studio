@@ -1,6 +1,6 @@
 # Compilación y lanzamiento de Camera Control Studio
 
-*Escrita para Camera Control Studio 1.1.2.*
+*Escrita para Camera Control Studio 1.1.4.*
 
 Ejecute los comandos desde el directorio que contiene `Camera-Control-Pressets-Studio.sln`. Utilice Windows y PowerShell para el instalador y las pruebas de Windows.
 

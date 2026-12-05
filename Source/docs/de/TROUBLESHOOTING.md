@@ -1,6 +1,6 @@
 # Fehlerbehebung
 
-*Geschrieben für Camera Control Studio 1.1.3.*
+*Geschrieben für Camera Control Studio 1.1.4.*
 
 Eine Position ist ein gespeicherter Bildausschnitt. Das Sichtfeld gibt an, wie viel von der Szene die Kamera zeigt.
 

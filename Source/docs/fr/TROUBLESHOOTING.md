@@ -1,6 +1,6 @@
 # Dépannage
 
-*Rédigé pour Camera Control Studio 1.1.3.*
+*Rédigé pour Camera Control Studio 1.1.4.*
 
 Un préréglage est un cadrage enregistré. Le champ de vision indique quelle part de la scène apparaît à l’image.
 

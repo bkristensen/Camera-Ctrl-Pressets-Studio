@@ -1,6 +1,6 @@
 # 故障排查
 
-*本指南适用于 Camera Control Studio 1.1.3。*
+*本指南适用于 Camera Control Studio 1.1.4。*
 
 预设是已保存的取景画面。视野指摄像头能拍到多大范围。
 

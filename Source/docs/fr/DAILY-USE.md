@@ -4,7 +4,7 @@
 
 ![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet.](../images/quick-guide/fr.png)
 
-*Rédigé pour Camera Control Studio 1.1.3.*
+*Rédigé pour Camera Control Studio 1.1.4.*
 
 ![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/app-zoom-banner.png)
 
@@ -56,11 +56,11 @@ Dans **Paramètres → Préréglages**, choisissez **Ajouter un préréglage per
 
 L’éditeur vous avertit si le raccourci est déjà attribué ou si Windows ne peut pas l’enregistrer. Choisissez une autre combinaison. Pour le retirer, sélectionnez **Aucun raccourci**, puis enregistrez.
 
-![Éditeur de position avec Ctrl, Maj et la touche 1 sélectionnés](../images/screenshots/shortcuts/fr/preset-editor.png)
+![Éditeur de position avec Ctrl, Maj et la touche 1 sélectionnés](../images/screenshots/1.1.4/fr/preset-editor.png)
 
 ## 2. Affiner le cadrage
 
-### Poêle
+### Panoramique
 
 Utilisez les flèches intérieures pour les déplacements normaux et les flèches extérieures pour les mouvements plus amples. Les flèches diagonales déplacent la caméra sur le côté et vers le haut ou le bas en même temps. Maintenez la flèche pour continuer. Relâchez-la pour arrêter.
 
@@ -94,7 +94,7 @@ Activez **Piloter la caméra avec les flèches et la molette** dans **Paramètre
 
 Utilisez les flèches pour orienter ou incliner la caméra par pas normaux. Maintenez Maj pour les pas rapides ou Ctrl pour les petits pas. Faites défiler sur les commandes de la caméra pour zoomer. Relâchez la touche ou appuyez sur Échap pour arrêter.
 
-![Option de contrôle avec les flèches et la molette désactivée](../images/screenshots/shortcuts/fr/motion-input.png)
+![Option de contrôle avec les flèches et la molette désactivée](../images/screenshots/1.1.4/fr/settings.png)
 
 ## 3. Enregistrez un préréglage temporaire
 
@@ -120,6 +120,6 @@ Voir [Setup](SETUP.md) pour la direction de la caméra, les préréglages perman
 
 Si une erreur inattendue bloque une action, fermez la boîte de dialogue et réessayez. Si elle annonce la fermeture de l’application, relancez-la.
 
-![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.2/fr/error-dialog.png)
+![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.4/fr/error-dialog.png)
 
 **Afficher le journal** sélectionne le journal de diagnostic dans l’Explorateur de fichiers s’il est disponible. **Signaler sur GitHub** propose d’enregistrer un ZIP de support, puis ouvre le modèle de rapport de bogue sur GitHub. Le ZIP peut contenir une capture de la boîte de dialogue, les journaux, les réglages du profil et de la fenêtre et un rapport système. Vérifiez le ZIP, puis joignez-le au brouillon.

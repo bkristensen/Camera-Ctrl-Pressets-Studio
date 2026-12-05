@@ -2,7 +2,7 @@
 
 # Sæt programmet op
 
-*Skrevet til Camera Control Studio 1.1.3.*
+*Skrevet til Camera Control Studio 1.1.4.*
 
 [Fejlfinding](TROUBLESHOOTING.md)
 
@@ -54,7 +54,7 @@ Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
-![Vinduet til valg af kamera med en liste over tilsluttede kameraer](../images/screenshots/1.1.2/da/camera-source.png)
+![Vinduet til valg af kamera med en liste over tilsluttede kameraer](../images/screenshots/1.1.4/da/camera-source.png)
 
 Klik på tandhjulet nederst for at åbne Indstillinger. Indstillinger åbner i et separat vindue. Du kan stadig bruge hovedvinduet.
 
@@ -106,7 +106,7 @@ Vælg en position for at bruge Redigér, Erstat, Slet og de relevante pile. Tilf
 
 Du kan ændre bevægelsesvalg før kameraet tilsluttes. Driveren bestemmer trinnenes størrelse, hvilke retninger kameraet kan flytte sig i, og hvor det stopper.
 
-![Panorering](../images/screenshots/1.1.2/da/settings.png)
+![Panorering](../images/screenshots/1.1.4/da/settings.png)
 
 ### Indstil zoomtrin
 
@@ -122,7 +122,7 @@ Du kan ændre bevægelsesvalg før kameraet tilsluttes. Driveren bestemmer trinn
 
 Genvejene åbner Camera Control Studio og gælder for alle profiler. Bekræft fastgørelse i Windows. Brug trinnene nedenfor, hvis Windows ikke kan fastgøre fra programmet.
 
-![Program → Genveje · Opret genvej på skrivebordet · Fastgør til proceslinjen · Fastgør til Startmenuen](../images/screenshots/1.1.2/da/application.png)
+![Program → Genveje · Opret genvej på skrivebordet · Fastgør til proceslinjen · Fastgør til Startmenuen](../images/screenshots/1.1.4/da/application.png)
 
 - **Opret genvej på skrivebordet**
 - **Fastgør til proceslinjen**. Højreklik på programmets ikon på proceslinjen, og vælg Fastgør til proceslinjen.
@@ -175,7 +175,7 @@ På en Brio ved 65° og mindste zoom kan et tryk på Zoom ud skifte til 78°. Tr
 
 ### Kontakt
 
-![Kontakt](../images/screenshots/1.1.2/da/issues.png)
+![Kontakt](../images/screenshots/1.1.4/da/issues.png)
 
 - **Rapportér en fejl**. Åbn GitHubs fejlskabelon. Hvis der findes en nyere version, tilbyder appen at åbne den først. Hvis du fortsætter, tilbyder appen en supportpakke, før kladden åbnes.
 - **Foreslå en ny funktion**. Åbn GitHubs skabelon til funktionsforslag. Hvis der findes en nyere version, så afprøv den først. Funktionen kan allerede være tilføjet.
@@ -205,6 +205,6 @@ Luk appen, og kopiér `%LOCALAPPDATA%\CamPressets` for at tage en sikkerhedskopi
 
 Luk dialogen, og prøv igen, hvis en uventet fejl stopper en handling. Hvis dialogen siger, at programmet lukker, skal du åbne det igen.
 
-![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.2/da/error-dialog.png)
+![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.4/da/error-dialog.png)
 
 **Vis logfil** markerer diagnoseloggen i Stifinder, når den er tilgængelig. **Rapportér på GitHub** tilbyder at gemme en support-ZIP og åbner derefter fejlskabelonen på GitHub. ZIP-filen kan indeholde et skærmbillede af dialogen, logfiler, profil- og vinduesindstillinger samt en systemrapport. Gennemgå filen, og vedhæft den selv til kladden.

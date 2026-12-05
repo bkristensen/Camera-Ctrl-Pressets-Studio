@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">Hurtigtasten er ikke tilgjengelig</text>
   <text key="Use arrow keys and mouse wheel for camera control">Styr kameraet med piltaster og musehjul</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Bruk piltastene i hovedvinduet til å panorere. Hold Shift for raske trinn. Rull over kamerakontrollene for å zoome.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Bruk piltastene til å panorere når hovedvinduet har fokus. Hold Shift inne for å flytte raskere.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Bruk musehjulet over kamerakontrollene til å zoome når hovedvinduet har fokus.</text>
   <text key="Camera preview">Kameraforhåndsvisning</text>
   <text key="Opening camera…">Åpner kameraet …</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet. Lukk forhåndsvisningen før du bruker kameraet i en annen app. Vil du åpne forhåndsvisningen?</text>

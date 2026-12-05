@@ -74,6 +74,9 @@ try {
     $ns = New-Object System.Xml.XmlNamespaceManager($manifest.NameTable)
     $ns.AddNamespace('uap','http://schemas.microsoft.com/appx/manifest/uap/windows10')
     $manifest.SelectSingleNode('//uap:VisualElements',$ns).SetAttribute('DisplayName',$DisplayName)
+    [xml]$template = Get-Content -LiteralPath (Join-Path $root "packaging/msix/AppxManifest.xml") -Raw -Encoding UTF8
+    $resources = $manifest.ImportNode($template.Package.Resources, $true)
+    [void]$manifest.Package.ReplaceChild($resources, $manifest.Package.Resources)
     $manifest.Save((Join-Path $stage 'AppxManifest.xml'))
     Add-Type -AssemblyName System.Drawing
     $icon = [System.Drawing.Icon]::new((Join-Path $root 'CameraControlStudio/Assets/CameraControlStudio.ico'),256,256)

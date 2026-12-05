@@ -4,7 +4,7 @@
 
 ![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。](../images/quick-guide/zh.png)
 
-*本指南适用于 Camera Control Studio 1.1.3。*
+*本指南适用于 Camera Control Studio 1.1.4。*
 
 *为Camera Control Studio 1.1.1.*编写
 
@@ -58,7 +58,7 @@
 
 如果快捷键已分配或 Windows 无法注册，编辑窗口会提醒你。请选择其他组合键。要移除快捷键，请选择 **无快捷键** 并保存。
 
-![预设编辑窗口中选中了 Ctrl、Shift 和数字键 1](../images/screenshots/shortcuts/zh/preset-editor.png)
+![预设编辑窗口中选中了 Ctrl、Shift 和数字键 1](../images/screenshots/1.1.4/zh/preset-editor.png)
 
 ## 2. 微调框架
 
@@ -96,7 +96,7 @@
 
 用方向键以普通步长转动或倾斜摄像头。按住 Shift 加快移动，按住 Ctrl 做精细调整。将指针移到摄像头控件上并滚动滚轮来调节变焦。松开方向键或按 Esc 可停止移动。
 
-![方向键和鼠标滚轮的摄像头控制选项处于关闭状态](../images/screenshots/shortcuts/zh/motion-input.png)
+![方向键和鼠标滚轮的摄像头控制选项处于关闭状态](../images/screenshots/1.1.4/zh/settings.png)
 
 ## 3. 保存临时预设
 
@@ -122,6 +122,6 @@
 
 如果意外错误中断了操作，请关闭对话框并重试。如果对话框提示应用将关闭，请重新打开应用。
 
-![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.2/zh/error-dialog.png)
+![错误对话框中用于报告问题、查找日志和关闭的按钮](../images/screenshots/1.1.4/zh/error-dialog.png)
 
 如果有诊断日志，点击 **显示日志文件** 会在文件资源管理器中选中它。点击 **在 GitHub 上报告** 后，应用会询问是否保存支持 ZIP，然后打开 GitHub 的错误报告模板。ZIP 可能包含对话框截图、日志、配置文件和窗口设置，以及系统报告。请先检查 ZIP，再自行将它附加到草稿。

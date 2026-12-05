@@ -4,7 +4,7 @@
 
 ![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa.](../images/quick-guide/es.png)
 
-*Escrita para Camera Control Studio 1.1.3.*
+*Escrita para Camera Control Studio 1.1.4.*
 
 ![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/app-zoom-banner.png)
 
@@ -56,7 +56,7 @@ En **Configuración → Preajustes**, elige **Añadir preajuste permanente** o *
 
 El editor avisa si el atajo ya está asignado o si Windows no puede registrarlo. Elige otra combinación. Para quitarlo, selecciona **Sin atajo** y guarda.
 
-![Editor de posiciones con Ctrl, Mayús y la tecla 1 seleccionados](../images/screenshots/shortcuts/es/preset-editor.png)
+![Editor de posiciones con Ctrl, Mayús y la tecla 1 seleccionados](../images/screenshots/1.1.4/es/preset-editor.png)
 
 ## 2. Afina el encuadre
 
@@ -94,7 +94,7 @@ Activa **Controlar la cámara con las flechas y la rueda del ratón** en **Confi
 
 Usa las flechas para girar o inclinar la cámara en pasos normales. Mantén Mayús para pasos rápidos o Ctrl para pasos pequeños. Gira la rueda sobre los controles de cámara para ajustar el zoom. Suelta la flecha o pulsa Esc para parar.
 
-![Opción de control con flechas y rueda del ratón desactivada](../images/screenshots/shortcuts/es/motion-input.png)
+![Opción de control con flechas y rueda del ratón desactivada](../images/screenshots/1.1.4/es/settings.png)
 
 ## 3. Guarde un ajuste preestablecido temporal
 
@@ -120,6 +120,6 @@ Consulte [Setup](SETUP.md) para conocer la dirección de la cámara, ajustes pre
 
 Si un error inesperado detiene una acción, cierra el cuadro y vuelve a intentarlo. Si indica que la aplicación se cerrará, ábrela de nuevo.
 
-![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.2/es/error-dialog.png)
+![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.4/es/error-dialog.png)
 
 **Mostrar registro** selecciona el registro de diagnóstico en el Explorador de archivos si está disponible. **Informar en GitHub** te ofrece guardar un ZIP de soporte y luego abre la plantilla de errores en GitHub. El ZIP puede incluir una captura del cuadro, registros, ajustes de perfil y ventana, y un informe del sistema. Revisa el ZIP y adjúntalo al borrador.

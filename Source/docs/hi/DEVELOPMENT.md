@@ -2,7 +2,7 @@
 
 # इंटरफ़ेस और अनुवाद संपादित करें
 
-*यह गाइड Camera Control Studio 1.1.2 के लिए लिखी गई है।*
+*यह गाइड Camera Control Studio 1.1.4 के लिए लिखी गई है।*
 
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 

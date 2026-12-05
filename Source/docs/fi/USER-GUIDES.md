@@ -1,6 +1,6 @@
 # Käyttöoppaat
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 Valitse opas alta. Avaa oppaat sovelluksen **?**-painikkeella. Voit vaihtaa kielen opasikkunassa.
 
@@ -12,3 +12,5 @@ Valitse opas alta. Avaa oppaat sovelluksen **?**-painikkeella. Voit vaihtaa kiel
 - [Projekti GitHubissa](GITHUB.md)
 
 [Kaikki kielet](../USER-GUIDES.md)
+
+- [Kuvakaappaukset](SCREENSHOTS.md)

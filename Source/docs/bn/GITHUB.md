@@ -1,6 +1,6 @@
 # GitHub-এ Camera Control Studio
 
-*এই নির্দেশিকা Camera Control Studio 1.1.2 সংস্করণের জন্য লেখা।*
+*এই নির্দেশিকা Camera Control Studio 1.1.4 সংস্করণের জন্য লেখা।*
 
 * Camera Control Studio 1.1.1.* এর জন্য লেখা
 

@@ -1,6 +1,6 @@
 # Relatar um problema
 
-*Guia escrito para Camera Control Studio 1.1.2.*
+*Guia escrito para Camera Control Studio 1.1.4.*
 
 1. Clique na engrenagem na parte inferior para abrir as configurações. Selecione **Contato e sobre → Contato → Relatar um problema**.
 2. Se houver uma versão mais recente, escolha **Sim** para abrir a página de download. Instale-a e verifique se o problema ainda ocorre. Escolha **Não** para continuar no rascunho do GitHub.
@@ -8,7 +8,7 @@
 
 O visualizador de guias oferece os mesmos botões do GitHub.
 
-![Aba de contato com os botões do GitHub e do ZIP de suporte](../images/screenshots/1.1.2/pt/issues.png)
+![Aba de contato com os botões do GitHub e do ZIP de suporte](../images/screenshots/1.1.4/pt/issues.png)
 
 ## Adicione detalhes e anexe o ZIP
 

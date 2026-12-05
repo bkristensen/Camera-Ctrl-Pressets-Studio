@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">Tastenkürzel nicht verfügbar</text>
   <text key="Use arrow keys and mouse wheel for camera control">Kamera mit Pfeiltasten und Mausrad steuern</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Nutzen Sie im Hauptfenster die Pfeiltasten zum Schwenken. Halten Sie Umschalt für schnelle Schritte. Zoomen Sie mit dem Mausrad über der Kamerasteuerung.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Schwenken Sie mit den Pfeiltasten, wenn das Hauptfenster den Fokus hat. Halten Sie Umschalt gedrückt, um schneller zu schwenken.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Zoomen Sie mit dem Mausrad über der Kamerasteuerung, wenn das Hauptfenster den Fokus hat.</text>
   <text key="Camera preview">Kameravorschau</text>
   <text key="Opening camera…">Kamera wird geöffnet …</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden. Schließen Sie die Vorschau, bevor Sie die Kamera in einer anderen App verwenden. Vorschau öffnen?</text>

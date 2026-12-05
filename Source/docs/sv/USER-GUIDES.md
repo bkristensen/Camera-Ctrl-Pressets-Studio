@@ -1,6 +1,6 @@
 # Användarguider
 
-*Skriven för Camera Control Studio 1.1.2.*
+*Skriven för Camera Control Studio 1.1.4.*
 
 Välj en guide nedan. Klicka på **?** i appen för att öppna guiderna. Du kan byta språk i guidefönstret.
 
@@ -12,3 +12,5 @@ Välj en guide nedan. Klicka på **?** i appen för att öppna guiderna. Du kan 
 - [Projektet på GitHub](GITHUB.md)
 
 [Alla språk](../USER-GUIDES.md)
+
+- [Skärmbilder](SCREENSHOTS.md)

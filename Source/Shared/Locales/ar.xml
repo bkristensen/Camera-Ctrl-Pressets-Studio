@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">الاختصار غير متاح</text>
   <text key="Use arrow keys and mouse wheel for camera control">تحكم بالكاميرا بمفاتيح الأسهم وعجلة الفأرة</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">حرّك الكاميرا بمفاتيح الأسهم في النافذة الرئيسية. اضغط على Shift لتحريكها بسرعة أكبر. مرّر عجلة الفأرة فوق عناصر التحكم لتغيير التقريب.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">استخدم مفاتيح الأسهم لتحريك الكاميرا عندما تكون النافذة الرئيسية نشطة. اضغط مطولًا على Shift لتحريكها بسرعة أكبر.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">حرّك عجلة الماوس فوق عناصر التحكم بالكاميرا للتقريب أو الإبعاد عندما تكون النافذة الرئيسية نشطة.</text>
   <text key="Camera preview">معاينة الكاميرا</text>
   <text key="Opening camera…">جارٍ فتح الكاميرا…</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">قد تؤثر المعاينة على تطبيقات الاجتماعات أو البث التي تستخدم هذه الكاميرا. أغلق المعاينة قبل استخدام الكاميرا في تطبيق آخر. هل تريد فتح المعاينة؟</text>

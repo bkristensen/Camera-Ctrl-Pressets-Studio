@@ -1,6 +1,6 @@
 # Vianmääritys
 
-*Kirjoitettu Camera Control Studion versiolle 1.1.2.*
+*Kirjoitettu Camera Control Studion versiolle 1.1.4.*
 
 Esiasetus tallentaa rajauksen. Kuvakulma määrää, kuinka paljon kamera näyttää.
 
@@ -38,7 +38,7 @@ Windows esti kameran käytön. Tarkista työpöytäsovellusten kameran käyttöo
 
 Tarkista kameran nimi alareunasta ja varmista, että säädin muuttaa oikeaa kuvaa. Tämä koskee sisäisiä ja USB-kameroita. Samanaikainen käyttö riippuu ohjaimesta. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
 
-![Kameralähteiden luettelo](../images/screenshots/1.1.2/fi/camera-source.png)
+![Kameralähteiden luettelo](../images/screenshots/1.1.4/fi/camera-source.png)
 
 ## Säätimiä puuttuu tai sovellukset toimivat eri tavoin
 

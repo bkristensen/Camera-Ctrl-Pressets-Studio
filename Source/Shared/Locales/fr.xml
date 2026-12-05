@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">Raccourci indisponible</text>
   <text key="Use arrow keys and mouse wheel for camera control">Piloter la caméra avec les flèches et la molette</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">Utilisez les flèches dans la fenêtre principale pour orienter la caméra. Maintenez Maj pour des mouvements rapides. Faites défiler sur les commandes de la caméra pour zoomer.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Utilisez les flèches pour orienter la caméra lorsque la fenêtre principale est active. Maintenez Maj pour aller plus vite.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Utilisez la molette sur les commandes de la caméra pour zoomer lorsque la fenêtre principale est active.</text>
   <text key="Camera preview">Aperçu de la caméra</text>
   <text key="Opening camera…">Ouverture de la caméra…</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra. Fermez l’aperçu avant d’utiliser la caméra dans une autre application. Ouvrir l’aperçu ?</text>

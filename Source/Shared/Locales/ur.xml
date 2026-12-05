@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">شارٹ کٹ دستیاب نہیں</text>
   <text key="Use arrow keys and mouse wheel for camera control">تیر کے بٹن اور ماؤس وہیل سے کیمرا چلائیں</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">مرکزی ونڈو میں کیمرا حرکت دینے کے لیے تیر کے بٹن استعمال کریں۔ تیز حرکت کے لیے Shift دبائے رکھیں۔ زوم بدلنے کے لیے کیمرا کنٹرولز پر ماؤس وہیل گھمائیں۔</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">مرکزی ونڈو فعال ہو تو کیمرا گھمانے کے لیے تیر والے بٹن استعمال کریں۔ تیزی سے گھمانے کے لیے Shift دبا کر رکھیں۔</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">مرکزی ونڈو فعال ہو تو زوم کرنے کے لیے کیمرا کنٹرولز پر ماؤس کا پہیہ گھمائیں۔</text>
   <text key="Camera preview">کیمرے کا پیش منظر</text>
   <text key="Opening camera…">کیمرہ کھل رہا ہے…</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">پیش منظر اس کیمرے کو استعمال کرنے والی میٹنگ یا اسٹریمنگ ایپس میں خلل ڈال سکتا ہے۔ کسی دوسری ایپ میں کیمرہ استعمال کرنے سے پہلے پیش منظر بند کریں۔ کیا پیش منظر کھولیں؟</text>

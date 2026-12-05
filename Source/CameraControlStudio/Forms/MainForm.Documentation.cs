@@ -39,6 +39,7 @@ namespace CameraControlStudio
                 IconId = example.Icon,
                 Name = UiText.Translate("Preset example: " + example.Name, example.Name)
             }).ToList();
+            config.Cameras[config.CameraId][1].Shortcut = (int)(Keys.Control | Keys.Shift | Keys.D1);
             LoadMovementSettings();
             LoadFramingSettings();
             UpdateFieldOfViewOptions(new[] { 90, 78, 65 });
@@ -144,6 +145,7 @@ namespace CameraControlStudio
             CaptureDialog(new CameraSourceForm(sources, sources[0].Id), "camera-source");
             CaptureDialog(new ProfilePickerForm(new[] { ProfileStore.Standard, exampleProfile }, ProfileStore.Standard, true), "profile-picker");
             CaptureDialog(new PresetEditorForm(config.Cameras[config.CameraId][1], null), "preset-editor");
+            CaptureDialog(new PresetEditorForm { Text = UiText.Translate("Add permanent preset", "Add permanent preset") }, "preset-add");
             CaptureDialog(new TextEntryForm(UiText.T("New profile", "Ny profil"), exampleProfile), "text-entry");
             CaptureDialog(new LoggingDialog(), "log-settings");
             CaptureDialog(new ErrorDialog(), "error-dialog");

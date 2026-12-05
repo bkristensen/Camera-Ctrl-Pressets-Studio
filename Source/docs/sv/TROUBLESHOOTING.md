@@ -1,6 +1,6 @@
 # Felsökning
 
-*Skriven för Camera Control Studio 1.1.3.*
+*Skriven för Camera Control Studio 1.1.4.*
 
 En förinställning sparar ett utsnitt. Synfält är den del av scenen som kameran visar.
 
@@ -17,6 +17,16 @@ En förinställning sparar ett utsnitt. Synfält är den del av scenen som kamer
 Fallet gällde Windows, Zoom Workplace, Logitech BRIO, Logitech BRIO Control och Camera Control Studio 0.7.0-beta.8. Versionerna av Zoom, drivrutinen och den fasta programvaran finns inte dokumenterade. [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080877) · [GitHub #5](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues/5)
 
 ## Kameran saknas eller är otillgänglig
+
+**Symtom.** Listan är tom, en tidigare kamera saknas eller reglagen är frånkopplade efter vila. Kontrollera USB, behörighet, andra appar och eventuell väntan på strömningsbekräftelse.
+
+1. Kontrollera USB-kabeln. Starta strömmen före **Ja** om appen väntar på bekräftelse.
+2. Kontrollera kamerabehörigheten i Windows. Testa förhandsvisningen i Kamera-appen och stäng den.
+3. Använd ett reglage för att återansluta efter vila. Öppna källistan från mittknappen med dubbelklick som standard och välj kameran igen om den saknas.
+
+Kontrollera kamerans namn längst ned och att ett reglage ändrar rätt bild. Gäller inbyggda kameror och USB-kameror. Samtidig åtkomst beror på drivrutinen. [Microsoft Support](https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows)
+
+![Listan över kamerakällor](../images/screenshots/1.1.4/sv/camera-source.png)
 
 ### Kameraförhandsvisning
 

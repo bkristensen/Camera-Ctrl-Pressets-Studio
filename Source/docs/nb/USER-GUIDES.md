@@ -1,6 +1,6 @@
 # Brukerveiledninger
 
-*Skrevet for Camera Control Studio 1.1.2.*
+*Skrevet for Camera Control Studio 1.1.4.*
 
 Velg en veiledning nedenfor. I appen åpner du veiledningene med **?**. Du kan velge et annet språk i veiledningsvinduet.
 
@@ -12,3 +12,5 @@ Velg en veiledning nedenfor. I appen åpner du veiledningene med **?**. Du kan v
 - [Prosjektet på GitHub](GITHUB.md)
 
 [Alle språk](../USER-GUIDES.md)
+
+- [Skjermbilder](SCREENSHOTS.md)

@@ -2,7 +2,7 @@
 
 # Configurar la aplicación
 
-*Escrita para Camera Control Studio 1.1.3.*
+*Escrita para Camera Control Studio 1.1.4.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
 
@@ -54,7 +54,7 @@ Si el visor de la guía necesita WebView2, descargue el tiempo de ejecución de 
 
 Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
 
-![Ventana para elegir una cámara de la lista de dispositivos conectados](../images/screenshots/1.1.2/es/camera-source.png)
+![Ventana para elegir una cámara de la lista de dispositivos conectados](../images/screenshots/1.1.4/es/camera-source.png)
 
 Haz clic en el engranaje de la parte inferior para abrir la configuración. La configuración se abre en otra ventana. Puedes seguir usando la ventana principal.
 
@@ -120,7 +120,7 @@ Puedes ajustar estos valores antes de conectar. El controlador determina el tama
 
 Los accesos directos abren Camera Control Studio y se aplican a todos los perfiles. Confirma la solicitud en Windows. Si Windows no puede anclar desde la aplicación, sigue los pasos de abajo.
 
-![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/1.1.2/es/application.png)
+![Aplicación → Accesos directos · Crear acceso directo en el escritorio · Anclar a la barra de tareas · Anclar al menú Inicio](../images/screenshots/1.1.4/es/application.png)
 
 - **Crear acceso directo en el escritorio**
 - **Anclar a la barra de tareas**. Haz clic con el botón derecho en el icono de la aplicación en la barra de tareas y elige Anclar a la barra de tareas.
@@ -173,7 +173,7 @@ Por ejemplo, con una Brio a 65° y en el zoom mínimo, pulsar − puede cambiar 
 
 ### Contacto
 
-![Contacto](../images/screenshots/1.1.2/es/issues.png)
+![Contacto](../images/screenshots/1.1.4/es/issues.png)
 
 - **Informar de un problema**. Abre la plantilla de errores en GitHub. Si hay una versión nueva, la aplicación ofrece abrirla primero. Si sigues, ofrece guardar un ZIP antes de abrir el borrador.
 - **Solicitar una función nueva**. Abre la plantilla de sugerencias. Si hay una versión nueva, pruébala primero. Puede que ya incluya la función.
@@ -203,6 +203,6 @@ Cierra la aplicación y copia `%LOCALAPPDATA%\CamPressets` para hacer una copia 
 
 Si un error inesperado detiene una acción, cierra el cuadro y vuelve a intentarlo. Si indica que la aplicación se cerrará, ábrela de nuevo.
 
-![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.2/es/error-dialog.png)
+![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.4/es/error-dialog.png)
 
 **Mostrar registro** selecciona el registro de diagnóstico en el Explorador de archivos si está disponible. **Informar en GitHub** te ofrece guardar un ZIP de soporte y luego abre la plantilla de errores en GitHub. El ZIP puede incluir una captura del cuadro, registros, ajustes de perfil y ventana, y un informe del sistema. Revisa el ZIP y adjúntalo al borrador.

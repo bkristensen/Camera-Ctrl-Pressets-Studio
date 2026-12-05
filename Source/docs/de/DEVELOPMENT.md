@@ -2,7 +2,7 @@
 
 # Oberfläche und Übersetzungen bearbeiten
 
-*Geschrieben für Camera Control Studio 1.1.2.*
+*Geschrieben für Camera Control Studio 1.1.4.*
 
 ## Richtige Datei öffnen
 

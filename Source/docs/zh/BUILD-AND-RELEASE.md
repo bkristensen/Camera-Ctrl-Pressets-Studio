@@ -1,6 +1,6 @@
 # 构建并发布Camera Control Studio
 
-*本指南适用于 Camera Control Studio 1.1.2。*
+*本指南适用于 Camera Control Studio 1.1.4。*
 
 *为Camera Control Studio 1.1.1.*编写
 

@@ -8,7 +8,7 @@ Use Zoom Workplace or your usual video app to see, share or record the picture. 
 
 **[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Guides in 15 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
 
-![Camera Control Studio main window with the camera arrows and zoom slider on the left and saved views on the right](Source/docs/images/screenshots/1.1.2/en/main.png)
+![Camera Control Studio main window with the camera arrows and zoom slider on the left and saved views on the right](Source/docs/images/screenshots/1.1.4/en/main.png)
 
 ## Contents
 

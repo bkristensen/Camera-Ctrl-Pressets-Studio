@@ -287,6 +287,8 @@
   <text key="Shortcut unavailable">Shortcut unavailable</text>
   <text key="Use arrow keys and mouse wheel for camera control">Use arrow keys and mouse wheel for camera control</text>
   <text key="In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.">In the main window, use arrows to pan, Shift to move faster and the mouse wheel over the camera controls to zoom.</text>
+  <text key="Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.">Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.</text>
+  <text key="Scroll over the camera controls to zoom while the main window has focus.">Scroll over the camera controls to zoom while the main window has focus.</text>
   <text key="Camera preview">Camera preview</text>
   <text key="Opening camera…">Opening camera…</text>
   <text key="Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?">Opening the preview can interfere with meeting or streaming apps that use this camera. Close the preview before using the camera in another app. Open the preview?</text>

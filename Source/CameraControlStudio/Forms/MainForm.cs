@@ -283,11 +283,22 @@ namespace CameraControlStudio {
             wheel.SourceHoverChanged += overSource => UpdateWheelToolTip(overSource);
             SetMainToolTip(fullFrame, UiText.T("Restore full frame", "Gendan fuldt billede"),
                 UiText.T("Use the widest view and minimum zoom.", "Brug det bredeste synsfelt og mindste zoom."));
-            SetMainToolTip(zoomSlider, UiText.T("Zoom", "Zoom"),
-                UiText.T("Drag to adjust zoom.", "Træk for at justere zoom."));
+            UpdateZoomToolTips();
+        }
+        void UpdateZoomToolTips() {
+            string shortcut = settings.localMotionShortcuts.Checked
+                ? UiText.Translate("Scroll over the camera controls to zoom while the main window has focus.", "Scroll over the camera controls to zoom while the main window has focus.")
+                : null;
+            string drag = UiText.T("Drag to adjust zoom.", "Træk for at justere zoom.");
+            SetMainToolTip(zoomSlider, UiText.T("Zoom", "Zoom"), shortcut == null ? drag : drag + "\n" + shortcut);
+            SetMainToolTip(normalIn, UiText.Translate("Preset icon: Zoom in", "Zoom in"), shortcut);
+            SetMainToolTip(normalOut, UiText.Translate("Preset icon: Zoom out", "Zoom out"), shortcut);
         }
         void UpdateWheelToolTip(bool? overSource = null) {
             var wheelDescription = UiText.T("Inner ring for normal moves. Outer ring for fast moves.", "Inderste ring flytter normalt. Yderste ring flytter hurtigt.");
+            if (settings.localMotionShortcuts.Checked)
+                wheelDescription += "\n" + UiText.Translate("Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.",
+                    "Use the arrow keys to pan while the main window has focus. Hold Shift to move faster.");
             var sourceDescription = wheel.DoubleClickForCameraSource
                 ? UiText.T("Double-click to choose a camera.", "Dobbeltklik for at vælge kamera.")
                 : UiText.T("Click to choose a camera.", "Klik for at vælge kamera.");
@@ -296,7 +307,7 @@ namespace CameraControlStudio {
             if (overSource.HasValue)
                 mainToolTips.SetToolTip(wheel, overSource.Value ? sourceDescription : wheelDescription);
             else
-                SetMainToolTip(wheel, wheel.AccessibleName, wheelDescription + " " + sourceDescription);
+                SetMainToolTip(wheel, wheel.AccessibleName, wheelDescription + "\n" + sourceDescription);
         }
         void SetMainToolTip(Control control, string label, string detail = null) {
             control.AccessibleName = label;
@@ -304,10 +315,7 @@ namespace CameraControlStudio {
             mainToolTips.SetToolTip(control, detail == null ? label : label + "\n" + detail);
         }
         void WireZoom(Button button, int direction) {
-            var title = direction > 0
-                ? UiText.Translate("Preset icon: Zoom in", "Zoom in")
-                : UiText.Translate("Preset icon: Zoom out", "Zoom out");
-            SetMainToolTip(button, title);
+
             button.MouseDown += (o, e) => {
                 if (e.Button == MouseButtons.Left)
                     Run(() => StartZoomHeld(direction));

@@ -15,6 +15,8 @@ namespace CameraControlStudio {
             settings.localMotionShortcuts.CheckedChanged += (sender, args) =>
             {
                 ResetLocalMotionInput();
+                UpdateWheelToolTip();
+                UpdateZoomToolTips();
                 MarkDirty();
             };
             WireContact();

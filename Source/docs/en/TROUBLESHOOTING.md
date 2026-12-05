@@ -1,6 +1,6 @@
 # Troubleshooting
 
-*Written for Camera Control Studio 1.1.3.*
+*Written for Camera Control Studio 1.1.4.*
 
 A saved view is called a preset. Field of view means how much of the scene the camera can see.
 
