@@ -29,6 +29,12 @@ Open your meeting or video app and choose your camera. Open Camera Control Studi
 - [5. Report issues](#5-report-issues)
 - [Error dialog](#error-dialog)
 
+## Share screen 2 in Zoom
+
+Join a meeting in Zoom Workplace for Windows and set Zoom to English. Choose **Zoom ▾ → Share screen 2 with sound and video optimization** in Camera Control Studio. To end the share, choose **Stop Zoom sharing**.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## General
 
 Click **?** for help. Hover over a button to see its name and action. A direction locks at the last limit the camera can reach. [How the camera changes its viewing angle](SETUP.md#set-the-field-of-view)

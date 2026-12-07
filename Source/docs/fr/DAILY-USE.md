@@ -29,6 +29,12 @@ Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control 
 - [5. Signaler les problèmes](#5-signaler-les-problèmes)
 - [Boîte de dialogue d’erreur](#boîte-de-dialogue-derreur)
 
+## Partager l’écran 2 dans Zoom
+
+Rejoignez une réunion dans Zoom Workplace pour Windows et réglez Zoom sur l’anglais. Dans Camera Control Studio, choisissez **Zoom ▾ → Partager l’écran 2 avec le son et l’optimisation vidéo**. Pour terminer, choisissez **Arrêter le partage Zoom**.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Général
 
 Cliquez sur **?** pour obtenir de l'aide. Passez la souris sur un bouton pour voir son nom et son action. Une direction se verrouille à la dernière limite que la caméra peut atteindre. [Comment fonctionne le FOV automatique](SETUP.md#d%C3%A9finir-le-champ-de-vision)

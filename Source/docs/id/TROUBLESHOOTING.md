@@ -164,3 +164,9 @@ Profil dan posisi Camera Control Studio. Pilihan sudut bergantung pada kamera da
 Masih perlu bantuan? Periksa log sebelum membagikannya. Sertakan model, versi, langkah, dan hasil.
 
 [Laporkan masalah](../en/ISSUES.md) · [Panduan pengguna](USER-GUIDES.md)
+
+## Berbagi di Zoom tidak mulai atau tidak berhenti
+
+Buka **Share** di Zoom. Pastikan peserta boleh berbagi dan **Screen 2**, **Share sound**, serta **Optimize for video sharing** tersedia. Jika perlu, pilih **Stop Share** di Zoom.
+
+[Bagikan layar 2 di Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

@@ -164,3 +164,9 @@ Profils et positions de Camera Control Studio. Les angles dépendent de la camé
 Besoin d’aide ? Relisez les journaux avant de les partager. Indiquez le modèle, les versions et les résultats de vos essais.
 
 [Signaler un problème](../en/ISSUES.md) · [Guides utilisateur](USER-GUIDES.md)
+
+## Le partage Zoom ne démarre pas ou ne s’arrête pas
+
+Ouvrez **Share** dans Zoom. Vérifiez que le partage est autorisé et que **Screen 2**, **Share sound** et **Optimize for video sharing** sont disponibles. Si nécessaire, choisissez **Stop Share** dans Zoom.
+
+[Partager l’écran 2 dans Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

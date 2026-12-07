@@ -164,3 +164,9 @@ Camera Control Studio की प्रोफ़ाइल और स्थित�
 मदद चाहिए? लॉग साझा करने से पहले देखें। मॉडल, संस्करण, जाँच के कदम और नतीजे लिखें।
 
 [समस्या की रिपोर्ट करें](../en/ISSUES.md) · [उपयोगकर्ता मार्गदर्शिकाएँ](USER-GUIDES.md)
+
+## Zoom शेयरिंग शुरू या बंद नहीं होती
+
+Zoom में **Share** खोलें। जाँचें कि शेयरिंग की अनुमति है और **Screen 2**, **Share sound** और **Optimize for video sharing** उपलब्ध हैं। ज़रूरत पड़ने पर Zoom में **Stop Share** चुनें।
+
+[Zoom में स्क्रीन 2 शेयर करें](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

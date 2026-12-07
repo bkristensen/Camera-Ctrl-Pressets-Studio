@@ -18,6 +18,12 @@ Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öp
 
 [Kameran saknas eller är otillgänglig](TROUBLESHOOTING.md#kameraf%C3%B6rhandsvisning) · [Testa din kamera](HARDWARE-TEST.md)
 
+## Dela skärm 2 i Zoom
+
+Anslut till ett möte i Zoom Workplace för Windows och välj engelska som språk i Zoom. Välj **Zoom ▾ → Dela skärm 2 med ljud och videooptimering** i Camera Control Studio. Välj **Sluta dela i Zoom** för att avsluta.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Använd en förinställning
 
 Klicka på ▶, dubbelklicka på namnet eller markera raden och tryck på Enter.

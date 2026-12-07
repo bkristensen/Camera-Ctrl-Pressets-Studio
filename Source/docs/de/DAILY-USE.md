@@ -29,6 +29,12 @@ Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild u
 - [5. Probleme melden](#5-probleme-melden)
 - [Fehlerdialog](#fehlerdialog)
 
+## Bildschirm 2 in Zoom freigeben
+
+Treten Sie einem Meeting in Zoom Workplace für Windows bei und stellen Sie Zoom auf Englisch. Wählen Sie in Camera Control Studio **Zoom ▾ → Bildschirm 2 mit Ton und Videooptimierung freigeben**. Wählen Sie zum Beenden **Zoom-Freigabe beenden**.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Allgemeines
 
 Klicken Sie auf **?**, um die Hilfe zu öffnen. Zeigen Sie auf eine Taste, um ihre Funktion zu sehen. Eine Richtung stoppt an der äußersten Grenze der Kamera. [So funktioniert der automatische Sichtfeldwechsel](SETUP.md#sichtfeld-einstellen)

@@ -164,3 +164,9 @@ Profile und gespeicherte Positionen in Camera Control Studio. Auswählbare Winke
 Brauchen Sie noch Hilfe? Prüfen Sie Protokolle vor dem Teilen. Nennen Sie Kameramodell, App-Versionen, Schritte und Ergebnisse.
 
 [Problem melden](../en/ISSUES.md) · [Benutzerhandbücher](USER-GUIDES.md)
+
+## Zoom-Freigabe startet oder endet nicht
+
+Öffnen Sie **Share** in Zoom und prüfen Sie, ob die Freigabe erlaubt ist und **Screen 2**, **Share sound** und **Optimize for video sharing** verfügbar sind. Beenden Sie die Freigabe bei Bedarf mit **Stop Share** in Zoom.
+
+[Bildschirm 2 in Zoom freigeben](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

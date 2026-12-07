@@ -18,6 +18,12 @@ Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kameraku
 
 [Kamera puuttuu tai ei ole käytettävissä](TROUBLESHOOTING.md#kameran-esikatselu) · [Testaa kamerasi](HARDWARE-TEST.md)
 
+## Jaa näyttö 2 Zoomissa
+
+Liity kokoukseen Windowsin Zoom Workplace -sovelluksessa ja valitse Zoomin kieleksi englanti. Valitse Camera Control Studiossa **Zoom ▾ → Jaa näyttö 2 äänen ja videon optimoinnin kanssa**. Lopeta valitsemalla **Lopeta jako Zoomissa**.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Käytä esiasetusta
 
 Napsauta ▶, kaksoisnapsauta nimeä tai valitse rivi ja paina Enter.

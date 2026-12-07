@@ -29,6 +29,12 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 - [5. Fejl eller mangler](#5-fejl-eller-mangler)
 - [Fejldialog](#fejldialog)
 
+## Del skærm 2 i Zoom
+
+Deltag i et møde i Zoom Workplace til Windows, og vælg engelsk som sprog i Zoom. Vælg **Zoom ▾ → Del skærm 2 med lyd og videooptimering** i Camera Control Studio. Vælg **Stop deling i Zoom** for at afslutte delingen.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Generelt
 Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den gør. En retning stopper ved den sidste grænse, kameraet kan nå. [Sådan virker automatisk synsfelt](SETUP.md#indstil-synsfeltet)
 

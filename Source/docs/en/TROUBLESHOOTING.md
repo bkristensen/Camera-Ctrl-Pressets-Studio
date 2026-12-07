@@ -164,3 +164,9 @@ Camera Control Studio profiles and presets. Selectable viewing angles depend on 
 Still need help? Review the logs before sharing them. Include the camera model, app versions, the steps you tried, and the result.
 
 [Report a problem](ISSUES.md) · [User guides](../USER-GUIDES.md)
+
+## Zoom sharing does not start or stop
+
+Open **Share** in your Zoom meeting and try again. Check that sharing is allowed and that **Screen 2**, **Share sound** and **Optimize for video sharing** are available. To stop the share directly in Zoom, use **Stop Share**. Check that sharing has ended.
+
+[Share screen 2 in Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

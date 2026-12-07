@@ -88,3 +88,9 @@ Förinställningar tillhör en kamera i en profil. Äldre utsnitt utan sparad vi
 Jämför bilden med det förväntade utsnittet. Välj om förinställningen när synfältet har återställts. [Installation](SETUP.md) · [Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K)
 
 Granska loggar innan du delar dem. Bifoga kameramodell, versioner, steg och resultat. [Rapportera ett fel](Report%20a%20bug.md) · [Alla guider](../USER-GUIDES.md)
+
+## Zoom-delningen startar eller stoppar inte
+
+Öppna **Share** i Zoom och kontrollera att delning är tillåten och att **Screen 2**, **Share sound** och **Optimize for video sharing** är tillgängliga. Använd **Stop Share** i Zoom vid behov.
+
+[Dela skärm 2 i Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

@@ -148,7 +148,7 @@
   <text key="Drag to adjust zoom.">Træk for at justere zoom.</text>
   <text key="User guides">Brugervejledninger</text>
   <text key="Daily use">Daglig brug</text>
-  <text key="Setup guide">Opsætningsvejledning</text>
+  <text key="Setup guide">Opsætning</text>
   <text key="Development guide">Udviklervejledning</text>
   <text key="Build and release guide">Bygge- og udgivelsesvejledning</text>
   <text key="GitHub releases">Udgivelser på GitHub</text>
@@ -272,8 +272,8 @@
   <text key="Try it first to see whether the feature is already included.">Prøv den først for at se, om funktionen allerede er tilføjet.</text>
   <text key="Try it first to see whether the issue is fixed.">Prøv den først for at se, om fejlen er rettet.</text>
   <text key="Open the latest release?">Åbn den seneste udgivelse?</text>
-  <text key="Report a bug">Rapportér en fejl</text>
-  <text key="Request a feature">Foreslå en ny funktion</text>
+  <text key="Report a bug">Rapportere fejl / mangler</text>
+  <text key="Request a feature">Foreslå ny funktion</text>
   <text key="Settings for Camera Control Studio">Indstillinger for Camera Control Studio</text>
   <text key="I hope Camera Control Studio can help as many people as possible. If you think it could help others, you’re welcome to rate it in Microsoft Store.">Jeg håber, at Camera Control Studio kan hjælpe så mange som muligt. Hvis du tror, at andre også kan få glæde af det, er du velkommen til at give appen en vurdering i Microsoft Store.</text>
   <text key="Rate the app in Microsoft Store">Vurder appen i Microsoft Store</text>
@@ -296,4 +296,13 @@
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Kameravisningen kunne ikke vise billedet. Et møde- eller streamingprogram bruger muligvis allerede kameraet. Slå kameraet fra i det andet program, eller luk programmet, og prøv igen.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows gav ikke adgang til kameraet. Kontrollér kameraadgangen for skrivebordsprogrammer i Windows-indstillinger, og prøv igen.</text>
   <text key="Test your hardware">Test dit kamera</text>
+  <text key="Zoom sharing">Zoom-deling</text>
+  <text key="Share screen 2 with sound and video optimization">Del skærm 2 med lyd og videooptimering</text>
+  <text key="Stop Zoom sharing">Stop deling i Zoom</text>
+  <text key="Stop the current share in Zoom first.">Stop først den aktive deling i Zoom.</text>
+  <text key="Open Share in your Zoom meeting and try again.">Åbn Del i dit Zoom-møde, og prøv igen.</text>
+  <text key="Zoom could not select screen 2.">Zoom kunne ikke vælge skærm 2.</text>
+  <text key="Zoom could not confirm screen 2, sound and video optimization.">Zoom kunne ikke bekræfte skærm 2, lyd og videooptimering.</text>
+  <text key="Zoom's Stop Share button is unavailable. Use it in Zoom to stop sharing.">Stopknappen i Zoom er ikke tilgængelig fra appen. Stop delingen direkte i Zoom.</text>
+  <text key="Zoom could not complete the sharing command. Check the meeting in Zoom.">Zoom kunne ikke gennemføre kommandoen. Tjek mødet i Zoom.</text>
 </translations>

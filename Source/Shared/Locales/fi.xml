@@ -296,4 +296,13 @@
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Esikatselu ei voinut näyttää videota. Kokous- tai suoratoistosovellus saattaa jo käyttää kameraa. Sulje toinen sovellus tai kytke kamera siinä pois päältä ja yritä uudelleen.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows esti kameran käytön. Tarkista työpöytäsovellusten kameran käyttöoikeus Windowsin asetuksista ja yritä uudelleen.</text>
   <text key="Test your hardware">Testaa kamerasi</text>
+  <text key="Zoom sharing">Zoom-jako</text>
+  <text key="Share screen 2 with sound and video optimization">Jaa näyttö 2 äänen ja videon optimoinnin kanssa</text>
+  <text key="Stop Zoom sharing">Lopeta jako Zoomissa</text>
+  <text key="Stop the current share in Zoom first.">Lopeta ensin käynnissä oleva jako Zoomissa.</text>
+  <text key="Open Share in your Zoom meeting and try again.">Avaa jako Zoom-kokouksessa ja yritä uudelleen.</text>
+  <text key="Zoom could not select screen 2.">Zoom ei voinut valita näyttöä 2.</text>
+  <text key="Zoom could not confirm screen 2, sound and video optimization.">Zoom ei voinut vahvistaa näyttöä 2, ääntä ja videon optimointia.</text>
+  <text key="Zoom's Stop Share button is unavailable. Use it in Zoom to stop sharing.">Lopetuspainike ei ole käytettävissä sovelluksessa. Lopeta jako suoraan Zoomissa.</text>
+  <text key="Zoom could not complete the sharing command. Check the meeting in Zoom.">Zoom ei voinut suorittaa komentoa. Tarkista kokous Zoomissa.</text>
 </translations>

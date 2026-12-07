@@ -29,6 +29,12 @@ Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profi
 - [5. Laporkan masalah](#5-laporkan-masalah)
 - [Dialog kesalahan](#dialog-kesalahan)
 
+## Bagikan layar 2 di Zoom
+
+Bergabunglah ke rapat di Zoom Workplace untuk Windows dan atur bahasa Zoom ke bahasa Inggris. Pilih **Zoom ▾ → Bagikan layar 2 dengan suara dan pengoptimalan video** di Camera Control Studio. Untuk mengakhiri, pilih **Berhenti berbagi di Zoom**.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Umum
 
 Klik **?** untuk bantuan. Arahkan kursor ke tombol untuk melihat nama dan tindakannya. Arah terkunci pada batas terakhir yang dapat dijangkau kamera. [Cara kerja FOV otomatis](SETUP.md#atur-bidang-pandang)

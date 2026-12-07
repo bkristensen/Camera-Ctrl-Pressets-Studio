@@ -53,6 +53,10 @@ namespace CameraControlStudio {
             this.profileButton = new CameraControlStudio.BlueButton();
             this.previewButton = new CameraControlStudio.BlueButton();
             this.previewDevicesTimer = new System.Windows.Forms.Timer(this.components);
+            this.zoomSharingButton = new CameraControlStudio.BlueButton();
+            this.zoomSharingMenu = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.zoomStartSharing = new System.Windows.Forms.ToolStripMenuItem();
+            this.zoomStopSharing = new System.Windows.Forms.ToolStripMenuItem();
             this.helpButton = new CameraControlStudio.BlueButton();
             this.settingsButton = new CameraControlStudio.BlueButton();
             this.root.SuspendLayout();
@@ -69,6 +73,7 @@ namespace CameraControlStudio {
             ((System.ComponentModel.ISupportInitialize)(this.presetGrid)).BeginInit();
             this.footer.SuspendLayout();
             this.footerLabels.SuspendLayout();
+            this.zoomSharingMenu.SuspendLayout();
             this.SuspendLayout();
             //
             //
@@ -338,8 +343,9 @@ namespace CameraControlStudio {
             this.footer.Controls.Add(this.footerLabels, 0, 0);
             this.footer.Controls.Add(this.profileButton, 1, 0);
             this.footer.Controls.Add(this.previewButton, 2, 0);
-            this.footer.Controls.Add(this.helpButton, 3, 0);
-            this.footer.Controls.Add(this.settingsButton, 4, 0);
+            this.footer.Controls.Add(this.zoomSharingButton, 3, 0);
+            this.footer.Controls.Add(this.helpButton, 4, 0);
+            this.footer.Controls.Add(this.settingsButton, 5, 0);
             this.footer.Name = "footer";
             //
             // footerLabels
@@ -401,6 +407,31 @@ namespace CameraControlStudio {
             //
             this.previewDevicesTimer.Interval = 3000;
             //
+            // zoomSharingButton
+            //
+            this.zoomSharingButton.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.zoomSharingButton.Margin = new System.Windows.Forms.Padding(3, 10, 3, 10);
+            this.zoomSharingButton.Name = "zoomSharingButton";
+            this.zoomSharingButton.Primary = false;
+            this.zoomSharingButton.TabIndex = 3;
+            this.zoomSharingButton.Text = "Zoom ▾";
+            //
+            // zoomSharingMenu
+            //
+            this.zoomSharingMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+                this.zoomStartSharing, this.zoomStopSharing });
+            this.zoomSharingMenu.Name = "zoomSharingMenu";
+            //
+            // zoomStartSharing
+            //
+            this.zoomStartSharing.Name = "zoomStartSharing";
+            this.zoomStartSharing.Text = "Share screen 2 with sound and video optimization";
+            //
+            // zoomStopSharing
+            //
+            this.zoomStopSharing.Name = "zoomStopSharing";
+            this.zoomStopSharing.Text = "Stop Zoom sharing";
+            //
             // helpButton
             //
             this.helpButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(9)))), ((int)(((byte)(52)))), ((int)(((byte)(94)))));
@@ -442,6 +473,7 @@ namespace CameraControlStudio {
             this.footer.ResumeLayout(false);
             this.footerLabels.ResumeLayout(false);
             this.footerLabels.PerformLayout();
+            this.zoomSharingMenu.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -472,6 +504,10 @@ namespace CameraControlStudio {
         private ToolTip mainToolTips;
         private BlueButton previewButton;
         private Timer previewDevicesTimer;
+        private BlueButton zoomSharingButton;
+        private ContextMenuStrip zoomSharingMenu;
+        private ToolStripMenuItem zoomStartSharing;
+        private ToolStripMenuItem zoomStopSharing;
         private Timer movement;
         private Timer held;
         private Timer saveTimer;

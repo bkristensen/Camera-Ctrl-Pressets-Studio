@@ -296,4 +296,13 @@
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">पूर्वावलोकन में वीडियो नहीं दिखा। कोई मीटिंग या स्ट्रीमिंग ऐप पहले से कैमरा इस्तेमाल कर रहा हो सकता है। वह ऐप या उसमें कैमरा बंद करें और फिर कोशिश करें।</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows ने कैमरे की अनुमति नहीं दी। Windows सेटिंग्स में डेस्कटॉप ऐप के लिए कैमरे की अनुमति जाँचें और फिर कोशिश करें।</text>
   <text key="Test your hardware">अपना कैमरा जाँचें</text>
+  <text key="Zoom sharing">Zoom में शेयरिंग</text>
+  <text key="Share screen 2 with sound and video optimization">ध्वनि और वीडियो ऑप्टिमाइज़ेशन के साथ स्क्रीन 2 शेयर करें</text>
+  <text key="Stop Zoom sharing">Zoom में शेयरिंग रोकें</text>
+  <text key="Stop the current share in Zoom first.">पहले Zoom में मौजूदा शेयरिंग रोकें।</text>
+  <text key="Open Share in your Zoom meeting and try again.">Zoom मीटिंग में शेयर विंडो खोलें और फिर कोशिश करें।</text>
+  <text key="Zoom could not select screen 2.">Zoom स्क्रीन 2 नहीं चुन सका।</text>
+  <text key="Zoom could not confirm screen 2, sound and video optimization.">Zoom स्क्रीन 2, ध्वनि और वीडियो ऑप्टिमाइज़ेशन की पुष्टि नहीं कर सका।</text>
+  <text key="Zoom's Stop Share button is unavailable. Use it in Zoom to stop sharing.">इस ऐप से रोकने वाला बटन उपलब्ध नहीं है। सीधे Zoom में शेयरिंग रोकें।</text>
+  <text key="Zoom could not complete the sharing command. Check the meeting in Zoom.">Zoom कमांड पूरी नहीं कर सका। Zoom में मीटिंग देखें।</text>
 </translations>

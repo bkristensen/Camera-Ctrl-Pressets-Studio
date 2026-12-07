@@ -78,3 +78,9 @@ Esiasetus kuuluu yhdelle kameralle ja profiilille. Vanha esiasetus ilman tallenn
 Vertaa kuvaa odotettuun rajaukseen. Valitse esiasetus uudelleen, kun kuvakulma on palautunut. [Asetukset](SETUP.md) · [Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K)
 
 Tarkista lokit ennen jakamista. Kerro kameramalli, versiot, vaiheet ja tulos. [Ilmoita virheestä](Report%20a%20bug.md) · [Kaikki oppaat](../USER-GUIDES.md)
+
+## Zoom-jako ei käynnisty tai lopu
+
+Avaa Zoomissa **Share**. Tarkista, että jako on sallittu ja **Screen 2**, **Share sound** ja **Optimize for video sharing** ovat käytettävissä. Valitse tarvittaessa Zoomissa **Stop Share**.
+
+[Jaa näyttö 2 Zoomissa](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

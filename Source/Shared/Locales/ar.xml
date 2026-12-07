@@ -296,4 +296,13 @@
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">تعذر عرض صورة الكاميرا. ربما يستخدمها تطبيق اجتماعات أو بث بالفعل. أغلق التطبيق الآخر أو أوقف الكاميرا فيه وحاول مجددًا.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">منع Windows الوصول إلى الكاميرا. تحقق من إذن الكاميرا لتطبيقات سطح المكتب في إعدادات Windows وحاول مجددًا.</text>
   <text key="Test your hardware">اختبر الكاميرا</text>
+  <text key="Zoom sharing">المشاركة في Zoom</text>
+  <text key="Share screen 2 with sound and video optimization">مشاركة الشاشة 2 مع الصوت وتحسين الفيديو</text>
+  <text key="Stop Zoom sharing">إيقاف المشاركة في Zoom</text>
+  <text key="Stop the current share in Zoom first.">أوقف المشاركة الحالية في Zoom أولًا.</text>
+  <text key="Open Share in your Zoom meeting and try again.">افتح المشاركة في اجتماع Zoom ثم حاول مجددًا.</text>
+  <text key="Zoom could not select screen 2.">تعذر على Zoom اختيار الشاشة 2.</text>
+  <text key="Zoom could not confirm screen 2, sound and video optimization.">تعذر على Zoom تأكيد الشاشة 2 والصوت وتحسين الفيديو.</text>
+  <text key="Zoom's Stop Share button is unavailable. Use it in Zoom to stop sharing.">زر الإيقاف غير متاح من التطبيق. أوقف المشاركة مباشرةً في Zoom.</text>
+  <text key="Zoom could not complete the sharing command. Check the meeting in Zoom.">تعذر على Zoom تنفيذ الأمر. تحقق من الاجتماع في Zoom.</text>
 </translations>

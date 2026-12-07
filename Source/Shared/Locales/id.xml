@@ -296,4 +296,13 @@
   <text key="The preview could not show video. A meeting or streaming app may already be using this camera. Close the other app or turn off its camera and try again.">Pratinjau gagal menampilkan video. Aplikasi rapat atau streaming mungkin sudah memakai kamera ini. Tutup aplikasi tersebut atau matikan kameranya, lalu coba lagi.</text>
   <text key="Windows denied camera access. Check camera access for desktop apps in Windows Settings and try again.">Windows menolak akses kamera. Periksa akses kamera untuk aplikasi desktop di Pengaturan Windows, lalu coba lagi.</text>
   <text key="Test your hardware">Uji kamera Anda</text>
+  <text key="Zoom sharing">Berbagi di Zoom</text>
+  <text key="Share screen 2 with sound and video optimization">Bagikan layar 2 dengan suara dan pengoptimalan video</text>
+  <text key="Stop Zoom sharing">Berhenti berbagi di Zoom</text>
+  <text key="Stop the current share in Zoom first.">Hentikan sesi berbagi yang aktif di Zoom terlebih dahulu.</text>
+  <text key="Open Share in your Zoom meeting and try again.">Buka Bagikan dalam rapat Zoom, lalu coba lagi.</text>
+  <text key="Zoom could not select screen 2.">Zoom tidak dapat memilih layar 2.</text>
+  <text key="Zoom could not confirm screen 2, sound and video optimization.">Zoom tidak dapat mengonfirmasi layar 2, suara, dan pengoptimalan video.</text>
+  <text key="Zoom's Stop Share button is unavailable. Use it in Zoom to stop sharing.">Tombol berhenti tidak tersedia dari aplikasi ini. Hentikan berbagi langsung di Zoom.</text>
+  <text key="Zoom could not complete the sharing command. Check the meeting in Zoom.">Zoom tidak dapat menjalankan perintah. Periksa rapat di Zoom.</text>
 </translations>

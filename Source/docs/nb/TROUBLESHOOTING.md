@@ -88,3 +88,9 @@ Forhåndsinnstillinger hører til ett kamera i én profil. Eldre utsnitt uten la
 Sammenlign resultatet med forventet utsnitt. Velg forhåndsinnstillingen igjen når synsfeltet er gjenopprettet. [Oppsett](SETUP.md) · [Logitech BRIO 4K](https://support.logi.com/hc/en-us/articles/31952740030999-Specification-BRIO-4K)
 
 Gå gjennom logger før du deler dem. Oppgi kameramodell, versjoner, trinn og resultat. [Meld en feil](Report%20a%20bug.md) · [Alle veiledninger](../USER-GUIDES.md)
+
+## Zoom-deling starter eller stopper ikke
+
+Åpne **Share** i Zoom og sjekk at deling er tillatt, og at **Screen 2**, **Share sound** og **Optimize for video sharing** er tilgjengelige. Bruk **Stop Share** i Zoom ved behov.
+
+[Del skjerm 2 i Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

@@ -18,6 +18,12 @@ Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et 
 
 [Kameraet mangler eller er utilgjengelig](TROUBLESHOOTING.md#kameraforh%C3%A5ndsvisning) · [Test kameraet ditt](HARDWARE-TEST.md)
 
+## Del skjerm 2 i Zoom
+
+Bli med i et møte i Zoom Workplace for Windows og velg engelsk som språk i Zoom. Velg **Zoom ▾ → Del skjerm 2 med lyd og videooptimalisering** i Camera Control Studio. Velg **Stopp deling i Zoom** for å avslutte.
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## Bruk en forhåndsinnstilling
 
 Klikk ▶ på raden, dobbeltklikk navnet eller marker raden og trykk Enter.

@@ -164,3 +164,9 @@ Profiler og gemte positioner i Camera Control Studio. Valgbare vinkler afhænger
 Har du stadig brug for hjælp? Gennemgå logfilerne, før du deler dem. Skriv kameramodel, programversioner, forsøg og resultater.
 
 [Indberet et problem](ISSUES.md) · [Brugervejledninger](USER-GUIDES.md)
+
+## Zoom-deling starter eller stopper ikke
+
+Åbn **Share** i dit Zoom-møde, og prøv igen. Tjek, at deling er tilladt, og at **Screen 2**, **Share sound** og **Optimize for video sharing** kan vælges. Brug **Stop Share** direkte i Zoom, og tjek, at delingen er afsluttet.
+
+[Del skærm 2 i Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

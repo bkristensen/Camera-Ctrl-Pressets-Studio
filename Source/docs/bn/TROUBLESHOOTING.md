@@ -164,3 +164,9 @@ Camera Control Studio-এর প্রোফাইল ও অবস্থান�
 সাহায্য দরকার? শেয়ার করার আগে লগ দেখুন। মডেল, সংস্করণ, ধাপ ও ফল লিখুন।
 
 [সমস্যা জানান](../en/ISSUES.md) · [ব্যবহার নির্দেশিকা](USER-GUIDES.md)
+
+## Zoom-এ শেয়ার শুরু বা বন্ধ হয় না
+
+Zoom-এ **Share** খুলুন। শেয়ার করার অনুমতি এবং **Screen 2**, **Share sound** ও **Optimize for video sharing** আছে কি না দেখুন। প্রয়োজনে Zoom-এ **Stop Share** বেছে নিন।
+
+[Zoom-এ স্ক্রিন ২ শেয়ার করুন](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

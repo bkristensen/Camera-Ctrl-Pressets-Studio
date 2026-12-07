@@ -31,6 +31,12 @@
 - [5. 报告问题](#5-报告问题)
 - [错误对话框](#错误对话框)
 
+## 在 Zoom 中共享屏幕 2
+
+在 Windows 版 Zoom Workplace 中加入会议，并将 Zoom 界面设置为英语。 在 Camera Control Studio 中选择 **Zoom ▾ → 共享屏幕 2，并开启声音和视频优化**。要结束共享，请选择 **停止 Zoom 共享**。
+
+[Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)
+
 ## 一般
 
 单击 **?** 寻求帮助。将鼠标悬停在按钮上可查看其名称和操作。方向锁定在相机可以到达的最后一个限制处。 [自动FOV的工作原理](SETUP.md#%E8%AE%BE%E7%BD%AE%E8%A7%86%E9%87%8E)

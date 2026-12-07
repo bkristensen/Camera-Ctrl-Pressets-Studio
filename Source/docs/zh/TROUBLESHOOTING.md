@@ -164,3 +164,9 @@ Camera Control Studio 配置和已保存位置。视角依摄像头和驱动而�
 还需要帮助？分享日志前先检查内容。请说明型号、版本、操作和结果。
 
 [报告问题](../en/ISSUES.md) · [用户指南](USER-GUIDES.md)
+
+## Zoom 共享无法开始或停止
+
+在 Zoom 中打开 **Share**。确认会议允许共享，并且 **Screen 2**、**Share sound** 和 **Optimize for video sharing** 均可用。如有需要，请在 Zoom 中选择 **Stop Share**。
+
+[在 Zoom 中共享屏幕 2](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

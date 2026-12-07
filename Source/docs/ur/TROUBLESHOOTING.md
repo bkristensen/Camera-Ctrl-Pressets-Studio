@@ -164,3 +164,9 @@ Camera Control Studio کے پروفائل اور پوزیشنیں۔ زاویے �
 مزید مدد چاہیے؟ لاگ شیئر کرنے سے پہلے دیکھیں۔ ماڈل، ورژن، آزمائے گئے قدم اور نتیجہ لکھیں۔
 
 [مسئلے کی اطلاع دیں](../en/ISSUES.md) · [صارف رہنما](USER-GUIDES.md)
+
+## Zoom شیئرنگ شروع یا بند نہیں ہوتی
+
+Zoom میں **Share** کھولیں۔ چیک کریں کہ شیئرنگ کی اجازت ہے اور **Screen 2**، **Share sound** اور **Optimize for video sharing** دستیاب ہیں۔ ضرورت ہو تو Zoom میں **Stop Share** منتخب کریں۔
+
+[Zoom میں اسکرین 2 شیئر کریں](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

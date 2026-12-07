@@ -164,3 +164,9 @@ Windows وبرنامج التشغيل والبرنامج الثابت وتطبي
 هل تحتاج إلى مساعدة؟ راجع السجلات قبل مشاركتها. اذكر الطراز والإصدارات والخطوات والنتائج.
 
 [الإبلاغ عن مشكلة](../en/ISSUES.md) · [أدلة المستخدم](USER-GUIDES.md)
+
+## مشاركة Zoom لا تبدأ أو لا تتوقف
+
+افتح **Share** في Zoom. تأكد من السماح بالمشاركة ومن توفر **Screen 2** و**Share sound** و**Optimize for video sharing**. إذا لزم الأمر، اختر **Stop Share** في Zoom.
+
+[مشاركة الشاشة 2 في Zoom](DAILY-USE.md) [Zoom Support](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060596)

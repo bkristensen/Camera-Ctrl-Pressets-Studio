@@ -49,6 +49,7 @@ namespace CameraControlStudio {
             WireEvents();
             WireFraming();
             WirePreview();
+            WireZoomSharing();
             RefreshActionButtons();
             RefreshMotionControls();
             Application.AddMessageFilter(this);
