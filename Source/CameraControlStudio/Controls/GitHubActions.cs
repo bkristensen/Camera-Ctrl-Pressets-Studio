@@ -1,4 +1,6 @@
 using System;
+using System.ComponentModel;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace CameraControlStudio {
@@ -8,12 +10,50 @@ namespace CameraControlStudio {
 
         public GitHubActions() {
             InitializeComponent();
+            if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
+                return;
             repository.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl);
             storeLink.LinkClicked += (sender, args) => ErrorDialog.OpenRelease(FindForm(), AppUpdates.StorePage);
             discussions.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl + "/discussions");
             reportIssue.Click += (sender, args) => ReportIssue?.Invoke(this, args);
             requestFeature.Click += (sender, args) => RequestFeature?.Invoke(this, args);
             savePackage.Click += (sender, args) => SavePackage?.Invoke(this, args);
+            reportIssueLink.LinkClicked += (sender, args) => ReportIssue?.Invoke(this, args);
+            requestFeatureLink.LinkClicked += (sender, args) => RequestFeature?.Invoke(this, args);
+            savePackageLink.LinkClicked += (sender, args) => SavePackage?.Invoke(this, args);
+        }
+
+        [DefaultValue(false)]
+        public bool UseTextLinks
+        {
+            get => useTextLinks;
+            set
+            {
+                useTextLinks = value;
+                actions.SuspendLayout();
+                reportIssue.Visible = requestFeature.Visible = savePackage.Visible = !value;
+                reportIssueLink.Visible = requestFeatureLink.Visible = savePackageLink.Visible = value;
+                FitReviewNote();
+                actions.ResumeLayout();
+            }
+        }
+
+        private bool useTextLinks;
+
+        protected override void OnSizeChanged(EventArgs e)
+        {
+            base.OnSizeChanged(e);
+            if (useTextLinks)
+                FitReviewNote();
+        }
+
+        private void FitReviewNote()
+        {
+            var available = useTextLinks
+                ? new Size(Math.Max(0, ClientSize.Width - reviewNote.Margin.Horizontal), 0)
+                : Size.Empty;
+            if (reviewNote.MaximumSize != available)
+                reviewNote.MaximumSize = available;
         }
 
         internal event EventHandler ReportIssue;
@@ -26,6 +66,7 @@ namespace CameraControlStudio {
 
         internal void SetBusy(bool busy) {
             reportIssue.Enabled = requestFeature.Enabled = savePackage.Enabled = !busy;
+            reportIssueLink.Enabled = requestFeatureLink.Enabled = savePackageLink.Enabled = !busy;
         }
 
         internal string ChoosePackagePath(Form owner) =>

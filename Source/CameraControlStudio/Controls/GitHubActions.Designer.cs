@@ -9,6 +9,9 @@ namespace CameraControlStudio
         private Button reportIssue;
         private Button requestFeature;
         private Button savePackage;
+        private LinkLabel reportIssueLink;
+        private LinkLabel requestFeatureLink;
+        private LinkLabel savePackageLink;
         private LinkLabel repository;
         private LinkLabel storeLink;
         private LinkLabel discussions;
@@ -30,6 +33,9 @@ namespace CameraControlStudio
             this.reportIssue = new System.Windows.Forms.Button();
             this.requestFeature = new System.Windows.Forms.Button();
             this.savePackage = new System.Windows.Forms.Button();
+            this.reportIssueLink = new System.Windows.Forms.LinkLabel();
+            this.requestFeatureLink = new System.Windows.Forms.LinkLabel();
+            this.savePackageLink = new System.Windows.Forms.LinkLabel();
             this.repository = new System.Windows.Forms.LinkLabel();
             this.storeLink = new System.Windows.Forms.LinkLabel();
             this.discussions = new System.Windows.Forms.LinkLabel();
@@ -40,19 +46,25 @@ namespace CameraControlStudio
             // 
             // actions
             // 
+            this.actions.AutoSize = true;
             this.actions.ColumnCount = 1;
             this.actions.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.actions.Controls.Add(this.reportIssue, 0, 0);
             this.actions.Controls.Add(this.requestFeature, 0, 1);
             this.actions.Controls.Add(this.savePackage, 0, 2);
-            this.actions.Controls.Add(this.repository, 0, 3);
-            this.actions.Controls.Add(this.storeLink, 0, 4);
-            this.actions.Controls.Add(this.discussions, 0, 6);
-            this.actions.Controls.Add(this.reviewNote, 0, 7);
+            this.actions.Controls.Add(this.reportIssueLink, 0, 3);
+            this.actions.Controls.Add(this.requestFeatureLink, 0, 4);
+            this.actions.Controls.Add(this.savePackageLink, 0, 5);
+            this.actions.Controls.Add(this.repository, 0, 6);
+            this.actions.Controls.Add(this.storeLink, 0, 7);
+            this.actions.Controls.Add(this.discussions, 0, 8);
+            this.actions.Controls.Add(this.reviewNote, 0, 9);
             this.actions.Dock = System.Windows.Forms.DockStyle.Fill;
             this.actions.Location = new System.Drawing.Point(0, 0);
             this.actions.Name = "actions";
-            this.actions.RowCount = 8;
+            this.actions.RowCount = 10;
+            this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
@@ -102,6 +114,45 @@ namespace CameraControlStudio
             this.savePackage.TabIndex = 2;
             this.savePackage.Text = "Save support ZIP";
             this.savePackage.UseVisualStyleBackColor = false;
+            //
+            // reportIssueLink
+            //
+            this.reportIssueLink.ActiveLinkColor = System.Drawing.Color.White;
+            this.reportIssueLink.AutoSize = true;
+            this.reportIssueLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.reportIssueLink.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.reportIssueLink.Name = "reportIssueLink";
+            this.reportIssueLink.TabIndex = 3;
+            this.reportIssueLink.TabStop = true;
+            this.reportIssueLink.Text = "Report an issue";
+            this.reportIssueLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.reportIssueLink.Visible = false;
+            //
+            // requestFeatureLink
+            //
+            this.requestFeatureLink.ActiveLinkColor = System.Drawing.Color.White;
+            this.requestFeatureLink.AutoSize = true;
+            this.requestFeatureLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.requestFeatureLink.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.requestFeatureLink.Name = "requestFeatureLink";
+            this.requestFeatureLink.TabIndex = 4;
+            this.requestFeatureLink.TabStop = true;
+            this.requestFeatureLink.Text = "Request a new feature";
+            this.requestFeatureLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.requestFeatureLink.Visible = false;
+            //
+            // savePackageLink
+            //
+            this.savePackageLink.ActiveLinkColor = System.Drawing.Color.White;
+            this.savePackageLink.AutoSize = true;
+            this.savePackageLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.savePackageLink.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.savePackageLink.Name = "savePackageLink";
+            this.savePackageLink.TabIndex = 5;
+            this.savePackageLink.TabStop = true;
+            this.savePackageLink.Text = "Save support ZIP";
+            this.savePackageLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.savePackageLink.Visible = false;
             // 
             // repository
             // 
@@ -112,7 +163,7 @@ namespace CameraControlStudio
             this.repository.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.repository.Name = "repository";
             this.repository.Size = new System.Drawing.Size(127, 20);
-            this.repository.TabIndex = 3;
+            this.repository.TabIndex = 6;
             this.repository.TabStop = true;
             this.repository.Text = "Project on GitHub";
             this.repository.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -126,7 +177,7 @@ namespace CameraControlStudio
             this.storeLink.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.storeLink.Name = "storeLink";
             this.storeLink.Size = new System.Drawing.Size(162, 20);
-            this.storeLink.TabIndex = 4;
+            this.storeLink.TabIndex = 7;
             this.storeLink.TabStop = true;
             this.storeLink.Text = "Now in Microsoft Store";
             this.storeLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -140,7 +191,7 @@ namespace CameraControlStudio
             this.discussions.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.discussions.Name = "discussions";
             this.discussions.Size = new System.Drawing.Size(182, 20);
-            this.discussions.TabIndex = 6;
+            this.discussions.TabIndex = 8;
             this.discussions.TabStop = true;
             this.discussions.Text = "Join the project discussion";
             this.discussions.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -152,7 +203,7 @@ namespace CameraControlStudio
             this.reviewNote.Margin = new System.Windows.Forms.Padding(3, 4, 3, 8);
             this.reviewNote.Name = "reviewNote";
             this.reviewNote.Size = new System.Drawing.Size(278, 40);
-            this.reviewNote.TabIndex = 7;
+            this.reviewNote.TabIndex = 9;
             this.reviewNote.Text = "Review the screenshot, settings and logs before sharing the ZIP.";
             // 
             // packageDialog

@@ -114,12 +114,12 @@ namespace CameraControlStudio
             this.sidebar.Controls.Add(this.guideLanguage);
             this.sidebar.Controls.Add(this.useOnlineGuides);
             this.sidebar.Controls.Add(this.guidesHeading);
-            this.sidebar.Controls.Add(this.hardwareTestLink);
             this.sidebar.Controls.Add(this.dailyLink);
+            this.sidebar.Controls.Add(this.hardwareTestLink);
             this.sidebar.Controls.Add(this.setupLink);
-            this.sidebar.Controls.Add(this.troubleshootingLink);
-            this.sidebar.Controls.Add(this.bugGuideLink);
             this.sidebar.Controls.Add(this.featureGuideLink);
+            this.sidebar.Controls.Add(this.bugGuideLink);
+            this.sidebar.Controls.Add(this.troubleshootingLink);
             this.sidebar.Controls.Add(this.linksHeading);
             this.sidebar.Controls.Add(this.githubActions);
             this.sidebar.Controls.Add(this.developmentHeading);
@@ -132,6 +132,7 @@ namespace CameraControlStudio
             this.sidebar.Location = new System.Drawing.Point(0, 0);
             this.sidebar.Name = "sidebar";
             this.sidebar.Padding = new System.Windows.Forms.Padding(10);
+            this.sidebar.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.sidebar.Size = new System.Drawing.Size(266, 771);
             this.sidebar.TabIndex = 0;
             this.sidebar.WrapContents = false;
@@ -139,6 +140,7 @@ namespace CameraControlStudio
             // guideLanguageLabel
             // 
             this.guideLanguageLabel.AutoSize = true;
+            this.guideLanguageLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.guideLanguageLabel.ForeColor = System.Drawing.Color.White;
             this.guideLanguageLabel.Location = new System.Drawing.Point(13, 10);
             this.guideLanguageLabel.Name = "guideLanguageLabel";
@@ -172,7 +174,7 @@ namespace CameraControlStudio
             // guidesHeading
             // 
             this.guidesHeading.AutoSize = true;
-            this.guidesHeading.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.guidesHeading.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.guidesHeading.ForeColor = System.Drawing.Color.White;
             this.guidesHeading.Location = new System.Drawing.Point(13, 106);
             this.guidesHeading.Margin = new System.Windows.Forms.Padding(3, 12, 3, 5);
@@ -185,89 +187,100 @@ namespace CameraControlStudio
             //
             this.hardwareTestLink.ActiveLinkColor = System.Drawing.Color.White;
             this.hardwareTestLink.AutoSize = true;
-            this.hardwareTestLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.hardwareTestLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.hardwareTestLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.hardwareTestLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.hardwareTestLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.hardwareTestLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.hardwareTestLink.Name = "hardwareTestLink";
-            this.hardwareTestLink.TabIndex = 2;
+            this.hardwareTestLink.TabIndex = 3;
             this.hardwareTestLink.TabStop = true;
             this.hardwareTestLink.Text = "Test your hardware";
-            this.hardwareTestLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.hardwareTestLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             //
             // dailyLink
             // 
             this.dailyLink.ActiveLinkColor = System.Drawing.Color.White;
             this.dailyLink.AutoSize = true;
-            this.dailyLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.dailyLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.dailyLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.dailyLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.dailyLink.Location = new System.Drawing.Point(13, 131);
+            this.dailyLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.dailyLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.dailyLink.Name = "dailyLink";
             this.dailyLink.Size = new System.Drawing.Size(69, 20);
-            this.dailyLink.TabIndex = 3;
+            this.dailyLink.TabIndex = 2;
             this.dailyLink.TabStop = true;
             this.dailyLink.Text = "Daily use";
-            this.dailyLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.dailyLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // setupLink
             // 
             this.setupLink.ActiveLinkColor = System.Drawing.Color.White;
             this.setupLink.AutoSize = true;
-            this.setupLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.setupLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.setupLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.setupLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.setupLink.Location = new System.Drawing.Point(13, 151);
+            this.setupLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.setupLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.setupLink.Name = "setupLink";
             this.setupLink.Size = new System.Drawing.Size(89, 20);
             this.setupLink.TabIndex = 4;
             this.setupLink.TabStop = true;
             this.setupLink.Text = "Setup guide";
-            this.setupLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.setupLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // troubleshootingLink
             // 
             this.troubleshootingLink.ActiveLinkColor = System.Drawing.Color.White;
             this.troubleshootingLink.AutoSize = true;
-            this.troubleshootingLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.troubleshootingLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.troubleshootingLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.troubleshootingLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.troubleshootingLink.Location = new System.Drawing.Point(13, 171);
+            this.troubleshootingLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.troubleshootingLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.troubleshootingLink.Name = "troubleshootingLink";
             this.troubleshootingLink.Size = new System.Drawing.Size(117, 20);
-            this.troubleshootingLink.TabIndex = 5;
+            this.troubleshootingLink.TabIndex = 7;
             this.troubleshootingLink.TabStop = true;
             this.troubleshootingLink.Text = "Troubleshooting";
-            this.troubleshootingLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.troubleshootingLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // bugGuideLink
             // 
             this.bugGuideLink.ActiveLinkColor = System.Drawing.Color.White;
             this.bugGuideLink.AutoSize = true;
-            this.bugGuideLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.bugGuideLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.bugGuideLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.bugGuideLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.bugGuideLink.Location = new System.Drawing.Point(13, 191);
-            this.bugGuideLink.MaximumSize = new System.Drawing.Size(170, 0);
+            this.bugGuideLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.bugGuideLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.bugGuideLink.Name = "bugGuideLink";
             this.bugGuideLink.Size = new System.Drawing.Size(96, 20);
             this.bugGuideLink.TabIndex = 6;
             this.bugGuideLink.TabStop = true;
             this.bugGuideLink.Text = "Report a bug";
-            this.bugGuideLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.bugGuideLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // featureGuideLink
             // 
             this.featureGuideLink.ActiveLinkColor = System.Drawing.Color.White;
             this.featureGuideLink.AutoSize = true;
-            this.featureGuideLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.featureGuideLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.featureGuideLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.featureGuideLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.featureGuideLink.Location = new System.Drawing.Point(13, 211);
+            this.featureGuideLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.featureGuideLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.featureGuideLink.Name = "featureGuideLink";
             this.featureGuideLink.Size = new System.Drawing.Size(125, 20);
-            this.featureGuideLink.TabIndex = 7;
+            this.featureGuideLink.TabIndex = 5;
             this.featureGuideLink.TabStop = true;
             this.featureGuideLink.Text = "Request a feature";
-            this.featureGuideLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.featureGuideLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // linksHeading
             // 
             this.linksHeading.AutoSize = true;
-            this.linksHeading.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.linksHeading.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.linksHeading.ForeColor = System.Drawing.Color.White;
             this.linksHeading.Location = new System.Drawing.Point(13, 247);
             this.linksHeading.Margin = new System.Windows.Forms.Padding(3, 16, 3, 5);
@@ -278,18 +291,24 @@ namespace CameraControlStudio
             // 
             // githubActions
             // 
+            this.githubActions.AutoSize = true;
+            this.githubActions.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.githubActions.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(9)))), ((int)(((byte)(52)))), ((int)(((byte)(94)))));
             this.githubActions.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.githubActions.ForeColor = System.Drawing.Color.White;
             this.githubActions.Location = new System.Drawing.Point(13, 275);
+            this.githubActions.Margin = new System.Windows.Forms.Padding(0, 3, 3, 3);
+            this.githubActions.MaximumSize = new System.Drawing.Size(239, 0);
+            this.githubActions.MinimumSize = new System.Drawing.Size(239, 0);
             this.githubActions.Name = "githubActions";
             this.githubActions.Size = new System.Drawing.Size(237, 306);
             this.githubActions.TabIndex = 8;
+            this.githubActions.UseTextLinks = true;
             // 
             // developmentHeading
             // 
             this.developmentHeading.AutoSize = true;
-            this.developmentHeading.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.developmentHeading.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.developmentHeading.ForeColor = System.Drawing.Color.White;
             this.developmentHeading.Location = new System.Drawing.Point(13, 600);
             this.developmentHeading.Margin = new System.Windows.Forms.Padding(3, 16, 3, 5);
@@ -302,73 +321,81 @@ namespace CameraControlStudio
             // 
             this.developmentLink.ActiveLinkColor = System.Drawing.Color.White;
             this.developmentLink.AutoSize = true;
-            this.developmentLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.developmentLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.developmentLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.developmentLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.developmentLink.Location = new System.Drawing.Point(13, 625);
+            this.developmentLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.developmentLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.developmentLink.Name = "developmentLink";
             this.developmentLink.Size = new System.Drawing.Size(141, 20);
             this.developmentLink.TabIndex = 9;
             this.developmentLink.TabStop = true;
             this.developmentLink.Text = "Development guide";
-            this.developmentLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.developmentLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // buildReleaseLink
             // 
             this.buildReleaseLink.ActiveLinkColor = System.Drawing.Color.White;
             this.buildReleaseLink.AutoSize = true;
-            this.buildReleaseLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.buildReleaseLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.buildReleaseLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.buildReleaseLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.buildReleaseLink.Location = new System.Drawing.Point(13, 645);
+            this.buildReleaseLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.buildReleaseLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.buildReleaseLink.Name = "buildReleaseLink";
             this.buildReleaseLink.Size = new System.Drawing.Size(165, 20);
             this.buildReleaseLink.TabIndex = 10;
             this.buildReleaseLink.TabStop = true;
             this.buildReleaseLink.Text = "Build and release guide";
-            this.buildReleaseLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.buildReleaseLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // translationsLink
             // 
             this.translationsLink.ActiveLinkColor = System.Drawing.Color.White;
             this.translationsLink.AutoSize = true;
-            this.translationsLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.translationsLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.translationsLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.translationsLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.translationsLink.Location = new System.Drawing.Point(13, 665);
+            this.translationsLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.translationsLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.translationsLink.Name = "translationsLink";
             this.translationsLink.Size = new System.Drawing.Size(123, 20);
             this.translationsLink.TabIndex = 11;
             this.translationsLink.TabStop = true;
             this.translationsLink.Text = "Translate the app";
-            this.translationsLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.translationsLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // githubLink
             // 
             this.githubLink.ActiveLinkColor = System.Drawing.Color.White;
             this.githubLink.AutoSize = true;
-            this.githubLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.githubLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.githubLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.githubLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.githubLink.Location = new System.Drawing.Point(13, 685);
+            this.githubLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.githubLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.githubLink.Name = "githubLink";
             this.githubLink.Size = new System.Drawing.Size(149, 20);
             this.githubLink.TabIndex = 12;
             this.githubLink.TabStop = true;
             this.githubLink.Text = "GitHub project guide";
-            this.githubLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.githubLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // issuesLink
             // 
             this.issuesLink.ActiveLinkColor = System.Drawing.Color.White;
-            this.issuesLink.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.issuesLink.AutoSize = true;
-            this.issuesLink.DisabledLinkColor = System.Drawing.Color.LightSkyBlue;
-            this.issuesLink.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.issuesLink.DisabledLinkColor = System.Drawing.Color.PaleGoldenrod;
+            this.issuesLink.LinkColor = System.Drawing.Color.PaleGoldenrod;
             this.issuesLink.Location = new System.Drawing.Point(13, 705);
+            this.issuesLink.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
+            this.issuesLink.MaximumSize = new System.Drawing.Size(236, 0);
             this.issuesLink.Name = "issuesLink";
             this.issuesLink.Size = new System.Drawing.Size(237, 20);
             this.issuesLink.TabIndex = 13;
             this.issuesLink.TabStop = true;
             this.issuesLink.Text = "Report or follow an issue";
-            this.issuesLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            this.issuesLink.VisitedLinkColor = System.Drawing.Color.PaleGoldenrod;
             // 
             // print
             // 
@@ -378,7 +405,7 @@ namespace CameraControlStudio
             this.print.Cursor = System.Windows.Forms.Cursors.Hand;
             this.print.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.print.ForeColor = System.Drawing.Color.White;
-            this.print.Location = new System.Drawing.Point(10, 777);
+            this.print.Location = new System.Drawing.Point(13, 777);
             this.print.Name = "print";
             this.print.Primary = false;
             this.print.Size = new System.Drawing.Size(202, 50);

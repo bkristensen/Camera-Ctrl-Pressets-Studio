@@ -34,7 +34,6 @@ namespace CameraControlStudio
         const string DocumentUrl = "https://guide-document.invalid/current.html";
         static bool loaderConfigured;
         readonly Dictionary<string, Uri> links = new Dictionary<string, Uri>();
-        readonly bool openSetup;
         static string PrinterPreference => Path.Combine(Environment.GetFolderPath(
             Environment.SpecialFolder.LocalApplicationData), "CamPressets", "guide-printer.txt");
         Uri renderedOnlineRoot;
@@ -141,11 +140,6 @@ namespace CameraControlStudio
                     ShowGuideError(ex);
                 }
             };
-        }
-
-        internal GuideViewer(bool setup) : this()
-        {
-            openSetup = setup;
         }
 
         internal async Task CaptureDocumentationAsync(Form owner, string directory)
