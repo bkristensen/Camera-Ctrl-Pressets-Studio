@@ -43,16 +43,12 @@
 2. 打开**文件资源管理器**，进入你保存文件的文件夹。通常是**下载**文件夹。
 3. 双击安装程序，按屏幕上的提示完成安装。
 
-![Microsoft Store 网页上的 Camera Control Studio 应用页面，带有“下载”按钮和二维码](../images/store-installation/zh.png)
+![Microsoft Store 中的 Camera Control Studio 应用页面，下载按钮位于页面上方](../images/store-installation/zh.png)
 
-当下载的应用程序或其发布者几乎没有建立声誉时，Microsoft Defender SmartScreen 可以显示蓝色警告。认真对待。如果您从官方版本获得了预期的文件并信任来源，请选择“**更多信息**”并查看文件名和发布者。仅当您选择信任该文件并且 Windows 提供了该选项时，才选择 ** 无论如何运行 **。否则关闭警告。遵循您组织的设备政策。 [Microsoft SmartScreen 指导](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+如果你从 Microsoft Store 以外的渠道下载安装程序，例如 GitHub，Windows 可能会要求你确认是否信任该来源。只有在从可信来源下载了正确的文件时，才继续安装。
 
 如果指南查看器需要 WebView2，请从 Microsoft 下载运行时。\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![SmartScreen 警告及更多信息，以丹麦语显示](../images/reporting/smartscreen-details.png)
-
-![ 扩展 SmartScreen 警告并始终运行，以丹麦语显示](../images/reporting/smartscreen-run.png)
 
 ## 选择摄像头
 

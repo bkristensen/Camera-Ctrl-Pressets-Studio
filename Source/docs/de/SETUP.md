@@ -41,16 +41,12 @@ Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild u
 2. Öffnen Sie den **Datei-Explorer** und wechseln Sie in den Ordner, in dem Sie die Datei gespeichert haben. Meist ist das **Downloads**.
 3. Doppelklicken Sie auf die Installationsdatei und folgen Sie den Anweisungen auf dem Bildschirm.
 
-![Camera Control Studio auf der Website des Microsoft Store mit der Schaltfläche Herunterladen und einem QR-Code](../images/store-installation/de.png)
+![Camera Control Studio im Microsoft Store mit der Schaltfläche „Herunterladen“ oben auf der Seite](../images/store-installation/de.png)
 
-Microsoft Defender SmartScreen kann eine blaue Warnung anzeigen, wenn die Datei oder ihr Herausgeber über wenig etablierte Reputation verfügt. Nehmen Sie die Warnung ernst. Wenn Sie die erwartete Datei aus dem offiziellen Release bezogen haben und der Quelle vertrauen, wählen Sie **Weitere Informationen** und prüfen Sie Dateinamen und Herausgeber. Wählen Sie **Trotzdem ausführen** nur, wenn Sie der Datei vertrauen und Windows die Option anbietet. Schließen Sie andernfalls die Warnung. Beachten Sie die Richtlinien Ihrer Organisation. [Microsoft-Hinweise zu SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Wenn Sie die Installationsdatei außerhalb des Microsoft Store herunterladen, etwa von GitHub, kann Windows Sie bitten, die Vertrauenswürdigkeit der Quelle zu bestätigen. Fahren Sie nur fort, wenn Sie die erwartete Datei aus einer vertrauenswürdigen Quelle geladen haben.
 
 Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microsoft herunter.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![SmartScreen-Warnung mit Weitere Informationen, auf Dänisch](../images/reporting/smartscreen-details.png)
-
-![Erweiterte SmartScreen-Warnung mit Trotzdem ausführen, auf Dänisch](../images/reporting/smartscreen-run.png)
 
 ## Kamera auswählen
 

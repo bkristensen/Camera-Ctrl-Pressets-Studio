@@ -41,16 +41,12 @@ Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit m
 2. Åbn **Stifinder**, og gå til mappen, hvor du gemte filen. Det er normalt **Overførsler**.
 3. Dobbeltklik på installationsfilen, og følg vejledningen på skærmen.
 
-![Camera Control Studio på Microsoft Stores webside med knappen Download og en QR-kode](../images/store-installation/da.png)
+![Camera Control Studio i Microsoft Store med Download-knappen øverst på siden](../images/store-installation/da.png)
 
-Microsoft Defender SmartScreen kan vise en blå advarsel, når en fil eller udgiver har et begrænset omdømme. Tag advarslen alvorligt. Hvis du har hentet den forventede fil fra den officielle udgivelse og stoler på kilden, kan du vælge **Flere oplysninger** og kontrollere programnavn og udgiver. Vælg kun **Kør alligevel**, hvis du vil stole på netop den fil, og Windows tilbyder valget. Luk ellers advarslen. Følg eventuelle regler for din pc. [Microsofts SmartScreen-vejledning](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Hvis du henter installationsfilen uden for Microsoft Store, for eksempel fra GitHub, kan Windows bede dig bekræfte, at du stoler på kilden. Fortsæt kun, hvis du har hentet den rigtige fil fra en kilde, du stoler på.
 
 Hent WebView2 Runtime fra Microsoft, hvis guideviseren mangler den.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![SmartScreen med linket Flere oplysninger](../images/reporting/smartscreen-details.png)
-
-![Udvidet SmartScreen-advarsel med knappen Kør alligevel](../images/reporting/smartscreen-run.png)
 
 ## Vælg dit kamera
 

@@ -41,16 +41,12 @@ Open Camera Control Studio in the [Microsoft Store](https://apps.microsoft.com/d
 2. Open **File Explorer** and go to the folder where you saved the file. This is usually **Downloads**.
 3. Double-click the installer and follow the on-screen instructions.
 
-![Camera Control Studio on the Microsoft Store website with the Download button and a QR code](../images/store-installation/en.png)
+![Camera Control Studio in Microsoft Store with the Download button near the top of the page](../images/store-installation/en.png)
 
-Microsoft Defender SmartScreen can show a blue warning when a downloaded app or its publisher has little established reputation. Take it seriously. If you obtained the expected file from the official release and trust the source, select **More info** and review the filename and publisher. Select **Run anyway** only if you choose to trust that file and Windows offers the option. Otherwise close the warning. Follow your organisation’s device policy. [Microsoft SmartScreen guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+If you download the installer outside Microsoft Store, for example from GitHub, Windows may ask you to confirm that you trust the source. Continue only if you downloaded the expected file from a source you trust.
 
 If the guide viewer needs WebView2, download the runtime from Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![SmartScreen warning with More info, shown in Danish](../images/reporting/smartscreen-details.png)
-
-![Expanded SmartScreen warning with Run anyway, shown in Danish](../images/reporting/smartscreen-run.png)
 
 ## Connect your camera
 

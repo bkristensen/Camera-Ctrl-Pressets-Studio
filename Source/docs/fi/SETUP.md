@@ -16,7 +16,7 @@ Avaa [Camera Control Studio Microsoft Storessa](https://apps.microsoft.com/detai
 2. Etsi tiedosto **Lataukset**-kansiosta tai valitsemastasi kansiosta.
 3. Kaksoisnapsauta asennustiedostoa ja noudata näytön ohjeita.
 
-Jos SmartScreen varoittaa, tarkista tiedoston nimi ja julkaisija kohdasta **Lisätietoja**. Valitse **Suorita silti** vain, jos Windows tarjoaa vaihtoehdon, luotat virallisesta julkaisusta saatuun tiedostoon ja laitteen käytäntö sallii sen. Muussa tapauksessa sulje varoitus. [Microsoftin SmartScreen-ohje](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Jos lataat asennustiedoston Microsoft Storen ulkopuolelta, esimerkiksi GitHubista, Windows saattaa pyytää vahvistamaan, että luotat lähteeseen. Jatka vain, jos latasit oikean tiedoston luotettavasta lähteestä.
 
 Asenna [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), jos opasnäkymä pyytää sitä.
 

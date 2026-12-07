@@ -43,16 +43,12 @@
 2. افتح **مستكشف الملفات** وانتقل إلى المجلد الذي حفظت فيه الملف. يكون عادةً مجلد **التنزيلات**.
 3. انقر نقرًا مزدوجًا على ملف التثبيت واتبع التعليمات.
 
-![صفحة Camera Control Studio على موقع Microsoft Store وبها زر التنزيل ورمز QR](../images/store-installation/ar.png)
+![صفحة Camera Control Studio في Microsoft Store، ويظهر زر التنزيل في قسم التطبيق أعلى الصفحة](../images/store-installation/ar.png)
 
-يمكن أن يعرض Microsoft Defender SmartScreen تحذيرًا باللون الأزرق عندما يكون التطبيق الذي تم تنزيله أو ناشره ذا سمعة سيئة. خذ الأمر على محمل الجد. إذا حصلت على الملف المتوقع من الإصدار الرسمي وتثق في المصدر، فحدد ** مزيد من المعلومات** وراجع اسم الملف والناشر. حدد **Run على أي حال ** فقط إذا اخترت الوثوق بهذا الملف وكان Windows يوفر هذا الخيار. وإلا أغلق التحذير. اتبع سياسة الأجهزة الخاصة بمؤسستك. [إرشادات Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+إذا نزّلت ملف التثبيت من خارج Microsoft Store، مثل GitHub، فقد يطلب منك Windows تأكيد ثقتك بالمصدر. تابع فقط إذا نزّلت الملف الصحيح من مصدر تثق به.
 
 إذا كان عارض الدليل يحتاج إلى WebView2، فقم بتنزيل وقت التشغيل من Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![ تحذير على الشاشة الذكية مع مزيد من المعلومات، معروض باللغة الدنماركية](../images/reporting/smartscreen-details.png)
-
-![ تحذير SmartScreen الموسع مع التشغيل على أي حال، يظهر باللغة الدنماركية](../images/reporting/smartscreen-run.png)
 
 ## اختيار الكاميرا
 

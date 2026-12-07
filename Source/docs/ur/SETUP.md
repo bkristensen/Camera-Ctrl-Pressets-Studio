@@ -43,16 +43,12 @@ Camera Control Studio سے کیمرا گھمائیں اور زوم کریں۔ ت
 2. **فائل ایکسپلورر** کھولیں اور اس فولڈر میں جائیں جہاں آپ نے فائل محفوظ کی تھی۔ یہ عموماً **ڈاؤن لوڈز** فولڈر ہوتا ہے۔
 3. انسٹالر پر دو بار کلک کریں اور اسکرین پر دی گئی ہدایات پر عمل کریں۔
 
-![Microsoft Store کی ویب سائٹ پر Camera Control Studio کا انگریزی صفحہ، ڈاؤن لوڈ بٹن اور کیو آر کوڈ کے ساتھ](../images/store-installation/en.png)
+![Microsoft Store میں Camera Control Studio کا انگریزی صفحہ، جس کے اوپر Download بٹن ہے](../images/store-installation/en.png)
 
-Microsoft Defender SmartScreen ایک نیلی وارننگ دکھا سکتا ہے جب ڈاؤن لوڈ کردہ ایپ یا اس کے ناشر کی ساکھ بہت کم ہو۔ اسے سنجیدگی سے لیں۔ اگر آپ نے متوقع فائل آفیشل ریلیز سے حاصل کی ہے اور ماخذ پر بھروسہ کیا ہے، تو **More info** کو منتخب کریں اور فائل کے نام اور پبلشر کا جائزہ لیں۔ **Run ویسے بھی ** صرف اس صورت میں منتخب کریں جب آپ اس فائل پر بھروسہ کرنے کا انتخاب کرتے ہیں اور ونڈوز آپشن پیش کرتا ہے۔ بصورت دیگر انتباہ بند کریں۔ اپنی تنظیم کی ڈیوائس پالیسی پر عمل کریں۔ [Microsoft SmartScreen رہنمائی](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+اگر آپ انسٹالر Microsoft Store کے باہر سے، مثلاً GitHub سے، ڈاؤن لوڈ کریں تو Windows آپ سے یہ تصدیق مانگ سکتا ہے کہ آپ کو اس ذریعے پر بھروسا ہے۔ صرف تب آگے بڑھیں جب آپ نے درست فائل کسی قابلِ اعتماد ذریعے سے حاصل کی ہو۔
 
 اگر گائیڈ دیکھنے والے کو WebView2 کی ضرورت ہو تو Microsoft سے رن ٹائم ڈاؤن لوڈ کریں۔\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-مزید معلومات کے ساتھ ![SmartScreen وارننگ، Danish](../images/reporting/smartscreen-details.png) میں دکھایا گیا ہے
-
-![Expended SmartScreen وارننگ بہرحال چلائیں، جو Danish](../images/reporting/smartscreen-run.png) میں دکھائی گئی ہے
 
 ## کیمرا منتخب کریں
 

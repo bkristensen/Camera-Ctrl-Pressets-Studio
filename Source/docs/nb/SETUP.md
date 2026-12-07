@@ -16,7 +16,7 @@ Bruk Camera Control Studio til å bevege kameraet og zoome. Se eller ta opp bild
 2. Finn filen i **Nedlastinger** eller i mappen du valgte.
 3. Dobbeltklikk på installasjonsfilen og følg instruksjonene.
 
-Hvis SmartScreen advarer, sjekk filnavnet og utgiveren under **Mer informasjon**. Velg **Kjør likevel** bare hvis Windows tilbyr valget, du stoler på filen fra den offisielle utgivelsen og enhetens regler tillater det. Lukk ellers advarselen. [Microsofts SmartScreen-veiledning](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Hvis du laster ned installasjonsfilen utenfor Microsoft Store, for eksempel fra GitHub, kan Windows be deg bekrefte at du stoler på kilden. Fortsett bare hvis du har lastet ned riktig fil fra en kilde du stoler på.
 
 Hvis veiledningsvinduet krever WebView2, installer [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 

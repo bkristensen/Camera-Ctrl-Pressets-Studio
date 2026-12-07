@@ -43,16 +43,12 @@ Camera Control Studio দিয়ে ক্যামেরা সরান ও 
 2. **ফাইল এক্সপ্লোরার** খুলে যে ফোল্ডারে ফাইলটি সেভ করেছেন সেখানে যান। সাধারণত এটি **ডাউনলোড** ফোল্ডার।
 3. ইনস্টলারটিতে ডাবল-ক্লিক করুন এবং পর্দার নির্দেশনা অনুসরণ করুন।
 
-![Microsoft Store-এর ওয়েবসাইটে Camera Control Studio-এর পেজে ডাউনলোড বোতাম ও কিউআর কোড](../images/store-installation/bn.png)
+![Microsoft Store-এ Camera Control Studio-এর পেজের ওপরে ডাউনলোড বোতাম](../images/store-installation/bn.png)
 
-Microsoft Defender SmartScreen একটি নীল সতর্কতা দেখাতে পারে যখন একটি ডাউনলোড করা অ্যাপ বা এর প্রকাশকের খ্যাতি কম থাকে। সিরিয়াসলি নিন। আপনি যদি অফিসিয়াল রিলিজ থেকে প্রত্যাশিত ফাইলটি পেয়ে থাকেন এবং উৎসে বিশ্বাস করেন, তাহলে **More info** নির্বাচন করুন এবং ফাইলের নাম এবং প্রকাশক পর্যালোচনা করুন। **Run যাইহোক ** নির্বাচন করুন যদি আপনি সেই ফাইলটিকে বিশ্বাস করতে চান এবং উইন্ডোজ বিকল্পটি অফার করে। অন্যথায় সতর্কতা বন্ধ করুন। আপনার প্রতিষ্ঠানের ডিভাইস নীতি অনুসরণ করুন। [Microsoft স্মার্টস্ক্রিন নির্দেশিকা](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Microsoft Store-এর বাইরে থেকে, যেমন GitHub থেকে, ইনস্টলার ডাউনলোড করলে Windows আপনাকে উৎসটি বিশ্বাস করেন কি না তা নিশ্চিত করতে বলতে পারে। কেবল বিশ্বস্ত উৎস থেকে সঠিক ফাইলটি পেলে চালিয়ে যান।
 
 গাইড দর্শকের যদি WebView2 প্রয়োজন হয়, তাহলে Microsoft থেকে রানটাইম ডাউনলোড করুন।\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-আরও তথ্য সহ ![SmartScreen সতর্কতা, Danish](../images/reporting/smartscreen-details.png) এ দেখানো হয়েছে
-
-![Expended SmartScreen সতর্কতা যেভাবেই হোক Run, Danish](../images/reporting/smartscreen-run.png) এ দেখানো হয়েছে
 
 ## ক্যামেরা বেছে নিন
 

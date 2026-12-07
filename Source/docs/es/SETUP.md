@@ -41,16 +41,12 @@ Abre Camera Control Studio en la aplicación [Microsoft Store](https://apps.micr
 2. Abre el **Explorador de archivos** y ve a la carpeta donde guardaste el archivo. Normalmente es **Descargas**.
 3. Haz doble clic en el instalador y sigue las instrucciones en pantalla.
 
-![Ficha de Camera Control Studio en el sitio web de Microsoft Store con el botón Descargar y un código QR](../images/store-installation/es.png)
+![Ficha de Camera Control Studio en Microsoft Store con el botón Descargar en la parte superior](../images/store-installation/es.png)
 
-Microsoft Defender SmartScreen puede mostrar una advertencia azul cuando una aplicación descargada o su editor tiene poca reputación establecida. Tómalo en serio. Si obtuvo el archivo esperado de la versión oficial y confía en la fuente, seleccione **Más información** y revise el nombre del archivo y el editor. Seleccione **Ejecutar de todos modos** solo si elige confiar en ese archivo y Windows ofrece la opción. De lo contrario, cierre la advertencia. Siga la política de dispositivos de su organización. [Guía de pantalla inteligente de Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Si descargas el instalador fuera de Microsoft Store, por ejemplo desde GitHub, Windows puede pedirte que confirmes que confías en el origen. Continúa solo si obtuviste el archivo esperado de una fuente de confianza.
 
 Si el visor de la guía necesita WebView2, descargue el tiempo de ejecución de Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![Advertencia de pantalla inteligente con más información, mostrada en danés](../images/reporting/smartscreen-details.png)
-
-![Advertencia de SmartScreen ampliada con Ejecutar de todos modos, mostrada en danés](../images/reporting/smartscreen-run.png)
 
 ## Elegir la cámara
 
