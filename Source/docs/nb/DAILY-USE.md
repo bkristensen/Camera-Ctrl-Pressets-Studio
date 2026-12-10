@@ -10,6 +10,14 @@
 
 Beveg kameraet og zoom med Camera Control Studio. Se eller ta opp bildet i videoappen. En **forhåndsinnstilling** lagrer ett utsnitt. En **profil** samler kameraet og innstillingene.
 
+**Forhåndsinnstillinger for direktestrømming**
+
+Lagre utsnittene du trenger før du går direkte. Start med et oversiktsbilde av scenen, et nærbilde av taleren og et utsnitt av kafébordet. Gi forhåndsinnstillingene navn du finner raskt.
+
+Når samtalen flytter seg, klikker du på **▶** ved neste utsnitt. Kameraet går til den lagrede posisjonen. Følg bildet i strømmeappen mens kameraet flytter seg.
+
+![Piler kobler seks lagrede posisjoner til kamerautsnittene sine, blant annet hele scenen, taleren og kafébordet.](../images/preset-app-example-4k/preset-app-example-nb.png)
+
 Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltklikk kameraknappen midt i hjulet og velg samme kamera. Følg med på bildet mens du flytter kameraet.
 
 ![Retningshjul, zoom og lagrede utsnitt · Kameraforhåndsvisning](../images/screenshots/1.1.5/nb/main.png)

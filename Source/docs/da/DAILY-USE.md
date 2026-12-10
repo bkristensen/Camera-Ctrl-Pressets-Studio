@@ -16,6 +16,14 @@
 
 Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit møde- eller videoprogram til at se eller optage billedet. En **position** gemmer ét udsnit. En **profil** samler kamera og indstillinger for én opsætning.
 
+**Positioner til livestreaming**
+
+Gem de udsnit, du forventer at bruge, før du går live. Start med et bredt billede af scenen, et nærbillede af taleren og et udsnit af cafébordet. Giv positionerne navne, du kan finde hurtigt.
+
+Når samtalen flytter sig, klikker du på **▶** ved det næste udsnit. Kameraet går tilbage til den gemte position. Følg billedet i streamingprogrammet, mens kameraet flytter sig.
+
+![Pile forbinder seks gemte positioner med deres kameraudsnit, blandt andet hele scenen, taleren og cafébordet.](../images/preset-app-example-4k/preset-app-example-da.png)
+
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
 
 ![Kamerahjul og zoomskyder ved siden af positionslisten · Kameravisning](../images/screenshots/1.1.5/da/main.png)

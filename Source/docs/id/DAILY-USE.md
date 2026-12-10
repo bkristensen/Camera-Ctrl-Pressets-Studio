@@ -16,6 +16,14 @@
 
 Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunakan aplikasi video untuk melihat atau merekam gambar. **Preset** menyimpan satu bingkai. **Profil** menyimpan pilihan kamera dan pengaturan untuk satu susunan.
 
+**Preset untuk siaran langsung**
+
+Simpan tampilan yang akan dipakai sebelum siaran dimulai. Mulailah dengan tampilan lebar panggung, tampilan dekat pembicara, dan tampilan meja kafe. Beri nama preset yang mudah ditemukan.
+
+Saat percakapan berpindah tempat, klik **▶** di samping tampilan berikutnya. Kamera bergerak ke posisi yang tersimpan. Pantau gambar di aplikasi siaran saat kamera bergerak.
+
+![Panah menghubungkan enam preset ke tampilan kamera, termasuk seluruh panggung, pembicara, dan meja kafe.](../images/preset-app-example-4k/preset-app-example-id.png)
+
 Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
 
 ![Roda arah dan penggeser zoom di samping daftar preset · Pratinjau kamera](../images/screenshots/1.1.5/id/main.png)

@@ -10,6 +10,14 @@
 
 Rikta kameran och zooma i Camera Control Studio. Se eller spela in bilden i videoappen. En **förinställning** sparar ett utsnitt. En **profil** samlar kameran och inställningarna.
 
+**Förinställningar för livesändning**
+
+Spara de utsnitt du behöver innan du börjar sända. Börja med en översiktsbild av scenen, en närbild av talaren och en bild av kafébordet. Ge förinställningarna namn som är lätta att hitta.
+
+När samtalet flyttar sig klickar du på **▶** vid nästa utsnitt. Kameran rör sig till den sparade positionen. Följ bilden i strömningsappen medan kameran rör sig.
+
+![Pilar kopplar sex sparade positioner till sina kameravyer, bland annat hela scenen, talaren och kafébordet.](../images/preset-app-example-4k/preset-app-example-sv.png)
+
 Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden medan du flyttar kameran.
 
 ![Riktningshjul, zoom och sparade utsnitt · Kameraförhandsvisning](../images/screenshots/1.1.5/sv/main.png)
