@@ -274,6 +274,7 @@ class Program {
    Check(UiText.ResolveLanguage("auto","nb-NO")=="nb"&&UiText.ResolveLanguage("auto","no-NO")=="nb","Windows Bokmål language resolved");
    Check(UiText.ResolveLanguage("auto","sv-SE")=="sv"&&UiText.ResolveLanguage("auto","sv-FI")=="sv","Windows Swedish language resolved");
    Check(UiText.ResolveLanguage("auto","fi-FI")=="fi","Windows Finnish language resolved");
+   Check(ProductWebsite.ForLanguage("auto").EndsWith("?lang=en", StringComparison.Ordinal),"unresolved product link uses English");
    var languageFile=Path.Combine(dir,"language.txt");
    using(var english=typeof(UiText).Assembly.GetManifestResourceStream("CamPressets.Locales.en.xml")) {
     var keys=XDocument.Load(english).Root.Elements("text").Select(node=>(string)node.Attribute("key")).ToArray();
@@ -283,6 +284,7 @@ class Program {
      Check(File.ReadAllText(languageFile)==lang,"locale preference saved: "+lang);
      UiText.Initialize(new[]{"--lang="+lang});
      Check(UiText.Language==lang&&UiText.CommandLineOverride,"locale selected: "+lang);
+     Check(ProductWebsite.ForLanguage(UiText.Language)=="https://camera-control-studio.briankristensen.dk/?lang="+lang,"product link uses the selected language: "+lang);
      Check(UiText.IsRightToLeft==(lang=="ar"||lang=="ur"),"text direction: "+lang);
      foreach(var key in keys)
       Check(!string.IsNullOrWhiteSpace(UiText.Translate(key,null)),"translation available: "+lang+" / "+key);

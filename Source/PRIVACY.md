@@ -1,5 +1,7 @@
 # Privacy
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 Profiles, camera IDs, positions, image settings and layout stay in your Windows user account. The app does not track usage, record video or upload data on its own.
 
 For apps installed from Microsoft Store, the app checks Microsoft Store for updates at startup and when you report a bug or request a feature. The footer link opens Microsoft Store.

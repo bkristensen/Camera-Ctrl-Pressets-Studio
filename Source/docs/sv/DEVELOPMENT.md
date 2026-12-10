@@ -1,5 +1,7 @@
 # Redigera gränssnittet och översättningarna
 
+[Produktöversikt](https://camera-control-studio.briankristensen.dk/?lang=sv)
+
 *Skriven för Camera Control Studio 1.1.5.*
 
 ## Öppna rätt fil

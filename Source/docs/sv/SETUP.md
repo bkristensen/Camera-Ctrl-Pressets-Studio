@@ -1,5 +1,7 @@
 # Ställ in programmet
 
+[Produktöversikt](https://camera-control-studio.briankristensen.dk/?lang=sv)
+
 **[Ställ in utsnitt utan ett möte](#kameraf%C3%B6rhandsvisning)**
 
 *Skriven för Camera Control Studio 1.1.5.*
@@ -130,6 +132,7 @@ På en Brio kan zooma ut vid 65° och minsta zoom pröva 78°. Tryck igen för a
 
 ![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.5/sv/issues.png)
 
+- **Produktöversikt** öppnar webbplatsen på appens språk.
 - **Rapportera ett problem** eller **föreslå en funktion**. Öppna rätt GitHub-formulär. Appen erbjuder en nyare version först om en sådan finns. Vid fel kan du spara ett supportpaket innan utkastet öppnas.
 - **Spara supportpaket**. ZIP-filen innehåller en skärmbild, loggar, profildata och fönsterlayout. Kontrollera privata uppgifter och bifoga filen själv. Knapparna är grå medan en åtgärd pågår.
 - Store-länken och QR-koden öppnar produktsidan. Övriga länkar öppnar källkoden och diskussionsforumet.

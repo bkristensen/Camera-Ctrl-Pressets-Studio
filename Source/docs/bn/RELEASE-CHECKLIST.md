@@ -1,5 +1,7 @@
 # রিলিজ চেকলিস্ট
 
+[পণ্যের সংক্ষিপ্ত পরিচিতি](https://camera-control-studio.briankristensen.dk/?lang=bn)
+
 * Camera Control Studio 1.1.1.* এর জন্য লেখা
 
 [build ব্যবহার করুন এবং কমান্ড এবং আউটপুট পাথের জন্য গাইড](BUILD-AND-RELEASE.md) প্রকাশ করুন।

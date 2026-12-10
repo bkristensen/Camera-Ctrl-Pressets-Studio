@@ -1,5 +1,7 @@
 # Solução de problemas
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 *Guia escrito para Camera Control Studio 1.1.5.*
 
 Uma predefinição é um enquadramento salvo. O campo de visão indica quanto da cena a câmera consegue mostrar.

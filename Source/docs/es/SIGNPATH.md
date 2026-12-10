@@ -1,5 +1,7 @@
 # Política de firma de código
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrito para Camera Control Studio 1.1.1.*
 
 La Fundación SignPath ofrece firma gratuita para proyectos de código abierto elegibles. Se requiere aceptación. El certificado identifica a la Fundación SignPath como editor; el servicio vincula las compilaciones verificadas al repositorio de origen. El proyecto ha solicitado la firma de la Fundación SignPath. La solicitud está pendiente y las descargas de GitHub permanecen sin firmar.

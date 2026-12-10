@@ -2,6 +2,8 @@
 
 # Set up the application
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 **[Set up presets without a meeting](#camera-preview)**
 
 *Written for Camera Control Studio 1.1.5.*
@@ -185,7 +187,7 @@ For example, on a Brio at 65° and minimum zoom, press Zoom out to try 78°. Pre
 - **Report an issue**. Open GitHub's bug template. If a newer release is available, the app offers to open it first. If you continue with the report, the app offers a support ZIP before opening the draft.
 - **Request a new feature**. Open GitHub's feature template. If a newer release is available, try it first to see whether it already has the feature.
 - **Save support ZIP**. Save a screenshot, available log files, profile data and a window layout file in one ZIP. Open it to check for private details. Attach it yourself in the GitHub draft. The three buttons are temporarily dimmed while an action runs.
-- **Now in Microsoft Store**. Open the app listing or scan the QR code. **Project on GitHub** opens the source code. **Join the project discussion** opens the forum.
+- **Now in Microsoft Store**. Open the app listing or scan the QR code. **Product overview** opens the website in the app language. **Join the project discussion** opens the forum.
 
 [Report an issue](Report%20a%20bug.md) · [Request a new feature](Request%20a%20feature.md)
 

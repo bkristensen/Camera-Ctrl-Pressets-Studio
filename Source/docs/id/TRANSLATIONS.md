@@ -1,5 +1,7 @@
 # Terjemahkan Camera Control Studio
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 ## Edit bahasa yang ada

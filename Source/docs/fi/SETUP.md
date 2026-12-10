@@ -1,5 +1,7 @@
 # Määritä sovellus
 
+[Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
+
 **[Säädä esiasetuksia aloittamatta kokousta](#kameran-esikatselu)**
 
 *Kirjoitettu Camera Control Studion versiolle 1.1.5.*
@@ -130,6 +132,7 @@ Kun Brio on 65 asteessa ja pienimmällä zoomilla, pienennyspainike voi vaihtaa 
 
 ![Yhteystietovälilehden ilmoituspainikkeet ja tukipaketti](../images/screenshots/1.1.5/fi/issues.png)
 
+- **Tuotteen yleiskatsaus** avaa verkkosivuston sovelluksen kielellä.
 - **Ilmoita ongelmasta** tai **ehdota toimintoa**. Avaa GitHubin lomake. Sovellus tarjoaa ensin uudempaa versiota, jos sellainen on. Virhettä varten voit tallentaa tukipaketin ennen luonnoksen avaamista.
 - **Tallenna tukipaketti**. ZIP sisältää kuvakaappauksen, lokit, profiilitiedot ja ikkunoiden asettelun. Tarkista yksityiset tiedot ja liitä paketti itse. Painikkeet ovat harmaita toiminnon aikana.
 - Store-linkki ja QR-koodi avaavat tuotesivun. Muut linkit avaavat lähdekoodin ja keskustelun.

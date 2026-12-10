@@ -1,5 +1,7 @@
 # Sett opp programmet
 
+[Produktoversikt](https://camera-control-studio.briankristensen.dk/?lang=nb)
+
 **[Still inn utsnitt uten et møte](#kameraforh%C3%A5ndsvisning)**
 
 *Skrevet for Camera Control Studio 1.1.5.*
@@ -132,7 +134,7 @@ På en Brio kan zoom ut ved 65° og minste zoom prøve 78°. Trykk igjen for å 
 
 - **Meld en feil** eller **foreslå en funksjon**. Åpne riktig GitHub-skjema. Appen tilbyr først en ny utgivelse hvis den finnes. Ved feil kan du lagre en støttepakke før du åpner utkastet.
 - **Lagre støttepakke**. ZIP-filen inneholder skjermbilde, logger, profildata og vindusoppsett. Kontroller private opplysninger. Legg ved filen selv. Knappene deaktiveres mens en handling pågår.
-- Store-lenken og QR-koden åpner produktsiden. GitHub-lenkene åpner kildekoden og diskusjonsforumet.
+- Store-lenken og QR-koden åpner produktsiden. **Produktoversikt** åpner nettstedet på språket du bruker i appen. Diskusjonslenken åpner forumet.
 
 [Meld en feil](Report%20a%20bug.md) · [Foreslå en funksjon](Request%20a%20feature.md)
 

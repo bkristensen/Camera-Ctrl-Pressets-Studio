@@ -1,6 +1,6 @@
 # Camera Control Studio
 
-**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)**
+**[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)** · [Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)
 
 Camera Control Studio moves and zooms a compatible camera on Windows. Save views of a speaker, stage or demo table. Switch between them with one click during a meeting, recording or live stream.
 
@@ -43,7 +43,7 @@ If WinGet is unavailable, install the SDK from [Microsoft](https://dotnet.micros
 
 ## Contribute
 
-[Report a bug or request a feature](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue) · [Discuss an idea](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions) · [Buy me a coffee](https://buymeacoffee.com/brislingveo)
+[Report a bug or request a feature](https://camera-control-studio.briankristensen.dk/?page=contact&lang=en&topic=issue) · [Buy me a coffee](https://buymeacoffee.com/brislingveo)
 
 Brian Kristensen develops the app as open source. Anyone can read the source code. The MIT licence allows you to use, change and share it if you keep the copyright and licence notices.
 

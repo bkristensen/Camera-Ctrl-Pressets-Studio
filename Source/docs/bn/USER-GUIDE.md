@@ -1,5 +1,7 @@
 # ব্যবহার ও সেটিংস
 
+[পণ্যের সংক্ষিপ্ত পরিচিতি](https://camera-control-studio.briankristensen.dk/?lang=bn)
+
 *এই নির্দেশিকা Camera Control Studio 1.1.5 সংস্করণের জন্য লেখা।*
 
 [সমস্যা সমাধান](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@
 
 [ইনস্টল ও SmartScreen (ইংরেজি)](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## ডাউনলোড ও সহায়তা
 
 Camera Control Studio এখন [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)-এ পাওয়া যাচ্ছে। অ্যাপের পেজ খুলে **পান** নির্বাচন করুন।
 
 ![Microsoft Store-এ Camera Control Studio-এর কিউআর কোড](../images/qr/downloads.png)
 
-**সমস্যা জানান বা নতুন বৈশিষ্ট্যের প্রস্তাব দিন**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![GitHub-এ প্রকল্পের ইস্যু তালিকার কিউআর কোড](../images/qr/issues.png)
+[সমস্যা জানান বা নতুন বৈশিষ্ট্যের প্রস্তাব দিন](https://camera-control-studio.briankristensen.dk/?page=contact&lang=bn&topic=issue)

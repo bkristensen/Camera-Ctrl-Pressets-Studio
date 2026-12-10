@@ -1,5 +1,7 @@
 # Penggunaan dan pengaturan
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 [Pemecahan masalah](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@ Prasetel menyimpan bidang pandang jika driver dapat membacanya.
 
 [Penginstalan dan SmartScreen (bahasa Inggris)](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## Unduhan dan bantuan
 
 Camera Control Studio kini tersedia di [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Buka halaman aplikasi dan pilih **Dapatkan**.
 
 ![Kode QR Camera Control Studio di Microsoft Store](../images/qr/downloads.png)
 
-**Laporkan masalah atau usulkan fitur**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![Kode QR untuk daftar isu proyek di GitHub](../images/qr/issues.png)
+[Laporkan masalah atau usulkan fitur](https://camera-control-studio.briankristensen.dk/?page=contact&lang=id&topic=issue)

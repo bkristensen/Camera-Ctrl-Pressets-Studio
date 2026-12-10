@@ -1,5 +1,7 @@
 # Camera Control Studio en GitHub
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 Abra el proyecto [ en GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) para leer código, guías, lanzamientos e informes públicos. Inicia sesión para publicar o proponer un cambio.

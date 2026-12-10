@@ -14,15 +14,18 @@ namespace CameraControlStudio
         private LinkLabel savePackageLink;
         private LinkLabel repository;
         private LinkLabel storeLink;
+        private LinkLabel contactSupport;
         private LinkLabel discussions;
         private Label reviewNote;
         private SaveFileDialog packageDialog;
+        private OpenFileDialog attachDialog;
 
         protected override void Dispose(bool disposing)
         {
             if (disposing)
             {
                 packageDialog?.Dispose();
+                attachDialog?.Dispose();
             }
             base.Dispose(disposing);
         }
@@ -38,9 +41,11 @@ namespace CameraControlStudio
             this.savePackageLink = new System.Windows.Forms.LinkLabel();
             this.repository = new System.Windows.Forms.LinkLabel();
             this.storeLink = new System.Windows.Forms.LinkLabel();
+            this.contactSupport = new System.Windows.Forms.LinkLabel();
             this.discussions = new System.Windows.Forms.LinkLabel();
             this.reviewNote = new System.Windows.Forms.Label();
             this.packageDialog = new System.Windows.Forms.SaveFileDialog();
+            this.attachDialog = new System.Windows.Forms.OpenFileDialog();
             this.actions.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -57,12 +62,14 @@ namespace CameraControlStudio
             this.actions.Controls.Add(this.savePackageLink, 0, 5);
             this.actions.Controls.Add(this.repository, 0, 6);
             this.actions.Controls.Add(this.storeLink, 0, 7);
-            this.actions.Controls.Add(this.discussions, 0, 8);
-            this.actions.Controls.Add(this.reviewNote, 0, 9);
+            this.actions.Controls.Add(this.contactSupport, 0, 8);
+            this.actions.Controls.Add(this.discussions, 0, 9);
+            this.actions.Controls.Add(this.reviewNote, 0, 10);
             this.actions.Dock = System.Windows.Forms.DockStyle.Fill;
             this.actions.Location = new System.Drawing.Point(0, 0);
             this.actions.Name = "actions";
-            this.actions.RowCount = 10;
+            this.actions.RowCount = 11;
+            this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.actions.RowStyles.Add(new System.Windows.Forms.RowStyle());
@@ -165,7 +172,7 @@ namespace CameraControlStudio
             this.repository.Size = new System.Drawing.Size(127, 20);
             this.repository.TabIndex = 6;
             this.repository.TabStop = true;
-            this.repository.Text = "Project on GitHub";
+            this.repository.Text = "Product overview";
             this.repository.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
             // 
             // storeLink
@@ -181,17 +188,31 @@ namespace CameraControlStudio
             this.storeLink.TabStop = true;
             this.storeLink.Text = "Now in Microsoft Store";
             this.storeLink.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
+            //
+            // contactSupport
+            //
+            this.contactSupport.ActiveLinkColor = System.Drawing.Color.White;
+            this.contactSupport.AutoSize = true;
+            this.contactSupport.LinkColor = System.Drawing.Color.LightSkyBlue;
+            this.contactSupport.Location = new System.Drawing.Point(3, 167);
+            this.contactSupport.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.contactSupport.Name = "contactSupport";
+            this.contactSupport.Size = new System.Drawing.Size(120, 20);
+            this.contactSupport.TabIndex = 8;
+            this.contactSupport.TabStop = true;
+            this.contactSupport.Text = "Contact support";
+            this.contactSupport.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
             // 
             // discussions
             // 
             this.discussions.ActiveLinkColor = System.Drawing.Color.White;
             this.discussions.AutoSize = true;
             this.discussions.LinkColor = System.Drawing.Color.LightSkyBlue;
-            this.discussions.Location = new System.Drawing.Point(3, 167);
+            this.discussions.Location = new System.Drawing.Point(3, 191);
             this.discussions.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.discussions.Name = "discussions";
             this.discussions.Size = new System.Drawing.Size(182, 20);
-            this.discussions.TabIndex = 8;
+            this.discussions.TabIndex = 9;
             this.discussions.TabStop = true;
             this.discussions.Text = "Join the project discussion";
             this.discussions.VisitedLinkColor = System.Drawing.Color.LightSkyBlue;
@@ -199,11 +220,11 @@ namespace CameraControlStudio
             // reviewNote
             // 
             this.reviewNote.AutoSize = true;
-            this.reviewNote.Location = new System.Drawing.Point(3, 193);
+            this.reviewNote.Location = new System.Drawing.Point(3, 217);
             this.reviewNote.Margin = new System.Windows.Forms.Padding(3, 4, 3, 8);
             this.reviewNote.Name = "reviewNote";
             this.reviewNote.Size = new System.Drawing.Size(278, 40);
-            this.reviewNote.TabIndex = 9;
+            this.reviewNote.TabIndex = 10;
             this.reviewNote.Text = "Review the screenshot, settings and logs before sharing the ZIP.";
             // 
             // packageDialog
@@ -211,6 +232,12 @@ namespace CameraControlStudio
             this.packageDialog.DefaultExt = "zip";
             this.packageDialog.Filter = "ZIP (*.zip)|*.zip";
             this.packageDialog.RestoreDirectory = true;
+            //
+            // attachDialog
+            //
+            this.attachDialog.DefaultExt = "zip";
+            this.attachDialog.Filter = "ZIP (*.zip)|*.zip";
+            this.attachDialog.RestoreDirectory = true;
             // 
             // GitHubActions
             // 

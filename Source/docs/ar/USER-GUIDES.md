@@ -1,5 +1,7 @@
 # أدلة المستخدم Camera Control Studio
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 [اختبر الكاميرا](HARDWARE-TEST.md)
 
 *كُتب هذا الدليل للإصدار 1.1.5 من Camera Control Studio.*

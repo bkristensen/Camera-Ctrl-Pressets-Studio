@@ -1,5 +1,7 @@
 # 项目描述
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 *为Camera Control Studio 1.1.1.*编写
 
 Camera Control Studio 在 Windows 上保存和调用相机拍摄的照片。在工作室、教室或现场会议中使用它。您的捕获应用程序处理视频。

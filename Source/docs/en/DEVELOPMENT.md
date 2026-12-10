@@ -2,6 +2,8 @@
 
 # Edit the interface and translations
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 *Written for Camera Control Studio 1.1.5.*
 
 ## Open the right file

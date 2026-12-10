@@ -1,5 +1,7 @@
 # 使用与设置
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 *本指南适用于 Camera Control Studio 1.1.5。*
 
 [故障排查](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@
 
 [安装和 SmartScreen（英文）](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## 下载与支持
 
 Camera Control Studio 现已在 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) 上架。打开应用页面，选择**获取**。
 
 ![Microsoft Store 中 Camera Control Studio 的二维码](../images/qr/downloads.png)
 
-**报告问题或建议新功能**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![项目 GitHub 问题列表二维码](../images/qr/issues.png)
+[报告问题或建议新功能](https://camera-control-studio.briankristensen.dk/?page=contact&lang=zh&topic=issue)

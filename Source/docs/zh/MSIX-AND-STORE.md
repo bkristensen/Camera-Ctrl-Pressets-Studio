@@ -1,5 +1,7 @@
 # MSIX及商店分布
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 *为Camera Control Studio 1.1.1.*编写
 
 使用 `scripts/build-msix.ps1` 和清单模板构建 MSIX 包。 Microsoft 会先对程序包进行审核，然后再将其显示在应用商店中。可移植可执行文件未签名。

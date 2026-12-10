@@ -1,5 +1,7 @@
 # Daglig bruk
 
+[Produktoversikt](https://camera-control-studio.briankristensen.dk/?lang=nb)
+
 **[Se kamerabildet uten å starte et møte](#kameraforh%C3%A5ndsvisning)**
 
 ![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden. En gul pil peker på øyet nederst, som åpner kameraforhåndsvisningen.](../images/quick-guide/nb.png)

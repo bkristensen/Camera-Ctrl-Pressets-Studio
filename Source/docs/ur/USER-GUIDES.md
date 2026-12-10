@@ -1,5 +1,7 @@
 # Camera Control Studio صارف کے رہنما
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 [اپنا کیمرا آزمائیں](HARDWARE-TEST.md)
 
 *یہ رہنما Camera Control Studio 1.1.5 کے لیے لکھا گیا ہے۔*

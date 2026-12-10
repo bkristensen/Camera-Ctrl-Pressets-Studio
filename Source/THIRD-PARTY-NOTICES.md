@@ -1,5 +1,7 @@
 # Third-party notices
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 The app uses Windows and .NET Framework APIs. Guide Viewer runs on the Microsoft Edge WebView2 Runtime installed on your PC.
 
 - [Markdig](docs/licenses/Markdig.txt) renders Markdown and is distributed under the BSD 2-Clause licence.

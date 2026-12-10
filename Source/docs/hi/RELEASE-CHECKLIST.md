@@ -1,5 +1,7 @@
 # चेकलिस्ट जारी करें
 
+[उत्पाद का परिचय](https://camera-control-studio.briankristensen.dk/?lang=hi)
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 कमांड और आउटपुट पथ के लिए [बिल्ड और रिलीज़ गाइड](BUILD-AND-RELEASE.md) का उपयोग करें।

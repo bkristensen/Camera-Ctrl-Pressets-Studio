@@ -40,3 +40,5 @@ What type of feature are you requesting? Please select one of the following:
 - [ ] Performance enhancement
 - [ ] UI/UX improvement
 - [ ] Other (please describe below)
+
+<!-- [Product overview](https://camera-control-studio.briankristensen.dk/?lang=en) -->

@@ -1,5 +1,7 @@
 # Bangun dan rilis Camera Control Studio
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 Jalankan perintah dari direktori yang berisi `Camera-Control-Pressets-Studio.sln`. Gunakan Windows dan PowerShell untuk penginstal dan pengujian Windows.

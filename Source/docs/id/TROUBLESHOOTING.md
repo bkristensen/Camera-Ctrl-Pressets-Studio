@@ -1,5 +1,7 @@
 # Pemecahan masalah
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 Preset adalah bingkai yang sudah disimpan. Bidang pandang menunjukkan seberapa luas bagian pemandangan yang terlihat oleh kamera.

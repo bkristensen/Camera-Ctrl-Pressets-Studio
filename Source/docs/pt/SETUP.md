@@ -2,6 +2,8 @@
 
 # Configure o aplicativo
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 **[Ajuste predefinições sem iniciar uma reunião](#pr%C3%A9via-da-c%C3%A2mera)**
 
 *Guia escrito para Camera Control Studio 1.1.5.*
@@ -178,6 +180,7 @@ Por exemplo, numa Brio a 65° e com zoom mínimo, pressione − para tentar muda
 
 ![Contato](../images/screenshots/1.1.5/pt/issues.png)
 
+- **Visão geral do produto** abre o site no idioma do aplicativo.
 - **Relatar um problema**. Abra o modelo de erro no GitHub. Se houver uma versão nova, o aplicativo oferece abri-la primeiro. Se você continuar, ele oferece um ZIP antes de abrir o rascunho.
 - **Solicitar um novo recurso**. Abra o modelo de sugestão. Se houver uma versão mais recente, teste primeiro. Ela talvez já inclua o recurso.
 - **Salvar ZIP de suporte**. Salve uma captura, os logs disponíveis, os dados de perfil e o layout da janela em um ZIP. Confira os dados privados. Anexe o arquivo ao rascunho. Os três botões ficam cinza durante uma ação.

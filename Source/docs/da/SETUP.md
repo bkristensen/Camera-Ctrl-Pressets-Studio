@@ -2,6 +2,8 @@
 
 # Sæt programmet op
 
+[Produktoversigt](https://camera-control-studio.briankristensen.dk/?lang=da)
+
 **[Indstil positioner uden et møde](#kameravisning)**
 
 *Skrevet til Camera Control Studio 1.1.5.*
@@ -183,7 +185,7 @@ På en Brio ved 65° og mindste zoom kan et tryk på Zoom ud skifte til 78°. Tr
 - **Rapportér en fejl**. Åbn GitHubs fejlskabelon. Hvis der findes en nyere version, tilbyder appen at åbne den først. Hvis du fortsætter, tilbyder appen en supportpakke, før kladden åbnes.
 - **Foreslå en ny funktion**. Åbn GitHubs skabelon til funktionsforslag. Hvis der findes en nyere version, så afprøv den først. Funktionen kan allerede være tilføjet.
 - **Gem supportpakke (ZIP)**. Gem et skærmbillede, tilgængelige logfiler, profildata og en fil med vindueslayout i én ZIP. Tjek indholdet for private oplysninger. Vedhæft selv filen i GitHub-kladden. De tre knapper er kortvarigt nedtonet, mens en handling kører.
-- **Nu i Microsoft Store**. Åbn appens butiksside, eller scan QR-koden. **GitHub-projektet** åbner kildekoden. **Deltag i projektets diskussion** åbner forummet.
+- **Nu i Microsoft Store**. Åbn appens butiksside, eller scan QR-koden. **Produktoversigt** åbner hjemmesiden på appens sprog. **Deltag i projektets diskussion** åbner forummet.
 
 [Rapportér en fejl](Report%20a%20bug.md) · [Foreslå en ny funktion](Request%20a%20feature.md)
 

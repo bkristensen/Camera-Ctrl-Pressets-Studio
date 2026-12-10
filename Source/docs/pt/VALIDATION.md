@@ -1,5 +1,7 @@
 # Validação para 0.7.0-beta.3
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 *Escrito para Camera Control Studio 1.1.1.*
 
 A versão do Windows Release usa dependências bloqueadas. Paridade de tradução e testes automatizados aprovados. Os testes abrangem movimento, predefinições, idioma do perfil, persistência, registro e o HRESULT de câmera não pronta relatado após a hibernação.

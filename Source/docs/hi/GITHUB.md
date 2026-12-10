@@ -1,5 +1,7 @@
 # GitHub पर Camera Control Studio
 
+[उत्पाद का परिचय](https://camera-control-studio.briankristensen.dk/?lang=hi)
+
 *यह गाइड Camera Control Studio 1.1.5 के लिए लिखी गई है।*
 
 *Camera Control Studio 1.1.1.* के लिए लिखा गया

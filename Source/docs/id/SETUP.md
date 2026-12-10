@@ -2,6 +2,8 @@
 
 # Siapkan aplikasi
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 **[Atur preset tanpa memulai rapat](#pratinjau-kamera)**
 
 *Ditulis untuk Camera Control Studio 1.1.5.*
@@ -178,6 +180,7 @@ Contoh pada Brio dengan sudut 65° dan zoom minimum. Tekan − untuk mencoba 78�
 
 ![Kontak](../images/screenshots/1.1.5/id/issues.png)
 
+- **Ringkasan produk** membuka situs web dalam bahasa aplikasi.
 - **Laporkan masalah**. Buka templat bug GitHub. Jika ada versi baru, aplikasi menawarkan untuk membukanya lebih dulu. Jika dilanjutkan, aplikasi menawarkan ZIP sebelum membuka draf.
 - **Usulkan fitur baru**. Buka templat permintaan fitur. Jika ada versi baru, coba lebih dulu. Fitur mungkin sudah ada.
 - **Simpan ZIP dukungan**. Simpan tangkapan layar, log yang tersedia, data profil dan tata letak jendela ke ZIP. Periksa data pribadi. Lampirkan ZIP sendiri ke draf. Ketiga tombol redup saat tindakan berlangsung.

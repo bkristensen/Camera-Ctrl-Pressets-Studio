@@ -1,5 +1,7 @@
 # Tangkapan layar aplikasi
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Camera Control Studio 1.1.5*
 
 Tangkapan layar menampilkan profil Standar, kamera demo, dan posisi contoh. Driver kamera menentukan kontrol video yang tersedia. Lihat [panduan pengguna](USER-GUIDES.md) untuk penyiapan dan penggunaan sehari-hari.

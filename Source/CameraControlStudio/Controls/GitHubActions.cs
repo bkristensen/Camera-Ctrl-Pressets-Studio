@@ -1,6 +1,7 @@
 using System;
 using System.ComponentModel;
 using System.Drawing;
+using System.IO;
 using System.Windows.Forms;
 
 namespace CameraControlStudio {
@@ -12,7 +13,11 @@ namespace CameraControlStudio {
             InitializeComponent();
             if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
                 return;
-            repository.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl);
+            contactSupport.Visible = SupportContactForm.IsConfigured;
+            contactSupport.Text = UiText.T("Contact support", "Kontakt support");
+            contactSupport.LinkClicked += (sender, args) => OpenSupport();
+            repository.LinkClicked += (sender, args) =>
+                ErrorDialog.Open(FindForm(), ProductWebsite.ForLanguage(UiText.Language));
             storeLink.LinkClicked += (sender, args) => ErrorDialog.OpenRelease(FindForm(), AppUpdates.StorePage);
             discussions.LinkClicked += (sender, args) => ErrorDialog.Open(FindForm(), RepositoryUrl + "/discussions");
             reportIssue.Click += (sender, args) => ReportIssue?.Invoke(this, args);
@@ -67,9 +72,40 @@ namespace CameraControlStudio {
         internal void SetBusy(bool busy) {
             reportIssue.Enabled = requestFeature.Enabled = savePackage.Enabled = !busy;
             reportIssueLink.Enabled = requestFeatureLink.Enabled = savePackageLink.Enabled = !busy;
+            contactSupport.Enabled = !busy;
         }
 
         internal string ChoosePackagePath(Form owner) =>
             SupportPackage.ChooseDestination(packageDialog, owner, PackageTitle);
+
+        void OpenSupport()
+        {
+            var owner = FindForm();
+            string title = contactSupport.Text;
+            var choice = MessageBox.Show(owner, UiText.T(
+                "Attach a support ZIP you have saved and reviewed?",
+                "Vil du vedhæfte en support-ZIP, som du har gemt og gennemgået?"),
+                title, MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question,
+                MessageBoxDefaultButton.Button2, AppForm.MessageDirection);
+            if (choice == DialogResult.Cancel)
+                return;
+            try
+            {
+                string path = null;
+                if (choice == DialogResult.Yes)
+                {
+                    if (attachDialog.ShowDialog(owner) != DialogResult.OK)
+                        return;
+                    path = attachDialog.FileName;
+                }
+                SupportContactForm.Open(owner, path == null ? "general" : "issue", path);
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+            {
+                MessageBox.Show(owner, UiText.T("Choose a readable support ZIP up to 8 MB.",
+                    "Vælg en support-ZIP på højst 8 MB, som kan læses."), title,
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button1, AppForm.MessageDirection);
+            }
+        }
     }
 }

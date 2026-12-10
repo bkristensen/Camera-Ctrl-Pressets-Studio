@@ -1,8 +1,12 @@
 # Microsoft Store listing · Camera Control Studio
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 *Copy for version 1.1.5.*
 
 Copy the fields for the matching language into Partner Center. Each keyword line uses tabs to separate entries. Product features go in one at a time.
+
+In Partner Center, set **Properties → Website** to the [product website](https://camera-control-studio.briankristensen.dk/). The site uses the visitor’s browser language for the demo. The listing descriptions refer to the demo.
 
 The release notes below cover changes in 1.1.4 and 1.1.5 since the 1.1.3 Store release.
 
@@ -15,6 +19,8 @@ At each release, update the version and **What's new in this version** in all 15
 ### Description
 
 Camera Control Studio makes it easy to switch camera shots during a video meeting. Pan, tilt, and zoom to frame the speaker, the stage, or the café table. Save the shot ahead of time and recall it with one click when the conversation moves.
+
+Try the online demo on the app’s website to see how you can switch between saved camera views during a video meeting.
 
 I got the idea while watching a meeting on Zoom Workplace. The conversation had already started at the café table, but the camera was still pointed at the lectern.
 
@@ -97,6 +103,8 @@ Brian Kristensen
 
 Camera Control Studio gør det nemt at skifte kameraudsnit under et videomøde. Drej, vip og zoom kameraet, til du har taleren, scenen eller cafébordet i billedet. Gem udsnittet på forhånd, og hent det frem med ét klik, når samtalen flytter sig.
 
+Prøv demoen på appens hjemmeside, og se, hvordan du skifter mellem gemte kameravinkler i et videomøde.
+
 Jeg fik idéen, da jeg fulgte et møde via Zoom Workplace. Samtalen var allerede begyndt ved cafébordet, men kameraet pegede stadig på talerstolen.
 
 Vores webkamera (Logitech Brio) hang på hovedet, så det var let at dreje det den forkerte vej. Det tog også tid at finde et udsnit, der fik dem, der talte, med i billedet uden for meget tom plads.
@@ -177,6 +185,8 @@ Brian Kristensen
 ### Description
 
 Mit Camera Control Studio wechselst du während einer Videokonferenz ganz einfach den Bildausschnitt. Schwenke und neige die Kamera und passe den Zoom an, bis die Person am Mikrofon, die Bühne oder der Cafétisch im Bild ist. Speichere den Ausschnitt vorab und rufe ihn mit einem Klick auf, wenn das Gespräch an einen anderen Ort wechselt.
+
+Probieren Sie die Online-Demo auf der Website der App aus. Dort sehen Sie, wie Sie in einer Videokonferenz zwischen gespeicherten Kameraansichten wechseln.
 
 Die Idee kam mir, als ich ein Meeting über Zoom Workplace verfolgte. Das Gespräch am Cafétisch hatte schon begonnen, aber die Kamera zeigte noch auf das Rednerpult.
 
@@ -259,6 +269,8 @@ Brian Kristensen
 
 Con Camera Control Studio puedes cambiar de encuadre fácilmente durante una videollamada. Gira e inclina la cámara y ajusta el zoom hasta que se vea a la persona que habla, el escenario o la mesa del café. Guarda el encuadre con antelación y recupéralo con un clic cuando la conversación pase a otro lugar.
 
+Prueba la demo en el sitio web de la aplicación y descubre cómo cambiar entre encuadres guardados durante una videollamada.
+
 Se me ocurrió la idea mientras seguía una reunión en Zoom Workplace. La conversación ya había empezado en la mesa del café, pero la cámara seguía apuntando al atril.
 
 Nuestra cámara web (Logitech Brio) estaba montada boca abajo y era fácil girarla en la dirección equivocada. También llevaba tiempo encontrar un encuadre que mostrara a quienes hablaban sin dejar demasiado espacio vacío.
@@ -339,6 +351,8 @@ Brian Kristensen
 ### Description
 
 Camera Control Studio permet de changer facilement de cadrage pendant une réunion vidéo. Orientez et inclinez la caméra, puis réglez le zoom pour cadrer la personne qui parle, la scène ou la table du café. Enregistrez le cadrage à l’avance et retrouvez-le en un clic quand la conversation se déplace.
+
+Essayez la démo en ligne sur le site de l’application. Vous verrez comment passer d’un cadrage enregistré à l’autre pendant une réunion vidéo.
 
 L’idée m’est venue en suivant une réunion sur Zoom Workplace. La conversation avait déjà commencé à la table du café, mais la caméra était encore braquée sur le pupitre.
 
@@ -421,6 +435,8 @@ Brian Kristensen
 
 O Camera Control Studio facilita a troca de enquadramento durante uma reunião por vídeo. Gire e incline a câmera e ajuste o zoom até enquadrar quem está falando, o palco ou a mesa do café. Salve o enquadramento com antecedência e volte a ele com um clique quando a conversa mudar de lugar.
 
+Experimente a demonstração no site do aplicativo para ver como alternar entre enquadramentos salvos durante uma reunião por vídeo.
+
 A ideia surgiu enquanto eu acompanhava uma reunião pelo Zoom Workplace. A conversa já tinha começado na mesa do café, mas a câmera ainda apontava para o púlpito.
 
 Nossa webcam (Logitech Brio) estava instalada de cabeça para baixo, então era fácil girá-la na direção errada. Também levava tempo para enquadrar as pessoas que estavam falando sem deixar muito espaço vazio.
@@ -501,6 +517,8 @@ Brian Kristensen
 ### Description
 
 Camera Control Studio memudahkan Anda mengganti bidikan kamera saat rapat video. Putar dan miringkan kamera, lalu atur zoom hingga pembicara, panggung, atau meja kafe terlihat. Simpan bidikan sebelum rapat dan buka kembali dengan satu klik saat percakapan berpindah tempat.
+
+Coba demo di situs web aplikasi untuk melihat cara beralih di antara tampilan kamera yang tersimpan selama rapat video.
 
 Saya mendapat ide ini saat mengikuti rapat di Zoom Workplace. Percakapan di meja kafe sudah dimulai, tetapi kamera masih mengarah ke podium.
 
@@ -583,6 +601,8 @@ Brian Kristensen
 
 使用 Camera Control Studio，可以在视频会议中轻松切换取景。左右转动、上下倾斜摄像头并调节变焦，让发言人、舞台或咖啡桌出现在画面中。提前保存取景。谈话转到别处时，点一下就能切换过去。
 
+在应用网站上试用在线演示，看看如何在视频会议中切换已保存的画面。
+
 这个想法来自我通过 Zoom Workplace 观看的一次会议。咖啡桌旁的谈话已经开始，摄像头却仍对着讲台。
 
 我们的网络摄像头（Logitech Brio）是倒装的，很容易转错方向。要把正在说话的人拍进画面，又不留下太多空白，也要花一些时间。
@@ -663,6 +683,8 @@ Brian Kristensen
 ### Description
 
 Camera Control Studio से वीडियो मीटिंग के दौरान कैमरे का फ़्रेम बदलना आसान है। वक्ता, मंच या कैफ़े की मेज़ को फ़्रेम में लाने के लिए कैमरे को दाएँ-बाएँ घुमाएँ, ऊपर-नीचे झुकाएँ और ज़ूम बदलें। फ़्रेम पहले से सेव करें और बातचीत दूसरी जगह होने लगे तो उसे एक क्लिक से वापस लाएँ।
+
+ऐप की वेबसाइट पर ऑनलाइन डेमो आज़माएँ। देखें कि वीडियो मीटिंग में कैमरे के सहेजे गए दृश्यों के बीच कैसे बदलें।
 
 मुझे यह विचार Zoom Workplace पर एक मीटिंग देखते समय आया। कैफ़े की मेज़ पर बातचीत शुरू हो चुकी थी, लेकिन कैमरा अब भी भाषण देने की जगह की ओर था।
 
@@ -745,6 +767,8 @@ Brian Kristensen
 
 ভিডিও মিটিং চলাকালে Camera Control Studio দিয়ে ক্যামেরার ফ্রেম বদলানো সহজ। বক্তা, মঞ্চ বা ক্যাফের টেবিলকে ফ্রেমে আনতে ক্যামেরা ডানে-বাঁয়ে ঘোরান, ওপর-নিচে কাত করুন ও জুম করুন। ফ্রেমটি আগে থেকেই সেভ করুন। কথাবার্তা অন্য জায়গায় চলে গেলে এক ক্লিকেই সেটি ফিরিয়ে আনুন।
 
+অ্যাপের ওয়েবসাইটে অনলাইন ডেমোটি দেখুন। ভিডিও মিটিং চলাকালে কীভাবে ক্যামেরার সেভ করা দৃশ্য বদলাবেন, তা সেখানে দেখতে পাবেন।
+
 Zoom Workplace-এ একটি মিটিং দেখার সময় আমার মাথায় এই ধারণাটি আসে। ক্যাফের টেবিলে কথা শুরু হয়ে গিয়েছিল, কিন্তু ক্যামেরা তখনও বক্তৃতার স্ট্যান্ডটির দিকে তাক করা ছিল।
 
 আমাদের ওয়েবক্যামটি (Logitech Brio) উল্টো করে লাগানো ছিল, তাই ক্যামেরা ভুল দিকে ঘোরানো খুব সহজ ছিল। যাঁরা কথা বলছিলেন, তাঁদের ফ্রেমে রেখে ছবিতে বেশি ফাঁকা জায়গা না রাখতেও সময় লাগত।
@@ -825,6 +849,8 @@ Brian Kristensen
 ### Description
 
 يسهّل Camera Control Studio تغيير إطار الكاميرا أثناء اجتماع فيديو. حرّك الكاميرا أفقيًا أو عموديًا واضبط التقريب حتى يظهر المتحدث أو المسرح أو طاولة المقهى في الصورة. احفظ الإطار مسبقًا واستعده بنقرة واحدة عندما ينتقل الحديث إلى مكان آخر.
+
+جرّب العرض التفاعلي على موقع التطبيق لتعرف كيف تتنقّل بين مشاهد الكاميرا المحفوظة أثناء اجتماع فيديو.
 
 خطرت لي الفكرة وأنا أتابع اجتماعًا عبر Zoom Workplace. كان الحديث قد بدأ بالفعل عند طاولة المقهى، لكن الكاميرا كانت لا تزال موجّهة نحو منصة الإلقاء.
 
@@ -907,6 +933,8 @@ Brian Kristensen
 
 Camera Control Studio سے ویڈیو میٹنگ کے دوران کیمرے کا فریم بدلنا آسان ہے۔ کیمرے کو دائیں بائیں گھمائیں، اوپر نیچے جھکائیں اور زوم بدلیں، تاکہ مقرر، اسٹیج یا کیفے کی میز تصویر میں آ جائے۔ فریم پہلے سے محفوظ کریں اور جب گفتگو دوسری جگہ منتقل ہو تو اسے ایک کلک سے واپس لائیں۔
 
+ایپ کی ویب سائٹ پر آن لائن ڈیمو آزمائیں۔ دیکھیں کہ ویڈیو میٹنگ کے دوران کیمرے کے محفوظ منظر کیسے بدلتے ہیں۔
+
 مجھے یہ خیال Zoom Workplace پر ایک میٹنگ دیکھتے ہوئے آیا۔ کیفے کی میز پر گفتگو شروع ہو چکی تھی، لیکن کیمرا اب بھی تقریر کے اسٹینڈ کی طرف تھا۔
 
 ہمارا ویب کیم (Logitech Brio) الٹا لگا ہوا تھا، اس لیے اسے غلط سمت میں موڑ دینا آسان تھا۔ بات کرنے والوں کو فریم میں لانے اور تصویر میں زیادہ خالی جگہ سے بچنے میں بھی وقت لگتا تھا۔
@@ -987,6 +1015,8 @@ Brian Kristensen
 ### Description
 
 Med Camera Control Studio er det enkelt å bytte kamerautsitt under et videomøte. Drei og vipp kameraet, og juster zoomen til taleren, scenen eller kafébordet er i bildet. Lagre utsnittet på forhånd, og hent det frem med ett klikk når samtalen flytter seg.
+
+Prøv demoen på appensnettsted og se hvordan du bytter mellom lagrede kamerauts nitt i et videomøte.
 
 Jeg fikk ideen da jeg fulgte et møte via Zoom Workplace. Samtalen hadde allerede begynt ved kafébordet, men kameraet pekte fortsatt mot talerstolen.
 
@@ -1070,6 +1100,8 @@ Brian Kristensen
 
 Med Camera Control Studio är det enkelt att byta bildutsnitt under ett videomöte. Vrid, vinkla och zooma kameran tills talaren, scenen eller kafébordet är i bild. Spara utsnittet i förväg och ta fram det med ett klick när samtalet flyttar sig.
 
+Prova demon på appens webbplats och se hur du växlar mellan sparade kameravyer under ett videomöte.
+
 Jag fick idén när jag följde ett möte via Zoom Workplace. Samtalet hade redan börjat vid kafébordet, men kameran var fortfarande riktad mot talarstolen.
 
 Vår webbkamera (Logitech Brio) hängde upp och ner, så det var lätt att vrida den åt fel håll. Det tog också tid att hitta ett utsnitt som visade dem som talade utan att lämna för mycket tom yta i bilden.
@@ -1151,6 +1183,8 @@ Brian Kristensen
 ### Description
 
 Camera Control Studiolla voit vaihtaa kameran rajausta helposti videokokouksen aikana. Käännä ja kallista kameraa ja säädä zoomausta, kunnes puhuja, näyttämö tai kahvilapöytä näkyy kuvassa. Tallenna rajaus etukäteen ja palauta se yhdellä napsautuksella, kun keskustelu siirtyy muualle.
+
+Kokeile verkkodemoa sovelluksen sivustolla. Näet, miten voit vaihtaa tallennettua kameranäkymää videokokouksessa.
 
 Sain idean, kun seurasin kokousta Zoom Workplacessa. Keskustelu oli jo alkanut kahvilapöydän ääressä, mutta kamera osoitti yhä kohti puhujanpönttöä.
 

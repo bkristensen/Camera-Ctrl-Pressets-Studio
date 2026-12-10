@@ -1,5 +1,7 @@
 # Camera Control Studio کا ترجمہ کریں۔
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 *یہ رہنما Camera Control Studio 1.1.5 کے لیے لکھا گیا ہے۔*
 
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا

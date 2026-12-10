@@ -2,6 +2,8 @@
 
 # Anwendung einrichten
 
+[Produktübersicht](https://camera-control-studio.briankristensen.dk/?lang=de)
+
 **[Positionen ohne Besprechung einrichten](#kameravorschau)**
 
 *Geschrieben für Camera Control Studio 1.1.5.*
@@ -183,7 +185,7 @@ Bei einer Brio mit 65° und kleinstem Zoom kann ein Druck auf Zoom − zu 78° w
 - **Fehler melden**. Öffnen Sie die Fehlervorlage auf GitHub. Bei einer neueren Version bietet die App zuerst den Download an. Wenn Sie fortfahren, bietet sie vor dem Entwurf eine Support-ZIP an.
 - **Neue Funktion vorschlagen**. Öffnen Sie die Vorlage für Funktionswünsche. Prüfen Sie eine neuere Version zuerst, falls sie die Funktion schon enthält.
 - **Support-ZIP speichern**. Speichern Sie Screenshot, verfügbare Protokolle, Profildaten und Fensterlayout als ZIP. Prüfen Sie die Datei auf private Angaben. Hängen Sie sie selbst an den Entwurf an. Die drei Tasten sind während einer Aktion vorübergehend grau.
-- **Jetzt im Microsoft Store**. Öffnen Sie die Store-Seite oder scannen Sie den QR-Code. **GitHub-Projekt** öffnet den Quellcode. **An der Projektdiskussion teilnehmen** öffnet das Forum.
+- **Jetzt im Microsoft Store**. Öffnen Sie die Store-Seite oder scannen Sie den QR-Code. **Produktübersicht** öffnet die Website in der Sprache der App. **An der Projektdiskussion teilnehmen** öffnet das Forum.
 
 [Fehler melden](Report%20a%20bug.md) · [Neue Funktion vorschlagen](Request%20a%20feature.md)
 

@@ -1,5 +1,7 @@
 # Proposer une fonctionnalité
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 *Rédigé pour Camera Control Studio 1.1.5.*
 
 1. Cliquez sur la roue dentée en bas pour ouvrir les paramètres. Sélectionnez **Contact et à propos → Contact → Proposer une fonctionnalité**.

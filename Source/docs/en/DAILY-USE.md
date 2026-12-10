@@ -2,6 +2,8 @@
 
 # Daily use
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 **[See your camera without starting a meeting](#camera-preview)**
 
 ![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide. A yellow callout points to the eye button at the bottom, which opens the camera preview.](../images/quick-guide/en.png)

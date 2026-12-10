@@ -240,7 +240,6 @@ namespace CameraControlStudio
         static string CssString(string value) => "\"" + string.Concat(value.Select(character =>
             "\\" + ((int)character).ToString("X", CultureInfo.InvariantCulture) + " ")) + "\"";
 
-        const string ProjectUrl = GitHubActions.RepositoryUrl;
         static string InstalledVersionTag => "v" + DiagnosticLog.DisplayAppVersion;
         const double PrintVerticalMargin = 50.4; // 0.7 inches, in PDF points
         const double PrintRightMargin = 39.6;    // 0.55 inches
@@ -256,7 +255,7 @@ namespace CameraControlStudio
             var culture = CultureInfo.CreateSpecificCulture(language);
             string direction = culture.TextInfo.IsRightToLeft ? "rtl" : "ltr";
             string printed = string.Format(culture, Translate("Printed: {0}"), printedAt.ToString("g", culture));
-            string project = string.Format(culture, Translate("Project: {0}"), ProjectUrl);
+            string project = string.Format(culture, Translate("Project: {0}"), ProductWebsite.ForLanguage(language));
             var parts = System.Text.RegularExpressions.Regex.Split(Translate("Page {0} of {1}"), "(\\{[01]\\})");
             string pageNumber = string.Join(" ", parts.Select(part =>
                 part == "{0}" ? "counter(page)" : part == "{1}" ? "counter(pages)" : CssString(part)));
@@ -277,9 +276,8 @@ namespace CameraControlStudio
                 + "@bottom-right{" + bottom + text + "text-align:right;width:22%;content:" + pageNumber + ";}}";
         }
 
-        Task ApplyPrintMargins()
+        Task ApplyPrintMargins(string language)
         {
-            string language = UiText.LanguageCodes[guideLanguage.SelectedIndex + 1];
             string css = PrintMargins(documentTitle, language, DateTime.Now);
             return page.CoreWebView2.ExecuteScriptAsync("document.getElementById('print-margins').textContent='"
                 + css.Replace("\\", "\\\\") + "';");
@@ -360,7 +358,8 @@ namespace CameraControlStudio
                 print.Enabled = false;
                 page.Enabled = false;
                 sidebar.Enabled = false;
-                await ApplyPrintMargins();
+                string language = UiText.LanguageCodes[guideLanguage.SelectedIndex + 1];
+                await ApplyPrintMargins(language);
                 var settings = web.Environment.CreatePrintSettings();
                 if (pdfPath == null)
                 {
@@ -378,7 +377,7 @@ namespace CameraControlStudio
                 if (printer.DefaultPageSettings.Landscape)
                     settings.Orientation = CoreWebView2PrintOrientation.Landscape;
                 if (pdfPath != null)
-                    await SaveGuidePdf(web, settings, pdfPath);
+                    await SaveGuidePdf(web, settings, pdfPath, ProductWebsite.ForLanguage(language));
                 else if (await web.PrintAsync(settings) != CoreWebView2PrintStatus.Succeeded)
                     throw new IOException("The browser did not complete the print job.");
             }

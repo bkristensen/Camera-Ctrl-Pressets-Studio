@@ -1,5 +1,7 @@
 # Python tools
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 Run these commands from the repository root with Python 3.
 
 - `python Source/scripts/python/update_guide_subtitles.py --all --check` checks guide subtitles against the version in `Source/Directory.Build.props`.

@@ -1,5 +1,7 @@
 # Informar o seguir un problema
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 [Solución de problemas](TROUBLESHOOTING.md)

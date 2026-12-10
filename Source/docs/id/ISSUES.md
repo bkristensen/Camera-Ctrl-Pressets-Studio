@@ -1,5 +1,7 @@
 # Laporkan atau ikuti suatu masalah
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 [Pemecahan Masalah](TROUBLESHOOTING.md)

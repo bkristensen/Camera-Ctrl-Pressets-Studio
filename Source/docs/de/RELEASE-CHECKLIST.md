@@ -1,5 +1,7 @@
 # Release-Checkliste
 
+[Produktübersicht](https://camera-control-studio.briankristensen.dk/?lang=de)
+
 *Geschrieben für Camera Control Studio 1.1.1.*
 
 Verwenden Sie für Befehle und Ausgabepfade den Build- und Release-Leitfaden [](BUILD-AND-RELEASE.md).

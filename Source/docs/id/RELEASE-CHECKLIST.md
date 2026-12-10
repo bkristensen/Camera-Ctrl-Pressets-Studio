@@ -1,5 +1,7 @@
 # Daftar periksa rilis
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
 Gunakan [panduan build dan rilis](BUILD-AND-RELEASE.md) untuk perintah dan jalur output.

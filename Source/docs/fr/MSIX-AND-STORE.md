@@ -1,5 +1,7 @@
 # MSIX et distribution en magasin
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 *Écrit pour Camera Control Studio 1.1.1.*
 
 Utilisez `scripts/build-msix.ps1` et le modèle de manifeste pour créer un package MSIX. Microsoft examine le package avant qu'il puisse apparaître dans le Store. L'exécutable portable n'est pas signé.

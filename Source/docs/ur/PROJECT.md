@@ -1,5 +1,7 @@
 # پروجیکٹ کی تفصیل
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
 Camera Control Studio ونڈوز پر کیمرہ شاٹس کو محفوظ اور یاد کرتا ہے۔ اسے اسٹوڈیو، کلاس روم یا لائیو میٹنگ میں استعمال کریں۔ آپ کی کیپچر ایپ ویڈیو کو ہینڈل کرتی ہے۔

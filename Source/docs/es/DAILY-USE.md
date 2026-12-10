@@ -2,6 +2,8 @@
 
 # Uso diario
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 **[Ver la cámara sin iniciar una reunión](#vista-previa-de-la-c%C3%A1mara)**
 
 ![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa. Una llamada amarilla señala el ojo de la parte inferior, que abre la vista previa de la cámara.](../images/quick-guide/es.png)

@@ -1,5 +1,7 @@
 # Test kameraet ditt
 
+[Produktoversikt](https://camera-control-studio.briankristensen.dk/?lang=nb)
+
 *Skrevet for Camera Control Studio 1.1.5.*
 
 Sjekk om kameraet virker med Camera Control Studio. Start med forhåndsvisningen i appen.

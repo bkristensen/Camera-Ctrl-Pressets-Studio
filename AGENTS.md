@@ -10,6 +10,8 @@
 
 # Writing
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 - Use a direct Hemingway style for UI text and guides in every supported language. Use short sentences and clear labels.
 - Answer likely questions where they arise. Link to a guide for details that would make the current text too long.
 - Write image alt text in the language of the guide. Describe what the reader needs to find or understand.

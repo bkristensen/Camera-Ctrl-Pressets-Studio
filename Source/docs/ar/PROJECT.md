@@ -1,5 +1,7 @@
 # وصف المشروع
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 يقوم Camera Control Studio بحفظ واستدعاء لقطات الكاميرا على نظام التشغيل Windows. استخدمه في الاستوديو أو الفصل الدراسي أو الاجتماع المباشر. يتعامل تطبيق الالتقاط مع الفيديو.

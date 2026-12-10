@@ -1,5 +1,7 @@
 # Uso y configuración
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 [Solución de problemas](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@ Los preajustes guardan el campo de visión cuando el controlador lo permite.
 
 [Instalación y SmartScreen (inglés)](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## Descarga y asistencia
 
 Camera Control Studio ya está disponible en [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abre la ficha y selecciona **Obtener**.
 
 ![Código QR de Camera Control Studio en Microsoft Store](../images/qr/downloads.png)
 
-**Informa de un problema o sugiere una función**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![Código QR del registro de incidencias del proyecto en GitHub](../images/qr/issues.png)
+[Informa de un problema o sugiere una función](https://camera-control-studio.briankristensen.dk/?page=contact&lang=es&topic=issue)

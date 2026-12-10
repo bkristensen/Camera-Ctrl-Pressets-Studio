@@ -1,5 +1,7 @@
 # الاستخدام والإعدادات
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 *كُتب هذا الدليل للإصدار 1.1.5 من Camera Control Studio.*
 
 [استكشاف الأخطاء وإصلاحها](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@
 
 [التثبيت وSmartScreen (بالإنجليزية)](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## التنزيل والدعم
 
 يتوفر Camera Control Studio الآن في [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). افتح صفحة التطبيق واختر **الحصول**.
 
 ![رمز QR لتطبيق Camera Control Studio في Microsoft Store](../images/qr/downloads.png)
 
-**الإبلاغ عن مشكلة أو اقتراح ميزة**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![رمز الاستجابة السريعة لصفحة بلاغات المشروع على GitHub](../images/qr/issues.png)
+[الإبلاغ عن مشكلة أو اقتراح ميزة](https://camera-control-studio.briankristensen.dk/?page=contact&lang=ar&topic=issue)

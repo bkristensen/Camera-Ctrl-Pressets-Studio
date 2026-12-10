@@ -1,5 +1,7 @@
 # إصدار القائمة المرجعية
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 استخدم دليل البناء والإصدار [](BUILD-AND-RELEASE.md) للأوامر ومسارات الإخراج.

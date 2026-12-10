@@ -2,6 +2,8 @@
 
 # Configurer l'application
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 **[Régler les préréglages sans réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
 
 *Rédigé pour Camera Control Studio 1.1.5.*
@@ -178,6 +180,7 @@ Exemple sur une Brio à 65° au zoom minimal. Appuyer sur − peut passer à 78�
 
 ![Contact](../images/screenshots/1.1.5/fr/issues.png)
 
+- **Présentation du produit** ouvre le site dans la langue de l'application.
 - **Signaler un problème**. Ouvrez le modèle de rapport de bug sur GitHub. Si une version plus récente existe, l’application propose de l’ouvrir d’abord. Si vous continuez, elle propose de créer un ZIP avant d’ouvrir le brouillon.
 - **Proposer une fonctionnalité**. Ouvrez le modèle de suggestion. Essayez d’abord une version plus récente si elle existe. La fonction y est peut-être déjà.
 - **Enregistrer le ZIP de support**. Enregistrez une capture, les journaux disponibles, les profils et la disposition des fenêtres dans un ZIP. Vérifiez les données privées. Joignez le ZIP au brouillon. Les trois boutons sont grisés pendant une action.

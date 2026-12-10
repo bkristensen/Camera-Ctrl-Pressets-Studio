@@ -1,5 +1,7 @@
 # Lista de verificación de liberación
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrito para Camera Control Studio 1.1.1.*
 
 Utilice la guía de compilación y lanzamiento [](BUILD-AND-RELEASE.md) para comandos y rutas de salida.

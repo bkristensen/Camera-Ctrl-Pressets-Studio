@@ -1,5 +1,7 @@
 # Camera Control Studio उपयोगकर्ता मार्गदर्शिकाएँ
 
+[उत्पाद का परिचय](https://camera-control-studio.briankristensen.dk/?lang=hi)
+
 [अपना कैमरा जाँचें](HARDWARE-TEST.md)
 
 *यह गाइड Camera Control Studio 1.1.5 के लिए लिखी गई है।*

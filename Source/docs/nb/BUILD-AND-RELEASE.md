@@ -1,5 +1,7 @@
 # Bygg og publiser Camera Control Studio
 
+[Produktoversikt](https://camera-control-studio.briankristensen.dk/?lang=nb)
+
 *Skrevet for Camera Control Studio 1.1.5.*
 
 Kjør kommandoene fra mappen med `Camera-Control-Pressets-Studio.sln`. Bruk Windows og PowerShell for installasjonsprogrammet og Windows-testene.
