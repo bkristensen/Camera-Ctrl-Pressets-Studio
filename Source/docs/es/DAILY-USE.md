@@ -14,6 +14,14 @@
 
 Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu aplicación de vídeo para ver o grabar la imagen. Un **preajuste** guarda un encuadre. Un **perfil** reúne la cámara y los ajustes de un montaje.
 
+**Preajustes para emisiones en directo**
+
+Guarda los encuadres que vas a usar antes de empezar la emisión. Empieza con un plano general del escenario, un primer plano del orador y un plano de la mesa de café. Pon a los preajustes nombres fáciles de encontrar.
+
+Cuando la conversación cambie de lugar, pulsa **▶** junto al siguiente encuadre. La cámara se mueve a la posición guardada. Vigila la imagen en tu aplicación de emisión mientras se mueve la cámara.
+
+![Las flechas conectan seis preajustes con sus encuadres, entre ellos el escenario completo, el orador y la mesa de café.](../images/preset-app-example-4k/preset-app-example-es.png)
+
 Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
 
 ![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida · Vista previa de la cámara](../images/screenshots/1.1.5/es/main.png)

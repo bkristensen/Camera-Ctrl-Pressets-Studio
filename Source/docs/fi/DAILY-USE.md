@@ -8,6 +8,14 @@
 
 Suuntaa kameraa ja zoomaa Camera Control Studiolla. Katso tai tallenna kuva videosovelluksessa. **Esiasetus** tallentaa rajauksen. **Profiili** kokoaa kameran ja asetukset.
 
+**Esiasetukset suoraa lähetystä varten**
+
+Tallenna tarvitsemasi rajaukset ennen lähetystä. Aloita laajalla kuvalla lavasta, puhujan lähikuvalla ja kuvalla kahvilapöydästä. Anna esiasetuksille nimet, jotka löydät nopeasti.
+
+Kun keskustelu siirtyy muualle, napsauta seuraavan rajauksen vieressä olevaa **▶**-painiketta. Kamera siirtyy tallennettuun asentoon. Seuraa kuvaa suoratoistosovelluksessa kameran liikkuessa.
+
+![Nuolet yhdistävät kuusi esiasetusta niitä vastaaviin kameranäkymiin, kuten koko lavaan, puhujaan ja kahvilapöytään.](../images/preset-app-example-4k/preset-app-example-fi.png)
+
 Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alareunasta. Kaksoisnapsauta ohjauspyörän keskellä olevaa kamerapainiketta ja valitse sama kamera. Katso kuvaa, kun liikutat kameraa.
 
 ![Ohjauspyörä, zoomaus ja tallennetut rajaukset · Kameran esikatselu](../images/screenshots/1.1.5/fi/main.png)

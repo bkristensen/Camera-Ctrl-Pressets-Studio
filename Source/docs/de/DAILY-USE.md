@@ -14,6 +14,14 @@
 
 Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild und Aufnahme laufen in deiner Video-App. Eine **Position** speichert einen Bildausschnitt. Ein **Profil** speichert Kamera und Einstellungen für einen Aufbau.
 
+**Positionen für Livestreams**
+
+Speichere die Bildausschnitte, die du im Livestream brauchst. Beginne mit einer Gesamtansicht der Bühne, einer Nahaufnahme des Redners und einem Ausschnitt vom Cafétisch. Gib den Positionen Namen, die du schnell findest.
+
+Wenn das Gespräch an einen anderen Ort wechselt, klicke neben dem nächsten Ausschnitt auf **▶**. Die Kamera fährt zur gespeicherten Position. Behalte das Bild in der Streaming-App im Blick, während sich die Kamera bewegt.
+
+![Pfeile verbinden sechs gespeicherte Positionen mit ihren Bildausschnitten, darunter die ganze Bühne, der Redner und der Cafétisch.](../images/preset-app-example-4k/preset-app-example-de.png)
+
 Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
 
 ![Kamerarad und Zoomregler neben der Positionsliste · Kameravorschau](../images/screenshots/1.1.5/de/main.png)

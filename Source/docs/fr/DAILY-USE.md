@@ -14,6 +14,14 @@
 
 Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre application vidéo affiche ou enregistre l’image. Un **préréglage** garde un cadrage en mémoire. Un **profil** regroupe votre caméra et ses réglages pour une configuration.
 
+**Préréglages pour la diffusion en direct**
+
+Enregistrez les cadrages dont vous aurez besoin avant le direct. Commencez par un plan d’ensemble de la scène, un gros plan de l’orateur et un plan de la table de café. Donnez aux préréglages des noms faciles à repérer.
+
+Quand la conversation se déplace, cliquez sur **▶** à côté du cadrage suivant. La caméra revient à la position enregistrée. Surveillez l’image dans votre application de diffusion pendant le mouvement.
+
+![Des flèches relient six préréglages à leurs cadrages, dont la scène entière, l’orateur et la table de café.](../images/preset-app-example-4k/preset-app-example-fr.png)
+
 Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
 
 ![Molette de direction et curseur de zoom à côté de la liste des préréglages · Aperçu de la caméra](../images/screenshots/1.1.5/fr/main.png)

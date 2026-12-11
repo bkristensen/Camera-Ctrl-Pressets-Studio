@@ -14,6 +14,14 @@
 
 Use Camera Control Studio to move and zoom your camera. Use your meeting or video app to see or record the picture. A **preset** saves one view. A **profile** keeps the camera and settings for one setup together.
 
+**Presets for live streaming**
+
+Save the shots you expect to use before you go live. Start with a wide shot of the stage, a close-up of the speaker and a shot of the café table. Give each preset a name you can find quickly.
+
+When the conversation moves, click **▶** beside the next shot. The camera moves to the saved position. Watch the picture in your streaming app as the camera moves.
+
+![Arrows connect six presets to their camera views, including the whole stage, the speaker and the café table.](../images/preset-app-example-4k/preset-app-example-en.png)
+
 Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
 
 ![Direction wheel and zoom slider beside the preset list · Camera preview](../images/screenshots/1.1.5/en/main.png)

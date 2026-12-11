@@ -14,6 +14,14 @@
 
 Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplicativo de vídeo para ver ou gravar a imagem. Uma **predefinição** salva um enquadramento. Um **perfil** reúne a câmera e os ajustes de uma configuração.
 
+**Predefinições para transmissões ao vivo**
+
+Salve os enquadramentos que vai usar antes de entrar ao vivo. Comece com um plano aberto do palco, um close do palestrante e um plano da mesa de café. Dê nomes fáceis de achar às predefinições.
+
+Quando a conversa mudar de lugar, clique em **▶** ao lado do próximo enquadramento. A câmera vai para a posição salva. Acompanhe a imagem no aplicativo de transmissão enquanto a câmera se move.
+
+![Setas ligam seis predefinições aos seus enquadramentos, entre eles o palco inteiro, o palestrante e a mesa de café.](../images/preset-app-example-4k/preset-app-example-pt.png)
+
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
 
 ![Roda de direção e controle deslizante de zoom ao lado da lista predefinida · Prévia da câmera](../images/screenshots/1.1.5/pt/main.png)
