@@ -94,7 +94,7 @@ Still inn hvor langt pluss- og minusknappene flytter zoomen per trykk. Standard 
 
 - **Spør om strømmingen er startet**. Velg Ja når videoappen er klar, eller Nei for å la kameraet være frakoblet. Appen spør på nytt ved omstart, profilbytte eller endring av valget. Med valget av kan kameraet kobles til ved oppstart.
 - **Alltid øverst**. Hold hovedvinduet over andre vinduer.
-- **Profilspråk**. Velg blant 15 språk. Automatisk bruker Windows-språket når det støttes, ellers engelsk. Start appen på nytt. Hver profil har eget valg.
+- **Profilspråk**. Velg blant 18 språk. Automatisk bruker Windows-språket når det støttes, ellers engelsk. Start appen på nytt. Hver profil har eget valg.
 - **Snarveier**. Opprett en skrivebordssnarvei, eller be Windows feste appen til oppgavelinjen eller Start. Valgene gjelder alle profiler. Bekreft i Windows. Ved manuell festing høyreklikker du appikonet på oppgavelinjen eller i Start. For en portabel kopi kan du høyreklikke programfilen i Filutforsker.
 
 ![Program-fanen med profilspråk og snarveier](../images/screenshots/1.1.5/nb/application.png)

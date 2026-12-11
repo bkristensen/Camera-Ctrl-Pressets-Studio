@@ -29,6 +29,9 @@
 | [Norsk bokmål](../nb/USER-GUIDES.md) | [设置指南](../nb/SETUP.md) · [日常使用](../nb/DAILY-USE.md) · [故障排查](../nb/TROUBLESHOOTING.md) · [报告问题](../nb/Report%20a%20bug.md) · [请求新功能](../nb/Request%20a%20feature.md) |
 | [Svenska](../sv/USER-GUIDES.md) | [设置指南](../sv/SETUP.md) · [日常使用](../sv/DAILY-USE.md) · [故障排查](../sv/TROUBLESHOOTING.md) · [报告问题](../sv/Report%20a%20bug.md) · [请求新功能](../sv/Request%20a%20feature.md) |
 | [Suomi](../fi/USER-GUIDES.md) | [设置指南](../fi/SETUP.md) · [日常使用](../fi/DAILY-USE.md) · [故障排查](../fi/TROUBLESHOOTING.md) · [报告问题](../fi/Report%20a%20bug.md) · [请求新功能](../fi/Request%20a%20feature.md) |
+| [Italiano](../it/USER-GUIDES.md) | [设置指南](../it/SETUP.md) · [日常使用](../it/DAILY-USE.md) · [故障排查](../it/TROUBLESHOOTING.md) · [报告问题](../it/Report%20a%20bug.md) · [请求新功能](../it/Request%20a%20feature.md) |
+| [Nederlands](../nl/USER-GUIDES.md) | [设置指南](../nl/SETUP.md) · [日常使用](../nl/DAILY-USE.md) · [故障排查](../nl/TROUBLESHOOTING.md) · [报告问题](../nl/Report%20a%20bug.md) · [请求新功能](../nl/Request%20a%20feature.md) |
+| [Polski](../pl/USER-GUIDES.md) | [设置指南](../pl/SETUP.md) · [日常使用](../pl/DAILY-USE.md) · [故障排查](../pl/TROUBLESHOOTING.md) · [报告问题](../pl/Report%20a%20bug.md) · [请求新功能](../pl/Request%20a%20feature.md) |
 
 安装程序和便携式 ZIP 包含指南。单击 **?** 以您的个人资料语言打开本地指南。更改 **指南语言** 以读取不同的翻译。选择 **使用在线指南**，即可在 GitHub 上阅读已安装版本的指南。如果该版本没有翻译，观众会尝试英语。如果在线指南不可用，则会显示可用的本地副本。首先打开“设置”直接进入设置。单击 **打印** 打印当前指南及其标题、打​​印日期和时间、安装版本、项目地址和页码。
 

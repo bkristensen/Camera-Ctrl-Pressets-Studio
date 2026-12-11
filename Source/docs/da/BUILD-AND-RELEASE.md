@@ -46,7 +46,7 @@ For ZIP alene, giv de samme parametre til `build.ps1`. For sponsoreret signering
 ## 3. Tjek pakkerne på Windows
 
 1. Udpak ZIP til en ny mappe. Start appen derfra, og åbn **?** med Indstillinger lukket og åben. Med [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) installeret, bekræft guidenavigation og udskriv til PDF for at kontrollere titlen, udskriftsdato og -klokkeslæt, installeret version, projektadresse og sidetal. Bekræft appversionen, startadfærd, forudindstillinger, kamerakontroller og sprogvalg, når du skifter profil.
-2. Hvis du planlægger at udgive installationsprogrammet, skal du installere det på en ren Windows-testkonto. Bekræft appen Startmenu og genveje til brugervejledningen. Tjek, at alle 15 guider er til stede, at en opgradering bevarer eksisterende profiler, og at afinstallationen er fuldført.
+2. Hvis du planlægger at udgive installationsprogrammet, skal du installere det på en ren Windows-testkonto. Bekræft appen Startmenu og genveje til brugervejledningen. Tjek, at alle 18 guider er til stede, at en opgradering bevarer eksisterende profiler, og at afinstallationen er fuldført.
 3. Gennemfør [-udgivelsestjeklisten](RELEASE-CHECKLIST.md). For signerede builds skal du køre SignTool-bekræftelse på appens eksekverbare og installationsprogram. Generer kun hashes, efter enhver signering og ompakning er afsluttet.
 
 ## 4. Iscenesætter og hash GitHub-downloads
@@ -80,7 +80,7 @@ Den versionerede mappe indeholder det endelige ZIP, installationsprogram og SHA-
 
 | Formål | Script | Output |
 | --- | --- | --- |
-| Dokumentationsskærmbilleder med eksempeldata | `./scripts/capture-docs.ps1` | PNG'er i `docs/images/screenshots/<version>/<language>/` for alle 15 brugervejledninger |
+| Dokumentationsskærmbilleder med eksempeldata | `./scripts/capture-docs.ps1` | PNG'er i `docs/images/screenshots/<version>/<language>/` for alle 18 brugervejledninger |
 | Docker build og logik test | `./scripts/build-docker.ps1` | Portabel ZIP i `artifacts/docker/` |
 | Microsoft Store indsendelseskandidat | `./scripts/build-msix.ps1` med din Partner Center identitet, udgiver og pakkeversion | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

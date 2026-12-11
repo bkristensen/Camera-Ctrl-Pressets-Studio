@@ -28,6 +28,9 @@
     <Resource Language="nb-NO"/>
     <Resource Language="sv-SE"/>
     <Resource Language="fi-FI"/>
+    <Resource Language="it-IT"/>
+    <Resource Language="nl-NL"/>
+    <Resource Language="pl-PL"/>
   </Resources>
   <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.19041.0"/></Dependencies>
   <Applications>

@@ -26,7 +26,7 @@ Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alare
 
 Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
 
-[Kamera puuttuu tai ei ole käytettävissä](TROUBLESHOOTING.md#kameran-esikatselu) · [Testaa kamerasi](HARDWARE-TEST.md)
+[Testaa kamerasi](HARDWARE-TEST.md)
 
 ## Käytä esiasetusta
 
@@ -81,4 +81,6 @@ Sulje ikkuna ja yritä uudelleen. Avaa sovellus uudelleen, jos se sulkeutuu. Nä
 
 ![Virheikkuna, GitHub-ilmoitus, loki ja sulkeminen](../images/screenshots/1.1.5/fi/error-dialog.png)
 
-[Asetukset](SETUP.md) · [Vianmääritys](TROUBLESHOOTING.md)
+[Asetukset](SETUP.md)
+
+[Vianmääritys](TROUBLESHOOTING.md)

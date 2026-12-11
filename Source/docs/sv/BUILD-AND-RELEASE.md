@@ -35,7 +35,7 @@ Använd samma argument med `build.ps1` för bara ZIP. Se [SignPath](../SIGNPATH.
 ## Testa på Windows
 
 1. Packa upp ZIP-filen i en ny mapp och starta programmet därifrån. Öppna **?** med inställningarna stängda och öppna. Med [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) kan du testa navigering och utskrift till PDF. Kontrollera titel, datum och tid, version, projektadress och sidnummer. Testa även start, positioner, kamerareglage och profilspråk.
-2. Testa installationsprogrammet på ett rent Windows-testkonto. Kontrollera genvägarna i Start, de 15 guiderna och att installation, uppgradering och avinstallation fungerar. Profiler ska finnas kvar efter uppgradering.
+2. Testa installationsprogrammet på ett rent Windows-testkonto. Kontrollera genvägarna i Start, de 18 guiderna och att installation, uppgradering och avinstallation fungerar. Profiler ska finnas kvar efter uppgradering.
 3. Följ [checklistan](../RELEASE-CHECKLIST.md). Kontrollera eventuella signaturer med SignTool. Beräkna kontrollsummor efter signering och paketering.
 
 ## Förbered GitHub-nedladdningarna
@@ -64,7 +64,7 @@ Anpassa versionen till utgåvan. Hoppa över installationsraderna om du bara pub
 
 ## Andra byggalternativ
 
-- `./scripts/capture-docs.ps1` tar skärmbilder med demodata för alla 15 språk i `docs/images/screenshots/<version>/<språk>/`.
+- `./scripts/capture-docs.ps1` tar skärmbilder med demodata för alla 18 språk i `docs/images/screenshots/<version>/<språk>/`.
 - `./scripts/build-docker.ps1` bygger och kör tester i Docker. ZIP-filen hamnar i `artifacts/docker/`.
 - `./scripts/build-msix.ps1` skapar en osignerad MSIX-kandidat med rätt Partner Center-identitet och paketversion. Följ [Store-checklistan](../MSIX-AND-STORE.md).
 - `Install.ps1` i den portabla ZIP-filen kan installera programmet för den aktuella användaren.

@@ -119,7 +119,7 @@ Ces réglages sont disponibles avant la connexion. Le pilote fixe la taille du p
 
 - **Demander si la diffusion a commencé avant d’utiliser la caméra**. Activez cette option si l’application de capture doit diffuser en premier. La prochaine action caméra demande une confirmation. Répondez Oui quand le flux est prêt ou Non pour garder la caméra déconnectée. La question revient après un redémarrage, un changement de profil ou un changement de cette option. Désactivé autorise la connexion au démarrage.
 - **Toujours au premier plan**. Gardez la fenêtre principale au-dessus des autres applications. Désactivez l’option pour laisser une autre fenêtre la recouvrir.
-- **Langue du profil · Automatique**. Choisissez l’une des 15 langues. Automatique utilise la langue d’affichage de Windows si elle est disponible, sinon l’anglais. Redémarrez pour appliquer le choix. Chaque profil garde sa langue.
+- **Langue du profil · Automatique**. Choisissez l’une des 18 langues. Automatique utilise la langue d’affichage de Windows si elle est disponible, sinon l’anglais. Redémarrez pour appliquer le choix. Chaque profil garde sa langue.
 
 #### Raccourcis
 

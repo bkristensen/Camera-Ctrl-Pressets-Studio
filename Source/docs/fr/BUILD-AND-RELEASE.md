@@ -46,7 +46,7 @@ Pour le ZIP seul, donnez les mêmes paramètres au `build.ps1`. Pour la signatur
 ## 3. Vérifiez les packages sous Windows
 
 1. Extrayez le ZIP dans un nouveau répertoire. Démarrez l'application à partir de là et ouvrez **?** avec les paramètres fermés et ouverts. Avec [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) installé, vérifiez la navigation du guide et imprimez sur PDF pour vérifier le titre, la date et l'heure d'impression, la version installée, l'adresse du projet et les numéros de page. Vérifiez la version de l'application, le comportement de lancement, les préréglages, les commandes de la caméra et la sélection de la langue lors du changement de profil.
-2. Si vous envisagez de publier le programme d'installation, installez-le sur un compte de test Windows propre. Vérifiez l'application du menu Démarrer et les raccourcis du guide de l'utilisateur. Vérifiez que les 15 guides sont présents, qu'une mise à niveau conserve les profils existants et que la désinstallation est terminée.
+2. Si vous envisagez de publier le programme d'installation, installez-le sur un compte de test Windows propre. Vérifiez l'application du menu Démarrer et les raccourcis du guide de l'utilisateur. Vérifiez que les 18 guides sont présents, qu'une mise à niveau conserve les profils existants et que la désinstallation est terminée.
 3. Parcourez la liste de contrôle de version [](RELEASE-CHECKLIST.md). Pour les versions signées, exécutez la vérification SignTool sur l'exécutable et le programme d'installation de l'application. Générez des hachages uniquement une fois la signature et le reconditionnement terminés.
 
 ## 4. Organisez et hachez les téléchargements GitHub
@@ -80,7 +80,7 @@ Le dossier versionné contient le ZIP final, le programme d'installation et le m
 
 | Objectif | Scénario | Sortie |
 | --- | --- | --- |
-| Captures d'écran de la documentation avec des exemples de données | `./scripts/capture-docs.ps1` | Fichiers PNG dans `docs/images/screenshots/<version>/<language>/` pour les 15 guides d'utilisation |
+| Captures d'écran de la documentation avec des exemples de données | `./scripts/capture-docs.ps1` | Fichiers PNG dans `docs/images/screenshots/<version>/<language>/` pour les 18 guides d'utilisation |
 | Construction Docker et tests logiques | `./scripts/build-docker.ps1` | Portable ZIP dans `artifacts/docker/` |
 | Candidat à la soumission au Microsoft Store | `./scripts/build-msix.ps1` avec votre identité Partner Center, éditeur et version du package | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

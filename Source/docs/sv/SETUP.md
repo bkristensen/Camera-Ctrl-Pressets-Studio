@@ -94,7 +94,7 @@ Välj hur långt plus- och minusknapparna zoomar per tryck. Standard är ett dri
 
 - **Fråga om strömningen har startat**. Välj Ja när videoappen är klar, eller Nej för att lämna kameran frånkopplad. Appen frågar igen efter omstart, profilbyte eller ändring av valet. Av tillåter anslutning vid start.
 - **Alltid överst**. Håll huvudfönstret över andra fönster.
-- **Profilspråk**. Välj bland 15 språk. Automatiskt följer Windows språk om det stöds, annars engelska. Starta om appen. Valet gäller profilen.
+- **Profilspråk**. Välj bland 18 språk. Automatiskt följer Windows språk om det stöds, annars engelska. Starta om appen. Valet gäller profilen.
 - **Genvägar**. Skapa en skrivbordsgenväg eller be Windows fästa appen i aktivitetsfältet eller på Start-menyn. Valen gäller alla profiler. Bekräfta i Windows. För att fästa manuellt högerklickar du på ikonen i aktivitetsfältet eller på Start-menyn. För en portabel kopia kan du högerklicka på filen i Utforskaren.
 
 ![Programfliken med profilspråk och genvägar](../images/screenshots/1.1.5/sv/application.png)

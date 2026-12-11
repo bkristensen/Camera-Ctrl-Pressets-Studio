@@ -35,7 +35,7 @@ Käytä samoja parametreja `build.ps1`-komentosarjalle pelkkää ZIP-tiedostoa v
 ## Testaa Windowsissa
 
 1. Pura ZIP uuteen kansioon ja käynnistä sovellus sieltä. Avaa **?** asetusten ollessa sekä suljettuina että avoinna. Kun [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) on asennettu, testaa siirtyminen ja PDF-tulostus. Tarkista otsikko, aika, versio, projektin osoite ja sivunumerot. Testaa käynnistys, esiasetukset, kameran ohjaus ja profiilin kieli.
-2. Testaa asennusohjelma puhtaalla Windowsin testitilillä. Tarkista Käynnistä-valikon pikakuvakkeet ja kaikki 15 ohjetta. Testaa asennus, päivitys ja poisto. Päivityksen on säilytettävä profiilit.
+2. Testaa asennusohjelma puhtaalla Windowsin testitilillä. Tarkista Käynnistä-valikon pikakuvakkeet ja kaikki 18 ohjetta. Testaa asennus, päivitys ja poisto. Päivityksen on säilytettävä profiilit.
 3. Noudata [julkaisun tarkistuslistaa](../RELEASE-CHECKLIST.md). Tarkista allekirjoitettujen tiedostojen allekirjoitukset SignToolilla. Laske tarkistussummat allekirjoituksen ja paketoinnin jälkeen.
 
 ## Valmistele GitHub-lataukset
@@ -64,7 +64,7 @@ Vaihda esimerkin versio julkaisun mukaan. Jätä asennusohjelman rivit pois, jos
 
 ## Muut koontitavat
 
-- `./scripts/capture-docs.ps1` tallentaa kuvakaappauksia esimerkkitiedoilla kaikilla 15 kielellä kansioon `docs/images/screenshots/<versio>/<kieli>/`.
+- `./scripts/capture-docs.ps1` tallentaa kuvakaappauksia esimerkkitiedoilla kaikilla 18 kielellä kansioon `docs/images/screenshots/<versio>/<kieli>/`.
 - `./scripts/build-docker.ps1` koostaa sovelluksen ja suorittaa testit Dockerissa. ZIP-tiedosto on kansiossa `artifacts/docker/`.
 - `./scripts/build-msix.ps1` luo allekirjoittamattoman MSIX-ehdokkaan oikealla Partner Center -tunnuksella ja pakettiversiolla. Noudata [Store-tarkistuslistaa](../MSIX-AND-STORE.md).
 - Kannettavan ZIP-paketin `Install.ps1` voi asentaa sovelluksen nykyiselle käyttäjälle.

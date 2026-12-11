@@ -1,6 +1,6 @@
 # Camera Control Studio
 
-**[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)** · [Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) · [Guides in 15 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
+**[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)** · [Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) · [Guides in 18 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
 
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](Source/docs/images/app-zoom-banner.png)
 
@@ -56,7 +56,7 @@ Start with the built-in camera preview to check the picture, pan, tilt, zoom and
 | Move the camera and use saved views | [Daily use](Source/docs/en/DAILY-USE.md) |
 | Find a missing camera or fix a control | [Troubleshooting](Source/docs/en/TROUBLESHOOTING.md) |
 | See what each tab looks like | [Screenshot index](Source/docs/SCREENSHOTS.md) |
-| Read in a different language | [All 15 guide languages](Source/docs/USER-GUIDES.md) |
+| Read in a different language | [All 18 guide languages](Source/docs/USER-GUIDES.md) |
 
 In the app, click **?** to open the guides.
 

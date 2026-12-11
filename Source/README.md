@@ -16,7 +16,7 @@ Use your video app to see or record the picture. Camera Control Studio controls 
 | Dansk | [Opsætning](docs/da/SETUP.md) | [Daglig brug](docs/da/DAILY-USE.md) |
 | Deutsch | [Einrichtung](docs/de/SETUP.md) | [Tägliche Nutzung](docs/de/DAILY-USE.md) |
 
-The app includes [user guides for all 15 supported languages](docs/USER-GUIDES.md). See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
+The app includes [user guides for all 18 supported languages](docs/USER-GUIDES.md). See the [screenshots](docs/SCREENSHOTS.md) for each settings tab and subtab.
 
 ## Contents
 

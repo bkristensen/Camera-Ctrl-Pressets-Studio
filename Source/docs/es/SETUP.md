@@ -119,7 +119,7 @@ Puedes ajustar estos valores antes de conectar. El controlador determina el tama
 
 - **Preguntar si la transmisión ha comenzado antes de usar la cámara**. Actívalo si la aplicación de captura debe empezar a emitir primero. La siguiente acción de cámara pide confirmación. Elige Sí cuando la emisión esté lista. No deja la cámara desconectada. Se vuelve a preguntar tras reiniciar, cambiar de perfil o cambiar esta opción. Desactivado permite conectar al iniciar.
 - **Siempre visible**. Mantiene la ventana principal sobre otras aplicaciones. Desactívalo si quieres que otras ventanas puedan cubrirla.
-- **Idioma del perfil · Automático**. Elige uno de los 15 idiomas. Automático usa el idioma de Windows si está disponible y, en otro caso, el inglés. Reinicia para aplicarlo. Cada perfil guarda su idioma.
+- **Idioma del perfil · Automático**. Elige uno de los 18 idiomas. Automático usa el idioma de Windows si está disponible y, en otro caso, el inglés. Reinicia para aplicarlo. Cada perfil guarda su idioma.
 
 #### Accesos directos
 

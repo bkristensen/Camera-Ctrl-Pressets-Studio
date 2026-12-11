@@ -119,7 +119,7 @@ Você pode mudar esses ajustes antes de conectar. O driver define o tamanho do p
 
 - **Perguntar se a transmissão começou antes de usar a câmera**. Ative se o aplicativo de captura precisar iniciar a transmissão primeiro. A próxima ação de câmera pede confirmação. Escolha Sim quando estiver pronto ou Não para manter a câmera desconectada. A pergunta volta após reiniciar, trocar de perfil ou mudar esta opção. Desativar permite conectar ao iniciar.
 - **Sempre no topo**. Mantenha a janela principal acima de outros aplicativos. Desative para permitir que outras janelas a cubram.
-- **Idioma do perfil · Automático**. Escolha um dos 15 idiomas. Automático usa o idioma de exibição do Windows se houver suporte. Caso contrário, usa inglês. Reinicie para aplicar. Cada perfil guarda seu idioma.
+- **Idioma do perfil · Automático**. Escolha um dos 18 idiomas. Automático usa o idioma de exibição do Windows se houver suporte. Caso contrário, usa inglês. Reinicie para aplicar. Cada perfil guarda seu idioma.
 
 #### Atalhos
 

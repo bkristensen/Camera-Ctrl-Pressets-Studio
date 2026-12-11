@@ -26,7 +26,10 @@ namespace CameraControlStudio
             "ur",
             "nb",
             "sv",
-            "fi"
+            "fi",
+            "it",
+            "nl",
+            "pl"
         };
         public static readonly string[] LanguageNames =
         {
@@ -45,7 +48,10 @@ namespace CameraControlStudio
             "اردو",
             "Norsk bokmål",
             "Svenska",
-            "Suomi"
+            "Suomi",
+            "Italiano",
+            "Nederlands",
+            "Polski"
         };
         static IReadOnlyDictionary<string, string> translations = new Dictionary<string, string>();
         public static string Language { get; private set; } = "en";

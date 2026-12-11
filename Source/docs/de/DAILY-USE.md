@@ -10,10 +10,6 @@
 
 *Geschrieben für Camera Control Studio 1.1.5.*
 
-![Camera Control Studio zeigt die Kamerataste als Joystick und wie gespeicherte Positionen den Bildausschnitt in einer Videokonferenz wechseln](../images/app-zoom-banner.png)
-
-[Fehlerbehebung](TROUBLESHOOTING.md)
-
 Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild und Aufnahme laufen in deiner Video-App. Eine **Position** speichert einen Bildausschnitt. Ein **Profil** speichert Kamera und Einstellungen für einen Aufbau.
 
 **Positionen für Livestreams**
@@ -36,8 +32,6 @@ Wenn das Gespräch an einen anderen Ort wechselt, klicke neben dem nächsten Aus
 - [2. Bildausschnitt feinjustieren](#2-bildausschnitt-feinjustieren)
 - [3. Temporäre Position speichern](#3-temporäre-position-speichern)
 - [4. Beenden](#4-beenden)
-- [5. Probleme melden](#5-probleme-melden)
-- [Fehlerdialog](#fehlerdialog)
 
 ## Allgemeines
 
@@ -47,7 +41,7 @@ Klicken Sie auf **?**, um die Hilfe zu öffnen. Zeigen Sie auf eine Taste, um ih
 
 Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster. Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
 
-[Kameraverbindung und Kompatibilität](TROUBLESHOOTING.md#kameravorschau) · [Hardware testen](HARDWARE-TEST.md)
+[Hardware testen](HARDWARE-TEST.md)
 
 ## 1. Position aktivieren
 
@@ -135,3 +129,5 @@ Wenn ein unerwarteter Fehler einen Vorgang stoppt, schließe den Dialog und vers
 ![Fehlerdialog mit Schaltflächen zum Melden, Anzeigen des Protokolls und Schließen](../images/screenshots/1.1.5/de/error-dialog.png)
 
 **Protokolldatei anzeigen** markiert das Diagnoseprotokoll im Datei-Explorer, sofern es vorhanden ist. **Auf GitHub melden** bietet an, eine Support-ZIP zu speichern, und öffnet dann die Fehlervorlage auf GitHub. Die ZIP-Datei kann ein Bildschirmfoto des Dialogs, Protokolle, Profil- und Fenstereinstellungen sowie einen Systembericht enthalten. Prüfe die Datei und hänge sie selbst an den Entwurf an.
+
+[Fehlerbehebung](TROUBLESHOOTING.md)

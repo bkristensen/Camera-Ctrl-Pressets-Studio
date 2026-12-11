@@ -10,10 +10,6 @@
 
 *Rédigé pour Camera Control Studio 1.1.5.*
 
-![Camera Control Studio montre le bouton central utilisé comme joystick et le changement de cadrage avec les positions enregistrées pendant une visioconférence](../images/app-zoom-banner.png)
-
-[Dépannage](TROUBLESHOOTING.md)
-
 Camera Control Studio sert à orienter la caméra et à régler le zoom. Votre application vidéo affiche ou enregistre l’image. Un **préréglage** garde un cadrage en mémoire. Un **profil** regroupe votre caméra et ses réglages pour une configuration.
 
 **Préréglages pour la diffusion en direct**
@@ -36,8 +32,6 @@ Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control 
 - [2. Affiner le cadrage](#2-affiner-le-cadrage)
 - [3. Enregistrez un préréglage temporaire](#3-enregistrez-un-préréglage-temporaire)
 - [4. Quitter](#4-quitter)
-- [5. Signaler les problèmes](#5-signaler-les-problèmes)
-- [Boîte de dialogue d’erreur](#boîte-de-dialogue-derreur)
 
 ## Général
 
@@ -47,7 +41,7 @@ Cliquez sur **?** pour obtenir de l'aide. Passez la souris sur un bouton pour vo
 
 Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
 
-[Connexion et compatibilité](TROUBLESHOOTING.md#aper%C3%A7u-de-la-cam%C3%A9ra) · [Tester votre caméra](HARDWARE-TEST.md)
+[Tester votre caméra](HARDWARE-TEST.md)
 
 ## 1. Activez un préréglage
 
@@ -135,3 +129,5 @@ Si une erreur inattendue bloque une action, fermez la boîte de dialogue et rée
 ![Boîte de dialogue d’erreur avec boutons de signalement, d’accès au journal et de fermeture](../images/screenshots/1.1.5/fr/error-dialog.png)
 
 **Afficher le journal** sélectionne le journal de diagnostic dans l’Explorateur de fichiers s’il est disponible. **Signaler sur GitHub** propose d’enregistrer un ZIP de support, puis ouvre le modèle de rapport de bogue sur GitHub. Le ZIP peut contenir une capture de la boîte de dialogue, les journaux, les réglages du profil et de la fenêtre et un rapport système. Vérifiez le ZIP, puis joignez-le au brouillon.
+
+[Dépannage](TROUBLESHOOTING.md)

@@ -94,7 +94,7 @@ Valitse plus- ja miinuspainikkeen askel. Oletus on yksi ohjaimen askel. Arvon vo
 
 - **Kysy ennen kameran käyttöä, onko lähetys alkanut**. Valitse Kyllä, kun videosovellus on valmis. Ei jättää kameran irti. Sovellus kysyy uudelleen käynnistyksen, profiilin vaihdon tai tämän asetuksen muutoksen jälkeen. Pois sallii yhdistämisen käynnistyksessä.
 - **Aina päällimmäisenä**. Pidä pääikkuna muiden ikkunoiden päällä.
-- **Profiilin kieli**. Valitse 15 kielestä. Automaattinen käyttää tuettua Windowsin kieltä tai englantia. Käynnistä sovellus uudelleen. Valinta kuuluu profiilille.
+- **Profiilin kieli**. Valitse 18 kielestä. Automaattinen käyttää tuettua Windowsin kieltä tai englantia. Käynnistä sovellus uudelleen. Valinta kuuluu profiilille.
 - **Pikakuvakkeet**. Luo työpöydän pikakuvake tai pyydä Windowsia kiinnittämään sovellus tehtäväpalkkiin tai aloitusvalikkoon. Valinnat koskevat kaikkia profiileja. Vahvista Windowsissa. Kiinnitä käsin napsauttamalla sovelluskuvaketta hiiren kakkospainikkeella tehtäväpalkissa tai aloitusvalikossa. Kannettavan version tiedostoa voi napsauttaa Resurssienhallinnassa.
 
 ![Sovellus-välilehti, profiilin kieli ja pikakuvakkeet](../images/screenshots/1.1.5/fi/application.png)

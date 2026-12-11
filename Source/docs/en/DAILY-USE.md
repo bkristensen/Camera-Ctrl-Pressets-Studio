@@ -10,10 +10,6 @@
 
 *Written for Camera Control Studio 1.1.5.*
 
-![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](../images/app-zoom-banner.png)
-
-[Troubleshooting](TROUBLESHOOTING.md)
-
 Use Camera Control Studio to move and zoom your camera. Use your meeting or video app to see or record the picture. A **preset** saves one view. A **profile** keeps the camera and settings for one setup together.
 
 **Presets for live streaming**
@@ -36,8 +32,6 @@ Open your meeting or video app and choose your camera. Open Camera Control Studi
 - [2. Fine-tune the framing](#2-fine-tune-the-framing)
 - [3. Save a temporary preset](#3-save-a-temporary-preset)
 - [4. Exit](#4-exit)
-- [5. Report issues](#5-report-issues)
-- [Error dialog](#error-dialog)
 
 ## General
 
@@ -47,7 +41,7 @@ Click **?** for help. Hover over a button to see its name and action. A directio
 
 Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
 
-[Camera connection and compatibility](TROUBLESHOOTING.md#camera-preview) · [Test your hardware](HARDWARE-TEST.md)
+[Test your hardware](HARDWARE-TEST.md)
 
 ## 1. Activate a preset
 
@@ -135,3 +129,5 @@ Close the dialog and try again if an unexpected error stops an action. If the di
 ![Error dialog with buttons to report the issue, find the log and close](../images/screenshots/1.1.5/en/error-dialog.png)
 
 **Show log file** selects the diagnostic log in File Explorer if a log is available. **Report on GitHub** offers to save a support ZIP, then opens GitHub’s bug template. The ZIP can include a screenshot of the dialog, logs, profile and window settings, and a system report. Review it and attach it to the draft yourself.
+
+[Troubleshooting](TROUBLESHOOTING.md)

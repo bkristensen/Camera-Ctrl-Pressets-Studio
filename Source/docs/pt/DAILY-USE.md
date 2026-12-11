@@ -10,10 +10,6 @@
 
 *Guia escrito para Camera Control Studio 1.1.5.*
 
-![Camera Control Studio mostra o botão central como joystick e como as posições salvas mudam o enquadramento em uma videochamada](../images/app-zoom-banner.png)
-
-[Solução de problemas](TROUBLESHOOTING.md)
-
 Use o Camera Control Studio para mover a câmera e ajustar o zoom. Use seu aplicativo de vídeo para ver ou gravar a imagem. Uma **predefinição** salva um enquadramento. Um **perfil** reúne a câmera e os ajustes de uma configuração.
 
 **Predefinições para transmissões ao vivo**
@@ -36,8 +32,6 @@ Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e 
 - [2. Ajuste o enquadramento](#2-ajuste-o-enquadramento)
 - [3. Salve uma predefinição temporária](#3-salve-uma-predefinição-temporária)
 - [4. Sair](#4-sair)
-- [5. Relatar problemas](#5-relatar-problemas)
-- [Caixa de diálogo de erro](#caixa-de-diálogo-de-erro)
 
 ## Geral
 
@@ -47,7 +41,7 @@ Clique em **?** para obter ajuda. Passe o mouse sobre um botão para ver seu nom
 
 Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
 
-[Conexão e compatibilidade](TROUBLESHOOTING.md#pr%C3%A9via-da-c%C3%A2mera) · [Teste sua câmera](HARDWARE-TEST.md)
+[Teste sua câmera](HARDWARE-TEST.md)
 
 ## 1. Ative uma predefinição
 
@@ -135,3 +129,5 @@ Se um erro inesperado interromper uma ação, feche a caixa e tente de novo. Se 
 ![Caixa de diálogo de erro com botões para relatar o erro, localizar o log e fechar](../images/screenshots/1.1.5/pt/error-dialog.png)
 
 **Mostrar arquivo de log** seleciona o registro de diagnóstico no Explorador de Arquivos, quando disponível. **Relatar no GitHub** oferece a opção de salvar um ZIP de suporte e depois abre o modelo de relatório de erro no GitHub. O ZIP pode incluir uma captura da caixa de diálogo, logs, configurações de perfil e janela e um relatório do sistema. Revise o ZIP e anexe-o ao rascunho.
+
+[Solução de problemas](TROUBLESHOOTING.md)

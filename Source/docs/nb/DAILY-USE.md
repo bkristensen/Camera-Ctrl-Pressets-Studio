@@ -26,7 +26,7 @@ Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltkl
 
 Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
 
-[Kameraet mangler eller er utilgjengelig](TROUBLESHOOTING.md#kameraforh%C3%A5ndsvisning) · [Test kameraet ditt](HARDWARE-TEST.md)
+[Test kameraet ditt](HARDWARE-TEST.md)
 
 ## Bruk en forhåndsinnstilling
 
@@ -81,4 +81,6 @@ Lukk dialogen og prøv igjen. Åpne appen på nytt hvis den avsluttes. Velg å v
 
 ![Feilvindu med GitHub-rapport, logg og lukkeknapp](../images/screenshots/1.1.5/nb/error-dialog.png)
 
-[Oppsett](SETUP.md) · [Feilsøking](TROUBLESHOOTING.md)
+[Oppsett](SETUP.md)
+
+[Feilsøking](TROUBLESHOOTING.md)

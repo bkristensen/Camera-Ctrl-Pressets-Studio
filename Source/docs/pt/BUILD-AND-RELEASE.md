@@ -46,7 +46,7 @@ Somente para ZIP, forneça os mesmos parâmetros para `build.ps1`. Para assinatu
 ## 3. Verifique os pacotes no Windows
 
 1. Extraia o ZIP para um novo diretório. Inicie o aplicativo a partir daí e abra **-** com Configurações fechadas e abertas. Com [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) instalado, verifique a navegação do guia e imprima em PDF para verificar o título, data e hora de impressão, versão instalada, endereço do projeto e números de página. Verifique a versão do aplicativo, comportamento de inicialização, predefinições, controles de câmera e seleção de idioma ao trocar de perfil.
-2. Se você planeja publicar o instalador, instale-o em uma conta de teste limpa do Windows. Verifique o aplicativo do menu Iniciar e os atalhos do guia do usuário. Verifique se todos os 15 guias estão presentes, se uma atualização mantém os perfis existentes e se a desinstalação foi concluída.
+2. Se você planeja publicar o instalador, instale-o em uma conta de teste limpa do Windows. Verifique o aplicativo do menu Iniciar e os atalhos do guia do usuário. Verifique se todos os 18 guias estão presentes, se uma atualização mantém os perfis existentes e se a desinstalação foi concluída.
 3. Trabalhe na lista de verificação de lançamento [](RELEASE-CHECKLIST.md). Para compilações assinadas, execute a verificação SignTool no executável e no instalador do aplicativo. Gere hashes somente após a conclusão de qualquer assinatura e reempacotamento.
 
 ## 4. Preparar e fazer hash dos downloads GitHub
@@ -80,7 +80,7 @@ A pasta versionada contém o ZIP final, o instalador e o manifesto SHA-256. O `b
 
 | Objetivo | Roteiro | Saída |
 | --- | --- | --- |
-| Capturas de tela da documentação com dados de amostra | `./scripts/capture-docs.ps1` | PNGs em `docs/images/screenshots/<version>/<language>/` para todos os 15 guias de usuário |
+| Capturas de tela da documentação com dados de amostra | `./scripts/capture-docs.ps1` | PNGs em `docs/images/screenshots/<version>/<language>/` para todos os 18 guias de usuário |
 | Construção do Docker e testes lógicos | `./scripts/build-docker.ps1` | ZIP portátil em `artifacts/docker/` |
 | Candidato a envio da Microsoft Store | `./scripts/build-msix.ps1` com sua identidade Partner Center, editor e versão do pacote | `artifacts/Camera-Control-Studio-<package-version>-x64.msix` |
 

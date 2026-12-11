@@ -10,10 +10,6 @@
 
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
-![Camera Control Studio menunjukkan tombol tengah sebagai joystick dan cara posisi tersimpan mengubah bingkai saat rapat video](../images/app-zoom-banner.png)
-
-[Pemecahan Masalah](TROUBLESHOOTING.md)
-
 Gunakan Camera Control Studio untuk menggerakkan kamera dan mengatur zoom. Gunakan aplikasi video untuk melihat atau merekam gambar. **Preset** menyimpan satu bingkai. **Profil** menyimpan pilihan kamera dan pengaturan untuk satu susunan.
 
 **Preset untuk siaran langsung**
@@ -36,8 +32,6 @@ Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profi
 - [2. Sempurnakan pembingkaiannya](#2-sempurnakan-pembingkaiannya)
 - [3. Simpan preset sementara](#3-simpan-preset-sementara)
 - [4. Keluar](#4-keluar)
-- [5. Laporkan masalah](#5-laporkan-masalah)
-- [Dialog kesalahan](#dialog-kesalahan)
 
 ## Umum
 
@@ -47,7 +41,7 @@ Klik **?** untuk bantuan. Arahkan kursor ke tombol untuk melihat nama dan tindak
 
 Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
 
-[Koneksi dan kompatibilitas](TROUBLESHOOTING.md#pratinjau-kamera) · [Uji kamera Anda](HARDWARE-TEST.md)
+[Uji kamera Anda](HARDWARE-TEST.md)
 
 ## 1. Aktifkan preset
 
@@ -135,3 +129,5 @@ Jika kesalahan tak terduga menghentikan tindakan, tutup dialog dan coba lagi. Ji
 ![Dialog kesalahan dengan tombol untuk melaporkan masalah, menemukan log, dan menutup dialog](../images/screenshots/1.1.5/id/error-dialog.png)
 
 **Tampilkan file log** memilih log diagnostik di File Explorer jika tersedia. **Laporkan di GitHub** menawarkan untuk menyimpan ZIP dukungan, lalu membuka templat laporan bug di GitHub. ZIP dapat berisi tangkapan layar dialog, log, pengaturan profil dan jendela, serta laporan sistem. Periksa ZIP lalu lampirkan sendiri ke draf.
+
+[Pemecahan Masalah](TROUBLESHOOTING.md)

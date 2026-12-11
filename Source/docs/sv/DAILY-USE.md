@@ -26,7 +26,7 @@ Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dub
 
 Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
 
-[Kameran saknas eller är otillgänglig](TROUBLESHOOTING.md#kameraf%C3%B6rhandsvisning) · [Testa din kamera](HARDWARE-TEST.md)
+[Testa din kamera](HARDWARE-TEST.md)
 
 ## Använd en förinställning
 
@@ -81,4 +81,6 @@ Stäng dialogen och försök igen. Öppna appen igen om den avslutas. Visa logge
 
 ![Feldialog med rapportering, logg och stängningsknapp](../images/screenshots/1.1.5/sv/error-dialog.png)
 
-[Installation](SETUP.md) · [Felsökning](TROUBLESHOOTING.md)
+[Installation](SETUP.md)
+
+[Felsökning](TROUBLESHOOTING.md)

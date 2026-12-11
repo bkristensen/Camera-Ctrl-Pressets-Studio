@@ -38,6 +38,6 @@ Skærmbillederne viser standardprofilen, et demokamera og eksempler på gemte po
 
 ## Opdater guidebillederne
 
-Kør `./scripts/capture-docs.ps1` på Windows fra løsningsmappen. Den bruger eksempeldata og skriver PNG'erne til `docs/images/screenshots/<version>/<language>/`. Scriptet tager alle billederne på denne side og den markerede quickguide på alle 15 sprog.
+Kør `./scripts/capture-docs.ps1` på Windows fra løsningsmappen. Den bruger eksempeldata og skriver PNG'erne til `docs/images/screenshots/<version>/<language>/`. Scriptet tager alle billederne på denne side og den markerede quickguide på alle 18 sprog.
 
 Brug 100 % skærmskalering og et arbejdsområde på mindst 1440 × 800 for hele vinduerne. Gennemgå optagelserne, før du opdaterer README og guiderne. Behold tidligere skærmbilledemapper og filer på deres oprindelige stier, så ældre udgivelseslinks stadig fungerer.

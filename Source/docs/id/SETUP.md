@@ -119,7 +119,7 @@ Anda dapat mengatur gerakan sebelum tersambung. Driver menentukan ukuran langkah
 
 - **Tanyakan apakah siaran sudah dimulai sebelum kamera digunakan**. Aktifkan jika aplikasi perekaman harus memulai siaran lebih dulu. Tindakan kamera berikutnya akan meminta konfirmasi. Pilih Ya saat siap atau Tidak agar kamera tetap terputus. Pertanyaan muncul lagi setelah mulai ulang, ganti profil, atau perubahan opsi ini. Saat nonaktif, aplikasi dapat tersambung ketika dibuka.
 - **Selalu di atas**. Pertahankan jendela utama di atas aplikasi lain. Matikan agar jendela lain dapat menutupinya.
-- **Bahasa profil · Otomatis**. Pilih satu dari 15 bahasa. Otomatis memakai bahasa tampilan Windows jika didukung, atau bahasa Inggris. Mulai ulang untuk menerapkan. Setiap profil menyimpan pilihan bahasa.
+- **Bahasa profil · Otomatis**. Pilih satu dari 18 bahasa. Otomatis memakai bahasa tampilan Windows jika didukung, atau bahasa Inggris. Mulai ulang untuk menerapkan. Setiap profil menyimpan pilihan bahasa.
 
 #### Pintasan
 

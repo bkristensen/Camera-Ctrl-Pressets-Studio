@@ -10,10 +10,6 @@
 
 *Skrevet til Camera Control Studio 1.1.5.*
 
-![Camera Control Studio viser kameraknappen som joystick og hvordan gemte positioner skifter udsnittet i et videomøde](../images/app-zoom-banner.png)
-
-[Fejlfinding](TROUBLESHOOTING.md)
-
 Brug Camera Control Studio til at dreje, vippe og zoome med kameraet. Brug dit møde- eller videoprogram til at se eller optage billedet. En **position** gemmer ét udsnit. En **profil** samler kamera og indstillinger for én opsætning.
 
 **Positioner til livestreaming**
@@ -36,8 +32,6 @@ Når samtalen flytter sig, klikker du på **▶** ved det næste udsnit. Kamerae
 - [2. Finjustér billedudsnittet](#2-finjustér-billedudsnittet)
 - [3. Gem en midlertidig position](#3-gem-en-midlertidig-position)
 - [4. Afslut](#4-afslut)
-- [5. Fejl eller mangler](#5-fejl-eller-mangler)
-- [Fejldialog](#fejldialog)
 
 ## Generelt
 Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den gør. En retning stopper ved den sidste grænse, kameraet kan nå. [Sådan virker automatisk synsfelt](SETUP.md#indstil-synsfeltet)
@@ -46,7 +40,7 @@ Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den g�
 
 Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
 
-[Forbindelse og kompatibilitet](TROUBLESHOOTING.md#kameravisning) · [Test dit kamera](HARDWARE-TEST.md)
+[Test dit kamera](HARDWARE-TEST.md)
 
 ## 1. Aktivér en position
 
@@ -130,3 +124,5 @@ Luk dialogen, og prøv igen, hvis en uventet fejl stopper en handling. Hvis dial
 ![Fejldialog med knapper til at rapportere fejlen, finde logfilen og lukke](../images/screenshots/1.1.5/da/error-dialog.png)
 
 **Vis logfil** markerer diagnoseloggen i Stifinder, når den er tilgængelig. **Rapportér på GitHub** tilbyder at gemme en support-ZIP og åbner derefter fejlskabelonen på GitHub. ZIP-filen kan indeholde et skærmbillede af dialogen, logfiler, profil- og vinduesindstillinger samt en systemrapport. Gennemgå filen, og vedhæft den selv til kladden.
+
+[Fejlfinding](TROUBLESHOOTING.md)

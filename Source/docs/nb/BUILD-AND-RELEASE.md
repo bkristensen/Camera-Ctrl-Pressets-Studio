@@ -35,7 +35,7 @@ Bruk de samme argumentene med `build.ps1` for bare ZIP. Se [SignPath](../SIGNPAT
 ## Test på Windows
 
 1. Pakk ut ZIP i en ny mappe. Start programmet derfra. Åpne **?** med innstillingene både lukket og åpne. Med [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) installert kan du kontrollere navigasjon og utskrift til PDF. Kontroller tittel, dato og tid, versjon, prosjektadresse og sidetall. Test også oppstart, posisjoner, kamerastyring og profilspråk.
-2. Test installasjonsprogrammet på en ren Windows-testkonto. Kontroller Start-snarveiene, alle 15 veiledninger og at installasjon, oppgradering og avinstallasjon fungerer. En oppgradering skal beholde profiler.
+2. Test installasjonsprogrammet på en ren Windows-testkonto. Kontroller Start-snarveiene, alle 18 veiledninger og at installasjon, oppgradering og avinstallasjon fungerer. En oppgradering skal beholde profiler.
 3. Følg [sjekklisten](../RELEASE-CHECKLIST.md). Kontroller signaturer med SignTool for signerte filer. Beregn kontrollsummer etter signering og pakking.
 
 ## Klargjør GitHub-nedlastingene
@@ -64,7 +64,7 @@ Tilpass versjonen til utgivelsen. Utelat installasjonslinjene ved en utgivelse m
 
 ## Andre byggevalg
 
-- `./scripts/capture-docs.ps1` lager skjermbilder av demodata for alle 15 språk i `docs/images/screenshots/<versjon>/<språk>/`.
+- `./scripts/capture-docs.ps1` lager skjermbilder av demodata for alle 18 språk i `docs/images/screenshots/<versjon>/<språk>/`.
 - `./scripts/build-docker.ps1` bygger og kjører logikktester i Docker. ZIP-filen ligger i `artifacts/docker/`.
 - `./scripts/build-msix.ps1` lager en usignert MSIX-kandidat for Store med riktig Partner Center-identitet og pakkeversjon. Følg [Store-sjekklisten](../MSIX-AND-STORE.md).
 - `Install.ps1` følger med den portable ZIP-filen og kan installere programmet for gjeldende bruker.

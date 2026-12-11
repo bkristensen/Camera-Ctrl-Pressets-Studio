@@ -10,10 +10,6 @@
 
 *Escrita para Camera Control Studio 1.1.5.*
 
-![Camera Control Studio muestra el botón central como joystick y cómo las posiciones guardadas cambian el encuadre en una videollamada](../images/app-zoom-banner.png)
-
-[Solución de problemas](TROUBLESHOOTING.md)
-
 Con Camera Control Studio puedes mover la cámara y ajustar el zoom. Usa tu aplicación de vídeo para ver o grabar la imagen. Un **preajuste** guarda un encuadre. Un **perfil** reúne la cámara y los ajustes de un montaje.
 
 **Preajustes para emisiones en directo**
@@ -36,8 +32,6 @@ Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y s
 - [2. Afina el encuadre](#2-afina-el-encuadre)
 - [3. Guarde un ajuste preestablecido temporal](#3-guarde-un-ajuste-preestablecido-temporal)
 - [4. Salir](#4-salir)
-- [5. Informar problemas](#5-informar-problemas)
-- [Cuadro de error](#cuadro-de-error)
 
 ## generales
 
@@ -47,7 +41,7 @@ Haga clic en **?** para obtener ayuda. Pase el cursor sobre un botón para ver s
 
 Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
 
-[Conexión y compatibilidad](TROUBLESHOOTING.md#vista-previa-de-la-c%C3%A1mara) · [Prueba tu cámara](HARDWARE-TEST.md)
+[Prueba tu cámara](HARDWARE-TEST.md)
 
 ## 1. Activar un preajuste
 
@@ -135,3 +129,5 @@ Si un error inesperado detiene una acción, cierra el cuadro y vuelve a intentar
 ![Cuadro de error con botones para informar del fallo, encontrar el registro y cerrar](../images/screenshots/1.1.5/es/error-dialog.png)
 
 **Mostrar registro** selecciona el registro de diagnóstico en el Explorador de archivos si está disponible. **Informar en GitHub** te ofrece guardar un ZIP de soporte y luego abre la plantilla de errores en GitHub. El ZIP puede incluir una captura del cuadro, registros, ajustes de perfil y ventana, y un informe del sistema. Revisa el ZIP y adjúntalo al borrador.
+
+[Solución de problemas](TROUBLESHOOTING.md)

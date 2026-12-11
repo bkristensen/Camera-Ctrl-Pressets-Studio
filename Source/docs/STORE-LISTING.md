@@ -8,9 +8,11 @@ Copy the fields for the matching language into Partner Center. Each keyword line
 
 In Partner Center, set **Properties → Website** to the [product website](https://camera-control-studio.briankristensen.dk/). The site uses the visitor’s browser language for the demo. The listing descriptions refer to the demo.
 
+Localized app screenshots are available for [Italian](it/SCREENSHOTS.md), [Dutch](nl/SCREENSHOTS.md) and [Polish](pl/SCREENSHOTS.md).
+
 The release notes below cover changes in 1.1.4 and 1.1.5 since the 1.1.3 Store release.
 
-At each release, update the version and **What's new in this version** in all 15 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
+At each release, update the version and **What's new in this version** in all 18 languages. Review the descriptions, features and keywords for changes that matter to customers. Keep one version of the app name across listings.
 
 [Release checklist](RELEASE-CHECKLIST.md) · [Current changelog](../CHANGELOG.md)
 
@@ -70,7 +72,7 @@ Choose fine, normal or fast camera movement.
 Hold an on-screen arrow for continuous movement.
 Enable mouse-wheel zoom over the camera controls while the main window has focus.
 No account needed to use Camera Control Studio.
-Use the app and guides in 15 languages.
+Use the app and guides in 18 languages.
 Assign global keyboard shortcuts to permanent positions.
 Enable arrow-key panning in the main window. Hold Shift for faster moves.
 Find the open-source code, guides and discussions on GitHub.
@@ -153,7 +155,7 @@ Vælg mellem fine, normale og hurtige kamerabevægelser.
 Hold en pil på skærmen nede for at fortsætte bevægelsen.
 Slå zoom med musehjulet til over kamerastyringen, når hovedvinduet har fokus.
 Brug Camera Control Studio uden at oprette en konto.
-Brug programmet og vejledningerne på 15 sprog.
+Brug programmet og vejledningerne på 18 sprog.
 Tildel globale tastaturgenveje til faste positioner.
 Slå panorering med piletaster til i hovedvinduet. Hold Shift nede for hurtige trin.
 Find kildekoden, vejledningerne og diskussionerne på GitHub.
@@ -236,7 +238,7 @@ Wählen Sie feine, normale oder schnelle Kamerabewegungen.
 Halten Sie einen Pfeil auf dem Bildschirm für eine fortlaufende Bewegung gedrückt.
 Aktivieren Sie den Mausradzoom über der Kamerasteuerung, wenn das Hauptfenster den Fokus hat.
 Für Camera Control Studio ist kein Konto erforderlich.
-Nutzen Sie die App und die Anleitungen in 15 Sprachen.
+Nutzen Sie die App und die Anleitungen in 18 Sprachen.
 Weisen Sie festen Positionen globale Tastenkürzel zu.
 Aktivieren Sie das Schwenken mit Pfeiltasten im Hauptfenster. Halten Sie Umschalt für schnelle Schritte.
 Quellcode, Anleitungen und Diskussionen finden Sie auf GitHub.
@@ -319,7 +321,7 @@ Elige movimientos de cámara finos, normales o rápidos.
 Mantén pulsada una flecha en pantalla para seguir moviendo la cámara.
 Activa el zoom con la rueda sobre los controles de cámara mientras la ventana principal tiene el foco.
 Usa Camera Control Studio sin crear una cuenta.
-Usa la aplicación y las guías en 15 idiomas.
+Usa la aplicación y las guías en 18 idiomas.
 Asigna atajos de teclado globales a posiciones permanentes.
 Activa el movimiento con las flechas en la ventana principal. Mantén Mayús para pasos rápidos.
 Consulta el código fuente, las guías y los debates en GitHub.
@@ -402,7 +404,7 @@ Choisissez des mouvements fins, normaux ou rapides.
 Maintenez une flèche à l’écran pour poursuivre le mouvement.
 Activez le zoom à la molette sur les commandes de la caméra quand la fenêtre principale est active.
 Utilisez Camera Control Studio sans créer de compte.
-Utilisez l’application et les guides en 15 langues.
+Utilisez l’application et les guides en 18 langues.
 Attribuez des raccourcis clavier globaux aux positions permanentes.
 Activez le déplacement avec les flèches dans la fenêtre principale. Maintenez Maj pour les mouvements rapides.
 Retrouvez le code source, les guides et les discussions sur GitHub.
@@ -485,7 +487,7 @@ Escolha movimentos finos, normais ou rápidos.
 Segure uma seta na tela para continuar movendo a câmera.
 Ative o zoom com a roda do mouse sobre os controles da câmera quando a janela principal estiver em foco.
 Use o Camera Control Studio sem criar uma conta.
-Use o aplicativo e os guias em 15 idiomas.
+Use o aplicativo e os guias em 18 idiomas.
 Atribua atalhos de teclado globais a posições permanentes.
 Ative o movimento com as setas na janela principal. Segure Shift para passos rápidos.
 Encontre o código-fonte, os guias e as discussões no GitHub.
@@ -568,7 +570,7 @@ Pilih gerakan halus, normal, atau cepat.
 Tahan panah di layar agar kamera terus bergerak.
 Aktifkan zoom dengan roda mouse di atas kontrol kamera saat jendela utama aktif.
 Gunakan Camera Control Studio tanpa membuat akun.
-Gunakan aplikasi dan panduan dalam 15 bahasa.
+Gunakan aplikasi dan panduan dalam 18 bahasa.
 Tetapkan pintasan keyboard global untuk posisi permanen.
 Aktifkan gerakan dengan tombol panah di jendela utama. Tahan Shift untuk langkah cepat.
 Temukan kode sumber, panduan, dan diskusi di GitHub.
@@ -651,7 +653,7 @@ Brian Kristensen
 按住屏幕上的方向箭头，让摄像头持续移动。
 主窗口处于活动状态时，可启用摄像头控件上的滚轮变焦。
 使用 Camera Control Studio 无需创建账户。
-应用和指南支持 15 种语言。
+应用和指南支持 18 种语言。
 为永久保存的位置分配全局键盘快捷键。
 在主窗口启用方向键移动。按住 Shift 加快移动。
 在 GitHub 上查看开源代码、指南和讨论。
@@ -734,7 +736,7 @@ Zoom Workplace या दूसरे मीटिंग और स्ट्र�
 कैमरे की गति जारी रखने के लिए स्क्रीन पर किसी तीर को दबाए रखें।
 मुख्य विंडो सक्रिय होने पर कैमरा नियंत्रणों के ऊपर माउस व्हील से ज़ूम करना चालू करें।
 बिना खाता बनाए Camera Control Studio इस्तेमाल करें।
-ऐप और गाइड 15 भाषाओं में इस्तेमाल करें।
+ऐप और गाइड 18 भाषाओं में इस्तेमाल करें।
 स्थायी पोज़िशन के लिए ग्लोबल कीबोर्ड शॉर्टकट तय करें।
 मुख्य विंडो में तीर कुंजियों से कैमरा घुमाना चालू करें। तेज़ कदमों के लिए Shift दबाए रखें।
 GitHub पर ओपन सोर्स कोड, गाइड और चर्चाएँ देखें।
@@ -817,7 +819,7 @@ Zoom Workplace বা অন্য মিটিং ও স্ট্রিমি�
 ক্যামেরা চালিয়ে যেতে স্ক্রিনের একটি তীর চেপে ধরুন।
 মূল উইন্ডো সক্রিয় থাকলে ক্যামেরা নিয়ন্ত্রণের ওপর মাউসের চাকা দিয়ে জুম করা চালু করুন।
 অ্যাকাউন্ট না খুলেই Camera Control Studio ব্যবহার করুন।
-অ্যাপ ও নির্দেশিকা ১৫টি ভাষায় ব্যবহার করুন।
+অ্যাপ ও নির্দেশিকা ১৮টি ভাষায় ব্যবহার করুন।
 স্থায়ী পজিশনের জন্য গ্লোবাল কিবোর্ড শর্টকাট ঠিক করুন।
 মূল উইন্ডোতে তীর কী দিয়ে ক্যামেরা ঘোরানো চালু করুন। দ্রুত সরাতে Shift ধরে রাখুন।
 GitHub-এ উন্মুক্ত সোর্স কোড, নির্দেশিকা ও আলোচনা দেখুন।
@@ -900,7 +902,7 @@ Brian Kristensen
 اضغط مع الاستمرار على سهم على الشاشة لمواصلة تحريك الكاميرا.
 فعّل التقريب بعجلة الفأرة فوق عناصر التحكم عندما تكون النافذة الرئيسية نشطة.
 استخدم Camera Control Studio من دون إنشاء حساب.
-استخدم التطبيق والأدلة بـ15 لغة.
+استخدم التطبيق والأدلة بـ18 لغة.
 عيّن اختصارات لوحة مفاتيح عامة للمواضع الدائمة.
 فعّل التحريك بمفاتيح الأسهم في النافذة الرئيسية. اضغط على Shift للتحريك بسرعة أكبر.
 اطّلع على الشفرة المصدرية المفتوحة والأدلة والنقاشات على GitHub.
@@ -983,7 +985,7 @@ Logitech اور دوسرے برانڈز کے مطابقت رکھنے والے و
 کیمرا مسلسل حرکت دینے کے لیے اسکرین پر موجود تیر کو دبائے رکھیں۔
 مرکزی ونڈو فعال ہو تو کیمرا کنٹرولز پر ماؤس وہیل سے زوم کرنا فعال کریں۔
 Camera Control Studio اکاؤنٹ بنائے بغیر استعمال کریں۔
-ایپ اور رہنما ہدایات 15 زبانوں میں استعمال کریں۔
+ایپ اور رہنما ہدایات 18 زبانوں میں استعمال کریں۔
 مستقل پوزیشنوں کے لیے گلوبل کی بورڈ شارٹ کٹس مقرر کریں۔
 مرکزی ونڈو میں تیر کے بٹن سے کیمرا گھمانا فعال کریں۔ تیز قدموں کے لیے Shift دبائے رکھیں۔
 GitHub پر اوپن سورس کوڈ، رہنما ہدایات اور گفتگو دیکھیں۔
@@ -1066,7 +1068,7 @@ Velg fin, vanlig eller rask kamerabevegelse.
 Hold en pil på skjermen inne for å fortsette bevegelsen.
 Slå på zoom med musehjulet over kamerakontrollene når hovedvinduet har fokus.
 Bruk Camera Control Studio uten å opprette en konto.
-Bruk appen og veiledningene på 15 språk.
+Bruk appen og veiledningene på 18 språk.
 Tildel globale hurtigtaster til faste posisjoner.
 Slå på panorering med piltastene i hovedvinduet. Hold Shift for raske trinn.
 Finn kildekoden, veiledningene og diskusjonene på GitHub.
@@ -1150,7 +1152,7 @@ Välj fin, normal eller snabb kamerarörelse.
 Håll ned en pil på skärmen för att fortsätta rörelsen.
 Aktivera zoom med mushjulet över kamerareglagen när huvudfönstret har fokus.
 Använd Camera Control Studio utan ett konto.
-Använd programmet och guiderna på 15 språk.
+Använd programmet och guiderna på 18 språk.
 Tilldela globala kortkommandon till fasta positioner.
 Aktivera panorering med piltangenterna i huvudfönstret. Håll ned Shift för snabba steg.
 Hitta källkoden, guiderna och diskussionerna på GitHub.
@@ -1234,7 +1236,7 @@ Valitse hieno, normaali tai nopea kameran liike.
 Jatka liikettä pitämällä näytön nuolta painettuna.
 Ota käyttöön zoomaus hiiren rullalla kameran säätimien päällä, kun pääikkuna on aktiivinen.
 Käytä Camera Control Studiota ilman tiliä.
-Käytä sovellusta ja ohjeita 15 kielellä.
+Käytä sovellusta ja ohjeita 18 kielellä.
 Määritä pysyville esiasetuksille yleiset pikanäppäimet.
 Ota nuolinäppäimillä kääntäminen käyttöön pääikkunassa. Pidä Shift pohjassa nopeita askelia varten.
 Löydä lähdekoodi, ohjeet ja keskustelut GitHubista.
@@ -1256,6 +1258,213 @@ verkkokameran ohjaus	PTZ-kamera	kameran esiasetukset	kääntö kallistus zoomaus
 ### Copyright and trademark info
 
 © 2026 Brian Kristensen. Julkaistu MIT-lisenssillä.
+
+### Developed by
+
+Brian Kristensen
+
+## Italiano (Italia) (it-IT)
+
+### Description
+
+Prova la demo online sul sito dell’app per vedere come cambiare inquadratura durante una riunione video.
+
+Con Camera Control Studio passi in un clic da chi parla al palco o al tavolino. Sposta la webcam a destra, a sinistra, in alto o in basso. Regola lo zoom e salva ogni inquadratura prima della riunione.
+
+L’idea è nata durante una riunione su Zoom Workplace. La conversazione era già iniziata al tavolino, ma la videocamera puntava ancora verso chi aveva parlato prima. La Logitech Brio era montata al contrario e trovare l’inquadratura giusta richiedeva tempo.
+
+Usa Camera Control Studio insieme alla tua app preferita per riunioni, registrazioni o dirette. Salva le inquadrature in anticipo per aiutare chi segue la riunione e chi gestisce la regia. I comandi disponibili dipendono dalla webcam e dal relativo driver di Windows.
+
+Provala gratis.
+
+### What's new in this version
+
+1.1.5
+
+Apri l’anteprima dal pulsante con l’occhio. Componi, salva e controlla le inquadrature prima della riunione. L’app chiede il consenso prima di aprire la videocamera e segnala eventuali conflitti con altre app video.
+
+Il test dell’hardware spiega come verificare la configurazione e condividere i risultati. Sono state aggiornate le guide di configurazione e di uso quotidiano e la guida rapida illustrata. L’app e le guide sono ora disponibili anche in italiano, olandese e polacco.
+
+1.1.4
+
+Assegna una scorciatoia globale a un’inquadratura permanente. L’editor segnala se la combinazione è occupata. Nelle impostazioni di movimento puoi abilitare i tasti freccia e lo zoom con la rotellina. Funzionano quando la finestra principale è attiva. Tieni premuto Maiusc per spostarti più velocemente.
+
+### Product features
+
+```text
+Sposta, inclina e ingrandisci l’immagine con la ghiera e il cursore sullo schermo.
+Trascina il pulsante al centro della ghiera per muovere la videocamera.
+Salva un’inquadratura e richiamala con un clic.
+Regola la velocità di passaggio da un’inquadratura all’altra.
+Aggiungi icone alle inquadrature permanenti per trovarle rapidamente.
+Usa webcam Logitech e di altri marchi compatibili. I comandi dipendono dal driver Windows.
+Usa l’app insieme a Zoom Workplace e ad altre app per riunioni o dirette.
+Regola l’ampiezza dello spostamento a ogni clic.
+Inverti i comandi orizzontali e verticali in base al montaggio della videocamera.
+Scegli un movimento preciso, normale o rapido.
+Tieni premuta una freccia sullo schermo per un movimento continuo.
+Abilita lo zoom con la rotellina sui comandi quando la finestra principale è attiva.
+Usa Camera Control Studio senza un account.
+Usa l’app e le guide in 18 lingue.
+Assegna scorciatoie globali alle inquadrature permanenti.
+Usa i tasti freccia nella finestra principale. Tieni premuto Maiusc per accelerare.
+Trova il codice sorgente su GitHub.
+Salva inquadrature temporanee per la sessione o inquadrature permanenti per dopo.
+Crea profili separati per videocamere e configurazioni diverse.
+Conserva le inquadrature permanenti e le impostazioni del profilo tra le sessioni.
+```
+
+### Short description
+
+Muovi e ingrandisci l’immagine di una webcam compatibile su Windows. Richiama le inquadrature con un clic durante riunioni, registrazioni e dirette.
+
+### Keywords
+
+```text
+controllo webcam	movimento	zoom	inquadrature	dirette	riunioni video	logitech
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Software open source con licenza MIT.
+
+### Developed by
+
+Brian Kristensen
+
+## Nederlands (Nederland) (nl-NL)
+
+### Description
+
+Probeer de online demo op de website van de app. Je ziet hoe je tijdens een videovergadering van camerabeeld wisselt.
+
+Met Camera Control Studio schakel je met één klik van de spreker naar het podium of de statafel. Draai of kantel de webcam, pas de zoom aan en sla elk beeld vooraf op.
+
+Het idee ontstond tijdens een vergadering op Zoom Workplace. Het gesprek aan de statafel was al begonnen terwijl de camera nog op de vorige spreker gericht stond. Onze Logitech Brio hing ondersteboven. Daardoor kostte het tijd om de camera goed te richten.
+
+Gebruik Camera Control Studio naast je eigen app voor videovergaderingen, opnamen of livestreams. Sla de beelden vooraf op. Zo kan de camerabediener snel wisselen en kan iedereen het gesprek goed volgen. Welke bediening beschikbaar is, hangt af van je webcam en het Windows-stuurprogramma.
+
+Probeer de app gratis.
+
+### What's new in this version
+
+1.1.5
+
+Open het live camerabeeld met de oogknop. Stel beelden in, sla ze op en controleer ze vóór je vergadering. De app vraagt toestemming voordat hij de camera opent en meldt mogelijke conflicten met andere video-apps.
+
+De hardwaretest legt uit hoe je je opstelling controleert en je resultaten deelt. De installatiehandleiding, dagelijks gebruik en de geïllustreerde snelgids zijn bijgewerkt. De app en handleidingen zijn nu ook beschikbaar in het Italiaans, Nederlands en Pools.
+
+1.1.4
+
+Wijs een globale sneltoets toe aan een vaste preset. De editor meldt het als de combinatie bezet is. Schakel in de bewegingsinstellingen de pijltjestoetsen en zoom met het muiswiel in. Ze werken als het hoofdvenster actief is. Houd Shift ingedrukt voor sneller bewegen.
+
+### Product features
+
+```text
+Draai, kantel en zoom met het bedieningswiel en de zoomschuifregelaar.
+Sleep de cameraknop in het midden van het wiel om de camera te draaien of te kantelen.
+Sla een camerabeeld op en roep het met één klik op.
+Stel in hoe snel de camera tussen presets beweegt.
+Voeg pictogrammen toe aan vaste presets om ze snel terug te vinden.
+Gebruik compatibele webcams van Logitech en andere merken. De bediening hangt af van het Windows-stuurprogramma.
+Gebruik de app naast Zoom Workplace en andere vergader- of streamingapps.
+Stel in hoe ver de camera per klik beweegt.
+Keer de horizontale en verticale bediening om als je montage dat vraagt.
+Kies nauwkeurige, normale of snelle camerabeweging.
+Houd een pijl op het scherm ingedrukt om de camera te blijven bewegen.
+Zoom met het muiswiel boven de camerabediening als het hoofdvenster actief is.
+Gebruik Camera Control Studio zonder account.
+Gebruik de app en handleidingen in 18 talen.
+Wijs globale sneltoetsen toe aan vaste presets.
+Beweeg de camera met de pijltjestoetsen in het hoofdvenster. Houd Shift ingedrukt om te versnellen.
+Vind de broncode op GitHub.
+Sla presets tijdelijk op voor deze sessie of permanent voor later.
+Maak aparte profielen voor verschillende camera’s en opstellingen.
+Behoud vaste presets en profielinstellingen tussen sessies.
+```
+
+### Short description
+
+Beweeg en zoom een compatibele webcam in Windows. Wissel met één klik van camerabeeld tijdens vergaderingen, opnamen en livestreams.
+
+### Keywords
+
+```text
+webcambediening	camerabeweging	zoom	camerapresets	livestreams	videovergaderingen	logitech
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Opensourcesoftware onder de MIT-licentie.
+
+### Developed by
+
+Brian Kristensen
+
+## Polski (Polska) (pl-PL)
+
+### Description
+
+Wypróbuj demo online w witrynie aplikacji. Zobacz, jak zmieniać kadry podczas spotkania wideo.
+
+Camera Control Studio pozwala jednym kliknięciem przełączyć obraz z mówcy na scenę lub na stolik. Obróć lub pochyl kamerę, ustaw zoom i zapisz każdy kadr przed spotkaniem.
+
+Pomysł powstał podczas spotkania w Zoom Workplace. Rozmowa przy stoliku już się zaczęła, a kamera nadal pokazywała poprzedniego mówcę. Kamera Logitech Brio była zamontowana do góry nogami, co utrudniało szybkie ustawienie kadru.
+
+Korzystaj z Camera Control Studio razem ze swoją aplikacją do spotkań, nagrań lub transmisji. Zapisz kadry z wyprzedzeniem. Operator szybciej pokaże właściwą osobę, a uczestnicy łatwiej będą śledzić rozmowę. Dostępne funkcje zależą od kamery i jej sterownika w systemie Windows.
+
+Wypróbuj aplikację bezpłatnie.
+
+### What's new in this version
+
+1.1.5
+
+Otwórz podgląd na żywo przyciskiem z ikoną oka. Ustaw, zapisz i sprawdź kadry przed spotkaniem. Aplikacja prosi o zgodę na uruchomienie kamery i sygnalizuje możliwe konflikty z innymi aplikacjami wideo.
+
+Test sprzętu pokazuje, jak sprawdzić konfigurację i udostępnić wyniki. Zaktualizowano przewodniki instalacji i codziennej obsługi oraz ilustrowany skrócony przewodnik. Aplikacja i przewodniki są teraz dostępne również po włosku, niderlandzku i polsku.
+
+1.1.4
+
+Przypisz globalny skrót do stałego kadru. Edytor informuje, że kombinacja jest zajęta. W ustawieniach ruchu włącz sterowanie strzałkami i zmianę zoomu kółkiem myszy. Działają, gdy aktywne jest okno główne. Przytrzymaj Shift, aby przyspieszyć ruch.
+
+### Product features
+
+```text
+Obracaj i pochylaj kamerę za pomocą pokrętła na ekranie. Zmieniaj zoom suwakiem.
+Przeciągnij przycisk na środku pokrętła, aby obrócić lub pochylić kamerę.
+Zapisz kadr i przywołaj go jednym kliknięciem.
+Ustaw szybkość przejścia między zapisanymi kadrami.
+Dodaj ikony do stałych kadrów, aby łatwo je znaleźć.
+Używaj zgodnych kamer Logitech i innych marek. Dostępne funkcje zależą od sterownika Windows.
+Korzystaj z aplikacji razem z Zoom Workplace i innymi aplikacjami do spotkań lub transmisji.
+Określ, o ile kamera przesuwa się po każdym kliknięciu.
+Odwróć kierunek ruchu w poziomie lub pionie, aby dopasować go do montażu kamery.
+Wybierz ruch precyzyjny, normalny lub szybki.
+Przytrzymaj strzałkę na ekranie, aby uzyskać ciągły ruch.
+Zmieniaj zoom kółkiem myszy nad elementami sterowania w aktywnym oknie głównym.
+Korzystaj z Camera Control Studio bez konta.
+Korzystaj z aplikacji i przewodników w 18 językach.
+Przypisz globalne skróty klawiaturowe do stałych kadrów.
+Steruj kamerą strzałkami w oknie głównym. Przytrzymaj Shift, aby przyspieszyć ruch.
+Znajdź kod źródłowy w serwisie GitHub.
+Zapisuj kadry tymczasowe na bieżącą sesję lub stałe do późniejszego użycia.
+Twórz osobne profile dla różnych kamer i konfiguracji.
+Zachowuj stałe kadry i ustawienia profilu między sesjami.
+```
+
+### Short description
+
+Steruj zgodną kamerą internetową w systemie Windows. Przełączaj zapisane kadry jednym kliknięciem podczas spotkań, nagrań i transmisji.
+
+### Keywords
+
+```text
+sterowanie kamerą	obrót kamery	zoom	zapisywanie kadrów	transmisje	spotkania wideo	logitech
+```
+
+### Copyright and trademark info
+
+© 2026 Brian Kristensen. Oprogramowanie open source na licencji MIT.
 
 ### Developed by
 

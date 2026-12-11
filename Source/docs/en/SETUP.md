@@ -121,7 +121,7 @@ The movement settings can be edited before the camera connects. The driver sets 
 
 - **Ask whether streaming has started before using the camera**. Turn this on if your capture app must start streaming first. The next camera action asks for confirmation. Choose Yes when ready, or No to leave the camera disconnected. The app asks again after a restart, profile switch or change to this option. Off allows a connection at startup. The app relies on your answer.
 - **Always on top**. Keep the main window above other apps. Turn this off to let other windows cover it.
-- **Profile language · Automatic**. Choose one of the 15 languages. Automatic uses the Windows display language if supported, or English otherwise. Restart to apply the change. Each profile has its own choice.
+- **Profile language · Automatic**. Choose one of the 18 languages. Automatic uses the Windows display language if supported, or English otherwise. Restart to apply the change. Each profile has its own choice.
 
 #### Shortcuts
 

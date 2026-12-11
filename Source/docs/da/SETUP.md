@@ -121,7 +121,7 @@ Du kan ændre bevægelsesvalg før kameraet tilsluttes. Driveren bestemmer trinn
 
 - **Spørg om streaming er startet før kameraet bruges**. Slå til, hvis dit optageprogram skal streame først. Næste kamerahandling beder om bekræftelse. Vælg Ja, når du er klar. Vælg Nej for at holde kameraet frakoblet. Appen spørger igen efter genstart, profilskift eller ændring af dette valg. Slå fra for at tillade tilslutning ved start.
 - **Altid øverst**. Hold hovedvinduet over andre programmer. Slå fra, hvis andre vinduer må dække det.
-- **Profilsprog · Automatisk**. Vælg ét af de 15 sprog. Automatisk bruger Windows' visningssprog, hvis det understøttes, ellers engelsk. Genstart for at skifte sprog. Hver profil har sit eget valg.
+- **Profilsprog · Automatisk**. Vælg ét af de 18 sprog. Automatisk bruger Windows' visningssprog, hvis det understøttes, ellers engelsk. Genstart for at skifte sprog. Hver profil har sit eget valg.
 
 #### Genveje
 
