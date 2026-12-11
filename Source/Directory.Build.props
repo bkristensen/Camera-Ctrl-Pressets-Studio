@@ -7,7 +7,7 @@
     <Description>Camera controls and position presets</Description>
     <RepositoryUrl>https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
+    <PackageProjectUrl>https://camera-control-studio.briankristensen.dk/</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Version>1.1.5</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
@@ -17,7 +17,8 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
   <ItemGroup Condition="'$(MSBuildProjectName)' == 'CameraControlStudio'">
-    <AssemblyMetadata Include="ProjectUrl" Value="$(RepositoryUrl)" />
+    <AssemblyMetadata Include="ProjectUrl" Value="$(PackageProjectUrl)" />
     <AssemblyMetadata Include="License" Value="$(PackageLicenseExpression)" />
+    <AssemblyMetadata Include="SupportSite" Value="$(CameraControlStudioSupportPage)" Condition="'$(CameraControlStudioSupportPage)' != ''" />
   </ItemGroup>
 </Project>

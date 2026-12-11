@@ -1,5 +1,7 @@
 # Vianmääritys
 
+[Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
+
 *Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 Esiasetus tallentaa rajauksen. Kuvakulma määrää, kuinka paljon kamera näyttää.

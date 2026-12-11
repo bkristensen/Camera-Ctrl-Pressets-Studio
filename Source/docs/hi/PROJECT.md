@@ -1,5 +1,7 @@
 # परियोजना विवरण
 
+[उत्पाद का परिचय](https://camera-control-studio.briankristensen.dk/?lang=hi)
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 Camera Control Studio विंडोज़ पर कैमरा शॉट्स को सेव और रिकॉल करता है। इसे स्टूडियो, कक्षा या लाइव मीटिंग में उपयोग करें। आपका कैप्चर ऐप वीडियो को संभालता है।

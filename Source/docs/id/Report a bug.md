@@ -1,5 +1,7 @@
 # Laporkan masalah
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 1. Klik roda gigi di bagian bawah untuk membuka Pengaturan. Pilih **Kontak dan Tentang → Kontak → Laporkan masalah**.

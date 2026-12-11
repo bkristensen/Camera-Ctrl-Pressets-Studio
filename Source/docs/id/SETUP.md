@@ -2,6 +2,8 @@
 
 # Siapkan aplikasi
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 **[Atur preset tanpa memulai rapat](#pratinjau-kamera)**
 
 *Ditulis untuk Camera Control Studio 1.1.5.*
@@ -41,16 +43,12 @@ Buka halaman Camera Control Studio di aplikasi [Microsoft Store](https://apps.mi
 2. Buka **File Explorer** dan masuk ke folder tempat Anda menyimpan file. Biasanya folder itu bernama **Unduhan**.
 3. Klik dua kali penginstal dan ikuti petunjuk di layar.
 
-![Halaman Camera Control Studio di situs Microsoft Store dengan tombol Unduh dan kode QR](../images/store-installation/id.png)
+![Halaman Camera Control Studio di Microsoft Store dengan tombol Unduh di bagian atas](../images/store-installation/id.png)
 
-Microsoft Defender SmartScreen dapat menampilkan peringatan biru ketika aplikasi yang diunduh atau penerbitnya memiliki reputasi yang buruk. Tanggapi dengan serius. Jika Anda memperoleh file yang diharapkan dari rilis resmi dan memercayai sumbernya, pilih **Info selengkapnya** dan tinjau nama file dan penerbit. Pilih **Lagi pula** hanya jika Anda memilih untuk memercayai file tersebut dan Windows menawarkan opsi tersebut. Jika tidak, tutup peringatannya. Ikuti kebijakan perangkat organisasi Anda. [Panduan Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Jika Anda mengunduh penginstal di luar Microsoft Store, misalnya dari GitHub, Windows mungkin meminta konfirmasi bahwa Anda memercayai sumbernya. Lanjutkan hanya jika Anda mendapat file yang benar dari sumber tepercaya.
 
 Jika penampil panduan memerlukan WebView2, unduh runtime dari Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-Peringatan ![SmartScreen dengan Info lebih lanjut, ditampilkan dalam bahasa Denmark](../images/reporting/smartscreen-details.png)
-
-![Peringatan SmartScreen yang diperluas dengan Jalankan saja, ditampilkan dalam bahasa Denmark](../images/reporting/smartscreen-run.png)
 
 ## Pilih kamera
 
@@ -182,6 +180,7 @@ Contoh pada Brio dengan sudut 65° dan zoom minimum. Tekan − untuk mencoba 78�
 
 ![Kontak](../images/screenshots/1.1.5/id/issues.png)
 
+- **Ringkasan produk** membuka situs web dalam bahasa aplikasi.
 - **Laporkan masalah**. Buka templat bug GitHub. Jika ada versi baru, aplikasi menawarkan untuk membukanya lebih dulu. Jika dilanjutkan, aplikasi menawarkan ZIP sebelum membuka draf.
 - **Usulkan fitur baru**. Buka templat permintaan fitur. Jika ada versi baru, coba lebih dulu. Fitur mungkin sudah ada.
 - **Simpan ZIP dukungan**. Simpan tangkapan layar, log yang tersedia, data profil dan tata letak jendela ke ZIP. Periksa data pribadi. Lampirkan ZIP sendiri ke draf. Ketiga tombol redup saat tindakan berlangsung.

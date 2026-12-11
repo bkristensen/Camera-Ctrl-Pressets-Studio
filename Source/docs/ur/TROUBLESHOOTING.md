@@ -1,5 +1,7 @@
 # مسائل کا حل
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 *یہ رہنما Camera Control Studio 1.1.5 کے لیے لکھا گیا ہے۔*
 
 پری سیٹ ایک محفوظ منظر ہے۔ منظر کا دائرہ بتاتا ہے کہ کیمرا منظر کا کتنا حصہ دکھاتا ہے۔

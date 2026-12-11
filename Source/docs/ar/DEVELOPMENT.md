@@ -2,6 +2,8 @@
 
 # تحرير الواجهة والترجمات
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 *كُتب هذا الدليل للإصدار 1.1.5 من Camera Control Studio.*
 
 * مكتوب لـ Camera Control Studio 1.1.1.*

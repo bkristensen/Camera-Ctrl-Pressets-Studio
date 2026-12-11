@@ -1,5 +1,7 @@
 # Kebijakan penandatanganan kode
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.1.*
 
 SignPath Foundation menawarkan penandatanganan gratis untuk proyek sumber terbuka yang memenuhi syarat. Penerimaan diperlukan. Sertifikat tersebut mengidentifikasi SignPath Foundation sebagai penerbit; tautan layanan yang diverifikasi dibangun ke repositori sumber. Proyek ini telah mengajukan penandatanganan Yayasan SignPath. Aplikasi tertunda, dan unduhan GitHub tetap tidak ditandatangani.

@@ -1,5 +1,7 @@
 # Ställ in programmet
 
+[Produktöversikt](https://camera-control-studio.briankristensen.dk/?lang=sv)
+
 **[Ställ in utsnitt utan ett möte](#kameraf%C3%B6rhandsvisning)**
 
 *Skriven för Camera Control Studio 1.1.5.*
@@ -16,7 +18,7 @@ Använd Camera Control Studio för att rikta kameran och zooma. Se eller spela i
 2. Hitta filen i **Hämtade filer** eller i mappen du valde.
 3. Dubbelklicka på installationsfilen och följ anvisningarna.
 
-Om SmartScreen varnar kontrollerar du filnamnet och utgivaren under **Mer information**. Välj **Kör ändå** bara om Windows erbjuder valet, du litar på filen från den officiella utgåvan och enhetens regler tillåter det. Stäng annars varningen. [Microsofts SmartScreen-guide](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Om du hämtar installationsfilen utanför Microsoft Store, till exempel från GitHub, kan Windows be dig bekräfta att du litar på källan. Fortsätt bara om du har hämtat rätt fil från en källa du litar på.
 
 Installera [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) om guidevisaren behöver det.
 
@@ -130,6 +132,7 @@ På en Brio kan zooma ut vid 65° och minsta zoom pröva 78°. Tryck igen för a
 
 ![Kontaktfliken med rapportknappar och supportpaket](../images/screenshots/1.1.5/sv/issues.png)
 
+- **Produktöversikt** öppnar webbplatsen på appens språk.
 - **Rapportera ett problem** eller **föreslå en funktion**. Öppna rätt GitHub-formulär. Appen erbjuder en nyare version först om en sådan finns. Vid fel kan du spara ett supportpaket innan utkastet öppnas.
 - **Spara supportpaket**. ZIP-filen innehåller en skärmbild, loggar, profildata och fönsterlayout. Kontrollera privata uppgifter och bifoga filen själv. Knapparna är grå medan en åtgärd pågår.
 - Store-länken och QR-koden öppnar produktsidan. Övriga länkar öppnar källkoden och diskussionsforumet.

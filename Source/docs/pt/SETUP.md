@@ -2,6 +2,8 @@
 
 # Configure o aplicativo
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 **[Ajuste predefinições sem iniciar uma reunião](#pr%C3%A9via-da-c%C3%A2mera)**
 
 *Guia escrito para Camera Control Studio 1.1.5.*
@@ -41,16 +43,12 @@ Abra a página do Camera Control Studio no aplicativo [Microsoft Store](https://
 2. Abra o **Explorador de Arquivos** e vá até a pasta onde salvou o arquivo. Geralmente é a pasta **Downloads**.
 3. Clique duas vezes no instalador e siga as instruções na tela.
 
-![Página do Camera Control Studio no site da Microsoft Store com o botão Baixar e um código QR](../images/store-installation/pt.png)
+![Página de Camera Control Studio na Microsoft Store com o botão Baixar no topo](../images/store-installation/pt.png)
 
-Microsoft Defender SmartScreen pode mostrar um aviso azul quando um aplicativo baixado ou seu editor tem pouca reputação estabelecida. Leve isso a sério. Se você obteve o arquivo esperado do lançamento oficial e confia na fonte, selecione **Mais informações** e revise o nome do arquivo e o editor. Selecione **Executar mesmo assim** somente se você optar por confiar nesse arquivo e o Windows oferecer a opção. Caso contrário, feche o aviso. Siga a política de dispositivos da sua organização. [Orientação do Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Se você baixar o instalador fora da Microsoft Store, por exemplo pelo GitHub, o Windows pode pedir que você confirme que confia na origem. Continue apenas se tiver baixado o arquivo esperado de uma fonte confiável.
 
 Se o visualizador do guia precisar de WebView2, baixe o tempo de execução da Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-Aviso ![SmartScreen com mais informações, mostrado em dinamarquês](../images/reporting/smartscreen-details.png)
-
-![Aviso SmartScreen expandido com Executar mesmo assim, mostrado em dinamarquês](../images/reporting/smartscreen-run.png)
 
 ## Escolha a câmera
 
@@ -182,6 +180,7 @@ Por exemplo, numa Brio a 65° e com zoom mínimo, pressione − para tentar muda
 
 ![Contato](../images/screenshots/1.1.5/pt/issues.png)
 
+- **Visão geral do produto** abre o site no idioma do aplicativo.
 - **Relatar um problema**. Abra o modelo de erro no GitHub. Se houver uma versão nova, o aplicativo oferece abri-la primeiro. Se você continuar, ele oferece um ZIP antes de abrir o rascunho.
 - **Solicitar um novo recurso**. Abra o modelo de sugestão. Se houver uma versão mais recente, teste primeiro. Ela talvez já inclua o recurso.
 - **Salvar ZIP de suporte**. Salve uma captura, os logs disponíveis, os dados de perfil e o layout da janela em um ZIP. Confira os dados privados. Anexe o arquivo ao rascunho. Os três botões ficam cinza durante uma ação.

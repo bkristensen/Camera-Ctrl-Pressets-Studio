@@ -63,7 +63,7 @@ namespace CameraControlStudio {
         }
 
         void OpenGuide() {
-            using (var viewer = new GuideViewer(settings.Visible)) {
+            using (var viewer = new GuideViewer()) {
                 BindGitHubActions(viewer.GitHubActions, viewer);
                 viewer.ShowDialog(CommandOwner);
             }

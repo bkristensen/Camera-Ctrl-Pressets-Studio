@@ -2,6 +2,8 @@
 
 # Utilisation quotidienne
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 **[Voir la caméra sans lancer de réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
 
 ![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet. Un encadré jaune désigne l’œil en bas de la fenêtre, qui ouvre l’aperçu de la caméra.](../images/quick-guide/fr.png)

@@ -1,5 +1,7 @@
 # Uji kamera Anda
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
 Periksa apakah kamera Anda berfungsi di Camera Control Studio. Mulai dari pratinjau kamera di aplikasi.

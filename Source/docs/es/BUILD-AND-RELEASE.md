@@ -1,5 +1,7 @@
 # Compilación y lanzamiento de Camera Control Studio
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 Ejecute los comandos desde el directorio que contiene `Camera-Control-Pressets-Studio.sln`. Utilice Windows y PowerShell para el instalador y las pruebas de Windows.

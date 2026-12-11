@@ -1,5 +1,7 @@
 # 应用截图
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 *Camera Control Studio 1.1.5*
 
 截图展示标准配置文件、演示摄像头和示例机位。摄像头驱动程序决定可以使用哪些视频控件。有关设置和日常操作，请参阅[用户指南](USER-GUIDES.md)。

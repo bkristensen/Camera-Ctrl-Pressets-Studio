@@ -1,5 +1,7 @@
 # 翻译 Camera Control Studio
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 *本指南适用于 Camera Control Studio 1.1.5。*
 
 *为Camera Control Studio 1.1.1.*编写

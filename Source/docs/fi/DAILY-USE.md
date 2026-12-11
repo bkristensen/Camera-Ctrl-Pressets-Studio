@@ -1,5 +1,7 @@
 # Päivittäinen käyttö
 
+[Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
+
 **[Katso kamerakuvaa aloittamatta kokousta](#kameran-esikatselu)**
 
 ![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen. Keltainen nuoli osoittaa alareunan silmäpainiketta, joka avaa kameran esikatselun.](../images/quick-guide/fi.png)

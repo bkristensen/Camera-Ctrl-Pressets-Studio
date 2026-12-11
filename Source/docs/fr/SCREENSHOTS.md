@@ -1,5 +1,7 @@
 # Captures d'écran des applications
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 *Camera Control Studio 1.1.5*
 
 Les captures montrent le profil Standard, une caméra de démonstration et des positions d’exemple. Le pilote de la caméra détermine les réglages vidéo disponibles. Consultez les [guides d’utilisation](USER-GUIDES.md) pour la configuration et l’usage quotidien.

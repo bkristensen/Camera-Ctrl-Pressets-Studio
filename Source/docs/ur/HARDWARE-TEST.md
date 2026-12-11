@@ -1,5 +1,7 @@
 # اپنا کیمرا آزمائیں
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 *یہ رہنما Camera Control Studio 1.1.5 کے لیے لکھا گیا ہے۔*
 
 دیکھیں کہ آپ کا کیمرا Camera Control Studio کے ساتھ کام کرتا ہے یا نہیں۔ ایپ کے کیمرے کے پیش منظر سے شروع کریں۔

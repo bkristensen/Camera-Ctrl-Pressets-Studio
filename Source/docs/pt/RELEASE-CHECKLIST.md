@@ -1,5 +1,7 @@
 # Lista de verificação de lançamento
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 *Escrito para Camera Control Studio 1.1.1.*
 
 Use o guia de construção e versão [](BUILD-AND-RELEASE.md) para comandos e caminhos de saída.

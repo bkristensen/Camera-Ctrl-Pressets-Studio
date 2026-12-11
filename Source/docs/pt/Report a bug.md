@@ -1,5 +1,7 @@
 # Relatar um problema
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 *Guia escrito para Camera Control Studio 1.1.5.*
 
 1. Clique na engrenagem na parte inferior para abrir as configurações. Selecione **Contato e sobre → Contato → Relatar um problema**.

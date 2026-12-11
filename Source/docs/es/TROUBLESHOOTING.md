@@ -1,5 +1,7 @@
 # Solución de problemas
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 Un preajuste es un encuadre guardado. El campo de visión indica cuánto puede ver la cámara de la escena.

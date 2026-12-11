@@ -1,5 +1,7 @@
 # Traducir Camera Control Studio
 
+[Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
+
 *Escrita para Camera Control Studio 1.1.5.*
 
 ## Editar un idioma existente

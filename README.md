@@ -1,12 +1,12 @@
 # Camera Control Studio
 
+**[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)** · [Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) · [Guides in 15 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
+
 ![Camera Control Studio showing how the centre camera button acts as a joystick and how presets change the framing in a video meeting](Source/docs/images/app-zoom-banner.png)
 
 Camera Control Studio is a Windows app for moving and zooming a compatible camera during meetings, recordings and live streams. Frame the speaker, the stage or the demo table. Save each view and switch between them with one click.
 
 Use Zoom Workplace or your usual video app to see, share or record the picture. Camera Control Studio controls where the camera points and how far it zooms.
-
-**[Install from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Guides in 15 languages](Source/docs/USER-GUIDES.md) · [FAQ](Source/faq.md)
 
 ![Camera Control Studio main window with the camera arrows and zoom slider on the left and saved views on the right](Source/docs/images/screenshots/1.1.4/en/main.png)
 
@@ -64,6 +64,6 @@ In the app, click **?** to open the guides.
 
 Brian Kristensen develops Camera Control Studio in Vejle Uhrhøj, Denmark. The app is **open source**, which means anyone can read the source code. The [MIT licence](LICENSE) lets you use, change and share the code if you keep the copyright and licence notices. To install and use the app, you need neither a GitHub account nor programming skills.
 
-GitHub is where the project keeps its code and tracks problems. You can [report a bug or suggest a feature](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue) or [discuss an idea](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions). See [Contributing](Source/CONTRIBUTING.md) for how to help.
+Use the [contact form](https://camera-control-studio.briankristensen.dk/?page=contact&lang=en&topic=issue) to report a bug or suggest a feature. Read the [source code on GitHub](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) or see [Contributing](Source/CONTRIBUTING.md) to help with development.
 
-[Source and build instructions](Source/README.md) · [Development guide](Source/docs/en/DEVELOPMENT.md) · [Build and release guide](Source/docs/en/BUILD-AND-RELEASE.md) · [Privacy](Source/PRIVACY.md) · [Third-party notices](Source/THIRD-PARTY-NOTICES.md)
+[Source and build instructions](Source/README.md) · [Development guide](Source/docs/en/DEVELOPMENT.md) · [Build and release guide](Source/docs/en/BUILD-AND-RELEASE.md) · [Website development](Source/Website/README.md) · [Privacy](Source/PRIVACY.md) · [Third-party notices](Source/THIRD-PARTY-NOTICES.md)

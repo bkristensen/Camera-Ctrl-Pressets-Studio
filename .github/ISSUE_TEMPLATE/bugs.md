@@ -35,3 +35,4 @@ Attach a screenshot or error text. Remove personal information first.
 ## Check labels [optional]
 Please check the labels that apply to your issue. If you are unsure, leave them unchecked.
 
+<!-- [Product overview](https://camera-control-studio.briankristensen.dk/?lang=en) -->

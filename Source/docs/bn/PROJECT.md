@@ -1,5 +1,7 @@
 # প্রকল্পের বিবরণ
 
+[পণ্যের সংক্ষিপ্ত পরিচিতি](https://camera-control-studio.briankristensen.dk/?lang=bn)
+
 * Camera Control Studio 1.1.1.* এর জন্য লেখা
 
 Camera Control Studio Windows এ ক্যামেরা শট সংরক্ষণ করে এবং স্মরণ করে। একটি স্টুডিও, একটি শ্রেণীকক্ষ বা একটি লাইভ মিটিং এটি ব্যবহার করুন. আপনার ক্যাপচার অ্যাপ ভিডিও পরিচালনা করে।

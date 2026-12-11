@@ -1,5 +1,7 @@
 # Uso e configurações
 
+[Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
+
 *Guia escrito para Camera Control Studio 1.1.5.*
 
 [Solução de problemas](TROUBLESHOOTING.md)
@@ -99,14 +101,10 @@ As predefinições guardam o campo quando o driver consegue lê-lo.
 
 [Instalação e SmartScreen (inglês)](../en/SETUP.md)
 
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/SETUP.md>
-
 ## Download e suporte
 
 O Camera Control Studio já está disponível na [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv). Abra a página do aplicativo e selecione **Obter**.
 
 ![Código QR do Camera Control Studio na Microsoft Store](../images/qr/downloads.png)
 
-**Relatar um problema ou sugerir um recurso**\
-<https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/issues?q=is%3Aissue>\
-![Código QR da lista de issues do projeto no GitHub](../images/qr/issues.png)
+[Relatar um problema ou sugerir um recurso](https://camera-control-studio.briankristensen.dk/?page=contact&lang=pt&topic=issue)

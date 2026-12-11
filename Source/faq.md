@@ -1,5 +1,7 @@
 # FAQ
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 [Troubleshooting guide](docs/en/TROUBLESHOOTING.md)
 
 **Why is the row yellow?** The camera is moving. The row turns green when the driver reports the saved position and viewing angle, if saved. Check the shot in the live video. Manual movement clears the colour.

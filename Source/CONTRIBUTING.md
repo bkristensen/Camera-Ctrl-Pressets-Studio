@@ -1,5 +1,7 @@
 # Contributing
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 Fork the repository and create a branch for one change. If the work is large, open an issue first. State the problem and what should happen.
 
 Keep pan, tilt and zoom easy to reach. Keep temporary and permanent positions apart, and keep profiles separate. Open settings beside the position list. When confirmation is on, wait for Yes before touching the camera. Keep icons visible as the camera connects and moves.

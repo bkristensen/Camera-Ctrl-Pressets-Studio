@@ -1,5 +1,7 @@
 # Ehdota toimintoa
 
+[Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
+
 *Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 1. Avaa asetukset alareunan rattaasta. Valitse **Yhteystiedot ja tietoja → Yhteystiedot**. Valitse **Ehdota uutta toimintoa**.

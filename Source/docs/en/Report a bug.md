@@ -1,5 +1,7 @@
 # Report a bug
 
+[Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
+
 *Written for Camera Control Studio 1.1.5.*
 
 1. Click the gear at the bottom to open Settings. Choose **Contact & About → Contact → Report an issue**.

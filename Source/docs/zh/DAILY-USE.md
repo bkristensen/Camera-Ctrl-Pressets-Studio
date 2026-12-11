@@ -2,6 +2,8 @@
 
 # 日常使用
 
+[产品概览](https://camera-control-studio.briankristensen.dk/?lang=zh)
+
 **[无需开会即可查看摄像头画面](#%E6%91%84%E5%83%8F%E5%A4%B4%E9%A2%84%E8%A7%88)**
 
 ![快速指南展示如何移动摄像头、缩放、调用预设、按住中央按钮拖动以及打开完整指南。 黄色提示指向窗口底部用于打开摄像头预览的眼睛图标。](../images/quick-guide/zh.png)

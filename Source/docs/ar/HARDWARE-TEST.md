@@ -1,5 +1,7 @@
 # اختبر الكاميرا
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 *كُتب هذا الدليل للإصدار 1.1.5 من Camera Control Studio.*
 
 تحقق من عمل الكاميرا مع Camera Control Studio. ابدأ بمعاينة الكاميرا في التطبيق.

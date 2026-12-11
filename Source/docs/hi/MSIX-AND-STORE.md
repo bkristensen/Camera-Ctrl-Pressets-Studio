@@ -1,5 +1,7 @@
 # MSIX और स्टोर वितरण
 
+[उत्पाद का परिचय](https://camera-control-studio.briankristensen.dk/?lang=hi)
+
 *Camera Control Studio 1.1.1.* के लिए लिखा गया
 
 MSIX पैकेज बनाने के लिए `scripts/build-msix.ps1` और मेनिफेस्ट टेम्पलेट का उपयोग करें। स्टोर में प्रदर्शित होने से पहले Microsoft पैकेज की समीक्षा करता है। पोर्टेबल निष्पादन योग्य अहस्ताक्षरित है.

@@ -1,5 +1,7 @@
 # Tester votre caméra
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 *Rédigé pour Camera Control Studio 1.1.5.*
 
 Vérifiez que votre caméra fonctionne avec Camera Control Studio. Commencez par l’aperçu de l’application.

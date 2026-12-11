@@ -10,7 +10,7 @@ namespace CameraControlStudio
 {
     public partial class GuideViewer
     {
-        static async Task SaveGuidePdf(CoreWebView2 web, CoreWebView2PrintSettings settings, string path)
+        static async Task SaveGuidePdf(CoreWebView2 web, CoreWebView2PrintSettings settings, string path, string projectUrl)
         {
             // Keep the existing file intact until the PDF and its annotations are ready.
             string staged = Path.Combine(Path.GetDirectoryName(path), Guid.NewGuid().ToString("N") + ".tmp");
@@ -24,7 +24,7 @@ namespace CameraControlStudio
                     using (var document = PdfReader.Open(buffer, PdfDocumentOpenMode.Modify))
                     {
                         foreach (var page in document.Pages)
-                            LinkPrintedMargins(page);
+                            LinkPrintedMargins(page, projectUrl);
                         document.Save(staged);
                     }
                 }
@@ -40,7 +40,7 @@ namespace CameraControlStudio
             }
         }
 
-        static void LinkPrintedMargins(PdfPage page)
+        static void LinkPrintedMargins(PdfPage page, string projectUrl)
         {
             double left = PrintLeftMargin;
             double right = page.Width.Point - PrintRightMargin;
@@ -50,7 +50,7 @@ namespace CameraControlStudio
 
             page.AddWebLink(LinkArea(left, headerLine + 1, left + width * PrintTitleWidth / 100, headerLine + 36), OnlineGuidesUrl);
             page.AddWebLink(LinkArea(right - width * PrintVersionWidth / 100, headerLine + 1, right, headerLine + 22), AppUpdates.StorePageUrl);
-            page.AddWebLink(LinkArea(left, footerLine - 24, left + width * PrintProjectWidth / 100, footerLine - 1), ProjectUrl);
+            page.AddWebLink(LinkArea(left, footerLine - 24, left + width * PrintProjectWidth / 100, footerLine - 1), projectUrl);
         }
 
         static PdfRectangle LinkArea(double left, double bottom, double right, double top) =>

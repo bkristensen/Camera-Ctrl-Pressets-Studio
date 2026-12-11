@@ -53,8 +53,14 @@ namespace CameraControlStudio
             Disposed += (sender, args) => guideRequest?.Cancel();
         }
 
-        void BindGuideLink(LinkLabel link, string file) =>
+        void BindGuideLink(LinkLabel link, string file)
+        {
+            const string bullet = "•  ";
+            link.AccessibleName = link.Text;
+            link.Text = bullet + link.Text;
+            link.LinkArea = new LinkArea(bullet.Length, link.AccessibleName.Length);
             BindLink(link, () => SelectGuide(file, setupSection: file == SetupGuide));
+        }
 
         async void SelectGuide(string file, bool setupSection = false, string anchor = null)
         {
@@ -64,7 +70,7 @@ namespace CameraControlStudio
             await ShowSelectedGuide();
         }
 
-        void StartGuides() => SelectGuide(openSetup ? SetupGuide : HardwareTestGuide, setupSection: openSetup);
+        void StartGuides() => SelectGuide(DailyGuide);
 
         static IEnumerable<string> GuidePaths(string guide, string language)
         {

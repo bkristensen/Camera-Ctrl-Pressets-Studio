@@ -1,5 +1,7 @@
 # MSIX وتوزيع المتجر
 
+[نبذة عن المنتج](https://camera-control-studio.briankristensen.dk/?lang=ar)
+
 * مكتوب لـ Camera Control Studio 1.1.1.*
 
 استخدم `scripts/build-msix.ps1` وقالب البيان لإنشاء حزمة MSIX. تقوم Microsoft بمراجعة الحزمة قبل أن تظهر في المتجر. الملف القابل للتنفيذ المحمول غير موقع.

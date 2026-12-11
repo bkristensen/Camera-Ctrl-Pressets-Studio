@@ -1,5 +1,7 @@
 # আপনার ক্যামেরা পরীক্ষা করুন
 
+[পণ্যের সংক্ষিপ্ত পরিচিতি](https://camera-control-studio.briankristensen.dk/?lang=bn)
+
 *এই নির্দেশিকা Camera Control Studio 1.1.5 সংস্করণের জন্য লেখা।*
 
 Camera Control Studio-তে ক্যামেরা কাজ করে কি না দেখুন। অ্যাপের ক্যামেরার পূর্বরূপ দিয়ে শুরু করুন।

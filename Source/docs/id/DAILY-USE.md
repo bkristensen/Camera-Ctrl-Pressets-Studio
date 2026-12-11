@@ -2,6 +2,8 @@
 
 # Penggunaan sehari-hari
 
+[Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
+
 **[Lihat kamera tanpa memulai rapat](#pratinjau-kamera)**
 
 ![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera.](../images/quick-guide/id.png)

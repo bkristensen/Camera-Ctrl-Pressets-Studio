@@ -1,5 +1,7 @@
 # چیک لسٹ جاری کریں۔
 
+[پروڈکٹ کا تعارف](https://camera-control-studio.briankristensen.dk/?lang=ur)
+
 * Camera Control Studio 1.1.1.* کے لیے لکھا گیا
 
 کمانڈز اور آؤٹ پٹ پاتھز کے لیے [build استعمال کریں اور گائیڈ ](BUILD-AND-RELEASE.md) جاری کریں۔

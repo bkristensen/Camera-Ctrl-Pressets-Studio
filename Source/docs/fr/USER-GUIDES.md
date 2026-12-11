@@ -1,5 +1,7 @@
 # Guides d'utilisation du Camera Control Studio
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 [Tester votre caméra](HARDWARE-TEST.md)
 
 *Rédigé pour Camera Control Studio 1.1.5.*

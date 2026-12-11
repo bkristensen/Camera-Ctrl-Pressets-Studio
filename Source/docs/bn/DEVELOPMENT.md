@@ -2,6 +2,8 @@
 
 # ইন্টারফেস এবং অনুবাদ সম্পাদনা করুন
 
+[পণ্যের সংক্ষিপ্ত পরিচিতি](https://camera-control-studio.briankristensen.dk/?lang=bn)
+
 *এই নির্দেশিকা Camera Control Studio 1.1.5 সংস্করণের জন্য লেখা।*
 
 * Camera Control Studio 1.1.1.* এর জন্য লেখা

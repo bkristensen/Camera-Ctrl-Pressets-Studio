@@ -2,6 +2,8 @@
 
 # Configurer l'application
 
+[Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
+
 **[Régler les préréglages sans réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
 
 *Rédigé pour Camera Control Studio 1.1.5.*
@@ -41,16 +43,12 @@ Ouvrez Camera Control Studio dans l’application [Microsoft Store](https://apps
 2. Ouvrez l’**Explorateur de fichiers** et accédez au dossier où vous avez enregistré le fichier. Il s’agit généralement du dossier **Téléchargements**.
 3. Double-cliquez sur le fichier d’installation et suivez les instructions à l’écran.
 
-![Fiche de Camera Control Studio sur le site du Microsoft Store avec le bouton Télécharger et un code QR](../images/store-installation/fr.png)
+![Fiche de Camera Control Studio dans le Microsoft Store avec le bouton Télécharger en haut de la page](../images/store-installation/fr.png)
 
-Microsoft Defender SmartScreen peut afficher un avertissement bleu lorsqu'une application téléchargée ou son éditeur a une réputation peu établie. Prenez-le au sérieux. Si vous avez obtenu le fichier attendu à partir de la version officielle et que vous faites confiance à la source, sélectionnez **Plus d'informations** et vérifiez le nom du fichier et l'éditeur. Sélectionnez **RExécuter quand même** uniquement si vous choisissez de faire confiance à ce fichier et que Windows propose cette option. Sinon, fermez l'avertissement. Suivez la politique relative aux appareils de votre organisation. [Guide Microsoft SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Si vous téléchargez le programme d’installation en dehors du Microsoft Store, par exemple depuis GitHub, Windows peut vous demander de confirmer que vous faites confiance à la source. Continuez seulement si vous avez obtenu le fichier attendu auprès d’une source fiable.
 
 Si la visionneuse de guide a besoin de WebView2, téléchargez le runtime depuis Microsoft.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![Avertissement SmartScreen avec Plus d'informations, affiché en danois](../images/reporting/smartscreen-details.png)
-
-![Avertissement SmartScreen étendu avec Exécuter quand même, affiché en danois](../images/reporting/smartscreen-run.png)
 
 ## Choisir une caméra
 
@@ -182,6 +180,7 @@ Exemple sur une Brio à 65° au zoom minimal. Appuyer sur − peut passer à 78�
 
 ![Contact](../images/screenshots/1.1.5/fr/issues.png)
 
+- **Présentation du produit** ouvre le site dans la langue de l'application.
 - **Signaler un problème**. Ouvrez le modèle de rapport de bug sur GitHub. Si une version plus récente existe, l’application propose de l’ouvrir d’abord. Si vous continuez, elle propose de créer un ZIP avant d’ouvrir le brouillon.
 - **Proposer une fonctionnalité**. Ouvrez le modèle de suggestion. Essayez d’abord une version plus récente si elle existe. La fonction y est peut-être déjà.
 - **Enregistrer le ZIP de support**. Enregistrez une capture, les journaux disponibles, les profils et la disposition des fenêtres dans un ZIP. Vérifiez les données privées. Joignez le ZIP au brouillon. Les trois boutons sont grisés pendant une action.

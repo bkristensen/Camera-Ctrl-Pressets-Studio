@@ -2,6 +2,8 @@
 
 # Anwendung einrichten
 
+[Produktübersicht](https://camera-control-studio.briankristensen.dk/?lang=de)
+
 **[Positionen ohne Besprechung einrichten](#kameravorschau)**
 
 *Geschrieben für Camera Control Studio 1.1.5.*
@@ -41,16 +43,12 @@ Mit Camera Control Studio bewegst du die Kamera und stellst den Zoom ein. Bild u
 2. Öffnen Sie den **Datei-Explorer** und wechseln Sie in den Ordner, in dem Sie die Datei gespeichert haben. Meist ist das **Downloads**.
 3. Doppelklicken Sie auf die Installationsdatei und folgen Sie den Anweisungen auf dem Bildschirm.
 
-![Camera Control Studio auf der Website des Microsoft Store mit der Schaltfläche Herunterladen und einem QR-Code](../images/store-installation/de.png)
+![Camera Control Studio im Microsoft Store mit der Schaltfläche „Herunterladen“ oben auf der Seite](../images/store-installation/de.png)
 
-Microsoft Defender SmartScreen kann eine blaue Warnung anzeigen, wenn die Datei oder ihr Herausgeber über wenig etablierte Reputation verfügt. Nehmen Sie die Warnung ernst. Wenn Sie die erwartete Datei aus dem offiziellen Release bezogen haben und der Quelle vertrauen, wählen Sie **Weitere Informationen** und prüfen Sie Dateinamen und Herausgeber. Wählen Sie **Trotzdem ausführen** nur, wenn Sie der Datei vertrauen und Windows die Option anbietet. Schließen Sie andernfalls die Warnung. Beachten Sie die Richtlinien Ihrer Organisation. [Microsoft-Hinweise zu SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+Wenn Sie die Installationsdatei außerhalb des Microsoft Store herunterladen, etwa von GitHub, kann Windows Sie bitten, die Vertrauenswürdigkeit der Quelle zu bestätigen. Fahren Sie nur fort, wenn Sie die erwartete Datei aus einer vertrauenswürdigen Quelle geladen haben.
 
 Falls der Leitfaden-Viewer WebView2 benötigt, laden Sie die Runtime bei Microsoft herunter.\
 <https://developer.microsoft.com/microsoft-edge/webview2/>
-
-![SmartScreen-Warnung mit Weitere Informationen, auf Dänisch](../images/reporting/smartscreen-details.png)
-
-![Erweiterte SmartScreen-Warnung mit Trotzdem ausführen, auf Dänisch](../images/reporting/smartscreen-run.png)
 
 ## Kamera auswählen
 
@@ -187,7 +185,7 @@ Bei einer Brio mit 65° und kleinstem Zoom kann ein Druck auf Zoom − zu 78° w
 - **Fehler melden**. Öffnen Sie die Fehlervorlage auf GitHub. Bei einer neueren Version bietet die App zuerst den Download an. Wenn Sie fortfahren, bietet sie vor dem Entwurf eine Support-ZIP an.
 - **Neue Funktion vorschlagen**. Öffnen Sie die Vorlage für Funktionswünsche. Prüfen Sie eine neuere Version zuerst, falls sie die Funktion schon enthält.
 - **Support-ZIP speichern**. Speichern Sie Screenshot, verfügbare Protokolle, Profildaten und Fensterlayout als ZIP. Prüfen Sie die Datei auf private Angaben. Hängen Sie sie selbst an den Entwurf an. Die drei Tasten sind während einer Aktion vorübergehend grau.
-- **Jetzt im Microsoft Store**. Öffnen Sie die Store-Seite oder scannen Sie den QR-Code. **GitHub-Projekt** öffnet den Quellcode. **An der Projektdiskussion teilnehmen** öffnet das Forum.
+- **Jetzt im Microsoft Store**. Öffnen Sie die Store-Seite oder scannen Sie den QR-Code. **Produktübersicht** öffnet die Website in der Sprache der App. **An der Projektdiskussion teilnehmen** öffnet das Forum.
 
 [Fehler melden](Report%20a%20bug.md) · [Neue Funktion vorschlagen](Request%20a%20feature.md)
 

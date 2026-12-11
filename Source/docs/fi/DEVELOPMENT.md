@@ -1,5 +1,7 @@
 # Käyttöliittymän ja käännösten muokkaus
 
+[Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
+
 *Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
 ## Avaa oikea tiedosto
