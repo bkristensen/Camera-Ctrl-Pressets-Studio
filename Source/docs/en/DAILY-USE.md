@@ -2,11 +2,11 @@
 
 # Daily use
 
+![Arrows connect six presets to their camera views, including the whole stage, the speaker and the café table.](../images/preset-app-example-4k/preset-app-example-en.png)
+
 [Product overview](https://camera-control-studio.briankristensen.dk/?lang=en)
 
 **[See your camera without starting a meeting](#camera-preview)**
-
-![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide. A yellow callout points to the eye button at the bottom, which opens the camera preview.](../images/quick-guide/en.png)
 
 *Written for Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Save the shots you expect to use before you go live. Start with a wide shot of t
 
 When the conversation moves, click **▶** beside the next shot. The camera moves to the saved position. Watch the picture in your streaming app as the camera moves.
 
-![Arrows connect six presets to their camera views, including the whole stage, the speaker and the café table.](../images/preset-app-example-4k/preset-app-example-en.png)
-
 Open your meeting or video app and choose your camera. Open Camera Control Studio. Choose your profile at the bottom. Double-click the camera button in the wheel and select the same camera. Check the picture in your video app as you move the camera.
-
-![Direction wheel and zoom slider beside the preset list · Camera preview](../images/screenshots/1.1.5/en/main.png)
 
 ## Contents
 
@@ -42,6 +38,8 @@ Click **?** for help. Hover over a button to see its name and action. A directio
 Click the eye at the bottom of the main window and choose **Yes**. The live picture opens in a separate window. Close it before you use the camera in a meeting or stream. Opening the preview can interfere with meeting or streaming apps that use this camera.
 
 [Test your hardware](HARDWARE-TEST.md)
+
+![Quick guide to moving and zooming the camera, recalling a preset, dragging with the centre button, and opening the full guide. A yellow callout points to the eye button at the bottom, which opens the camera preview.](../images/quick-guide/en.png)
 
 ## 1. Activate a preset
 
@@ -69,8 +67,6 @@ If a shortcut is already assigned or Windows cannot register it, the editor show
 ### Pan
 
 Use the inner arrows for normal moves. Use the outer arrows for larger moves. The diagonal arrows move the camera sideways and up or down at the same time. Hold an arrow to keep moving, then release it to stop.
-
-![Direction wheel with two rings of arrows and the camera button in the centre](../images/screenshots/1.1.5/en/main.png)
 
 ### Camera button in the centre of the wheel
 

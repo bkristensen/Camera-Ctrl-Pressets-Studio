@@ -1,16 +1,18 @@
 # Dagelijks gebruik
 
+![Zes opgeslagen camerabeelden, waaronder het hele podium, de spreker en de cafétafel.](../images/preset-app-example-4k/preset-app-example-nl.png)
+
 [Productdemo](https://camera-control-studio.briankristensen.dk/?lang=nl)
 
 *Geschreven voor Camera Control Studio 1.1.5.*
-
-![Gids voor camerabeweging, zoom, het oproepen van een preset en het openen van het cameravoorbeeld.](../images/quick-guide/nl.png)
 
 Camera Control Studio beweegt de camera. Je video-app toont, neemt op of streamt het beeld.
 
 ## Presets voor livestreams
 
 Sla vóór de uitzending een overzicht van het podium, een close-up van de spreker en een beeld van de cafétafel op. Geef de presets herkenbare namen. Verplaatst het gesprek zich? Klik op **▶** naast het volgende beeld. Volg de camerabeweging in je streamingapp.
+
+![Gids voor camerabeweging, zoom, het oproepen van een preset en het openen van het cameravoorbeeld.](../images/quick-guide/nl.png)
 
 ## Camera bewegen en een beeld opslaan
 

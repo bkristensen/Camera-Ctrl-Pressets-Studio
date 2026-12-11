@@ -1,16 +1,18 @@
 # Uso quotidiano
 
+![Sei inquadrature salvate, tra cui il palco intero, il relatore e il tavolino.](../images/preset-app-example-4k/preset-app-example-it.png)
+
 [Demo del prodotto](https://camera-control-studio.briankristensen.dk/?lang=it)
 
 *Scritto per Camera Control Studio 1.1.5.*
-
-![Guida per spostare e zoomare la videocamera, richiamare un’inquadratura e aprire l’anteprima.](../images/quick-guide/it.png)
 
 Camera Control Studio sposta la videocamera. La tua app video mostra, registra o trasmette l’immagine.
 
 ## Inquadrature per la diretta
 
 Prima della diretta, salva un campo largo del palco, un primo piano del relatore e una vista del tavolino. Usa nomi che riconosci a colpo d’occhio. Quando cambia il punto della conversazione, premi **▶** accanto all’inquadratura successiva. Segui il movimento nell’app di streaming.
+
+![Guida per spostare e zoomare la videocamera, richiamare un’inquadratura e aprire l’anteprima.](../images/quick-guide/it.png)
 
 ## Sposta la videocamera e salva l’inquadratura
 

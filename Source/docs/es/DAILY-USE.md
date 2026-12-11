@@ -2,11 +2,11 @@
 
 # Uso diario
 
+![Las flechas conectan seis preajustes con sus encuadres, entre ellos el escenario completo, el orador y la mesa de café.](../images/preset-app-example-4k/preset-app-example-es.png)
+
 [Descripción del producto](https://camera-control-studio.briankristensen.dk/?lang=es)
 
 **[Ver la cámara sin iniciar una reunión](#vista-previa-de-la-c%C3%A1mara)**
-
-![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa. Una llamada amarilla señala el ojo de la parte inferior, que abre la vista previa de la cámara.](../images/quick-guide/es.png)
 
 *Escrita para Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Guarda los encuadres que vas a usar antes de empezar la emisión. Empieza con un
 
 Cuando la conversación cambie de lugar, pulsa **▶** junto al siguiente encuadre. La cámara se mueve a la posición guardada. Vigila la imagen en tu aplicación de emisión mientras se mueve la cámara.
 
-![Las flechas conectan seis preajustes con sus encuadres, entre ellos el escenario completo, el orador y la mesa de café.](../images/preset-app-example-4k/preset-app-example-es.png)
-
 Abre tu aplicación de vídeo y elige la cámara. Abre Camera Control Studio y selecciona un perfil en la parte inferior. Haz doble clic en el botón de cámara de la rueda y elige la misma cámara. Comprueba la imagen en tu aplicación de vídeo al moverla.
-
-![Rueda direccional y control deslizante de zoom al lado de la lista preestablecida · Vista previa de la cámara](../images/screenshots/1.1.5/es/main.png)
 
 ## Índice
 
@@ -42,6 +38,8 @@ Haga clic en **?** para obtener ayuda. Pase el cursor sobre un botón para ver s
 Haz clic en el ojo al pie de la ventana principal y elige **Sí**. La imagen en directo se abre en una ventana aparte. Ciérrala antes de usar la cámara en una reunión o emisión. La vista previa puede interferir con las aplicaciones de reuniones o emisiones que usen esta cámara.
 
 [Prueba tu cámara](HARDWARE-TEST.md)
+
+![Guía rápida para mover la cámara, ajustar el zoom, activar una posición guardada, arrastrar con el botón central y abrir la guía completa. Una llamada amarilla señala el ojo de la parte inferior, que abre la vista previa de la cámara.](../images/quick-guide/es.png)
 
 ## 1. Activar un preajuste
 
@@ -69,8 +67,6 @@ El editor avisa si el atajo ya está asignado o si Windows no puede registrarlo.
 ### sartén
 
 Usa las flechas interiores para movimientos normales y las exteriores para movimientos más amplios. Las flechas diagonales mueven la cámara a un lado y hacia arriba o abajo a la vez. Mantén pulsada una flecha para seguir moviéndola. Suéltala para parar.
-
-![Rueda direccional con dos aros de flechas y el botón de la cámara en el centro](../images/screenshots/1.1.5/es/main.png)
 
 ### Botón de cámara en el centro de la rueda.
 

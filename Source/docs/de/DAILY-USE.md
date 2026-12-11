@@ -2,11 +2,11 @@
 
 # Tägliche Nutzung
 
+![Pfeile verbinden sechs gespeicherte Positionen mit ihren Bildausschnitten, darunter die ganze Bühne, der Redner und der Cafétisch.](../images/preset-app-example-4k/preset-app-example-de.png)
+
 [Produktübersicht](https://camera-control-studio.briankristensen.dk/?lang=de)
 
 **[Kamerabild ohne Besprechung ansehen](#kameravorschau)**
-
-![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung. Ein gelber Hinweis zeigt auf das Auge unten, mit dem sich die Kameravorschau öffnen lässt.](../images/quick-guide/de.png)
 
 *Geschrieben für Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Speichere die Bildausschnitte, die du im Livestream brauchst. Beginne mit einer 
 
 Wenn das Gespräch an einen anderen Ort wechselt, klicke neben dem nächsten Ausschnitt auf **▶**. Die Kamera fährt zur gespeicherten Position. Behalte das Bild in der Streaming-App im Blick, während sich die Kamera bewegt.
 
-![Pfeile verbinden sechs gespeicherte Positionen mit ihren Bildausschnitten, darunter die ganze Bühne, der Redner und der Cafétisch.](../images/preset-app-example-4k/preset-app-example-de.png)
-
 Öffne deine Video-App und wähle die Kamera. Öffne Camera Control Studio und wähle unten ein Profil. Doppelklicke auf die Kamerataste im Steuerrad und wähle dieselbe Kamera. Prüfe beim Bewegen das Bild in deiner Video-App.
-
-![Kamerarad und Zoomregler neben der Positionsliste · Kameravorschau](../images/screenshots/1.1.5/de/main.png)
 
 ## Inhaltsverzeichnis
 
@@ -42,6 +38,8 @@ Klicken Sie auf **?**, um die Hilfe zu öffnen. Zeigen Sie auf eine Taste, um ih
 Klicken Sie unten im Hauptfenster auf das Auge und wählen Sie **Ja**. Das Livebild öffnet sich in einem eigenen Fenster. Schließen Sie es vor einer Besprechung oder einem Stream. Die Vorschau kann Besprechungs- und Streaming-Apps stören, die diese Kamera verwenden.
 
 [Hardware testen](HARDWARE-TEST.md)
+
+![Kurzanleitung zum Steuern und Zoomen der Kamera, Abrufen einer Position, Ziehen mit der mittleren Taste und Öffnen der vollständigen Anleitung. Ein gelber Hinweis zeigt auf das Auge unten, mit dem sich die Kameravorschau öffnen lässt.](../images/quick-guide/de.png)
 
 ## 1. Position aktivieren
 
@@ -69,8 +67,6 @@ Der Dialog warnt, wenn das Tastenkürzel schon vergeben ist oder Windows es nich
 ### Schwenken
 
 Nutze die inneren Pfeile für normale Bewegungen und die äußeren für größere Schritte. Die schrägen Pfeile bewegen die Kamera gleichzeitig seitlich und nach oben oder unten. Halte einen Pfeil gedrückt, um weiterzufahren. Lass ihn zum Anhalten los.
-
-![Kamerarad mit zwei Pfeilringen und der Kamerataste in der Mitte](../images/screenshots/1.1.5/de/main.png)
 
 ### Kamerataste in der Mitte des Kamerarads
 

@@ -2,11 +2,11 @@
 
 # Uso diário
 
+![Setas ligam seis predefinições aos seus enquadramentos, entre eles o palco inteiro, o palestrante e a mesa de café.](../images/preset-app-example-4k/preset-app-example-pt.png)
+
 [Visão geral do produto](https://camera-control-studio.briankristensen.dk/?lang=pt)
 
 **[Veja a câmera sem iniciar uma reunião](#pr%C3%A9via-da-c%C3%A2mera)**
-
-![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo. Uma indicação amarela aponta para o olho na parte inferior, que abre a prévia da câmera.](../images/quick-guide/pt.png)
 
 *Guia escrito para Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Salve os enquadramentos que vai usar antes de entrar ao vivo. Comece com um plan
 
 Quando a conversa mudar de lugar, clique em **▶** ao lado do próximo enquadramento. A câmera vai para a posição salva. Acompanhe a imagem no aplicativo de transmissão enquanto a câmera se move.
 
-![Setas ligam seis predefinições aos seus enquadramentos, entre eles o palco inteiro, o palestrante e a mesa de café.](../images/preset-app-example-4k/preset-app-example-pt.png)
-
 Abra o aplicativo de vídeo e escolha a câmera. Abra o Camera Control Studio e escolha um perfil na parte de baixo. Clique duas vezes no botão da câmera na roda de controle e escolha a mesma câmera. Confira a imagem no aplicativo de vídeo ao mover a câmera.
-
-![Roda de direção e controle deslizante de zoom ao lado da lista predefinida · Prévia da câmera](../images/screenshots/1.1.5/pt/main.png)
 
 ## Sumário
 
@@ -42,6 +38,8 @@ Clique em **?** para obter ajuda. Passe o mouse sobre um botão para ver seu nom
 Clique no olho na parte inferior da janela principal e escolha **Sim**. A imagem ao vivo abre em uma janela separada. Feche-a antes de usar a câmera em uma reunião ou transmissão. A prévia pode interferir nos aplicativos de reunião ou transmissão que usam esta câmera.
 
 [Teste sua câmera](HARDWARE-TEST.md)
+
+![Guia rápido para mover a câmera, ajustar o zoom, ativar uma posição salva, arrastar com o botão central e abrir o guia completo. Uma indicação amarela aponta para o olho na parte inferior, que abre a prévia da câmera.](../images/quick-guide/pt.png)
 
 ## 1. Ative uma predefinição
 
@@ -69,8 +67,6 @@ O editor avisa se o atalho já estiver atribuído ou se o Windows não conseguir
 ### Panela
 
 Use as setas internas para movimentos normais e as externas para movimentos maiores. As setas diagonais movem a câmera para o lado e para cima ou para baixo ao mesmo tempo. Mantenha uma seta pressionada para continuar. Solte para parar.
-
-![Roda de direção com dois anéis de setas e o botão da câmera no centro](../images/screenshots/1.1.5/pt/main.png)
 
 ### Botão da câmera no centro da roda
 

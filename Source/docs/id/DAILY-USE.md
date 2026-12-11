@@ -2,11 +2,11 @@
 
 # Penggunaan sehari-hari
 
+![Panah menghubungkan enam preset ke tampilan kamera, termasuk seluruh panggung, pembicara, dan meja kafe.](../images/preset-app-example-4k/preset-app-example-id.png)
+
 [Ringkasan produk](https://camera-control-studio.briankristensen.dk/?lang=id)
 
 **[Lihat kamera tanpa memulai rapat](#pratinjau-kamera)**
-
-![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera.](../images/quick-guide/id.png)
 
 *Ditulis untuk Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Simpan tampilan yang akan dipakai sebelum siaran dimulai. Mulailah dengan tampil
 
 Saat percakapan berpindah tempat, klik **▶** di samping tampilan berikutnya. Kamera bergerak ke posisi yang tersimpan. Pantau gambar di aplikasi siaran saat kamera bergerak.
 
-![Panah menghubungkan enam preset ke tampilan kamera, termasuk seluruh panggung, pembicara, dan meja kafe.](../images/preset-app-example-4k/preset-app-example-id.png)
-
 Buka aplikasi video dan pilih kamera. Buka Camera Control Studio dan pilih profil di bagian bawah. Klik dua kali tombol kamera di roda kontrol dan pilih kamera yang sama. Periksa gambar di aplikasi video saat menggerakkan kamera.
-
-![Roda arah dan penggeser zoom di samping daftar preset · Pratinjau kamera](../images/screenshots/1.1.5/id/main.png)
 
 ## Daftar isi
 
@@ -42,6 +38,8 @@ Klik **?** untuk bantuan. Arahkan kursor ke tombol untuk melihat nama dan tindak
 Klik ikon mata di bagian bawah jendela utama dan pilih **Ya**. Video langsung terbuka di jendela terpisah. Tutup jendela itu sebelum memakai kamera untuk rapat atau streaming. Pratinjau dapat mengganggu aplikasi rapat atau streaming yang memakai kamera ini.
 
 [Uji kamera Anda](HARDWARE-TEST.md)
+
+![Panduan cepat untuk menggerakkan kamera, mengatur zoom, mengaktifkan posisi tersimpan, menyeret dengan tombol tengah, dan membuka panduan lengkap. Penanda kuning menunjuk ke ikon mata di bagian bawah yang membuka pratinjau kamera.](../images/quick-guide/id.png)
 
 ## 1. Aktifkan preset
 
@@ -69,8 +67,6 @@ Editor memberi peringatan jika pintasan sudah ditetapkan atau Windows tidak bisa
 ### Pan
 
 Gunakan panah dalam untuk gerakan normal dan panah luar untuk gerakan yang lebih besar. Panah diagonal menggerakkan kamera ke samping sekaligus ke atas atau ke bawah. Tahan panah agar kamera terus bergerak. Lepaskan untuk berhenti.
-
-![Roda pengarah dengan dua cincin panah dan tombol kamera di tengah](../images/screenshots/1.1.5/id/main.png)
 
 ### Tombol kamera di tengah kemudi
 

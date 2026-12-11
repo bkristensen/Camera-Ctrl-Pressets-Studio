@@ -1,10 +1,10 @@
 # Daglig användning
 
+![Pilar kopplar sex sparade positioner till sina kameravyer, bland annat hela scenen, talaren och kafébordet.](../images/preset-app-example-4k/preset-app-example-sv.png)
+
 [Produktöversikt](https://camera-control-studio.briankristensen.dk/?lang=sv)
 
 **[Visa kamerabilden utan att starta ett möte](#kameraf%C3%B6rhandsvisning)**
-
-![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden. En gul pil pekar på ögat längst ned, som öppnar kameraförhandsvisningen.](../images/quick-guide/sv.png)
 
 *Skriven för Camera Control Studio 1.1.5.*
 
@@ -16,17 +16,15 @@ Spara de utsnitt du behöver innan du börjar sända. Börja med en översiktsbi
 
 När samtalet flyttar sig klickar du på **▶** vid nästa utsnitt. Kameran rör sig till den sparade positionen. Följ bilden i strömningsappen medan kameran rör sig.
 
-![Pilar kopplar sex sparade positioner till sina kameravyer, bland annat hela scenen, talaren och kafébordet.](../images/preset-app-example-4k/preset-app-example-sv.png)
-
 Välj kamera i videoappen. Välj profil längst ned i Camera Control Studio. Dubbelklicka på kameraknappen mitt i hjulet och välj samma kamera. Följ bilden medan du flyttar kameran.
-
-![Riktningshjul, zoom och sparade utsnitt · Kameraförhandsvisning](../images/screenshots/1.1.5/sv/main.png)
 
 ## Kameraförhandsvisning
 
 Klicka på ögat längst ned i huvudfönstret och välj **Ja**. Kamerabilden öppnas i ett eget fönster. Stäng det innan du använder kameran i ett möte eller för strömning. Förhandsvisningen kan störa mötes- eller strömningsappar som använder den här kameran.
 
 [Testa din kamera](HARDWARE-TEST.md)
+
+![Snabbguide för att styra kameran, zooma, välja en förinställning, dra med mittknappen och öppna hela guiden. En gul pil pekar på ögat längst ned, som öppnar kameraförhandsvisningen.](../images/quick-guide/sv.png)
 
 ## Använd en förinställning
 

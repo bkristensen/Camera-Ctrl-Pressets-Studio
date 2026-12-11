@@ -1,10 +1,10 @@
 # Päivittäinen käyttö
 
+![Nuolet yhdistävät kuusi esiasetusta niitä vastaaviin kameranäkymiin, kuten koko lavaan, puhujaan ja kahvilapöytään.](../images/preset-app-example-4k/preset-app-example-fi.png)
+
 [Tuotteen yleiskatsaus](https://camera-control-studio.briankristensen.dk/?lang=fi)
 
 **[Katso kamerakuvaa aloittamatta kokousta](#kameran-esikatselu)**
-
-![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen. Keltainen nuoli osoittaa alareunan silmäpainiketta, joka avaa kameran esikatselun.](../images/quick-guide/fi.png)
 
 *Kirjoitettu Camera Control Studion versiolle 1.1.5.*
 
@@ -16,17 +16,15 @@ Tallenna tarvitsemasi rajaukset ennen lähetystä. Aloita laajalla kuvalla lavas
 
 Kun keskustelu siirtyy muualle, napsauta seuraavan rajauksen vieressä olevaa **▶**-painiketta. Kamera siirtyy tallennettuun asentoon. Seuraa kuvaa suoratoistosovelluksessa kameran liikkuessa.
 
-![Nuolet yhdistävät kuusi esiasetusta niitä vastaaviin kameranäkymiin, kuten koko lavaan, puhujaan ja kahvilapöytään.](../images/preset-app-example-4k/preset-app-example-fi.png)
-
 Valitse kamera videosovelluksessa. Valitse profiili Camera Control Studion alareunasta. Kaksoisnapsauta ohjauspyörän keskellä olevaa kamerapainiketta ja valitse sama kamera. Katso kuvaa, kun liikutat kameraa.
-
-![Ohjauspyörä, zoomaus ja tallennetut rajaukset · Kameran esikatselu](../images/screenshots/1.1.5/fi/main.png)
 
 ## Kameran esikatselu
 
 Napsauta pääikkunan alareunan silmäpainiketta ja valitse **Kyllä**. Kamerakuva avautuu omaan ikkunaansa. Sulje se ennen kokousta tai suoratoistoa. Esikatselu voi häiritä kokous- tai suoratoistosovelluksia, jotka käyttävät tätä kameraa.
 
 [Testaa kamerasi](HARDWARE-TEST.md)
+
+![Pikaopas kameran liikuttamiseen, zoomaamiseen, tallennetun rajauksen valitsemiseen, keskipainikkeella vetämiseen ja koko oppaan avaamiseen. Keltainen nuoli osoittaa alareunan silmäpainiketta, joka avaa kameran esikatselun.](../images/quick-guide/fi.png)
 
 ## Käytä esiasetusta
 

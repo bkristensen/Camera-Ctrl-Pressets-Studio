@@ -2,11 +2,11 @@
 
 # Utilisation quotidienne
 
+![Des flèches relient six préréglages à leurs cadrages, dont la scène entière, l’orateur et la table de café.](../images/preset-app-example-4k/preset-app-example-fr.png)
+
 [Présentation du produit](https://camera-control-studio.briankristensen.dk/?lang=fr)
 
 **[Voir la caméra sans lancer de réunion](#aper%C3%A7u-de-la-cam%C3%A9ra)**
-
-![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet. Un encadré jaune désigne l’œil en bas de la fenêtre, qui ouvre l’aperçu de la caméra.](../images/quick-guide/fr.png)
 
 *Rédigé pour Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Enregistrez les cadrages dont vous aurez besoin avant le direct. Commencez par u
 
 Quand la conversation se déplace, cliquez sur **▶** à côté du cadrage suivant. La caméra revient à la position enregistrée. Surveillez l’image dans votre application de diffusion pendant le mouvement.
 
-![Des flèches relient six préréglages à leurs cadrages, dont la scène entière, l’orateur et la table de café.](../images/preset-app-example-4k/preset-app-example-fr.png)
-
 Ouvrez votre application vidéo et choisissez la caméra. Ouvrez Camera Control Studio et choisissez un profil en bas de la fenêtre. Double-cliquez sur le bouton de la caméra dans la roue et sélectionnez la même caméra. Vérifiez l’image dans votre application vidéo pendant le mouvement.
-
-![Molette de direction et curseur de zoom à côté de la liste des préréglages · Aperçu de la caméra](../images/screenshots/1.1.5/fr/main.png)
 
 ## Sommaire
 
@@ -42,6 +38,8 @@ Cliquez sur **?** pour obtenir de l'aide. Passez la souris sur un bouton pour vo
 Cliquez sur l’œil en bas de la fenêtre principale et choisissez **Oui**. L’image en direct s’ouvre dans une fenêtre séparée. Fermez-la avant d’utiliser la caméra en réunion ou en diffusion. L’aperçu peut perturber les applications de réunion ou de diffusion qui utilisent cette caméra.
 
 [Tester votre caméra](HARDWARE-TEST.md)
+
+![Guide rapide pour déplacer la caméra, régler le zoom, activer un préréglage, faire glisser le bouton central et ouvrir le guide complet. Un encadré jaune désigne l’œil en bas de la fenêtre, qui ouvre l’aperçu de la caméra.](../images/quick-guide/fr.png)
 
 ## 1. Activez un préréglage
 
@@ -69,8 +67,6 @@ L’éditeur vous avertit si le raccourci est déjà attribué ou si Windows ne 
 ### Panoramique
 
 Utilisez les flèches intérieures pour les déplacements normaux et les flèches extérieures pour les mouvements plus amples. Les flèches diagonales déplacent la caméra sur le côté et vers le haut ou le bas en même temps. Maintenez la flèche pour continuer. Relâchez-la pour arrêter.
-
-![Roue de direction avec deux anneaux de flèches et le bouton de l'appareil photo au centre](../images/screenshots/1.1.5/fr/main.png)
 
 ### Bouton caméra au centre de la roue
 

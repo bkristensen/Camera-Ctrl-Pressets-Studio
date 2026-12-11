@@ -2,11 +2,11 @@
 
 # Daglig brug
 
+![Pile forbinder seks gemte positioner med deres kameraudsnit, blandt andet hele scenen, taleren og cafébordet.](../images/preset-app-example-4k/preset-app-example-da.png)
+
 [Produktoversigt](https://camera-control-studio.briankristensen.dk/?lang=da)
 
 **[Se kameraet uden at starte et møde](#kameravisning)**
-
-![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide. En gul pil peger på øjeknappen nederst, som åbner kameravisningen.](../images/quick-guide/da.png)
 
 *Skrevet til Camera Control Studio 1.1.5.*
 
@@ -18,11 +18,7 @@ Gem de udsnit, du forventer at bruge, før du går live. Start med et bredt bill
 
 Når samtalen flytter sig, klikker du på **▶** ved det næste udsnit. Kameraet går tilbage til den gemte position. Følg billedet i streamingprogrammet, mens kameraet flytter sig.
 
-![Pile forbinder seks gemte positioner med deres kameraudsnit, blandt andet hele scenen, taleren og cafébordet.](../images/preset-app-example-4k/preset-app-example-da.png)
-
 Åbn dit møde- eller videoprogram, og vælg kameraet. Åbn Camera Control Studio, og vælg profil nederst. Dobbeltklik på kameraknappen i hjulet, og vælg det samme kamera. Se billedet i videoprogrammet, mens du flytter kameraet.
-
-![Kamerahjul og zoomskyder ved siden af positionslisten · Kameravisning](../images/screenshots/1.1.5/da/main.png)
 
 ## Indholdsfortegnelse
 
@@ -41,6 +37,8 @@ Klik på **?** for at få hjælp. Hold musen over en knap for at se, hvad den g�
 Klik på øjet nederst i hovedvinduet, og vælg **Ja**. Kamerabilledet åbner i et separat vindue. Luk det, før du bruger kameraet i et møde eller til streaming. Kameravisningen kan forstyrre møde- eller streamingprogrammer, der bruger kameraet.
 
 [Test dit kamera](HARDWARE-TEST.md)
+
+![Hurtig guide til at styre og zoome kameraet, vælge en gemt position, trække med midterknappen og åbne den fulde guide. En gul pil peger på øjeknappen nederst, som åbner kameravisningen.](../images/quick-guide/da.png)
 
 ## 1. Aktivér en position
 
@@ -67,8 +65,6 @@ Dialogen advarer, hvis genvejen allerede er tildelt, eller hvis Windows ikke kan
 
 ### Panorering
 Brug de inderste pile til normale bevægelser og de yderste til større bevægelser. De skrå pile flytter kameraet til siden og op eller ned på samme tid. Hold en pil nede for at fortsætte, og slip for at stoppe.
-
-![Kamerahjulet med retningspile i to ringe og kameraknappen i midten](../images/screenshots/1.1.5/da/main.png)
 
 ### Kameraknappen midt i hjulet
 

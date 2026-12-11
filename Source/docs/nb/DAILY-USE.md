@@ -1,10 +1,10 @@
 # Daglig bruk
 
+![Piler kobler seks lagrede posisjoner til kamerautsnittene sine, blant annet hele scenen, taleren og kafébordet.](../images/preset-app-example-4k/preset-app-example-nb.png)
+
 [Produktoversikt](https://camera-control-studio.briankristensen.dk/?lang=nb)
 
 **[Se kamerabildet uten å starte et møte](#kameraforh%C3%A5ndsvisning)**
-
-![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden. En gul pil peker på øyet nederst, som åpner kameraforhåndsvisningen.](../images/quick-guide/nb.png)
 
 *Skrevet for Camera Control Studio 1.1.5.*
 
@@ -16,17 +16,15 @@ Lagre utsnittene du trenger før du går direkte. Start med et oversiktsbilde av
 
 Når samtalen flytter seg, klikker du på **▶** ved neste utsnitt. Kameraet går til den lagrede posisjonen. Følg bildet i strømmeappen mens kameraet flytter seg.
 
-![Piler kobler seks lagrede posisjoner til kamerautsnittene sine, blant annet hele scenen, taleren og kafébordet.](../images/preset-app-example-4k/preset-app-example-nb.png)
-
 Velg kamera i videoappen. Velg profil nederst i Camera Control Studio. Dobbeltklikk kameraknappen midt i hjulet og velg samme kamera. Følg med på bildet mens du flytter kameraet.
-
-![Retningshjul, zoom og lagrede utsnitt · Kameraforhåndsvisning](../images/screenshots/1.1.5/nb/main.png)
 
 ## Kameraforhåndsvisning
 
 Klikk på øyet nederst i hovedvinduet og velg **Ja**. Kamerabildet åpnes i et eget vindu. Lukk det før du bruker kameraet i et møte eller til strømming. Forhåndsvisningen kan forstyrre møte- eller strømmeapper som bruker dette kameraet.
 
 [Test kameraet ditt](HARDWARE-TEST.md)
+
+![Hurtigguide for å styre kameraet, zoome, hente et lagret utsnitt, dra med midtknappen og åpne hele guiden. En gul pil peker på øyet nederst, som åpner kameraforhåndsvisningen.](../images/quick-guide/nb.png)
 
 ## Bruk en forhåndsinnstilling
 
