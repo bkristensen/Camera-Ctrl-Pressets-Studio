@@ -31,6 +31,8 @@ namespace ZoomShareTest
 
             notify = (kind, id, code) => events.Enqueue((kind, id, code));
             connectButton.Click += ConnectButton_Click;
+            loginButton.Click += LoginButton_Click;
+            forgetLoginButton.Click += ForgetLoginButton_Click;
             refreshButton.Click += (_, __) => RefreshScreens();
             screenBox.SelectedIndexChanged += (_, __) => UpdateControls();
             soundBox.CheckedChanged += (_, __) => UpdateControls();
@@ -39,15 +41,17 @@ namespace ZoomShareTest
             pauseButton.Click += async (_, __) => await RunExclusiveAsync(() => SendAsync(Command.PauseResume, "PauseResumeShareToggle"));
             statusButton.Click += (_, __) => ReadZoomStatus();
             eventTimer.Tick += (_, __) => ProcessEvents();
-            Shown += (_, __) =>
+            Shown += async (_, __) =>
             {
                 audioModeBox.SelectedIndex = (int)AudioMode.ZoomDefault;
                 RefreshScreens();
                 eventTimer.Start();
+                await SignInAsync(restoreOnly: true);
             };
             FormClosed += (_, __) =>
             {
                 eventTimer.Stop();
+                loginCancellation?.Cancel();
                 CloseSession();
             };
         }
@@ -85,30 +89,38 @@ namespace ZoomShareTest
                 return;
             }
 
+            if (ConnectWithToken(token))
+                tokenBox.Clear();
+        }
+
+        private bool ConnectWithToken(string token)
+        {
             try
             {
                 if (ZoomShareBridgeVersion() != 1)
                 {
                     Log("ZoomShareBridge.dll har en forkert version. Pak hele ZIP-filen ud igen.");
-                    return;
+                    return false;
                 }
 
                 sessionOpen = true;
                 connectDeadline = DateTime.UtcNow.AddSeconds(25);
                 bool sent = ConnectZoom(token, notify) != 0;
                 Log($"StartToolSuiteAuth → {(sent ? "sendt" : "afvist af SDK'et")}");
-                if (sent)
-                    tokenBox.Clear();
-                else
+                if (!sent)
                     CloseSession();
+                return sent;
             }
             catch (Exception ex) when (ex is DllNotFoundException || ex is BadImageFormatException || ex is EntryPointNotFoundException)
             {
                 sessionOpen = false;
                 Log($"Zoom SDK kunne ikke indlæses ({ex.GetType().Name}). Pak hele x64-ZIP-filen ud igen.");
+                return false;
             }
-
-            UpdateControls();
+            finally
+            {
+                UpdateControls();
+            }
         }
 
         private void CloseSession()
@@ -282,11 +294,17 @@ namespace ZoomShareTest
 
         private void UpdateControls()
         {
-            connectButton.Text = sessionOpen ? "Afbryd forbindelse" : "Forbind til Zoom";
-            connectButton.Enabled = !busy;
-            tokenBox.Enabled = !sessionOpen;
+            bool signingIn = loginCancellation != null;
+            connectButton.Text = sessionOpen ? "Afbryd forbindelse" : "Forbind med token";
+            connectButton.Enabled = !busy && !signingIn;
+            tokenBox.Enabled = !sessionOpen && !signingIn;
+            clientIdBox.Enabled = !sessionOpen && !signingIn;
+            loginButton.Text = signingIn ? "Annuller login" : "Log ind med Zoom";
+            loginButton.Enabled = !sessionOpen && !busy;
+            forgetLoginButton.Enabled = hasSavedLogin && !signingIn && !busy;
             connectionLabel.Text = Connected ? "Forbundet til Zoom Workplace."
                 : sessionOpen ? "Venter på godkendelse fra Zoom."
+                : signingIn ? "Venter på Zoom-login."
                 : "Åbn Zoom Workplace, log ind, og deltag i et testmøde.";
             startButton.Enabled = Connected && !busy && screenBox.SelectedIndex >= 0;
             stopButton.Enabled = Connected && !busy;
