@@ -16,7 +16,7 @@ Du kan også teste mono og stereo, sætte delingen på pause, fortsætte den og 
 ## Sæt browserlogin op første gang
 
 1. Åbn din General App i [Zoom App Marketplace](https://marketplace.zoom.us/). Slå **Plugin SDK** til, og tilføj tilladelsen `plugin_sdk:read:connection_meta`.
-2. Slå **Use Public Client OAuth** til. Registrér `http://127.0.0.1/zoom-share-test/callback` som redirect-URL for din public client eller på OAuth-tilladelseslisten. Testappen vælger selv en ledig lokal port.
+2. Slå **Use Public Client OAuth** til. Indsæt `http://127.0.0.1:48735/zoom-share-test/callback` i **PKCE OAuth Redirect URL** og tilføj samme adresse til **OAuth allow lists**. Gem ændringen i det samme miljø som dit Public Client ID. Testappen bruger port 48735 under browserlogin.
 3. Kopiér appens **Public Client ID** fra det miljø, du bruger til testen. Sæt det ind i Zoom-delingstest. [Zooms vejledning til PKCE og lokale redirect-URL'er](https://developers.zoom.us/docs/integrations/PKCE/)
 
 Windows gemmer fornyelsestokenet krypteret under din Windows-bruger. Appen fornyer login automatisk, når du åbner den igen. Godkend igen, hvis Zoom tilbagekalder adgangen, eller hvis der er gået 90 dage siden sidste tokenudstedelse. På en anden pc skal du godkende igen. **Glem login** fjerner det gemte login fra pc'en. Et manuelt indsat adgangstoken bruges kun til den aktuelle forbindelse.
@@ -26,7 +26,8 @@ Windows gemmer fornyelsestokenet krypteret under din Windows-bruger. Appen forny
 | Det ser du | Hvad du kan kontrollere |
 | --- | --- |
 | **Start deling** er grå | Vent på godkendelse og forbindelse. Vælg derefter en skærm i listen. |
-| Browseren viser **Invalid redirect** | Tjek, at **Use Public Client OAuth** er slået til, og at redirect-URL'en er registreret for public client i det miljø, dit ID tilhører. |
+| Browseren viser **Invalid redirect (4,700)** | Følg trinnene under **Zoom afviser redirect-URL'en**. |
+| Appen kan ikke åbne port 48735 | Luk andre kopier af testappen, og prøv igen. Tjek, om et andet program bruger eller har reserveret porten, hvis fejlen fortsætter. |
 | Zoom afviser det gemte login | Vælg **Log ind med Zoom**, og godkend igen. Brug **Glem login**, hvis du vil skifte Zoom-konto eller fjerne det gemte login. |
 | `OnAuthResult` viser en fejl, eller forbindelsen udløber | Åbn Zoom Workplace, log ind med samme konto som i browseren, og tjek tilladelsen `plugin_sdk:read:connection_meta`. |
 | `CanStartShare` eller `StartMonitorShare` viser en fejl | Tjek, at mødet er i gang, og at værten tillader dig at dele. Se, om du kan dele samme skærm direkte i Zoom. |
@@ -34,6 +35,14 @@ Windows gemmer fornyelsestokenet krypteret under din Windows-bruger. Appen forny
 | Et kald får intet svar | Tjek i Zoom, om delingen er i gang, før du prøver igen. Brug **Stop deling** i Zoom, hvis delingen stadig kører. |
 
 [Zooms fejlkoder til Plugin SDK](https://developers.zoom.us/docs/plugin-sdk/windows/error-codes/)
+
+### Zoom afviser redirect-URL'en
+
+Fejlen er set under browserlogin med en user-managed General App i **Development**. Browseren viste fejlen ved to forsøg med forskellige porte. Stien matchede den viste opsætning. Det samme symptom er rapporteret i Zooms udviklerforum. Testappen bruger en fast port, så den kan sende præcis den URL, der er registreret i Marketplace. [Rapport i Zooms udviklerforum](https://devforum.zoom.us/t/public-client-pkce-oauth-invalid-redirect-url-with-dynamic-loopback-port/147625) · [Zooms PKCE-vejledning](https://developers.zoom.us/docs/integrations/PKCE/#register-a-loopback-redirect-uri)
+
+1. Brug den nyeste pakke, og luk eventuelle ældre kopier.
+2. Kontrollér **PKCE OAuth Redirect URL** og **OAuth allow lists** i **Development**. Begge skal indeholde `http://127.0.0.1:48735/zoom-share-test/callback`.
+3. Kopiér **Public Client ID** fra samme fane, og vælg **Log ind med Zoom**. Kontrollér, at den godkendte browserretur siger, at Zoom har sendt sit svar, og at testappen derefter forbinder til Zoom Workplace.
 
 ## Byg den portable pakke
 

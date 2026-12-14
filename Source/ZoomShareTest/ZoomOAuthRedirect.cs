@@ -12,15 +12,23 @@ namespace ZoomShareTest
     internal sealed class ZoomOAuthRedirect : IDisposable
     {
         private const string CallbackPath = "/zoom-share-test/callback";
-        private readonly TcpListener listener = new TcpListener(IPAddress.Loopback, 0) { ExclusiveAddressUse = true };
+        private const int CallbackPort = 48735;
+        private readonly TcpListener listener = new TcpListener(IPAddress.Loopback, CallbackPort) { ExclusiveAddressUse = true };
 
         internal ZoomOAuthRedirect()
         {
-            listener.Start();
-            RedirectUri = new Uri($"http://127.0.0.1:{((IPEndPoint)listener.LocalEndpoint).Port}{CallbackPath}");
+            try
+            {
+                listener.Start();
+            }
+            catch (SocketException ex) when (ex.SocketErrorCode == SocketError.AddressAlreadyInUse ||
+                ex.SocketErrorCode == SocketError.AccessDenied)
+            {
+                throw new ZoomOAuthException($"Appen kunne ikke åbne den lokale port {CallbackPort}. Luk andre kopier af testappen, og prøv igen.");
+            }
         }
 
-        internal Uri RedirectUri { get; }
+        internal Uri RedirectUri { get; } = new Uri($"http://127.0.0.1:{CallbackPort}{CallbackPath}");
 
         internal async Task<string> ReceiveAsync(string expectedState, CancellationToken cancellation)
         {
