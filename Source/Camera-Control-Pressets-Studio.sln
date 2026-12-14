@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CameraControlStudio", "Came
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{DD81FB7B-8E35-4212-9DD8-68CFA37B695B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomShareTest", "ZoomShareTest\ZoomShareTest.csproj", "{6026AFDA-CC38-43F2-A3F4-E4D5090732DE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{DD81FB7B-8E35-4212-9DD8-68CFA37B695B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DD81FB7B-8E35-4212-9DD8-68CFA37B695B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DD81FB7B-8E35-4212-9DD8-68CFA37B695B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6026AFDA-CC38-43F2-A3F4-E4D5090732DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6026AFDA-CC38-43F2-A3F4-E4D5090732DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6026AFDA-CC38-43F2-A3F4-E4D5090732DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6026AFDA-CC38-43F2-A3F4-E4D5090732DE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
